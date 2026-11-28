@@ -7,10 +7,10 @@
     "parentModelSha256": "f499eea10c268abce76be40fc2212341615e4f646f92c6c5c442179f95b6a6c2",
     "rootDataRevision": "2026-08-03-unified-pbr-material-language-v1",
     "rootDefaultWorkspaceRevision": "UNIFIED-JOINT-20261128-R12-UNIT02-MIRROR-CANDIDATE",
-    "scope": "02 whole adopted model shared x=6000mm plan reflection; independent candidate including unpublished b197 runtime performance inputs. Actual native comparison and review pending.",
-    "applyEnabled": false,
-    "publishEnabled": false,
-    "status": "INTEGRATION_PREVIEW_NOT_REVIEWED_NOT_PUBLISHED",
+    "scope": "PMO adopted unit02 mirror design, limited review; retained boundaries in release-manifest.json",
+    "applyEnabled": true,
+    "publishEnabled": true,
+    "status": "PMO_ADOPTED_R12_UNIT02_DESIGN_RELEASE",
     "sourceIdentityExclusions": [
       "data/b1-reflow-identity.json",
       "public/release-manifest.json"
@@ -22,7 +22,7 @@
       "floor": "B2",
       "state": "默认",
       "file": "B2-up.svg",
-      "sha256": "e90a0c59eb10c0ec9581b8b2bf1fd31887c33c058fd387ef7f4c62cd71ace724",
+      "sha256": "522213975117f020622404e327d803fc7cacc2df187e3b07a9f4f82a23af574e",
       "metadata": {
         "revision": "UNIFIED-JOINT-20261128-R12-UNIT02-MIRROR-CANDIDATE",
         "modelSha256": "16001f8ad88fc22da3ed7343a0002ce3907f1339f45eddf0009f190b767a1c83",
@@ -527,14 +527,14 @@
         "sharedAxisPlanXmm": 6000,
         "northUnchanged": true,
         "handDrawing": false,
-        "status": "NOT_REVIEWED_NOT_PUBLISHED"
+        "status": "PMO_ADOPTED_R12_UNIT02_DESIGN_RELEASE"
       }
     },
     {
       "floor": "B1",
       "state": "默认",
       "file": "B1-section.svg",
-      "sha256": "d25667fdd7f84bf100b6bc80e6499472506af516157335d78fb648d9b69d01bb",
+      "sha256": "d918402fa18ac68f622242948300b450931b060162bdc35291d7d1b15d4abf2c",
       "metadata": {
         "revision": "UNIFIED-JOINT-20261128-R12-UNIT02-MIRROR-CANDIDATE",
         "modelSha256": "16001f8ad88fc22da3ed7343a0002ce3907f1339f45eddf0009f190b767a1c83",
@@ -891,14 +891,14 @@
         "sharedAxisPlanXmm": 6000,
         "northUnchanged": true,
         "handDrawing": false,
-        "status": "NOT_REVIEWED_NOT_PUBLISHED"
+        "status": "PMO_ADOPTED_R12_UNIT02_DESIGN_RELEASE"
       }
     },
     {
       "floor": "1F",
       "state": "日常1350",
       "file": "1F-closed.svg",
-      "sha256": "8d9395b7c75ede9765b97220c4785bf61fcc855297f4500cdc6d1ea099045fcd",
+      "sha256": "e364cb6d387f4d6f31041647c17b587cbeb7443984a4c1639dbbf148ac64f25b",
       "metadata": {
         "revision": "UNIFIED-JOINT-20261128-R12-UNIT02-MIRROR-CANDIDATE",
         "modelSha256": "16001f8ad88fc22da3ed7343a0002ce3907f1339f45eddf0009f190b767a1c83",
@@ -1703,14 +1703,14 @@
         "sharedAxisPlanXmm": 6000,
         "northUnchanged": true,
         "handDrawing": false,
-        "status": "NOT_REVIEWED_NOT_PUBLISHED"
+        "status": "PMO_ADOPTED_R12_UNIT02_DESIGN_RELEASE"
       }
     },
     {
       "floor": "2F",
       "state": "主卫门关闭",
       "file": "2F-entry0.svg",
-      "sha256": "3df3be4c8e05ffcd75b8e5c1180094bbb9ac5415d3e24caae9e419038b0ae538",
+      "sha256": "3a2f3fa31305c80b4fc12950d90e0451888b2bc691b0d88e258acca60e3fd014",
       "metadata": {
         "revision": "UNIFIED-JOINT-20261128-R12-UNIT02-MIRROR-CANDIDATE",
         "modelSha256": "16001f8ad88fc22da3ed7343a0002ce3907f1339f45eddf0009f190b767a1c83",
@@ -2704,14 +2704,14 @@
         "sharedAxisPlanXmm": 6000,
         "northUnchanged": true,
         "handDrawing": false,
-        "status": "NOT_REVIEWED_NOT_PUBLISHED"
+        "status": "PMO_ADOPTED_R12_UNIT02_DESIGN_RELEASE"
       }
     },
     {
       "floor": "YARD",
       "state": "庭院及房屋接口",
       "file": "YARD-site.svg",
-      "sha256": "2bcb46c8dfdad5674a46e2d8625f5df790f9542043de660dd17df4eec19e71cf",
+      "sha256": "bb6f1d6af67a33804ef3d772630585f1909aaf2455653a27f6693832a4a71959",
       "metadata": {
         "revision": "UNIFIED-JOINT-20261128-R12-UNIT02-MIRROR-CANDIDATE",
         "modelSha256": "16001f8ad88fc22da3ed7343a0002ce3907f1339f45eddf0009f190b767a1c83",
@@ -3624,14 +3624,14 @@
         "sharedAxisPlanXmm": 6000,
         "northUnchanged": true,
         "handDrawing": false,
-        "status": "NOT_REVIEWED_NOT_PUBLISHED"
+        "status": "PMO_ADOPTED_R12_UNIT02_DESIGN_RELEASE"
       }
     },
     {
       "floor": "1F",
       "state": "临时聚餐1750",
       "file": "1F-expanded.svg",
-      "sha256": "6404c5d3068fa360aab0b3726b4c7971fc9910e2e4f73dfc9ba48a72acdf2c5b",
+      "sha256": "88331bfece8798bcf3830ab331cab7a8a1077b50afdcac6f66e6084fc0ff25f1",
       "metadata": {
         "revision": "UNIFIED-JOINT-20261128-R12-UNIT02-MIRROR-CANDIDATE",
         "modelSha256": "16001f8ad88fc22da3ed7343a0002ce3907f1339f45eddf0009f190b767a1c83",
@@ -4436,7 +4436,7 @@
         "sharedAxisPlanXmm": 6000,
         "northUnchanged": true,
         "handDrawing": false,
-        "status": "NOT_REVIEWED_NOT_PUBLISHED"
+        "status": "PMO_ADOPTED_R12_UNIT02_DESIGN_RELEASE"
       }
     }
   ]

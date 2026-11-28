@@ -42,37 +42,37 @@
     {
       "path": "public/unit02-plans/1F-closed.svg",
       "beforeSha256": "b6f2f41627fc38f4dd677347610db63a4e1b26c6b36dbadfe7e3a33c851c1f26",
-      "afterSha256": "8d9395b7c75ede9765b97220c4785bf61fcc855297f4500cdc6d1ea099045fcd",
+      "afterSha256": "e364cb6d387f4d6f31041647c17b587cbeb7443984a4c1639dbbf148ac64f25b",
       "scope": "Publication basePath/navigation/status/provenance metadata or strict R12 calibration/save-service compatibility; no model geometry changes"
     },
     {
       "path": "public/unit02-plans/1F-expanded.svg",
       "beforeSha256": "455d568070add6b92992b22cfc96f066f92d6dbd9018a35ff83c20877a7e3a4e",
-      "afterSha256": "6404c5d3068fa360aab0b3726b4c7971fc9910e2e4f73dfc9ba48a72acdf2c5b",
+      "afterSha256": "88331bfece8798bcf3830ab331cab7a8a1077b50afdcac6f66e6084fc0ff25f1",
       "scope": "Publication basePath/navigation/status/provenance metadata or strict R12 calibration/save-service compatibility; no model geometry changes"
     },
     {
       "path": "public/unit02-plans/2F-entry0.svg",
       "beforeSha256": "c32e4641c4514bbe0d16c06ee70793d9cb235ae22541ef3ffc9f65b0f251e9d5",
-      "afterSha256": "3df3be4c8e05ffcd75b8e5c1180094bbb9ac5415d3e24caae9e419038b0ae538",
+      "afterSha256": "3a2f3fa31305c80b4fc12950d90e0451888b2bc691b0d88e258acca60e3fd014",
       "scope": "Publication basePath/navigation/status/provenance metadata or strict R12 calibration/save-service compatibility; no model geometry changes"
     },
     {
       "path": "public/unit02-plans/B1-section.svg",
       "beforeSha256": "91f70ac5d80af7a326d1f5073087a0152d7d207d493cb99634852f0c0f7b0ac4",
-      "afterSha256": "d25667fdd7f84bf100b6bc80e6499472506af516157335d78fb648d9b69d01bb",
+      "afterSha256": "d918402fa18ac68f622242948300b450931b060162bdc35291d7d1b15d4abf2c",
       "scope": "Publication basePath/navigation/status/provenance metadata or strict R12 calibration/save-service compatibility; no model geometry changes"
     },
     {
       "path": "public/unit02-plans/B2-up.svg",
       "beforeSha256": "65a80e230c02ecba6192828bbae21205c66c6a277e42c0013695536e5f0c1c73",
-      "afterSha256": "e90a0c59eb10c0ec9581b8b2bf1fd31887c33c058fd387ef7f4c62cd71ace724",
+      "afterSha256": "522213975117f020622404e327d803fc7cacc2df187e3b07a9f4f82a23af574e",
       "scope": "Publication basePath/navigation/status/provenance metadata or strict R12 calibration/save-service compatibility; no model geometry changes"
     },
     {
       "path": "public/unit02-plans/YARD-site.svg",
       "beforeSha256": "512297f86d13943eeccd36cba9691da0f175c80ee7ec9c04d29882de293b5db5",
-      "afterSha256": "2bcb46c8dfdad5674a46e2d8625f5df790f9542043de660dd17df4eec19e71cf",
+      "afterSha256": "bb6f1d6af67a33804ef3d772630585f1909aaf2455653a27f6693832a4a71959",
       "scope": "Publication basePath/navigation/status/provenance metadata or strict R12 calibration/save-service compatibility; no model geometry changes"
     },
     {
@@ -84,7 +84,7 @@
     {
       "path": "public/unit02-plans/manifest.json",
       "beforeSha256": "0b6c13bccf7546372a428e8e9bec5370a7619998d066619869ebfa25aa4d3747",
-      "afterSha256": "bfba61a9f8d7747a6825430ddc9d3b72fd44b61e9e91ba53735373629c3b80f9",
+      "afterSha256": "61646562c481470f7bfaa92c24d21047cd26b3ef0bea149b27e05607dbb10c6e",
       "scope": "Publication basePath/navigation/status/provenance metadata or strict R12 calibration/save-service compatibility; no model geometry changes"
     },
     {
@@ -1505,27 +1505,27 @@
     },
     {
       "path": "public/unit02-plans/1F-closed.svg",
-      "sha256": "8d9395b7c75ede9765b97220c4785bf61fcc855297f4500cdc6d1ea099045fcd"
+      "sha256": "e364cb6d387f4d6f31041647c17b587cbeb7443984a4c1639dbbf148ac64f25b"
     },
     {
       "path": "public/unit02-plans/1F-expanded.svg",
-      "sha256": "6404c5d3068fa360aab0b3726b4c7971fc9910e2e4f73dfc9ba48a72acdf2c5b"
+      "sha256": "88331bfece8798bcf3830ab331cab7a8a1077b50afdcac6f66e6084fc0ff25f1"
     },
     {
       "path": "public/unit02-plans/2F-entry0.svg",
-      "sha256": "3df3be4c8e05ffcd75b8e5c1180094bbb9ac5415d3e24caae9e419038b0ae538"
+      "sha256": "3a2f3fa31305c80b4fc12950d90e0451888b2bc691b0d88e258acca60e3fd014"
     },
     {
       "path": "public/unit02-plans/B1-section.svg",
-      "sha256": "d25667fdd7f84bf100b6bc80e6499472506af516157335d78fb648d9b69d01bb"
+      "sha256": "d918402fa18ac68f622242948300b450931b060162bdc35291d7d1b15d4abf2c"
     },
     {
       "path": "public/unit02-plans/B2-up.svg",
-      "sha256": "e90a0c59eb10c0ec9581b8b2bf1fd31887c33c058fd387ef7f4c62cd71ace724"
+      "sha256": "522213975117f020622404e327d803fc7cacc2df187e3b07a9f4f82a23af574e"
     },
     {
       "path": "public/unit02-plans/YARD-site.svg",
-      "sha256": "2bcb46c8dfdad5674a46e2d8625f5df790f9542043de660dd17df4eec19e71cf"
+      "sha256": "bb6f1d6af67a33804ef3d772630585f1909aaf2455653a27f6693832a4a71959"
     },
     {
       "path": "public/unit02-plans/current-furniture-plan-outlines.json",
@@ -1537,7 +1537,7 @@
     },
     {
       "path": "public/unit02-plans/manifest.json",
-      "sha256": "bfba61a9f8d7747a6825430ddc9d3b72fd44b61e9e91ba53735373629c3b80f9"
+      "sha256": "61646562c481470f7bfaa92c24d21047cd26b3ef0bea149b27e05607dbb10c6e"
     },
     {
       "path": "scripts/apply-1f-bedroom-ledge-bay-storage-20260810.mjs",
@@ -2316,5 +2316,5 @@
       "sha256": "0683d5af41e6d2ac403f4af470f6c5a0775e1f516a50f5baba56f739d7d9a1ed"
     }
   ],
-  "publicationSourceSha256": "39a58130092461b7094f63f0d5a7a04406d0c51910d23f7c4c840d8b5e18c3c6"
+  "publicationSourceSha256": "a3b7eaf71951b8f4c94d4ef510fa7ade78fe30bfafffc264f370c3310150ca7e"
 }
