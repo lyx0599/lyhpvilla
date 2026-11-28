@@ -10,7 +10,7 @@ export function SecondFloorDoorControls(){
     return (door as {defaultOpenAmount?:number}|undefined)?.defaultOpenAmount??0;
   };
   return <div aria-label="二层入口门操作" className="flex flex-wrap items-center gap-4 rounded border bg-white px-3 py-2 text-xs">
-    {[['D-2F-003','客房1外开90°'],['D-2F-004','客房2滑门850（设计候选）'],['D-2F-006','客卫平开110°候选'],['D-2F-009','父母阳台门西侧开启'],['D-2F-010','儿童阳台门西侧开启']].map(([id,label])=><label key={id} className="flex items-center gap-2">{label}<input aria-label={label} type="range" min="0" max="100" step="1" value={Math.round((state[id]??defaultAmount(id))*100)} onChange={e=>setSecondFloorDoor(id,Number(e.target.value)/100)}/></label>)}
+    {[['D-2F-003','客房1外开90°'],['D-2F-004','客房2滑门850（设计候选）'],['D-2F-006','客卫平开110°候选'],['D-2F-009','父母阳台门东侧开启'],['D-2F-010','儿童阳台门东侧开启']].map(([id,label])=><label key={id} className="flex items-center gap-2">{label}<input aria-label={label} type="range" min="0" max="100" step="1" value={Math.round((state[id]??defaultAmount(id))*100)} onChange={e=>setSecondFloorDoor(id,Number(e.target.value)/100)}/></label>)}
     <button onClick={()=>['D-2F-003','D-2F-004','D-2F-006','D-2F-009','D-2F-010'].forEach(id=>setSecondFloorDoor(id,0))}>全部门关闭</button>
     <span>按模型成品地面拟合门叶；轨道锚固与成品五金待定。</span>
   </div>;

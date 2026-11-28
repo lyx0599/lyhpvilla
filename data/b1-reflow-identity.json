@@ -1,23 +1,17 @@
 {
-  "revision": "UNIFIED-JOINT-20261115-R11-1F-B-2F-REANCHOR-CANDIDATE",
-  "modelFileSha256": "f499eea10c268abce76be40fc2212341615e4f646f92c6c5c442179f95b6a6c2",
-  "sourceBundleSha256": "9fca55a72258452313aa00740d72601b4870ed454907a4652dbba2f07991e16a",
-  "parentModelSha256": "c59607e97fe7a7b757962bd430f5eb5b815233fffb9c3a1ce6346456bd65081b",
-  "sourceR06ModelSha256": "ecd562992684907b4365a5b54cb627fd23c099f20d308c130ea015715c75cfd3",
-  "sourceFileCount": 494,
+  "revision": "UNIFIED-JOINT-20261128-R12-UNIT02-MIRROR-CANDIDATE",
+  "modelFileSha256": "16001f8ad88fc22da3ed7343a0002ce3907f1339f45eddf0009f190b767a1c83",
+  "sourceBundleSha256": "d832700cc0e7032ee7426afb46aa5fb37259c906cf8e4f415c441ddc9b02487f",
+  "sourceFileCount": 437,
+  "parentModelSha256": "f499eea10c268abce76be40fc2212341615e4f646f92c6c5c442179f95b6a6c2",
   "rootDataRevision": "2026-08-03-unified-pbr-material-language-v1",
-  "rootDefaultWorkspaceRevision": "UNIFIED-JOINT-20261115-R11-1F-B-2F-REANCHOR-CANDIDATE",
-  "floorBindingSha256": "15e75654745b49c770926dc205b10cc5a7a82f9db9ae31930519708609362cc6",
-  "scope": "R11 joint successor: exact accepted R10 OptionB1F retained;15 2F true-size position re-registrations and PMO adopted D007750mm travel with D008 closed plus950x2260 unselected glass height/datum fit, corrected track/support install. Concept track channel external30x30 retained; original carriage raised4mm to seat on channel lips, hanger6mm overlap and2mm top clearance declared, not OEM/load approval. Walls apertures stairs all other geometry retained. Actual native affected-domain review pending, not whole model acceptance. Publication model has only four schema/reference metadata repairs; reviewed model and source identities are preserved as provenance; publication source is bound separately.",
+  "rootDefaultWorkspaceRevision": "UNIFIED-JOINT-20261128-R12-UNIT02-MIRROR-CANDIDATE",
+  "scope": "PMO-adopted R12 unit02 whole-model mirror; limited review, retained boundaries in release manifest",
+  "applyEnabled": true,
+  "publishEnabled": true,
+  "status": "PMO_ADOPTED_R12_UNIT02_DESIGN_RELEASE",
   "sourceIdentityExclusions": [
     "data/b1-reflow-identity.json",
-    "public/release-manifest.json",
-    "generated build caches",
-    "environment-only node_modules"
-  ],
-  "applyEnabled": false,
-  "publishEnabled": false,
-  "allowedMergeScope": [],
-  "reviewedModelFileSha256": "5d30e26e861900bc1f31b92209aae70301cdb88ae397801959b8f12a66bbd75b",
-  "publicationMetadataAdapterRecord": "model-releases/2026-11-16-r11-metadata-adapter.json"
+    "public/release-manifest.json"
+  ]
 }

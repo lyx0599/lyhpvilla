@@ -15,8 +15,8 @@ function DirectionTrace({registration,upper,base}:{registration:RegisteredStairC
  const arrows=useMemo(()=>{
   const all=registration.treads.map(t=>{const p=t.polygonMm;let area=0,cx=0,cy=0;for(let i=0;i<p.length;i++){const a=p[i],b=p[(i+1)%p.length],s=a[0]*b[1]-b[0]*a[1];area+=s;cx+=(a[0]+b[0])*s;cy+=(a[1]+b[1])*s;}return {role:t.role,v:new THREE.Vector3(cx/(3*area)/1000-6,(base+(t.topAboveLowerFinishMm??t.topAbove1FFinishMm??0))/1000+.07,cy/(3*area)/1000-4.5),poly:p};});
   let points=upper?all.filter(x=>x.role==='upper').map(x=>x.v):all.filter(x=>x.role!=='upper').map(x=>x.v);
-  if(upper){const previous=all.filter(x=>x.role!=='upper').at(-1);if(previous)points.unshift(previous.v);const last=all.at(-1);if(last)points.push(new THREE.Vector3(Math.max(...last.poly.map(p=>p[0]))/1000-6+.19,(base+2800)/1000+.07,last.v.z));}
-  else {const first=all[0];points.unshift(new THREE.Vector3(Math.max(...first.poly.map(p=>p[0]))/1000-6+.19,base/1000+.07,first.v.z));}
+  if(upper){const previous=all.filter(x=>x.role!=='upper').at(-1);if(previous)points.unshift(previous.v);const last=all.at(-1);if(last)points.push(new THREE.Vector3(Math.min(...last.poly.map(p=>p[0]))/1000-6-.19,(base+2800)/1000+.07,last.v.z));}
+  else {const first=all[0];points.unshift(new THREE.Vector3(Math.min(...first.poly.map(p=>p[0]))/1000-6-.19,base/1000+.07,first.v.z));}
   const down=registration.upperFlightId==='ST-1F-002'&&base<0;if(down)points=points.slice().reverse();
   const color=registration.upperFlightId==='ST-1F-002'?0x236b9b:0xc15b26;
   return points.slice(1).map((b,i)=>{const a=points[i],d=b.clone().sub(a);return new THREE.ArrowHelper(d.clone().normalize(),a,d.length(),color,.075,.04);});

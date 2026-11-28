@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import {singleFlightResource} from '../lib/single-flight-resource.ts';
+const pending=new Map();let loads=0;let release;
+const gate=new Promise(resolve=>release=resolve),resource={texture:'same-resource'};
+const load=async()=>{loads++;await gate;return resource};
+const a=singleFlightResource(pending,'material|repeat|rotation',load),b=singleFlightResource(pending,'material|repeat|rotation',load);
+assert.equal(a,b);await Promise.resolve();assert.equal(loads,1);release();assert.equal(await a,resource);assert.equal(await b,resource);assert.equal(pending.size,0);
+await assert.rejects(singleFlightResource(pending,'retry',async()=>{throw Error('network')}));assert.equal(pending.size,0);
+assert.equal(await singleFlightResource(pending,'retry',async()=>resource),resource);
+let independent=0;await Promise.all(['repeat1','repeat2'].map(key=>singleFlightResource(pending,key,async()=>{independent++;return resource})));assert.equal(independent,2);
+console.log('PASS identical concurrent loads share ownership; rejection retries; distinct transforms stay separate.');

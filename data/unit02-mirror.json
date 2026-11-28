@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "axisPlanXmm": 6000,
+  "sourceFrame": "adopted-R11-canonical-01",
+  "targetFrame": "unit02-world",
+  "scope": "Persistent mirrored model plus explicit source-authored local assembly adapters; not a scene-root-only scale",
+  "status": "INTEGRATION_IN_PROGRESS_NOT_REVIEWED_NOT_PUBLISHED"
+}

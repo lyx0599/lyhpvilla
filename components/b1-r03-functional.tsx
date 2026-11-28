@@ -1,4 +1,5 @@
 "use client";
+import {SourcePlanAssembly} from "@/components/unit02-source-plan-assembly";
 import {useSearchParams} from 'next/navigation';
 import C from '@/data/b1-r03-functional.json';
 import {evaluateFix1} from '@/lib/b1-r03-fix1-state';
@@ -23,7 +24,7 @@ export function b1R03State(query:URLSearchParams){
 const world=(x:number,y:number,z:number):[number,number,number]=>[(x-6000)/1000,z/1000,(y-4500)/1000];
 function Box({name,x,y,z,w,d,h,color='#aaa59a',nonPhysical=false}:{name:string;x:number;y:number;z:number;w:number;d:number;h:number;color?:string;nonPhysical?:boolean}){return <mesh name={name} position={world(x,y,z)} userData={{auditNonPhysical:nonPhysical}} castShadow receiveShadow><boxGeometry args={[w/1000,h/1000,d/1000]}/><meshStandardMaterial color={color} roughness={.8} transparent={nonPhysical} opacity={nonPhysical?.12:1} wireframe={nonPhysical}/></mesh>;}
 function Panel({name,a,b,bottom=35,height=2100,thick=40,color='#aaa59a'}:{name:string;a:P;b:P;bottom?:number;height?:number;thick?:number;color?:string}){const dx=b[0]-a[0],dy=b[1]-a[1];return <mesh name={name} position={world((a[0]+b[0])/2,(a[1]+b[1])/2,bottom+height/2)} rotation={[0,-Math.atan2(dy,dx),0]} castShadow receiveShadow><boxGeometry args={[Math.hypot(dx,dy)/1000,height/1000,thick/1000]}/><meshStandardMaterial color={color} roughness={.8}/></mesh>;}
-export function B1R03BathDoor(){const p=useSearchParams(),s=b1R03State(new URLSearchParams(p.toString())),a=s.angles.bath*Math.PI/180,h=C.door.hingeMm as P,l=C.door.panelLengthMm,j:[number,number]=[h[0]-l*Math.cos(a),h[1]-l*Math.sin(a)],f:[number,number]=[h[0]-2*l*Math.cos(a),h[1]],offset=20*Math.sin(a),oy=-20*Math.cos(a);return <group name="R03-bath-bifold-exact-contract" userData={{auditEntityId:'D-B1-001',auditKind:'door',operation:s.name,operationFraction:s.t}}>
+function B1R03BathDoorCanonical(){const p=useSearchParams(),s=b1R03State(new URLSearchParams(p.toString())),a=s.angles.bath*Math.PI/180,h=C.door.hingeMm as P,l=C.door.panelLengthMm,j:[number,number]=[h[0]-l*Math.cos(a),h[1]-l*Math.sin(a)],f:[number,number]=[h[0]-2*l*Math.cos(a),h[1]],offset=20*Math.sin(a),oy=-20*Math.cos(a);return <group name="R03-bath-bifold-exact-contract" userData={{auditEntityId:'D-B1-001',auditKind:'door',operation:s.name,operationFraction:s.t}}>
   <Panel name="R03-bifold-pivot-leaf" a={[h[0]+offset,h[1]+oy]} b={[j[0]+offset,j[1]+oy]} height={C.door.leafHeightMm}/><Panel name="R03-bifold-guided-leaf" a={[j[0]-offset,j[1]+oy]} b={[f[0]-offset,f[1]+oy]} height={C.door.leafHeightMm}/>
   {[C.door.leftJambRectMm,C.door.rightJambRectMm,C.door.pivotStopRectMm].map((r,i)=><Box key={i} name={['left-door-jamb','right-door-jamb','south-side-pivot-stop'][i]} x={(r[0]+r[2])/2} y={(r[1]+r[3])/2} z={35+C.door.heightMm/2} w={r[2]-r[0]} d={r[3]-r[1]} h={C.door.heightMm}/>)}
   <Box name="door-guide-track-within-source-head" x={5004} y={1935} z={2080} w={880} d={40} h={40} color="#81735d"/>
@@ -31,7 +32,7 @@ export function B1R03BathDoor(){const p=useSearchParams(),s=b1R03State(new URLSe
   <Box name="crease-auxiliary-pull" x={h[0]-C.door.knobRadiusMm*Math.cos(a)} y={h[1]-C.door.knobRadiusMm*Math.sin(a)} z={1035} w={16} d={16} h={100} color="#8b7b63"/>
  </group>;}
 function ApplianceDoor({kind,front,y,base,angle}:{kind:'washer'|'dryer';front:number;y:number;base:number;angle:number}){const a=angle*Math.PI/180,sign=kind==='washer'?-1:1,h:[number,number]=[front,y+(kind==='washer'?240:-240)],e:[number,number]=[front+480*Math.sin(a),h[1]+sign*480*Math.cos(a)];return <Panel name={`R03-${kind}-conservative-door`} a={h} b={e} bottom={base+260} height={480} thick={52} color="#545b58"/>;}
-export function B1R03Entity({id}:{id:string}){const p=useSearchParams(),operation=useB1CabinetOperation(),legacy=p.get('audit')==='1'&&p.has('r03Op')&&!operation.userTouched,s=b1R03State(legacy?new URLSearchParams(p.toString()):new URLSearchParams());if(!legacy){s.bed=operation.bedAmount;s.name=operation.bedAmount?'bedExpanded':'daily';s.t=operation.bedAmount;}s.angles.washer=90*Math.max(0,Math.min(1,Number(p.get('layoutWasher')??0)));s.angles.dryer=90*Math.max(0,Math.min(1,Number(p.get('layoutDryer')??0)));s.angles.cleaning=90*Math.max(0,Math.min(1,Number(p.get('layoutClean')??0)));if(p.has('layoutBed'))s.bed=Math.max(0,Math.min(1,Number(p.get('layoutBed'))));let parts;
+function B1R03EntityCanonical({id}:{id:string}){const p=useSearchParams(),operation=useB1CabinetOperation(),legacy=p.get('audit')==='1'&&p.has('r03Op')&&!operation.userTouched,s=b1R03State(legacy?new URLSearchParams(p.toString()):new URLSearchParams());if(!legacy){s.bed=operation.bedAmount;s.name=operation.bedAmount?'bedExpanded':'daily';s.t=operation.bedAmount;}s.angles.washer=90*Math.max(0,Math.min(1,Number(p.get('layoutWasher')??0)));s.angles.dryer=90*Math.max(0,Math.min(1,Number(p.get('layoutDryer')??0)));s.angles.cleaning=90*Math.max(0,Math.min(1,Number(p.get('layoutClean')??0)));if(p.has('layoutBed'))s.bed=Math.max(0,Math.min(1,Number(p.get('layoutBed'))));let parts;
  if(id==='furn-b1-guest-bed-001'){const b=C.bed,t=s.bed,profile=getB1BedProfile(b,t),depth=profile.depthMm;return <group name="R03-sofa-bed-design-motion-not-OEM" userData={{auditEntityId:id,auditKind:'furniture',motionIsDesignProxy:true,operation:s.name,operationFraction:s.t,declaredFlatHeightMm:b.flatHeightMm,declaredFoldedHeightMm:b.foldedHeightMm}}><Box name="bed-complete-reserved-motion-envelope" x={b.centerX} y={b.northY+b.conservativeMotionDepthMm/2} z={470} w={2000} d={1700} h={870} nonPhysical/><Box name="bed-fixed-storage-base" x={b.centerX} y={b.northY+400} z={200} w={2000} d={800} h={330}/><Box name="bed-seat-moving-platform" x={b.centerX} y={b.northY+depth/2} z={profile.seatCenterMm} w={2000} d={depth} h={profile.seatHeightMm} color="#a9a89c"/><Box name="back-folding-proxy-not-factory-kinematics" x={b.centerX} y={b.northY+80+250*t} z={profile.backCenterMm} w={2000} d={160+500*t} h={profile.backHeightMm} color="#bbb9ad"/>{t>0&&<Box name="automatic-leg-design-proxy" x={b.centerX} y={b.northY+depth-100} z={175} w={1750} d={40} h={280} color="#4f5550"/>}</group>;}
  if(id===C.items.washerNiche.id){const n=C.items.washerNiche,rear=n.machineRearX,cy=n.centerY,shift=s.extract,fy=35;
   parts=<><Box name="R03-complete-installation-reservation" x={4407} y={2705} z={985} w={700} d={650} h={1900} nonPhysical/>
@@ -60,7 +61,7 @@ export function B1R03Entity({id}:{id:string}){const p=useSearchParams(),operatio
  }else return null;
  return <group name={`R03-${id}`} userData={{auditEntityId:id,auditKind:'furniture',operation:s.name,operationFraction:s.t}}>{parts}</group>;
 }
-export function B1R03Actor(){
+function B1R03ActorCanonical(){
  const p=useSearchParams(),s=b1R03State(new URLSearchParams(p.toString()));
  const actors=s.actors??(s.actor?[{id:'R03-BODY-600',position:s.actor,shoulderHeightMm:/washer/.test(s.name)?900:1400,posture:'retained-R03-design-proxy'}]:[]);
  return <>{actors.map((a,i)=>{const h=s.actors?(a.shoulderHeightMm<1000?600:1500):(/washer/.test(s.name)?900:1500);return <group key={a.id} name={'FIX1-'+a.id} userData={{auditEntityId:a.id,auditKind:'body-proxy',auditNonPhysical:true,posture:a.posture,shoulderHeightMm:a.shoulderHeightMm,operation:s.name,operationFraction:s.t}}>
@@ -71,3 +72,11 @@ export function B1R03Actor(){
 }
 
 export function B1R03Fix1Controls(){const p=useSearchParams(),s=b1R03State(new URLSearchParams(p.toString()));return <div className="rounded border border-[#b9c9bd] bg-[#f3f5ed] px-3 py-1 text-xs"><div className="flex items-center gap-3"><strong>R03 FIX1 · 600人体不缩</strong><select aria-label="Fix1独立操作状态" value={s.name} onChange={e=>{const q=new URLSearchParams(p.toString());q.set('r03Op',e.target.value);q.set('r03T','1');q.set('r03Cut','1');q.set('camera',e.target.value.startsWith('svc')?'review-b1-r03-fix1-service':'review-b1-r03-wet-top');window.location.search=q.toString();}}><option value="daily">原R03日常</option>{C.fix1.serviceStages.map(x=><option key={x.id} value={x.id}>{x.label}</option>)}{Object.keys(C.fix1.pulloutStates).map(x=><option key={x} value={x}>{x}</option>)}</select><span>{s.name} / t={s.t}</span></div><p>{s.fix?.label??'原R03状态保留'} · 上机承托转接未证，完整检修未关闭；非现场或厂家操作批准。</p></div>;}
+
+export function B1R03BathDoor(){return <SourcePlanAssembly><B1R03BathDoorCanonical/></SourcePlanAssembly>;}
+
+export function B1R03Entity(props:Parameters<typeof B1R03EntityCanonical>[0]){return <SourcePlanAssembly><B1R03EntityCanonical {...props}/></SourcePlanAssembly>;}
+
+export function B1R03Actor(){return <SourcePlanAssembly><B1R03ActorCanonical/></SourcePlanAssembly>;}
+
+export function B1R03EntitySourceFrame(props:Parameters<typeof B1R03EntityCanonical>[0]){return <B1R03EntityCanonical {...props}/>;}

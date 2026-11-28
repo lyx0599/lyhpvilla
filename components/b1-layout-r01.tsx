@@ -1,12 +1,13 @@
 'use client';
+import {SourcePlanAssembly} from "@/components/unit02-source-plan-assembly";
 import {useSearchParams} from 'next/navigation';
 import C from '@/data/b1-layout-r01.json';
-import M from '@/data/default-workspace.json';
-import {B1R03Entity} from './b1-r03-functional';
+import M from '@/data/unit02-canonical-layout.json';
+import {B1R03EntitySourceFrame} from './b1-r03-functional';
 const world=(x:number,y:number,z:number):[number,number,number]=>[(x-6000)/1000,z/1000,(y-4500)/1000];
 const unit=(x:string|null)=>Math.max(0,Math.min(1,Number(x??0)));
 function Box({name,x,y,z,w,d,h,color='#918e87',angle=0}:{name:string;x:number;y:number;z:number;w:number;d:number;h:number;color?:string;angle?:number}){return <mesh name={name} position={world(x,y,z)} rotation={[0,-angle,0]} castShadow receiveShadow><boxGeometry args={[w/1000,h/1000,d/1000]}/><meshStandardMaterial color={color} roughness={.84}/></mesh>;}
-export function B1LayoutDoor({id}:{id:string}){
+function B1LayoutDoorCanonical({id}:{id:string}){
  const q=useSearchParams(),d=C.doors.find(x=>x.id===id)!;
  const t=unit(q.get(id==='D-B1-001'?'layoutBath':id==='D-B1-LAUNDRY-R01'?'layoutLaundry':'layoutGuest'));
  const r=d.roughOpening,horizontal=r[1]===r[3],fw=d.frameWidth,top=2100,thickness=id==='D-B1-001'?120:90;
@@ -28,16 +29,22 @@ export function B1LayoutDoor({id}:{id:string}){
   {d.mode==='sliding'&&<Box name="R01-full-travel-track" x={(d.track![0]+d.track![1])/2} y={d.closedCenter![1]} z={d.track![2]} w={d.track![1]-d.track![0]} d={32} h={35} color="#8a8174"/>}
  </group></group></group>;
 }
-export function B1LayoutCleaning(){
+function B1LayoutCleaningCanonical(){
  const f=M.furniture.find(f=>f.id==='furn-b1-laundry-cleaning-cabinet-001')!;
  // R03 source center4269.5/1460, rigidly mapped to current model pose; no rescaling.
- return <group name="R01-cleaning-rigid-transform" position={world(f.position.x*120,f.position.y*90,0)} rotation={[0,-Math.PI,0]}><group position={[1.7305,0,3.04]}><B1R03Entity id={f.id}/></group></group>;
+ return <group name="R01-cleaning-rigid-transform" position={world(f.position.x*120,f.position.y*90,0)} rotation={[0,-Math.PI,0]}><group position={[1.7305,0,3.04]}><B1R03EntitySourceFrame id={f.id}/></group></group>;
 }
-export function B1LayoutWasher(){
+function B1LayoutWasherCanonical(){
  const f=M.furniture.find(f=>f.id==='furn-b1-laundry-washer-001')!;
  // Source entire installation center4407/2705 rotated -90 degrees in plan.
- return <group name="R01-washer-rigid-transform" position={world(f.position.x*120,f.position.y*90,0)} rotation={[0,Math.PI/2,0]}><group position={[1.593,0,1.795]}><B1R03Entity id={f.id}/></group></group>;
+ return <group name="R01-washer-rigid-transform" position={world(f.position.x*120,f.position.y*90,0)} rotation={[0,Math.PI/2,0]}><group position={[1.593,0,1.795]}><B1R03EntitySourceFrame id={f.id}/></group></group>;
 }
 export function B1LayoutControls(){const q=useSearchParams();const link=(values:Record<string,string>)=>{const p=new URLSearchParams(q.toString());for(const k of ['layoutBath','layoutLaundry','layoutGuest','layoutWasher','layoutDryer','layoutClean','layoutBed'])p.delete(k);Object.entries(values).forEach(([k,v])=>p.set(k,v));return '?'+p.toString();};return <nav aria-label="R01当前门态" className="flex flex-wrap gap-3 border p-2 text-xs">
  <a href={link({})}>R01日常关闭</a><a href={link({layoutBath:'1',layoutLaundry:'1',layoutGuest:'1'})}>三入口全开</a><a href={link({layoutBath:'1',layoutLaundry:'1',layoutGuest:'1',layoutWasher:'1',layoutDryer:'1',layoutClean:'1'})}>洗烘/柜门及入口同态</a><a href={link({layoutGuest:'1',layoutBed:'1'})}>客房门开+睡面深1500（预留深1700）</a><span>门与设备为设计几何，非OEM/现场；客房临空边仍半开敞。</span>
  </nav>;}
+
+export function B1LayoutDoor(props:Parameters<typeof B1LayoutDoorCanonical>[0]){return <SourcePlanAssembly><B1LayoutDoorCanonical {...props}/></SourcePlanAssembly>;}
+
+export function B1LayoutCleaning(){return <SourcePlanAssembly><B1LayoutCleaningCanonical/></SourcePlanAssembly>;}
+
+export function B1LayoutWasher(){return <SourcePlanAssembly><B1LayoutWasherCanonical/></SourcePlanAssembly>;}

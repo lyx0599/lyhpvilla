@@ -122,6 +122,24 @@ try {
   assert.equal(readback.workspace.drawingItems.find((item) => item.id === "DI-FLOOR-SAVE-TEST").polygon.length, 4, "Drawing item area geometry must survive save/export readback.");
   assert.equal(readback.hash, workspaceHash(changed));
 
+  for (const flipX of [true, false]) {
+    const mirrored = structuredClone(changed); mirrored.furniture[0].position.flipX = flipX;
+    const response = await fetch(`${running.baseUrl}/default-workspace`, {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(mirrored)});
+    assert.equal(response.status, 200, JSON.stringify(await response.json()));
+    const readback = await (await fetch(`${running.baseUrl}/default-workspace`)).json();
+    assert.equal(readback.workspace.furniture[0].position.flipX, flipX);
+    changed.furniture[0].position.flipX = flipX;
+  }
+  for (const invalidFlip of ["true", 1, null]) {
+    const invalid = structuredClone(changed); invalid.furniture[0].position.flipX = invalidFlip;
+    const response = await fetch(`${running.baseUrl}/default-workspace`, {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(invalid)});
+    assert.equal(response.status, 400, "flipX must reject non-booleans");
+  }
+  for (const [collection, field, value] of [["position", "x", null], ["size", "width", "bad"], ["position", "unknownFlag", true], ["size", "flipX", true]]) {
+    const invalid = structuredClone(changed); invalid.furniture[0][collection] ??= {}; invalid.furniture[0][collection][field] = value;
+    const response = await fetch(`${running.baseUrl}/default-workspace`, {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(invalid)});
+    assert.equal(response.status, 400, "Other geometry must remain finite numeric");
+  }
   const beforeInvalid = await readFile(paths.workspace, "utf8");
   const invalidResponse = await fetch(`${running.baseUrl}/default-workspace`, {
     method: "POST",

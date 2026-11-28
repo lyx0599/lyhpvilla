@@ -87,15 +87,15 @@ function SourceOwner({ source, operation, openAmount = 0 }: { source: Owner; ope
     })}
   </>;
 }
-export function B2SpaceFurniture({ ownerId, position, rotationDeg, operation, openAmount = 0, onSelect, onHover, onClearHover }: {
-  ownerId: string; position: { x: number; z: number }; rotationDeg: number;
+export function B2SpaceFurniture({ ownerId, position, rotationDeg, flipX=false,flipY=false, operation, openAmount = 0, onSelect, onHover, onClearHover }: {
+  ownerId: string; position: { x: number; z: number }; rotationDeg: number; flipX?:boolean;flipY?:boolean;
   operation?: "castle" | "wine" | "fridge" | "drawer"; openAmount?: number;
   onSelect?: (part: string) => void; onHover?: () => void; onClearHover?: () => void;
 }) {
   const source = owners[ownerId];
   if (!source) return null;
   // Source localH already includes the35mm model finishedfloor. No extra elevation/fit-box scaling.
-  return <group name={`${ownerId}-b2-r08-source`} position={[position.x, 0, position.z]} rotation={[0, -rotationDeg * Math.PI / 180, 0]}
+  return <group name={`${ownerId}-b2-r08-source`} position={[position.x, 0, position.z]} scale={[flipX?-1:1,1,flipY?-1:1]} rotation={[0, -rotationDeg * Math.PI / 180, 0]}
     onClick={e => { e.stopPropagation(); onSelect?.(e.object.name); }}
     onPointerOver={e => { e.stopPropagation(); onHover?.(); }} onPointerOut={e => { e.stopPropagation(); onClearHover?.(); }}>
     <SourceOwner source={source} operation={operation} openAmount={openAmount} />
@@ -104,7 +104,7 @@ export function B2SpaceFurniture({ ownerId, position, rotationDeg, operation, op
 export function B2NorthStorageDoor({ pivotScene, openAmount = 0, onSelect }: { pivotScene: { x: number; z: number }; openAmount?: number; onSelect?: () => void }) {
   const source = data.northDoor;
   const moving = new Set(source.movingPartIndices), t = Math.max(0, Math.min(1, openAmount));
-  return <group name="D-B2-NSTORE-R4-explicit" position={[pivotScene.x, 0, pivotScene.z]} onClick={e => { e.stopPropagation(); onSelect?.(); }}>
+  return <group name="D-B2-NSTORE-R4-explicit" scale={[-1,1,1]} position={[pivotScene.x, 0, pivotScene.z]} onClick={e => { e.stopPropagation(); onSelect?.(); }}>
     {(source.parts as Part[]).map((p, i) => moving.has(i) ? null : <B2SourcePart key={i} part={p} />)}
     <group rotation={[0, -source.anglePlanRad * t, 0]}>{(source.parts as Part[]).map((p, i) => moving.has(i) ? <B2SourcePart key={i} part={p} /> : null)}</group>
   </group>;

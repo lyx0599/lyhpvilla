@@ -33,10 +33,9 @@ export function constructionAnchorToPlanPoint(
   const rotation = (item.position.rotation || 0) * Math.PI / 180;
   const ux = { x: Math.cos(rotation), y: Math.sin(rotation) };
   const uz = { x: -Math.sin(rotation), y: Math.cos(rotation) };
-  return {
-    x: center.x + ux.x * anchor.positionMm.x + uz.x * anchor.positionMm.z,
-    y: center.y + ux.y * anchor.positionMm.x + uz.y * anchor.positionMm.z
-  };
+  const x=anchor.positionMm.x*(item.position.flipX?-1:1);
+  const z=anchor.positionMm.z*(item.position.flipY?-1:1);
+  return { x:center.x+ux.x*x+uz.x*z, y:center.y+ux.y*x+uz.y*z };
 }
 
 export function constructionAnchorLabel(anchor: ConstructionAnchor) {

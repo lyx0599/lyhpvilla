@@ -1,4 +1,5 @@
 "use client";
+import {buildUnit02ReviewCamera} from "@/lib/unit02-review-cameras";
 import compiledIdentity from "@/data/b1-reflow-identity.json";
 
 import Link from "next/link";
@@ -32,6 +33,7 @@ const controlClass = "min-h-11 whitespace-nowrap rounded-xl border px-3 py-2 tex
 
 export function ModelPreview() {
   const searchParams = useSearchParams();
+  const wholeModelReview=searchParams.get("unit02Global");
   const calibrationStage=true;
   const comboCapture = searchParams.get("comboCapture") === "1";
   const mechanicalStage = defaultWorkspaceIdentity.defaultWorkspaceRevision.includes('four-items-');
@@ -69,7 +71,7 @@ export function ModelPreview() {
     {id:'review-r10-d005',name:'公卫门与餐边柜新弧端接口',floor:'1F',cameraPosition:{x:2.4,y:6.8,z:1.2},target:{x:2.8,y:.4,z:-.4},fov:45}
   ] as FixedCameraView[] : []), ...(floorId === "YARD" ? [
     {id:"review-c03a-overall",name:"C03A已采纳冷态布局·界线待核",floor:"YARD",cameraPosition:{x:7.8,y:6.8,z:-10},target:{x:.6,y:.6,z:-4.7},fov:53},
-    {id:"review-c03a-sink",name:"C03A东端朝西池·接口待选型",floor:"YARD",cameraPosition:{x:2.1,y:1.6,z:-5.8},target:{x:3.09,y:.86,z:-5.7},fov:58},
+    {id:"review-c03a-sink",name:"C03A西端朝东池·接口待选型",floor:"YARD",cameraPosition:{x:2.1,y:1.6,z:-5.8},target:{x:3.09,y:.86,z:-5.7},fov:58},
     {id:"review-c03a-cold-park",name:"C03A同一炉冷归位·非热态许可",floor:"YARD",cameraPosition:{x:-.6,y:2.3,z:-4.7},target:{x:-.2,y:.85,z:-5.75},fov:56}
   ] as FixedCameraView[] : []),...(floorId==='2F'?[
     ...(unifiedR12Stage?[
@@ -91,7 +93,7 @@ export function ModelPreview() {
   const selectedCameraId = selection.floorId === floorId ? selection.id : "overview";
   const authored = cameras.find((view) => view.id === selectedCameraId);
   const overview = useMemo(() => buildModelPreviewOverview(floorId, scene.structure, { ...viewport, topInset: 20, bottomInset: 20 }), [floorId, scene.structure, viewport]);
-  const selectedView = authored ?? overview;
+  const selectedView = wholeModelReview?buildUnit02ReviewCamera(wholeModelReview,workspace.houseStructuresByFloor,viewport):authored ?? overview;
   const requestedCamera = useMemo(() => ({ view: selectedView, nonce: `${floorId}:${selectedView.id}:${selection.nonce}:${authored ? "fixed" : `${viewport.width}x${viewport.height}`}`.split("").reduce((hash, char) => (hash * 31 + char.charCodeAt(0)) | 0, 0) }), [authored, floorId, selectedView, selection.nonce, viewport]);
   const drawingItems = useMemo(() => workspace.drawingItems.filter((item) => (item.floorId === floorId || (floorId === "YARD" && item.floorId === "1F")) && (floorId!=="B1" || ((!("visible" in item) || item.visible!==false) && (!("hidden" in item) || item.hidden!==true)))), [floorId, workspace.drawingItems]);
   const wallMode = wallOverride ?? (authored&&!calibrationStage ? "full" : "cutaway");
@@ -120,10 +122,10 @@ export function ModelPreview() {
     setWallOverride(null);
   };
 
-  const b2UseControls=<div className="flex flex-wrap items-center gap-3 rounded border bg-white px-3 py-2 text-xs"><span>四席布局；人体为声明尺寸研究代理</span><label>使用示意 <select aria-label="B2使用示意" value={b2Frame.id} onChange={e=>{const view=currentB2Frames.views.find(v=>v.id===e.target.value);if(!view)return;const q=new URLSearchParams(searchParams.toString());q.set('camera',selectedCameraId);q.set('frame',view.id);q.set('slide',String(view.slide));q.set('fridge',String(view.fridge));q.set('group',view.group);window.location.search=q.toString();}}>{[['0','四席闭态'],['2','东侧深挂展开'],['12','冷藏取物抬高示意'],['15','深挂取物抬高示意']].map(([id,label])=><option key={id} value={id}>{label}</option>)}</select></label><span>原六席及备用椅已取消；成品、安装与舒适性待定。</span></div>;
+  const b2UseControls=<div className="flex flex-wrap items-center gap-3 rounded border bg-white px-3 py-2 text-xs"><span>四席布局；人体为声明尺寸研究代理</span><label>使用示意 <select aria-label="B2使用示意" value={b2Frame.id} onChange={e=>{const view=currentB2Frames.views.find(v=>v.id===e.target.value);if(!view)return;const q=new URLSearchParams(searchParams.toString());q.set('camera',selectedCameraId);q.set('frame',view.id);q.set('slide',String(view.slide));q.set('fridge',String(view.fridge));q.set('group',view.group);window.location.search=q.toString();}}>{[['0','四席闭态'],['2','西侧深挂展开'],['12','冷藏取物抬高示意'],['15','深挂取物抬高示意']].map(([id,label])=><option key={id} value={id}>{label}</option>)}</select></label><span>原六席及备用椅已取消；成品、安装与舒适性待定。</span></div>;
   return (
     <main className={`flex min-h-dvh flex-col bg-[#f3efe7] text-[#32382f] ${comboCapture ? "" : "lg:h-dvh lg:overflow-hidden"}`} data-testid="model-preview" data-preview-floor={floorId} data-model-revision={defaultWorkspaceIdentity.defaultWorkspaceRevision}>
-      {calibrationStage&&<header className="shrink-0 border-b bg-[#faf8f2] px-4 py-2 text-sm" data-testid="four-floor-candidate-status"><h1>{floorId} · R11 推定模型方案版｜复核范围见构建身份</h1><p className="text-xs">实际构建批次：{compiledIdentity.revision}</p><p className="text-xs">沿用原注册比例 k；当前1F+2F轴界合计{currentArea.currentUpperFloorAxisUnionM2.toFixed(5)}㎡，原图北墙纠错增加{currentArea.authorizedSourceNorthAreaDeltaM2.toFixed(5)}㎡。这是模型轴界面积，非实测建筑面积。源未证尺寸和柱位保留推定标注；本次原线限定复核结论及采用范围见本构建身份。</p><p className="text-xs">本版保留已审1F方案B；2F按现墙完成面重注册15件原尺寸家具，主卫移门高度安装按限定状态完成同版实体复核。南支采用P17（9下+4扇形转步+4上达）、北墙源313作联合注册推定；相对源310手读中心偏3像素。样板间可见三角转步，不证明B1级数/层高/墙轴。北门900为名义墙洞，候选框内净口809、叶803；保原72把手和30饰块，未选成品。支承/扫掠/净空只在报告明确范围内有限通过，不代表整梯或施工通过。</p><nav className="flex gap-4 text-xs">{['B2','B1','1F','2F','YARD'].map(f=><Link key={f} href={`/model-preview/?floor=${f}&audit=1`}>{f==='YARD'?'庭院':f}当前模型</Link>)}<Link href="/model-plans/index.html">当前四层平面图</Link><Link href="/release-manifest.json">本构建身份</Link>{floorId==='B2'&&<Link href={`/model-preview/?floor=B2&audit=1&roof=${searchParams.get('roof')==='1'?'0':'1'}`}>{searchParams.get('roof')==='1'?'隐藏':'查看'}B2条件新顶</Link>}</nav>{floorId==='B2'&&<p className="text-xs">C02柱位2200/6300仅为柜端使用侧设计假设；当前显示的是未核饰面代理。柱芯、承重及是否支撑B1均未知，视频未建立本户毫米定位。</p>}<Area6623RoomDetails floorId={floorId}/></header>}
+      {calibrationStage&&<header className="shrink-0 border-b bg-[#faf8f2] px-4 py-2 text-sm" data-testid="four-floor-candidate-status"><h1>{floorId} · R12 · 02户镜像方案｜PMO已采用</h1><p className="text-xs">实际构建批次：{compiledIdentity.revision}</p><p className="text-xs">沿用原注册比例 k；当前1F+2F轴界合计{currentArea.currentUpperFloorAxisUnionM2.toFixed(5)}㎡，原图北墙纠错增加{currentArea.authorizedSourceNorthAreaDeltaM2.toFixed(5)}㎡。这是模型轴界面积，非实测建筑面积。源未证尺寸和柱位保留推定标注；本次原线限定复核结论及采用范围见本构建身份。</p><p className="text-xs">本版保留已审1F方案B；2F按现墙完成面重注册15件原尺寸家具，主卫移门高度安装按限定状态完成同版实体复核。南支采用P17（9下+4扇形转步+4上达）、北墙源313作联合注册推定；相对源310手读中心偏3像素。样板间可见三角转步，不证明B1级数/层高/墙轴。北门900为名义墙洞，候选框内净口809、叶803；保原72把手和30饰块，未选成品。支承/扫掠/净空只在报告明确范围内有限通过，不代表整梯或施工通过。</p><nav className="flex gap-4 text-xs">{['B2','B1','1F','2F','YARD'].map(f=><Link key={f} href={`/model-preview/?floor=${f}&audit=1`}>{f==='YARD'?'庭院':f}当前模型</Link>)}<Link href="/unit02-plans/">02户模型原生平面图</Link><Link href="/model-preview/?floor=B1&audit=1&comboCapture=1&unit02Global=whole">全屋模型</Link><Link href="/model-preview/?floor=B1&audit=1&comboCapture=1&unit02Global=stairs&section=stair">共梯连续剖切</Link><Link href="/model-preview/?floor=B1&audit=1&comboCapture=1&unit02Global=section&section=stair">地下与院界连续剖切</Link><Link href="/release-manifest.json">本构建身份</Link>{floorId==='B2'&&<Link href={`/model-preview/?floor=B2&audit=1&roof=${searchParams.get('roof')==='1'?'0':'1'}`}>{searchParams.get('roof')==='1'?'隐藏':'查看'}B2条件新顶</Link>}</nav>{floorId==='B2'&&<p className="text-xs">C02柱位9800/6300仅为柜端使用侧设计假设；当前显示的是未核饰面代理。柱芯、承重及是否支撑B1均未知，视频未建立本户毫米定位。</p>}<Area6623RoomDetails floorId={floorId}/></header>}
       {b1ReflowEvidence&&<aside data-testid="b1-reflow-isolated-status" className="px-4 py-2 text-xs">B1保留已审布局，地下梯洞与实际楼面同步修正；本轮受影响域待原审。600代理不代表真人使用通过。</aside>}
       {b1Review&&!calibrationStage&&<header className="shrink-0 border-b bg-[#faf8f2] px-4 py-2 text-sm"><h1>B1 墙栏R03局部修正｜保原弧与2250尾长</h1><p className="text-xs">墙帽齐220原轴、原截面栏杆连续斜接及去重复柱；实际栏高1070、板厚／承载／现场待核，不是地下室全案批准。</p><nav className="flex gap-4 text-xs"><button onClick={()=>selectView('review-b1-2250-whole')}>B1整层</button><button onClick={()=>selectView('review-b1-2250-local')}>2250局部</button></nav></header>}
       <header style={b1Review||calibrationStage?{display:'none'}:undefined} className="shrink-0 border-b border-[#d9d5ca] bg-[#faf8f2] px-4 py-3 sm:px-6">
@@ -138,12 +140,12 @@ export function ModelPreview() {
             {unifiedR12Stage&&<p data-testid="integration-stage-status" className="mt-2 max-w-4xl text-xs leading-5 text-amber-900">本次整合：B1已选2250尾长、1350圆桌／2298长桌与固定八席、餐边柜、每侧{r16Stage?'四':'三'}门衣帽及两层按图比例协调。主卧内部A北220／入口1400已采用。尺寸为方案推定，待复尺；不代表结构、成品安装、舒适或全屋任意同时使用确认。<Link className="ml-2 underline" href={`/unified-r12/?floor=${floorId}&camera=review-r12-plan&audit=1`}>整层与局部实景</Link></p>}
             {(r14SubsetStage||unifiedR12Stage)&&floorId==='1F'&&<nav aria-label="餐边柜实体分态" className="mt-2 flex flex-wrap gap-2 text-xs">{[['closed','柜门关闭'],['base-open','底柜单门'],['upper-open','吊柜单门'],['coat-open',r15Stage?'挂衣双门':'挂衣单门'],['basket-open','单篮全开']].map(([state,label])=>{const q=new URLSearchParams(searchParams.toString());q.set('r14',state);q.delete('r14Op');q.delete('r14Actor');q.set('phase','closed');q.set('t','0');q.set('d005','0');q.set('camera','review-r10-r14');return <a key={state} className={controlClass+' bg-white'} href={'?'+q.toString()}>{label}</a>;})}</nav>}
             {unifiedR12Stage&&floorId==='2F'&&!r16Stage&&<R11CycleControls/>}{r16Stage&&floorId==='2F'&&<p className="mt-2 text-xs text-amber-900">新八门按另一侧关闭、2+3双开后抽屉350的分次条件校核；600×1700有限代理，最薄2.5mm保守余量，不是舒适或完整换握认证。</p>}
-            {floorId==='B2'&&b2Rebound&&<div className="mt-2 text-xs"><p>四席方案：2000×900桌与1270岛侧接；原六席及备用椅已取消。人体为声明尺寸研究代理，有限姿态与毫米级间隙不代表舒适、现场或成品接口通过。</p><label>使用示意 <select aria-label="B2使用示意" value={b2Frame.id} onChange={e=>{const view=currentB2Frames.views.find(v=>v.id===e.target.value);if(!view)return;const q=new URLSearchParams(searchParams.toString());q.set('camera',selectedCameraId);q.set('frame',view.id);q.set('slide',String(view.slide));q.set('fridge',String(view.fridge));q.set('group',view.group);window.location.search=q.toString();}}>{[['0','四席闭态'],['2','东侧深挂展开'],['12','冷藏取物抬高示意'],['15','深挂取物抬高示意']].map(([id,label])=><option key={id} value={id}>{label}</option>)}</select></label></div>}
+            {floorId==='B2'&&b2Rebound&&<div className="mt-2 text-xs"><p>四席方案：2000×900桌与1270岛侧接；原六席及备用椅已取消。人体为声明尺寸研究代理，有限姿态与毫米级间隙不代表舒适、现场或成品接口通过。</p><label>使用示意 <select aria-label="B2使用示意" value={b2Frame.id} onChange={e=>{const view=currentB2Frames.views.find(v=>v.id===e.target.value);if(!view)return;const q=new URLSearchParams(searchParams.toString());q.set('camera',selectedCameraId);q.set('frame',view.id);q.set('slide',String(view.slide));q.set('fridge',String(view.fridge));q.set('group',view.group);window.location.search=q.toString();}}>{[['0','四席闭态'],['2','西侧深挂展开'],['12','冷藏取物抬高示意'],['15','深挂取物抬高示意']].map(([id,label])=><option key={id} value={id}>{label}</option>)}</select></label></div>}
             {floorId==='B2'&&!b2Rebound&&<nav className="mt-2 flex flex-wrap gap-2 text-xs" aria-label="地下二层使用方式">
               <a className={controlClass+' bg-white'} href={b2Link('state','daily4')} aria-current={!b2Party?'page':undefined}>日常四椅</a><a className={controlClass+' bg-white'} href={b2Link('state','party6')} aria-current={b2Party?'page':undefined}>聚餐六椅</a>
               <a className={controlClass+' bg-white'} href={b2Link('bike','U')} aria-current={b2Bike==='U'?'page':undefined}>骑行使用</a><a className={controlClass+' bg-white'} href={b2Link('bike','S')} aria-current={b2Bike==='S'?'page':undefined}>分件收存</a>
             </nav>}
-            {floorId === "YARD" && diagnostics && <p className="mt-2 max-w-4xl text-xs leading-5 text-amber-900">北院C03A冷态设计布局已采纳，待成品/构造深化：东端朝西池、独立350浅备餐储物、薄柜、同一炉冷归位及绿化工作铺装联动。C03B东点火位未采用；170/120、盆边35/45及664×600服务口仅待选型接口。真实檐口、挂装承载、MEP与热态未批准，旧护栏显示不代表美观或材性认可。</p>}
+            {floorId === "YARD" && diagnostics && <p className="mt-2 max-w-4xl text-xs leading-5 text-amber-900">北院C03A冷态设计布局已采纳，待成品/构造深化：西端朝东池、独立350浅备餐储物、薄柜、同一炉冷归位及绿化工作铺装联动。C03B镜像前东点火位未采用；170/120、盆边35/45及664×600服务口仅待选型接口。真实檐口、挂装承载、MEP与热态未批准，旧护栏显示不代表美观或材性认可。</p>}
             {floorId === "1F" && <>
               {diagnostics&&!unifiedR12Stage&&<p className="mt-2 max-w-4xl text-xs leading-5 text-amber-900" data-testid="c2-design-limits">已采纳设计方向，待成品细化：L2侧偏72.61°的真面向/腿部、篮把485.4mm平面距与546–564mm模型高度、入口37.9mm名义及门套五金仍待核。单人分次使用；非任意动作同时开、舒适/加工或最终PBR通过。</p>}
               {unifiedR12Stage&&<p className="mt-2 max-w-4xl text-xs leading-5 text-amber-900">日常固定八席按600×1800代理、分次离座和收椅校核；约612mm名义夹口及5mm额外边余很紧，不代表舒适。长桌实心板腿保留，椅前至腿152.5mm、座面至桌底210mm，腿膝与久坐待深化。1750拓展／聚会十席目标保留，未复验，不显示未采用座位。</p>}
@@ -178,7 +180,7 @@ export function ModelPreview() {
             </label>
           </div>
           {floorId==='2F'&&<nav aria-label="主卫750设计限位" className="flex flex-wrap gap-3 rounded border bg-white p-3 text-xs">{[['0','主卫门关闭'],['0.5','主卫门375'],['1','主卫门750（先关主卧门）']].map(([amount,label])=><Link key={amount} href={'?'+(()=>{const q=new URLSearchParams(searchParams.toString());q.set('camera','current-2F-ROOM-2F-003');q.set('d008','0');q.set('entryOpen',amount);q.set('showerOpen','0');q.set('bathAction','closed');return q.toString();})()}>{label}</Link>)}<span>15件家具保真实尺寸重注册。D007整片950×2260玻璃、实际18地面上8底缝，原2300为未选模板高度已纠正；750设计行程、715模型有效口；先关闭D008再操作D007。非现场五金批准。主卧/父母房床尾578.50/496.47为紧凑模型值；不签600/500圆形参考通过，旧E2/六点/533/775不自动继承。</span></nav>}
-          {floorId==='1F'&&<nav aria-label="主餐桌两态" className="flex flex-wrap gap-3 rounded border bg-white p-3 text-xs">{[['closed','1350（日常默认）'],['expanded','1750（临时北移聚餐）']].map(([state,label])=><Link key={state} href={'?'+(()=>{const q=new URLSearchParams(searchParams.toString());q.set('dining',state);return q.toString();})()}>{label}</Link>)}<span>南门关闭时沿西通道到窗前，从东侧开门；入内先关门再回西通道。电视移动前拔墙端电源/信号并收线；观看接线不跨通道。</span><span>日常1350桌心7605/7250；聚餐先离座、搬离六椅、收拢移桌至7350/5300，再展开1750并重摆六椅；复原反序。餐边柜先关门再拉椅。尺寸与机构为设计候选，未选产品。</span></nav>}
+          {floorId==='1F'&&<nav aria-label="主餐桌两态" className="flex flex-wrap gap-3 rounded border bg-white p-3 text-xs">{[['closed','1350（日常默认）'],['expanded','1750（临时北移聚餐）']].map(([state,label])=><Link key={state} href={'?'+(()=>{const q=new URLSearchParams(searchParams.toString());q.set('dining',state);return q.toString();})()}>{label}</Link>)}<span>南门关闭时沿东通道到窗前，从西侧开门；入内先关门再回东通道。电视移动前拔墙端电源/信号并收线；观看接线不跨通道。</span><span>日常1350桌心4395/7250；聚餐先离座、搬离六椅、收拢移桌至4650/5300，再展开1750并重摆六椅；复原反序。餐边柜先关门再拉椅。尺寸与机构为设计候选，未选产品。</span></nav>}
           {floorId==='B1'&&scene.furniture.some(f=>f.render3d?.variantId==='b1R06LessOpen')&&<><B1LayoutControls/>{b1ReflowEvidence&&<B1ReflowControls/>}<B1R06Controls/></>}
           {calibrationStage&&floorId==='2F'&&<SecondFloorDoorControls/>}
           {floorId==='B2'&&<nav aria-label="B2空间状态" className="flex flex-wrap gap-3 rounded border bg-white p-3 text-xs">{[['closed','日常关闭'],['castle','展示柜开门'],['wine','酒柜开门'],['fridge','冷藏抽屉'],['drawer','水槽抽屉'],['north','北库开门']].map(([state,label])=><Link key={state} href={'?'+(()=>{const q=new URLSearchParams(searchParams.toString());q.set('b2Op',state);return q.toString();})()}>{label}</Link>)}<span>各操作分状态查看，家具与设备为当前设计候选。</span></nav>}
@@ -192,13 +194,13 @@ export function ModelPreview() {
               stairLandings={workspace.stairLandings}
               stairOpenings={workspace.stairOpenings}
               furniture={scene.furniture}
-              allFurniture={scene.furniture}
+              allFurniture={wholeModelReview?workspace.furniture:scene.furniture}
               drawingItems={drawingItems}
-              allDrawingItems={drawingItems}
+              allDrawingItems={wholeModelReview?workspace.drawingItems:drawingItems}
               drawingSheetType="sitePlan"
               cameraViews={workspace.cameraViews}
               cameraViewRequest={requestedCamera}
-              cameraLockEnabledOverride={floorId==='B1'}
+              cameraLockEnabledOverride={floorId==='B1'||Boolean(wholeModelReview)}
               roomTourViews={workspace.roomTourViews}
               lightingDesign={workspace.lightingDesign}
               selectedObjectId=""
@@ -219,7 +221,7 @@ export function ModelPreview() {
             <div className="pointer-events-none absolute left-3 top-3 max-w-[calc(100%-1.5rem)] rounded-xl border border-white/60 bg-[#faf8f2]/90 px-3 py-2 text-xs text-[#4c5544] shadow-sm backdrop-blur" data-testid="model-active-view">{authored ? modelPreviewCameraLabel(authored) : "全区总览 · 可自由旋转"}</div>
           </div>
           <div className="flex shrink-0 flex-wrap items-center justify-between gap-2 px-1 text-[11px] text-[#777c70]">
-            {(searchParams.get('toiletReview')==='1'||searchParams.get('audit')==='1')&&<button type="button" onClick={()=>{const capture=(window as unknown as {__ModelEvidenceCapture?:()=>unknown}).__ModelEvidenceCapture;if(!capture)return;const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(capture())],{type:'application/json'}));a.download=`${defaultWorkspaceIdentity.defaultWorkspaceRevision}-${floorId}-actual-scene.json`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);}}>导出当前模型实景依据</button>}
+            {(searchParams.get('toiletReview')==='1'||searchParams.get('audit')==='1')&&<button type="button" onClick={()=>{const capture=(window as unknown as {__ModelEvidenceCapture?:()=>unknown}).__ModelEvidenceCapture;if(!capture)return;const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(capture())],{type:'application/json'}));a.download=`${defaultWorkspaceIdentity.defaultWorkspaceRevision}-${floorId}-actual-scene.json`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),60000);}}>导出当前模型实景依据</button>}
             {searchParams.get('audit')==='1'&&(actualEvidence?<button onClick={()=>setActualEvidence('')}>收起几何明细</button>:<button type="button" onClick={()=>{const capture=(window as unknown as {__ModelEvidenceCapture?:()=>unknown}).__ModelEvidenceCapture;if(capture)setActualEvidence(JSON.stringify(capture()));}}>显示实景几何 JSON</button>)}
             <p>拖动旋转 · 滚轮缩放 · 右键拖动平移 · 触屏双指缩放和平移</p>
             <button type="button" className="min-h-9 rounded-lg px-2 font-semibold text-[#46563e] hover:bg-[#e4e7dc]" onClick={() => setSelection((current) => ({ floorId, id: authored?.id ?? "overview", nonce: current.nonce + 1 }))}>恢复当前机位</button>

@@ -57,20 +57,22 @@ function releaseReflectionEnvironment(gl: THREE.WebGLRenderer, entry: SharedRefl
 }
 
 export function SceneReflectionEnvironment({ presentationMode, intensity }: { presentationMode: boolean; intensity?: number }) {
-  const { gl, scene } = useThree();
+  const { gl, scene, invalidate } = useThree();
   useEffect(() => {
     const entry = acquireReflectionEnvironment(gl);
     const previousEnvironment = scene.environment;
     scene.environment = entry.target.texture;
+    invalidate();
     return () => {
       scene.environment = previousEnvironment;
       releaseReflectionEnvironment(gl, entry);
     };
-  }, [gl, scene]);
+  }, [gl, scene, invalidate]);
 
   useEffect(() => {
     scene.environmentIntensity = intensity ?? (presentationMode ? 0.72 : 0.46);
-  }, [intensity, presentationMode, scene]);
+    invalidate();
+  }, [intensity, presentationMode, scene, invalidate]);
 
   return null;
 }

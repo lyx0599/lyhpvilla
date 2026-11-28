@@ -35,5 +35,5 @@ function NorthVanity(){return <>
  </>;}
 export function R02NorthBathAsset({item}:{item:Furniture}){
  const x=(item.position.x*120-6000)/1000,z=(item.position.y*90-4500)/1000;
- return <group name={'north-source-'+item.id} userData={{auditEntityId:item.id,auditKind:'furniture'}} position={[x,.018,z]} rotation={[0,-item.position.rotation*Math.PI/180,0]}>{item.render3d?.variantId==='r02SourceNorthShower'?<NorthShower/>:<NorthVanity/>}</group>;
+ return <group name={'north-source-'+item.id} userData={{auditEntityId:item.id,auditKind:'furniture'}} position={[x,.018,z]} scale={[item.position.flipX?-1:1,1,item.position.flipY?-1:1]} rotation={[0,-item.position.rotation*Math.PI/180,0]}>{item.render3d?.variantId==='r02SourceNorthShower'?<NorthShower/>:<NorthVanity/>}</group>;
 }

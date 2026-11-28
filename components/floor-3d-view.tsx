@@ -1,4 +1,8 @@
 "use client";
+import {SourcePlanAssembly} from "./unit02-source-plan-assembly";
+import {inverseUnit02Structure} from "@/lib/unit02-camera-frame";
+import canonical02Table from "@/data/unit02-canonical-table-states.json";
+import canonical02 from "@/data/unit02-canonical-layout.json";
 import {OneFD003Fit} from "./onef-d003-fit";
 import joint1FFloor from "@/data/joint-1f-exact-floor.json";
 import {R02GuardSideSupports} from "./r02-guard-side-supports";
@@ -54,6 +58,7 @@ import { ConstructionAnchorLayer } from "@/components/furniture-3d/construction-
 import { SelectionBounds } from "@/components/scene-3d/selection-bounds";
 import { useProceduralPbrMaps, type ProceduralPbrKind } from "@/components/scene-3d/procedural-pbr";
 import { PbrMaterial, PbrQualityProvider } from "@/components/scene-3d/pbr-material";
+import { ScenePerformanceBenchmark } from "@/components/scene-3d/performance-benchmark";
 import { ScenePerformanceMonitor } from "@/components/scene-3d/performance-monitor";
 import { SceneReflectionEnvironment } from "@/components/scene-3d/reflection-environment";
 import { isFloorOverviewPresentation } from "@/lib/scene-presentation";
@@ -976,6 +981,7 @@ function SelectableFurnitureGroup({
   return (
     <group
       name={`${item.id}-render3d-root`}
+      scale={[item.position.flipX ? -1 : 1,1,item.position.flipY ? -1 : 1]}
       userData={{ childrenMode: resolvedAsset.childrenMode, assetType: resolvedAsset.assetType }}
       position={[position.x, groupY, position.z]}
       rotation={[0, rotation, 0]}
@@ -2707,7 +2713,7 @@ function ShowroomHerringboneOverlay({
   );
 }
 
-function RoomFloorFinishOverlay(props: Parameters<typeof RoomFloorFinishOverlayContents>[0]) {
+function RoomFloorFinishOverlaySourceFrame(props: Parameters<typeof RoomFloorFinishOverlayContents>[0]) {
   return <group name={`${props.room.id}-walking-finish-seam-overlay`} userData={{auditEntityId:props.room.id,auditKind:'floor-finish',walkingSurface:true}}>
     <RoomFloorFinishOverlayContents {...props}/>
   </group>;
@@ -3283,7 +3289,7 @@ function YardEdgeAndDrainDetails({ surface, bounds }: { surface: HouseOutdoorSur
   );
 }
 
-function OutdoorGroundMesh({
+function OutdoorGroundMeshSourceFrame({
   outdoor,
   structure,
   onSelect,
@@ -3405,7 +3411,7 @@ function B2LightwellMaterialJoints({surface,structure}:{surface:HouseOutdoorSurf
   return <B2FinishedFloorSeams surfaceId={surface.id} geometry={geometry} width={bounds.maxX-bounds.minX} depth={bounds.maxZ-bounds.minZ} elevation={.044} joint="#71685d" wood={false} tileWidthMm={820} tileLengthMm={820}/>;
 }
 
-function OutdoorSurfaceDetails({ surface, structure }: { surface: HouseOutdoorSurface; structure: HouseStructure }) {
+function OutdoorSurfaceDetailsSourceFrame({ surface, structure }: { surface: HouseOutdoorSurface; structure: HouseStructure }) {
   const bounds = getSceneBounds(surface.polygon, structure);
   if (!Number.isFinite(bounds.minX) || !Number.isFinite(bounds.minZ)) return null;
   const width = bounds.maxX - bounds.minX;
@@ -3550,7 +3556,7 @@ function OutdoorSurfaceMesh({
   );
 }
 
-function FenceMesh({
+function FenceMeshSourceFrame({
   fence,
   structure,
   selected,
@@ -4737,7 +4743,7 @@ function OpeningMeshContents({
   const isDoor = "openDirection" in opening;
   const finished2FDoor = structure.floorId==='2F' && ['D-2F-003','D-2F-006'].includes(opening.id);
   const finishedB2Door = structure.floorId==='B2' && ['D-B2-001','D-B2-STORAGE-001','D-B2-LW-N','D-B2-LW-S'].includes(opening.id);
-  const publicD004 = structure.floorId==='2F' && opening.id==='D-2F-004' && opening.hostId==='W-2F-013' && opening.width===850 && isDoor && opening.operation==='sliding' && Math.abs(host.start.y-host.end.y)<.001 && host.end.x>host.start.x;
+  const publicD004 = structure.floorId==='2F' && opening.id==='D-2F-004' && opening.hostId==='W-2F-013' && opening.width===850 && isDoor && opening.operation==='sliding' && Math.abs(host.start.y-host.end.y)<.001 && host.end.x<host.start.x;
   const r08Door=isDoor&&opening.id===d005Contract.doorId&&(opening.verificationMeta?.sourceNote??'').startsWith(d005Contract.enableSourceNotePrefix);
   const width = Math.max(0.2, opening.width * MM_TO_M);
   const windowDisplayMetrics = isDoor ? null : getWindow3DDisplayMetrics(host.height, opening.height, opening.sillHeightMm);
@@ -4788,6 +4794,7 @@ function OpeningMeshContents({
     <group
       position={[center.x, 0, center.z]}
       rotation={[0, metrics.rotationY, 0]}
+      scale={[1,1,-1]}
       onClick={(event) => {
         event.stopPropagation();
         onSelect(opening.id);
@@ -4867,19 +4874,19 @@ function OpeningMeshContents({
             const leafDirection = opensFromStart ? 1 : -1;
             let designSwingAngle = (opensFromStart ? -1 : 1) * (opensInside ? 1 : -1) * Math.PI * 0.4;
             const calRoomId=({'D-1F-003':'ROOM-1F-004','D-1F-002':'ROOM-1F-005','D-1F-007':'ROOM-1F-001'}as Record<string,string>)[opening.id]??null;
-            if(calRoomId){const dx=host.end.x-host.start.x,dy=host.end.y-host.start.y,len=Math.hypot(dx,dy),p={x:host.start.x+dx*t,y:host.start.y+dy*t},room=structure.rooms.find(r=>r.id===calRoomId);let n={x:-dy/len,y:dx/len};if(room&&!pointInPolygon({x:p.x+100*n.x,y:p.y+100*n.y},room.boundary))n={x:-n.x,y:-n.y};const localZ=n.x*(-dy/len)+n.y*(dx/len);designSwingAngle=-Math.sign(localZ)*(opensInside?1:-1)*leafDirection*Math.PI*.4;}
+            if(calRoomId){const dx=host.end.x-host.start.x,dy=host.end.y-host.start.y,len=Math.hypot(dx,dy),p={x:host.start.x+dx*t,y:host.start.y+dy*t},room=structure.rooms.find(r=>r.id===calRoomId);let n={x:-dy/len,y:dx/len};if(room&&!pointInPolygon({x:p.x+100*n.x,y:p.y+100*n.y},room.boundary))n={x:-n.x,y:-n.y};const localZ=-(n.x*(-dy/len)+n.y*(dx/len));designSwingAngle=-Math.sign(localZ)*(opensInside?1:-1)*leafDirection*Math.PI*.4;}
             if(r08Door){
               const dx=host.end.x-host.start.x,dy=host.end.y-host.start.y,len=Math.hypot(dx,dy),doorPoint={x:host.start.x+dx*t,y:host.start.y+dy*t};
               const room=structure.rooms.find(room=>room.id===d005Contract.targetRoomId);
               let n={x:-dy/len,y:dx/len};
               if(room&&!pointInPolygon({x:doorPoint.x+n.x*100,y:doorPoint.y+n.y*100},room.boundary))n={x:-n.x,y:-n.y};
-              const insideLocalZ=n.x*(-dy/len)+n.y*(dx/len),desiredLocalZ=insideLocalZ*(opensInside?1:-1);
+              const insideLocalZ=-(n.x*(-dy/len)+n.y*(dx/len)),desiredLocalZ=insideLocalZ*(opensInside?1:-1);
               designSwingAngle=-Math.sign(desiredLocalZ)*leafDirection*d005Contract.fullOpenDeg*Math.PI/180;
             }
             const r12GuestDoor=opening.id==='D-2F-006'; // Source-restored guest entry derives room inward side by stable ID, never by an obsolete note marker.
             if(r12GuestDoor){
               const room=structure.rooms.find(r=>r.id==='ROOM-2F-001');
-              if(room)designSwingAngle=d006RoomInwardYaw({id:opening.id,hostStart:host.start,hostEnd:host.end,positionOnWall:t,roomBoundary:room.boundary,leafDirection,angleDeg:(opening as HouseDoor & {notes?:string}).notes?.includes('R02-NORTH-110')?110:90,maxAngleDeg:(opening as HouseDoor & {notes?:string}).notes?.includes('R02-NORTH-110')?110:90})??designSwingAngle;
+              if(room)designSwingAngle=-(d006RoomInwardYaw({id:opening.id,hostStart:host.start,hostEnd:host.end,positionOnWall:t,roomBoundary:room.boundary,leafDirection,angleDeg:(opening as HouseDoor & {notes?:string}).notes?.includes('R02-NORTH-110')?110:90,maxAngleDeg:(opening as HouseDoor & {notes?:string}).notes?.includes('R02-NORTH-110')?110:90})??(-designSwingAngle));
             }
             if(finished2FDoor&&opening.id==='D-2F-003'&&opening.openDirection==='leftOut')designSwingAngle=Math.sign(designSwingAngle)*Math.PI/2;
             const calQueryKey=({'D-1F-003':'d003','D-1F-002':'d002','D-1F-007':'d007'}as Record<string,string>)[opening.id];
@@ -5023,7 +5030,7 @@ function OpeningMeshContents({
   );
 }
 
-function BayWindowMesh({
+function BayWindowMeshSourceFrame({
   bayWindow,
   structure,
   selected,
@@ -5349,7 +5356,8 @@ function StairOpeningMesh({ opening, elevationMm, structure, selected, showSlabF
         const dx = next.x - point.x;
         const dz = next.z - point.z;
         const length = Math.hypot(dx, dz);
-        if(opening.id===undergroundColumnJoin.openingId&&undergroundColumnJoin.pieces.some(p=>p.key===`reveal-${index}`))return <ColumnJoinedOpeningFinish key={`${opening.id}-reveal-${index}`} pieceKey={`reveal-${index}`} selected={selected}/>;
+        const sourceEdgeIndex=points.length-1-index;
+        if(opening.id===undergroundColumnJoin.openingId&&undergroundColumnJoin.pieces.some(p=>p.key===`reveal-${sourceEdgeIndex}`))return <ColumnJoinedOpeningFinish key={`${opening.id}-reveal-${sourceEdgeIndex}`} pieceKey={`reveal-${sourceEdgeIndex}`} selected={selected}/>;
         return (
           <mesh key={`${opening.id}-reveal-${index}`} position={[(point.x + next.x) / 2 + winding * dz / length * 0.12, elevation - 0.08, (point.z + next.z) / 2 - winding * dx / length * 0.12]} rotation={[0, Math.atan2(-dz, dx), 0]}>
             <boxGeometry args={[length, 0.18, 0.24]} />
@@ -5357,7 +5365,7 @@ function StairOpeningMesh({ opening, elevationMm, structure, selected, showSlabF
           </mesh>
         );
       })}
-      {opening.id==='OPENING-1F-2F' && opening.guardEdges.some(e=>Math.abs(e.start.x-3060)<.01&&Math.abs(e.end.x-3060)<.01) && <R02GuardSideSupports polygon={points} edges={opening.guardEdges.map(e=>({id:e.id,start:toScenePoint(e.start,structure),end:toScenePoint(e.end,structure)}))} elevation={elevation}/>}
+      {opening.id==='OPENING-1F-2F' && opening.guardEdges.some(e=>Math.abs(e.start.x-8940)<.01&&Math.abs(e.end.x-8940)<.01) && <R02GuardSideSupports polygon={points} edges={opening.guardEdges.map(e=>({id:e.id,start:toScenePoint(e.start,structure),end:toScenePoint(e.end,structure)}))} elevation={elevation}/>}
       {opening.id==='OPENING-B1-1F'&&<SouthArrivalGuardLink opening={opening} elevation={elevation} structure={structure}/>}
       {opening.guardEdges.map((edge) => {
         const metrics = lineMetrics(edge.start, edge.end, structure);
@@ -5511,7 +5519,7 @@ function StairGlassRailings({
         const sideZ = side * (stairWidth / 2 + 0.018-inset);
         return (
           <group key={`${stairId}-railing-${side}`}>
-            <mesh position={[0, 0, sideZ]} renderOrder={muted ? 17 : 4}>
+            <mesh position={[0, 0, sideZ]} scale={[1,1,-1]} renderOrder={muted ? 17 : 4}>
               <shapeGeometry args={[glassShape]} />
               <PbrMaterial
                 token="clearGlass"
@@ -5904,6 +5912,7 @@ function FurnitureBlock({
       userData={{ childrenMode: resolvedAsset.childrenMode, assetType: resolvedAsset.assetType }}
       position={[position.x, groupY, position.z]}
       rotation={[0, rotation, 0]}
+      scale={[item.position.flipX ? -1 : 1,1,item.position.flipY ? -1 : 1]}
       onClick={(event) => {
         event.stopPropagation();
         if (resolvedAsset.selectableIn3d) onSelect(item, getClickedFurniturePart(event.object));
@@ -7432,7 +7441,7 @@ function FineVariantFurniture3DGroup(props: FurnitureAssetGroupProps) {
   const persistedOpenAmount = props.item.cabinetInterior?.doorStates && Object.values(props.item.cabinetInterior.doorStates).some(Boolean) ? 1 : 0;
   const content = (
     <FurnitureFamily3D
-      item={reflowItem}
+      item={{...reflowItem,...(canonical02.poses as Record<string,{position:Furniture["position"];name:string;note?:string}>)[reflowItem.id],...(reflowItem.id==="module-1f-table-001"?{position:(reflowQuery.get("dining")==="expanded"?canonical02Table.expanded:canonical02Table.closed).position,render3d:(reflowQuery.get("dining")==="expanded"?canonical02Table.expanded:canonical02Table.closed).render3d as unknown as Furniture["render3d"]}:{})}}
       asset={props.resolvedAsset}
       width={metrics.width}
       depth={metrics.depth}
@@ -9170,7 +9179,7 @@ function ResolvedFurnitureAsset(props: ResolvedFurnitureAssetProps) {
   if(props.item.render3d?.variantId==='b1R06LessOpen')return <><B1R06Cabinet id={props.item.id}/>{props.item.id==='furn-b1-activity-bookshelf-001'&&<B1D01Ceiling/>}</>;
   if(props.item.note?.includes('B1-R03-FUNCTIONAL')&&['furn-b1-guest-bed-001','furn-b1-laundry-washer-001','furn-b1-bath-toilet-001','furn-b1-bath-vanity-001','furn-b1-laundry-cleaning-cabinet-001'].includes(props.item.id)) {
     const delta=(b1Migration as Record<string,number[]>)[props.item.id];
-    return <group name={'MIGRATION-'+props.item.id} position={[delta[0]/1000,0,delta[1]/1000]}><B1R03Entity id={props.item.id}/></group>;
+    return <group name={'MIGRATION-'+props.item.id} position={[-delta[0]/1000,0,delta[1]/1000]}><B1R03Entity id={props.item.id}/></group>;
   }
   const sourceAsset = resolve3DAsset(props.item);
   const resolvedAsset: Resolved3DAsset = {
@@ -9302,7 +9311,7 @@ function RenderToneMapping({
   exposure?: number;
   staticPreview?: boolean;
 }) {
-  const { gl } = useThree();
+  const { gl, invalidate } = useThree();
   const shadowRefreshElapsed = useRef(0);
   useEffect(() => {
     gl.toneMapping = THREE.ACESFilmicToneMapping;
@@ -9310,7 +9319,8 @@ function RenderToneMapping({
     gl.outputColorSpace = THREE.SRGBColorSpace;
     gl.shadowMap.enabled = !mobilePresentationMode || mobileQuality === "high";
     gl.shadowMap.type = THREE.PCFSoftShadowMap;
-  }, [exposure, gl, mobilePresentationMode, mobileQuality, presentationMode]);
+    invalidate();
+  }, [exposure, gl, invalidate, mobilePresentationMode, mobileQuality, presentationMode]);
   useEffect(() => {
     if (!staticPreview) return;
     const previous = gl.shadowMap.autoUpdate;
@@ -9416,6 +9426,7 @@ function CameraRig({
     controls.addEventListener("change", handleControlsChange);
     controlsRef.current = controls;
     gl.domElement.style.touchAction = "none";
+    gl.domElement.dataset.orbitControlsReady = "true";
     return () => {
       controls.removeEventListener("start", handleInteractionStart);
       controls.removeEventListener("end", handleInteractionEnd);
@@ -11390,7 +11401,8 @@ function Floor3DScene({
     : new Set(drawingItems.filter((item) => item.category === "light").map((item) => item.id));
   const enabledScopedLightCount = Array.from(scopedLightIds).filter((id) => (lightingItemBrightness.get(id) ?? 0) > 0).length;
   const lightingHasEnabledFixtures = enabledScopedLightCount > 0;
-  const stackedVillaOverview = villaOverviewMode !== "singleFloor" && (
+  const unit02WholeReview=useSearchParams().has("unit02Global");
+  const stackedVillaOverview = unit02WholeReview || villaOverviewMode !== "singleFloor" && (
     mobilePresentationMode
     || (villaExperienceEnabled && lightingExperienceScope === "wholeHouse")
   );
@@ -11787,7 +11799,7 @@ function Floor3DScene({
       ))}
 
       {houseStructure.doors.filter((door) => resolveVisibility(door).visible3d && (!currentRoomActive || currentRoomWallIds.has(door.hostId))).map((door) => (
-        door.id==='D-B2-NSTORE-R4'?<B2R08NorthDoor key={door.id} pivotScene={toScenePoint({x:5580,y:940},houseStructure)} openAmount={explorationDoorStates?.[door.id]?.currentAngle??0} onSelect={()=>onSelectStructure(door.id)}/>:door.id==='D-2F-007'&&door.name.includes('G02/R11')?<R11BathEntry key={door.id} structure={houseStructure} door={door}/>:<OpeningMesh
+        door.id==='D-B2-NSTORE-R4'?<B2R08NorthDoor key={door.id} pivotScene={toScenePoint({x:6420,y:940},houseStructure)} openAmount={explorationDoorStates?.[door.id]?.currentAngle??0} onSelect={()=>onSelectStructure(door.id)}/>:door.id==='D-2F-007'&&door.name.includes('G02/R11')?<R11BathEntry key={door.id} structure={houseStructure} door={door}/>:<OpeningMesh
           key={door.id}
           opening={storageDoorPreviewOpen && door.id === "D-B2-STORAGE-001"
             ? { ...door, defaultOpenAmount: 0.76, openDirection: "rightOut" }
@@ -14219,7 +14231,7 @@ export function Floor3DView({
         key={`${presentationMode ? "presentation" : "edit"}-${mobilePresentationMode ? mobileQuality : "desktop"}`}
         // Static phone views do not need to redraw continuously. Camera
         // controls and transitions explicitly request their next frame.
-        frameloop={mobilePresentationMode ? "demand" : "always"}
+        frameloop="demand"
         shadows={!mobilePresentationMode || mobileQuality === "high"}
         dpr={hidePresentationUi && externalPresentationMode ? [1, mobileQuality === "high" && !previewInteractionActive ? 1.5 : 1] : mobilePresentationMode || presentationMode ? [1, mobileQuality === "high" ? 1.75 : 1.25] : [1, 1.5]}
         camera={{ fov: mobilePresentationMode ? 48 : 42, near: 0.1, far: 80 }}
@@ -14239,6 +14251,7 @@ export function Floor3DView({
           });
         }}
       >
+        <ScenePerformanceBenchmark floorId={floor.id} mobile={mobilePresentationMode} />
         <MemoFloor3DScene
           staticPreview={hidePresentationUi && externalPresentationMode && !villaExperienceEnabled}
           onCameraInteractionChange={hidePresentationUi && externalPresentationMode ? setPreviewInteractionActive : undefined}
@@ -14922,3 +14935,13 @@ export function Floor3DView({
     </div>
   );
 }
+
+function BayWindowMesh(props:Parameters<typeof BayWindowMeshSourceFrame>[0]){const structure=inverseUnit02Structure(props.structure);const entity=structure.bayWindows.find(x=>x.id===props.bayWindow.id)!;return <SourcePlanAssembly><BayWindowMeshSourceFrame {...props} structure={structure} bayWindow={entity}/></SourcePlanAssembly>;}
+
+function FenceMesh(props:Parameters<typeof FenceMeshSourceFrame>[0]){const structure=inverseUnit02Structure(props.structure);const entity=structure.fences.find(x=>x.id===props.fence.id)!;return <SourcePlanAssembly><FenceMeshSourceFrame {...props} structure={structure} fence={entity}/></SourcePlanAssembly>;}
+
+function OutdoorGroundMesh(props:Parameters<typeof OutdoorGroundMeshSourceFrame>[0]){const structure=inverseUnit02Structure(props.structure);const entity=structure.outdoors.find(x=>x.id===props.outdoor.id)!;return <SourcePlanAssembly><OutdoorGroundMeshSourceFrame {...props} structure={structure} outdoor={entity}/></SourcePlanAssembly>;}
+
+function OutdoorSurfaceDetails(props:Parameters<typeof OutdoorSurfaceDetailsSourceFrame>[0]){const structure=inverseUnit02Structure(props.structure);const entity=structure.outdoorSurfaces.find(x=>x.id===props.surface.id)!;return <SourcePlanAssembly><OutdoorSurfaceDetailsSourceFrame {...props} structure={structure} surface={entity}/></SourcePlanAssembly>;}
+
+function RoomFloorFinishOverlay(props:Parameters<typeof RoomFloorFinishOverlaySourceFrame>[0]){const structure=inverseUnit02Structure(props.structure);const entity=structure.rooms.find(x=>x.id===props.room.id)!;return <SourcePlanAssembly><RoomFloorFinishOverlaySourceFrame {...props} structure={structure} room={entity}/></SourcePlanAssembly>;}

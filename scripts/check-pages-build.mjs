@@ -74,7 +74,7 @@ if (!(await fileExists(releaseIdentityPath))) {
 }
 
 const indexPath = path.join(OUT_DIR, "index.html");
-if (await fileExists(indexPath)) {
+if (await fileExists(indexPath) && !JSON.parse(await readFile(path.resolve("data/default-workspace.json"),"utf8")).defaultWorkspaceRevision.includes("R12-UNIT02-MIRROR")) {
   const indexHtml = await readFile(indexPath, "utf8");
   if (!indexHtml.includes(`${BASE_PATH}/floor-plans/`)) {
     errors.push(`index.html does not contain ${BASE_PATH}/floor-plans/`);
@@ -157,6 +157,17 @@ try {
  }
 }catch(error){errors.push("Current model plan verification failed: "+error.message);}
 
+if(JSON.parse(await readFile(path.resolve("data/default-workspace.json"),"utf8")).defaultWorkspaceRevision==="UNIFIED-JOINT-20261128-R12-UNIT02-MIRROR-CANDIDATE"){
+ try{await import('./test-r12-unit02-publication.mjs');
+ const index=await readFile(indexPath,"utf8");if(!index.includes("发布代码版本"))errors.push("R12 published-code label missing");
+ const gallery=await readFile(path.join(OUT_DIR,"unit02-plans/index.html"),"utf8");
+ for(const f of JSON.parse(await readFile("public/unit02-plans/manifest.json","utf8")).files){
+  if(!gallery.includes(f.file))errors.push("Gallery missing "+f.file);
+  if(createHash("sha256").update(await readFile(path.join(OUT_DIR,"unit02-plans",f.file))).digest("hex")!==f.sha256)errors.push("Built plan hash differs: "+f.file);
+ }
+ const preview=await readFile(path.join(OUT_DIR,"model-preview/index.html"),"utf8");if(/href="\/(?:unit02-plans|model-preview)\//.test(preview))errors.push("R12 root-relative navigation");
+ }catch(error){errors.push("R12 publication verification: "+error.message)}
+}
 if (errors.length > 0) {
   console.error("GitHub Pages build check failed:");
   for (const error of errors) console.error(`- ${error}`);

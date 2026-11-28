@@ -9,7 +9,7 @@ export function B2R08Furniture({item,position,openAmount=0,onSelect,onHover,onCl
  const owner=(source.owners as unknown as Record<string,{operations:Record<string,unknown>}>)[item.id];
  const active=chosen&&chosen in owner.operations;
  const amount=chosen?active?1:0:openAmount;
- return <B2SpaceFurniture ownerId={item.id} position={position} rotationDeg={item.position.rotation||0} operation={active?chosen as Operation:undefined} openAmount={amount} onSelect={onSelect} onHover={onHover} onClearHover={onClearHover}/>;
+ return <B2SpaceFurniture ownerId={item.id} position={position} flipX={item.position.flipX} flipY={item.position.flipY} rotationDeg={item.position.rotation||0} operation={active?chosen as Operation:undefined} openAmount={amount} onSelect={onSelect} onHover={onHover} onClearHover={onClearHover}/>;
 }
 export function B2R08NorthDoor({pivotScene,openAmount=0,onSelect}:{pivotScene:{x:number;z:number};openAmount?:number;onSelect?:()=>void}){
  const query=useSearchParams(),chosen=query.get('b2Op');

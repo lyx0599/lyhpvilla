@@ -147,11 +147,15 @@ function validateObjectArray(items, label, seenIds) {
   return "";
 }
 
-function validateNumericContainer(value, path) {
+function validateNumericContainer(value, path, furniturePosition = false) {
   if (!value || typeof value !== "object") return `${path} must be an object or array.`;
   if (Object.keys(value).length === 0) return `${path} must not be empty.`;
   for (const [key, child] of Object.entries(value)) {
     const childPath = `${path}.${key}`;
+    if (furniturePosition && key === "flipX") {
+      if (typeof child !== "boolean") return `${childPath} must be a boolean.`;
+      continue;
+    }
     if (typeof child === "number") {
       if (!Number.isFinite(child)) return `${childPath} must be a finite number.`;
       continue;
@@ -175,7 +179,7 @@ function validateGeometryValues(value, path = "workspace") {
       if (typeof child !== "number" || !Number.isFinite(child)) return `${childPath} must be a finite number.`;
     }
     if (key === "position" || key === "size" || key === "dimensions") {
-      const containerError = validateNumericContainer(child, childPath);
+      const containerError = validateNumericContainer(child, childPath, /^workspace\.furniture\.\d+\.position$/.test(childPath));
       if (containerError) return containerError;
       if (key === "position") {
         if (typeof child.x !== "number" || !Number.isFinite(child.x) || typeof child.y !== "number" || !Number.isFinite(child.y)) {

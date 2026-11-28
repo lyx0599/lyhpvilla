@@ -1,10 +1,11 @@
+import {inverseUnit02Structure, mirrorUnit02Furniture} from "./unit02-camera-frame.ts";
 import {PerspectiveCamera,Vector3} from 'three';
 import {getStructureCameraBounds,type CameraCompositionBounds,type CameraViewport} from './camera-composition.ts';
 import {explorationScenePoint} from './exploration-mode.ts';
 import type {FixedCameraView,FloorId,HouseStructure,MmPoint,Furniture} from '../types/space.ts';
 
 /** Diagnostic views derive exclusively from this scene's current geometry. They are virtual cameras. */
-export function buildModelInspectionCameras(floor:FloorId,structure:HouseStructure,viewport:CameraViewport,furniture:readonly Furniture[]=[]):FixedCameraView[] {
+function buildSourceInspectionCameras(floor:FloorId,structure:HouseStructure,viewport:CameraViewport,furniture:readonly Furniture[]=[]):FixedCameraView[] {
   const views:FixedCameraView[]=[];
   const aspect=Math.max(1,viewport.width)/Math.max(1,viewport.height);
   const make=(id:string,name:string,bounds:CameraCompositionBounds,top=true,from?:[number,number,number])=>{
@@ -86,4 +87,11 @@ export function buildModelInspectionCameras(floor:FloorId,structure:HouseStructu
     }
   }
   return views;
+}
+
+export function buildModelInspectionCameras(...args:Parameters<typeof buildSourceInspectionCameras>):FixedCameraView[]{
+ const [floor,structure,viewport,furniture=[]]=args;
+ const sourceStructure=inverseUnit02Structure(structure);
+ const sourceFurniture=furniture.map(mirrorUnit02Furniture);
+ return buildSourceInspectionCameras(floor,sourceStructure,viewport,sourceFurniture).map(view=>({...view,cameraPosition:{...view.cameraPosition,x:-view.cameraPosition.x},target:{...view.target,x:-view.target.x},name:view.name.replace(/东|西/g,c=>c==='东'?'西':'东'),description:view.description?.replace(/东|西/g,c=>c==='东'?'西':'东')}));
 }

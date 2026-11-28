@@ -1,4 +1,5 @@
 'use client';
+import {SourcePlanAssembly} from "@/components/unit02-source-plan-assembly";
 import {useSearchParams} from 'next/navigation';
 import * as THREE from 'three';
 import C from '@/data/b2-west-layout-contract.json';
@@ -30,4 +31,6 @@ function R3Primitive({o,index}:{o:any;index:number}){
  else{const pts=o.corners3D??o.poly.flatMap((p:number[])=>o.h.map((h:number)=>[p[0],h,p[1]]));const vectors=pts.map(xyz);geometry=new ConvexGeometry(vectors);}
  return <mesh name={o.part+'#'+index} geometry={geometry} position={position} quaternion={quaternion} scale={scale} userData={{auditKind:'research-joint-proxy',auditEntityId:o.id,fullSourceDimensions:true}}><meshStandardMaterial color={color} roughness={.75} side={THREE.DoubleSide}/></mesh>;
 }
-export function B2WestPeople(){const q=useSearchParams(),view=VIEWS.views.find(v=>['0','1','2'].includes(v.id)&&v.id===(q.get('frame')??'0'))??VIEWS.views[0];const action=ACTIONS.frames.find(f=>f.name===q.get('action'));return <group name={'R2-CURRENT-PAYLOAD-'+VIEWS.geometryPayloadSha256+'-FRAME-'+view.id}>{view.parts.map((o,i)=><R3Primitive key={i} o={o} index={i}/>)}{action&&<group name={'DECLARED-ONLY-'+action.name}>{action.parts.map((o,i)=><R3Primitive key={i} o={o} index={i+100}/>)}</group>}</group>}
+function B2WestPeopleCanonical(){const q=useSearchParams(),view=VIEWS.views.find(v=>['0','1','2'].includes(v.id)&&v.id===(q.get('frame')??'0'))??VIEWS.views[0];const action=ACTIONS.frames.find(f=>f.name===q.get('action'));return <group name={'R2-CURRENT-PAYLOAD-'+VIEWS.geometryPayloadSha256+'-FRAME-'+view.id}>{view.parts.map((o,i)=><R3Primitive key={i} o={o} index={i}/>)}{action&&<group name={'DECLARED-ONLY-'+action.name}>{action.parts.map((o,i)=><R3Primitive key={i} o={o} index={i+100}/>)}</group>}</group>}
+
+export function B2WestPeople(){return <SourcePlanAssembly><B2WestPeopleCanonical/></SourcePlanAssembly>;}

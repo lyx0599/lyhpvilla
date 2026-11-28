@@ -14,7 +14,7 @@ export function OneFD003Fit({door,structure}:{door:HouseDoor;structure:HouseStru
  const wood=door.visual?.woodColor??'#9a7654',frame=door.visual?.frameColor??'#8f704f',metal=door.visual?.hardwareColor??'#8a6844';
  const frameCentre=.42475,pivot=.4015,hingePlane=.128,leafW=.803,leafH=2.0255,bottom=.026,leafMid=bottom+leafH/2;
  const box=(name:string,size:[number,number,number],position:[number,number,number],color:string)=> <mesh key={name} name={name} position={position} castShadow receiveShadow><boxGeometry args={size}/><meshStandardMaterial color={color} roughness={.7}/></mesh>;
- return <group name="D003-R04-north-portal-concept-fit" position={[(cx-structure.coordinateSystem.width/2)/1000,0,(cy-structure.coordinateSystem.height/2)/1000]} rotation={[0,-Math.atan2(dy,dx),0]} userData={{auditEntityId:door.id,auditKind:'door-installation-concept',nominalPortalMm:[900,2100],frameOuterWidthMm:890,frameClearWidthMm:809,leafCoreMm:[803,2025.5,55],selectedProduct:false,fieldAnchorVerified:false}}>
+ return <group name="D003-R04-north-portal-concept-fit" scale={[1,1,-1]} position={[(cx-structure.coordinateSystem.width/2)/1000,0,(cy-structure.coordinateSystem.height/2)/1000]} rotation={[0,-Math.atan2(dy,dx),0]} userData={{auditEntityId:door.id,auditKind:'door-installation-concept',nominalPortalMm:[900,2100],frameOuterWidthMm:890,frameClearWidthMm:809,leafCoreMm:[803,2025.5,55],selectedProduct:false,fieldAnchorVerified:false}}>
   {[-1,1].map(s=>box(`D003-fit-jamb-${s}`,[.0405,2.095,.220],[s*frameCentre,2.095/2,0],frame))}
   {box('D003-fit-header',[.809,.0405,.220],[0,2.07475,0],frame)}
   {[-1,1].flatMap(s=>[.25,1.05,1.90].map((y,i)=>box(`D003-fit5mm-installation-packer-${s}-${i}`,[.005,.080,.180],[s*.4475,y,0],frame)))}

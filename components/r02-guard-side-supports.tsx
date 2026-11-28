@@ -1,7 +1,8 @@
+import {SourcePlanAssembly} from "./unit02-source-plan-assembly";
 /** R02 local geometric support intent. Derives anchor plane from the actual opening
  * edge, never adds a floor patch. Anchor/load capacity remains unspecified. */
 type P={x:number;z:number};
-export function R02GuardSideSupports({polygon,edges,elevation}:{polygon:P[];edges:{id:string;start:P;end:P}[];elevation:number}){
+function R02GuardSideSupportsSource({polygon,edges,elevation}:{polygon:P[];edges:{id:string;start:P;end:P}[];elevation:number}){
   const area=polygon.reduce((s,p,i)=>{const q=polygon[(i+1)%polygon.length];return s+p.x*q.z-q.x*p.z},0);
   const points:P[]=[];
   for(const e of edges)for(const t of [0,.5,1]){const p={x:e.start.x+(e.end.x-e.start.x)*t,z:e.start.z+(e.end.z-e.start.z)*t};if(!points.some(q=>Math.hypot(p.x-q.x,p.z-q.z)<.00001))points.push(p);}
@@ -18,4 +19,10 @@ export function R02GuardSideSupports({polygon,edges,elevation}:{polygon:P[];edge
       {[-.018,.018].flatMap((x,j)=>[-.04,-.105].map((y,k)=><mesh key={`${j}-${k}`} name={`R02-guard-${i}-edge-anchor-${j}-${k}`} position={[x,y,-.030]} rotation={[Math.PI/2,0,0]}><cylinderGeometry args={[.006,.006,.080,12]}/><meshStandardMaterial color="#8b7656" metalness={.7}/></mesh>))}
     </group>;
   })}</group>;
+}
+
+export function R02GuardSideSupports(props:Parameters<typeof R02GuardSideSupportsSource>[0]){
+ const p=props.polygon.map(v=>({...v,x:-v.x}));const polygon=p.length?[p[0],...p.slice(1).reverse()]:p;
+ const edges=props.edges.map(e=>({...e,start:{...e.start,x:-e.start.x},end:{...e.end,x:-e.end.x}}));
+ return <SourcePlanAssembly><R02GuardSideSupportsSource {...props} polygon={polygon} edges={edges}/></SourcePlanAssembly>;
 }

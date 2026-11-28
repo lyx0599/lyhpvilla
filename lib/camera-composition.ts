@@ -1,3 +1,4 @@
+import {inverseUnit02Structure,mirrorUnit02Furniture} from "./unit02-camera-frame.ts";
 import {
   buildExplorationCollisionWorld,
   explorationScenePoint,
@@ -263,7 +264,7 @@ function composeOverview(request: CameraCompositionRequest): CameraCompositionRe
   const distance = fitDistance(bounds, fov, viewport.aspect, margin);
   const directionName = request.direction ?? "front";
   const directions: Record<string, { x: number; y: number; z: number }> = {
-    overview: { x: 0.58, y: request.kind === "wholeVilla" ? 0.88 : 0.78, z: 0.66 },
+    overview: { x: -0.58, y: request.kind === "wholeVilla" ? 0.88 : 0.78, z: 0.66 },
     front: { x: 0, y: 0.42, z: 1 },
     right: { x: 1, y: 0.42, z: 0 },
     back: { x: 0, y: 0.42, z: -1 },
@@ -740,10 +741,16 @@ function composeCeiling(request: CameraCompositionRequest): CameraCompositionRes
 
 export function composeCameraView(request: CameraCompositionRequest): CameraCompositionResult {
   if (request.kind === "wholeVilla" || request.kind === "floorOverview" || request.kind === "floorDirection") return composeOverview(request);
-  if (request.kind === "room") return composeRoom(request);
-  if (request.kind === "object") return composeObject(request);
-  if (request.kind === "wallFront" || request.kind === "wallLeft" || request.kind === "wallRight") return composeWall(request);
-  return composeCeiling(request);
+  // Search the inverse of current geometry, then map every scored candidate
+  // back to02; this preserves tie ordering and actual current obstacle inputs.
+  const point=(p:{x:number;y:number;z:number})=>({...p,x:-p.x});
+  const r:CameraCompositionRequest={...request,
+    structure:request.structure?inverseUnit02Structure(request.structure):undefined,
+    furniture:request.furniture?.map(mirrorUnit02Furniture),
+    objectSubject:request.objectSubject?{...request.objectSubject,center:{...request.objectSubject.center,x:-request.objectSubject.center.x},rotationDeg:-(request.objectSubject.rotationDeg??0)}:undefined,
+    preferredView:request.preferredView?{...request.preferredView,cameraPosition:point(request.preferredView.cameraPosition),target:point(request.preferredView.target)}:undefined};
+  const result=r.kind==='room'?composeRoom(r):r.kind==='object'?composeObject(r):['wallFront','wallLeft','wallRight'].includes(r.kind)?composeWall(r):composeCeiling(r);
+  return {...result,cameraPosition:point(result.cameraPosition),target:point(result.target),candidates:result.candidates.map(c=>({...c,cameraPosition:point(c.cameraPosition),target:point(c.target)}))};
 }
 
 export function compositionToFixedView(input: {

@@ -1,4 +1,5 @@
 'use client';
+import {SourcePlanAssembly} from "@/components/unit02-source-plan-assembly";
 import {useSearchParams} from 'next/navigation';
 import C from '@/data/b1-r06.json';
 import {r06State} from '@/lib/b1-r06-state';
@@ -14,7 +15,7 @@ export function B1R06Controls(){
     <span>R01盥洗门改由上方当前门态切换；南侧两柜原操作保留。北侧新布局以本轮验证为准。</span>
   </div>;
 }
-export function B1R06Cabinet({id}:{id:string}){
+function B1R06CabinetCanonical({id}:{id:string}){
   const q=useSearchParams(),operation=useB1CabinetOperation(),legacy=q.get('audit')==='1'&&q.has('r06Door')&&!operation.userTouched;
   const normal=new URLSearchParams();if(operation.doorId)normal.set('r06Door',operation.doorId);normal.set('r06T',String(operation.amount));
   const s=r06State(legacy?new URLSearchParams(q.toString()):normal);
@@ -23,3 +24,5 @@ export function B1R06Cabinet({id}:{id:string}){
     {C.doors.filter(d=>d.entity===id).map(d=>{const angle=d.id===s.id?s.angle*Math.PI/180:0,east=d.face==='east',a=d.hinge,b=east?[a[0]+d.length*Math.sin(angle),a[1]+d.dir*d.length*Math.cos(angle)]:[a[0]+d.dir*d.length*Math.cos(angle),a[1]-d.length*Math.sin(angle)],dx=b[0]-a[0],dy=b[1]-a[1];return <mesh key={d.id} name={'R06-door-'+d.id} position={world([(a[0]+b[0])/2,(a[1]+b[1])/2,d.bottom+d.height/2])} rotation={[0,-Math.atan2(dy,dx),0]} onClick={e=>{e.stopPropagation();setB1CabinetOperation({doorId:d.id,amount:operation.doorId===d.id&&operation.amount>0?0:1});}} castShadow receiveShadow><boxGeometry args={[d.length/1000,d.height/1000,.018]}/><meshStandardMaterial color="#918e87" roughness={.82}/></mesh>;})}
   </group>;
 }
+
+export function B1R06Cabinet(props:Parameters<typeof B1R06CabinetCanonical>[0]){return <SourcePlanAssembly><B1R06CabinetCanonical {...props}/></SourcePlanAssembly>;}

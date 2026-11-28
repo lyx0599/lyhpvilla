@@ -56,12 +56,12 @@ export function R11BathEntry({structure,door}:{structure:HouseStructure,door:Hou
  if(!wall || !('start' in wall)) return null;
  const cx=wall.start.x+(wall.end.x-wall.start.x)*door.positionOnWall;
  const cy=wall.start.y+(wall.end.y-wall.start.y)*door.positionOnWall;
- const origin={x:cx-1325,y:cy-2840},c=structure.coordinateSystem;
+ const origin={x:cx+1325,y:cy-2840},c=structure.coordinateSystem;
  const appliedTravelMm=bathEntryContract.maxTravelMm*travel;
  const leafBottomZ=bathEntryContract.leafBottomWorldMm-bathEntryContract.rendererRootElevationMm;
  const leafTopZ=bathEntryContract.leafTopWorldMm-bathEntryContract.rendererRootElevationMm;
  const leaf=[850-appliedTravelMm,2975,1800-appliedTravelMm,2995];
- return <group name="D-2F-007-r11-host-bound-entry" userData={{auditEntityId:door.id,auditKind:'door',hostId:door.hostId,travelMm:appliedTravelMm,maxTravelMm:bathEntryContract.maxTravelMm,requiredClosedDoorId:bathEntryContract.requiredClosedDoorId,leafHeightMm:bathEntryContract.leafHeightMm,leafBottomWorldMm:bathEntryContract.leafBottomWorldMm,finishedFloorMm:bathEntryContract.actualNativeFinishedFloorMm,installationStatus:'model-candidate-not-selected-OEM-or-load-design'}} position={[(origin.x-c.origin.x-c.width/2)/1000,.035,(origin.y-c.origin.y-c.height/2)/1000]}>
+ return <group name="D-2F-007-r11-host-bound-entry" scale={[-1,1,1]} userData={{auditEntityId:door.id,auditKind:'door',hostId:door.hostId,travelMm:appliedTravelMm,maxTravelMm:bathEntryContract.maxTravelMm,requiredClosedDoorId:bathEntryContract.requiredClosedDoorId,leafHeightMm:bathEntryContract.leafHeightMm,leafBottomWorldMm:bathEntryContract.leafBottomWorldMm,finishedFloorMm:bathEntryContract.actualNativeFinishedFloorMm,installationStatus:'model-candidate-not-selected-OEM-or-load-design'}} position={[(origin.x-c.origin.x-c.width/2)/1000,.035,(origin.y-c.origin.y-c.height/2)/1000]}>
   {[875,1775].map(x=><Box key={x} name={'entry-jamb-'+x} b={[x-10,2760,x+10,2920]} z={[0,2300]} color={metal}/>)}
   <Box name="entry-header" b={[865,2760,1785,2920]} z={[2300,2320]} color={metal}/>
   <Box name="entry-slider-glass" b={leaf} z={[leafBottomZ,leafTopZ]} color="#a0c3c7" opacity={.23}/>

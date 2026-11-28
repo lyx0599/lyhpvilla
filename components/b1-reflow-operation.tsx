@@ -1,4 +1,5 @@
 'use client';
+import {SourcePlanAssembly} from "@/components/unit02-source-plan-assembly";
 import {useSearchParams} from 'next/navigation';
 import * as THREE from 'three';
 import C from '@/data/b1-layout-r01.json';
@@ -6,7 +7,7 @@ import R from '@/data/b1-r06.json';
 import {r06State} from '@/lib/b1-r06-state';
 const unit=(n:string|null)=>Math.max(0,Math.min(1,Number(n??0)));
 const route=(pts:number[][],t:number)=>{const i=Math.min(pts.length-2,Math.floor(t*(pts.length-1))),f=t===1?1:t*(pts.length-1)-i;return[pts[i][0]+(pts[i+1][0]-pts[i][0])*f,pts[i][1]+(pts[i+1][1]-pts[i][1])*f];};
-export function B1ReflowActor(){
+function B1ReflowActorCanonical(){
  const p=useSearchParams(),phase=p.get('reflowPhase'),t=unit(p.get('reflowT'));let a:number[]|null=null;
  if(phase==='entry')a=route([[4800,4300],[5500,4000],[5540,3600],[5540,3100],[5900,3080],[6800,3080],[7410,2910]],t);
  if(phase==='laundry-entry')a=route([[5580,3100],[5580,2800],[5580,2650],[5500,2350],[5500,2200],[5100,2200],[4800,2200]],t);
@@ -31,3 +32,5 @@ export function B1ReflowControls(){
  const step=(t:string)=>{const q=new URLSearchParams(p.toString());q.set('reflowT',t);q.set('r06T',t);const k=({washer:'layoutWasher',dryer:'layoutDryer',cleaner:'layoutClean',bed:'layoutBed'} as Record<string,string>)[p.get('reflowPhase')??''];if(k)q.set(k,t);return'?'+q.toString();};
  return <nav aria-label="R06当前动作证据" className="flex flex-wrap gap-3 border p-2 text-xs">{states.map(([n,v])=><a key={n} href={link(v)}>{n}</a>)}{p.has('reflowPhase')&&[0,.5,1].map(t=><a key={t} href={step(String(t))}>动作{t*100}%</a>)}<span>600人体为同态几何代理；设备分次操作，非OEM／完整检修或现场通过。</span></nav>;
 }
+
+export function B1ReflowActor(){return <SourcePlanAssembly><B1ReflowActorCanonical/></SourcePlanAssembly>;}

@@ -1215,7 +1215,7 @@ export type StairSystem = {
   id: string;
   lowerFloorId: FloorId;
   upperFloorId: FloorId;
-  orientationRule: "left-down-right-up";
+  orientationRule: "left-down-right-up" | "right-down-left-up";
   lowerFlightId: string;
   upperFlightId: string;
   landingId: string;

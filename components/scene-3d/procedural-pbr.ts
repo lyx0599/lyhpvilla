@@ -1,4 +1,5 @@
 "use client";
+import {singleFlightResource} from "@/lib/single-flight-resource";
 
 import { createContext, createElement, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import * as THREE from "three";
@@ -129,6 +130,7 @@ function configure(texture: THREE.Texture, repeat: [number, number], rotation: n
 }
 
 const externalPbrMapCache = new Map<string, ProceduralPbrMaps>();
+const externalPbrLoads = new Map<string, Promise<ProceduralPbrMaps>>();
 
 function loadTexture(url: string, repeat: [number, number], rotation: number, color = false) {
   return new Promise<THREE.Texture>((resolve, reject) => {
@@ -156,11 +158,10 @@ function useExternalPbrMaps(resourceId: string | undefined, repeat: [number, num
     }
     let active = true;
     const entries = Object.entries(externalMaps).filter((entry): entry is [keyof NonNullable<typeof externalMaps>, string] => Boolean(entry[1]));
-    Promise.all(entries.map(async ([channel, url]) => [channel, await loadTexture(url, repeat, rotation, channel === "baseColor")] as const))
+    singleFlightResource(externalPbrLoads, cacheKey, () => Promise.all(entries.map(async ([channel, url]) => [channel, await loadTexture(url, repeat, rotation, channel === "baseColor")] as const))
       .then((loaded) => {
-        if (!active) return;
         const next = Object.fromEntries(loaded) as Record<string, THREE.Texture>;
-        if (!next.baseColor) return;
+        if (!next.baseColor) throw new Error("External PBR base color missing");
         const result: ProceduralPbrMaps = {
           map: next.baseColor,
           normalMap: next.normal,
@@ -169,7 +170,10 @@ function useExternalPbrMaps(resourceId: string | undefined, repeat: [number, num
           bumpMap: next.height
         };
         externalPbrMapCache.set(cacheKey, result);
-        setMaps(result);
+        return result;
+      }))
+      .then((result) => {
+        if (active) setMaps(result);
       })
       .catch(() => {
         if (active) setMaps(null);

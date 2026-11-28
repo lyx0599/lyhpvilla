@@ -1,4 +1,5 @@
 "use client";
+import {bakeEvidenceWorldGeometry} from "@/lib/unit02-world-geometry";
 import reflowIdentity from '@/data/b1-reflow-identity.json';
 import registeredStairContract from '@/data/r02-continuous-stair.json';
 import registeredSouthStairContract from '@/data/south-registered-stair.json';
@@ -46,8 +47,8 @@ export function DesignEvidenceAudit({renderedSceneInputs}:{renderedSceneInputs:{
     }
     // Export the loaded physical BufferGeometry for exact mesh checks, including
     // columns, rails, walls and explicit R08 assets. Bounds remain diagnostics.
-    const nativeGeometry=physical?{position:Array.from(object.geometry.attributes.position.array),index:object.geometry.index?Array.from(object.geometry.index.array):null}:null;
-    meshes.push({name:object.name,uuid:object.uuid,entityId,kind,part:object.userData.auditPart??null,r14Owner:object.userData.r14Owner??null,operation:object.userData.operation??null,operationFraction:object.userData.operationFraction??null,lineage,visible,physical,materialInfo,geometryType:object.geometry.type,vertexCount:object.geometry.attributes.position?.count??0,matrixWorld:object.matrixWorld.toArray(),worldBoundingBox:{min:world.min.toArray(),max:world.max.toArray()},localBoundingBox:{min:box.min.toArray(),max:box.max.toArray()},worldCorners:corners,floorTriangles,nativeGeometry});
+    const nativeGeometry=physical?bakeEvidenceWorldGeometry(object.geometry,object.matrixWorld):null;
+    meshes.push({name:object.name,uuid:object.uuid,entityId,kind,part:object.userData.auditPart??null,r14Owner:object.userData.r14Owner??null,operation:object.userData.operation??null,operationFraction:object.userData.operationFraction??null,lineage,visible,physical,materialInfo,geometryType:object.geometry.type,vertexCount:object.geometry.attributes.position?.count??0,sourceObjectMatrixWorld:object.matrixWorld.toArray(),matrixWorld:physical?new THREE.Matrix4().toArray():object.matrixWorld.toArray(),worldBoundingBox:{min:world.min.toArray(),max:world.max.toArray()},localBoundingBox:physical?{min:world.min.toArray(),max:world.max.toArray()}:{min:box.min.toArray(),max:box.max.toArray()},worldCorners:corners,floorTriangles,nativeGeometry});
    });
    const c=camera as THREE.PerspectiveCamera;
    const diagnosticObjects:unknown[]=[];scene.traverse(object=>{if(object instanceof THREE.Sprite||object instanceof THREE.LineSegments){const lineage=[];let p:THREE.Object3D|null=object;while(p){lineage.push(p.name||p.type);p=p.parent;}if(lineage.some(n=>n.startsWith('R7-')))diagnosticObjects.push({name:object.name,type:object.type,lineage});}});
