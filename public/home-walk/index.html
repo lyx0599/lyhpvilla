@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#efede6">
+  <title>林屿湖畔</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='6'%20fill='%23493a2e'/%3E%3Cpath%20d='M6%2010h9m-4-4v20m0-12-5%208m5-8%205%206m1-10h9m-5-4v20m0-12-5%208m5-8%205%208'%20fill='none'%20stroke='%23f2e7d2'%20stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">
+    {"imports":{"three":"./vendor/three/build/three.module.min.js"}}
+  </script>
+</head>
+<body>
+  <main>
+    <div class="site-bar">
+      <header><h1>林屿湖畔</h1></header>
+      <nav aria-label="展示内容" role="tablist">
+      <button id="tab-walk" type="button" role="tab" aria-controls="walk" aria-selected="true">走进家里</button>
+      <button id="tab-plan" type="button" role="tab" aria-controls="plan" aria-selected="false" tabindex="-1">平面布局</button>
+      <button id="tab-model" type="button" role="tab" aria-controls="model" aria-selected="false" tabindex="-1">立体模型</button>
+      <button id="tab-panorama" type="button" role="tab" aria-controls="panorama" aria-selected="false" tabindex="-1">360°全景</button>
+      </nav>
+      <div class="scenes" role="group" aria-label="布局场景">
+        <button type="button" data-scene="daily" aria-pressed="true">平日</button>
+        <button type="button" data-scene="festival" aria-pressed="false">过节·10人</button>
+      </div>
+    </div>
+
+    <section id="walk" role="tabpanel" aria-labelledby="tab-walk">
+      <div class="stage walk-stage">
+        <canvas aria-label="在一楼客餐厅步行" tabindex="0"></canvas>
+        <div class="walk-fallback" hidden>
+          <img alt="一楼客餐厅平日与周末布局" hidden>
+          <button type="button" id="walk-to-plan">查看平面图</button>
+        </div>
+        <div class="status" role="status">正在打开客餐厅</div>
+        <div class="walk-label">一楼客餐厅 · 平日讨论样板</div>
+        <div class="walk-input" hidden>
+          <div id="joystick" aria-label="移动摇杆"><span></span></div>
+          <div class="walk-hint">WASD 或方向键移动 · 拖动转头</div>
+        </div>
+        <div class="toolbar" hidden>
+          <button id="walk-entry" type="button">进门</button>
+          <button id="walk-dining" type="button">餐区</button>
+          <button id="walk-window" type="button">窗边</button>
+          <button id="walk-sit" type="button" aria-pressed="false" hidden>并排坐下</button>
+          <button id="walk-reset" type="button">复位</button>
+          <button type="button" class="fullscreen" aria-label="全屏步行">全屏</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="plan" role="tabpanel" aria-labelledby="tab-plan" hidden>
+      <div class="plan-choices" aria-label="选择平面图">
+        <button type="button" data-plan="overview" aria-pressed="true">四层总图</button>
+        <button type="button" data-plan="round" aria-pressed="false">平日 · 周末</button>
+        <button type="button" data-plan="festival" aria-pressed="false">节日实摆</button>
+        <button type="button" data-plan="void" aria-pressed="false" hidden>挑空方案</button>
+      </div>
+      <div class="stage" id="plan-stage">
+        <div class="plan-surface">
+          <img id="plan-image" alt="" draggable="false" hidden>
+        </div>
+        <div class="status" role="status">正在加载图纸</div>
+        <div class="toolbar" hidden>
+          <button type="button" id="plan-out" aria-label="缩小图纸">−</button>
+          <button type="button" id="plan-in" aria-label="放大图纸">＋</button>
+          <button type="button" id="plan-reset">适合屏幕</button>
+          <button type="button" class="fullscreen" aria-label="全屏查看图纸">全屏</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="model" role="tabpanel" aria-labelledby="tab-model" hidden>
+      <p class="sample-label">一楼客餐厅 · 平日讨论样板</p>
+      <div class="stage model-stage">
+        <canvas aria-label="一楼客餐厅立体模型"></canvas>
+        <div class="status" role="status">正在加载模型</div>
+        <div class="toolbar" hidden>
+          <label>剖切高度 <input id="cut" type="range" min="10" max="100" step="1"></label>
+          <button id="cut-reset" type="button">复位</button>
+          <button type="button" class="fullscreen" aria-label="全屏查看模型">全屏</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="panorama" role="tabpanel" aria-labelledby="tab-panorama" hidden>
+      <p class="sample-label">一楼客餐厅 · 平日讨论样板</p>
+      <div class="stage panorama-stage">
+        <canvas aria-label="一楼客餐厅360°全景"></canvas>
+        <div class="status" role="status">正在加载全景</div>
+        <div class="toolbar" hidden>
+          <button type="button" id="pano-out" aria-label="缩小全景">−</button>
+          <button type="button" id="pano-in" aria-label="放大全景">＋</button>
+          <button type="button" class="fullscreen" aria-label="全屏查看全景">全屏</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
