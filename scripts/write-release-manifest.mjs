@@ -5,6 +5,11 @@ import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const bytes=fs.readFileSync(path.join(root,'data/default-workspace.json')),model=JSON.parse(bytes);
+if(model.defaultWorkspaceRevision==='UNIT02-20261214-PLAN-DIMENSIONS'){
+  const {writeRelease}=await import('./unit02-dimensions-release.mjs');
+  writeRelease();
+  process.exit(0);
+}
 if(model.defaultWorkspaceRevision==='UNIFIED-JOINT-20261114-R09-GUARD-FOOT-FIT-CANDIDATE'){await import('./write-r09-release-manifest.mjs');process.exit(0);}
 if(model.defaultWorkspaceRevision==='UNIFIED-JOINT-20261115-R11-1F-B-2F-REANCHOR-CANDIDATE'){await import('./write-r11-release-manifest.mjs');process.exit(0);}
 if(model.defaultWorkspaceRevision==='UNIFIED-JOINT-20261128-R12-UNIT02-MIRROR-CANDIDATE'){await import('./write-r12-unit02-release-manifest.mjs');process.exit(0);}

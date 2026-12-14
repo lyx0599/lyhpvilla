@@ -38,6 +38,7 @@ import { validateOutdoorLivingSystem } from "@/lib/outdoor-living-system";
 import { buildUnifiedSceneGraph, resolveUnifiedSceneScope } from "@/lib/unified-scene-graph";
 import { createSyncSelfCheckReport, resolveSelection } from "@/lib/object-sync-adapter";
 import { DEFAULT_MOBILE_ACCESS_MODE, getDefaultAccessModeForDevice, getWorkspaceAccessCapabilities } from "@/lib/workspace-access";
+import publishedHome from "@/data/default-workspace.json";
 import { applyWorkspaceMigrations, CURRENT_WORKSPACE_DATA_REVISION, CURRENT_WORKSPACE_SCHEMA_VERSION, reportWorkspaceDataSources } from "@/lib/workspace-migrations";
 import { compareWorkspace, getDetailedWorkspaceDifference, getWorkspaceDifferenceSummary, getWorkspaceHash, getWorkspaceStats, getWorkspaceValidationErrors, validateWorkspacePayload } from "@/lib/workspace-persistence";
 import { validateWorkspaceReferences } from "@/lib/workspace-reference-validator";
@@ -247,17 +248,14 @@ function cabinetMaterialPartFromMeshPart(part?: string): CabinetMaterialPart | n
 }
 
 const WEB_WORKSPACE_SCHEMA_VERSION = CURRENT_WORKSPACE_SCHEMA_VERSION;
-const DEFAULT_WORKSPACE_REVISION = CURRENT_WORKSPACE_DATA_REVISION;
-const WEB_WORKSPACE_STORAGE_KEY = "villa-space-unit02-r12-workspace-v3-courtyard-fence";
-const WEB_WORKSPACE_STABLE_KEY = "villa-space-unit02-r12-workspace-stable";
-const WEB_WORKSPACE_DRAFT_KEY = "villa-space-unit02-r12-workspace-draft";
-const WEB_WORKSPACE_DISCARDED_BACKUP_KEY = "villa-space-unit02-r12-workspace-discarded-backup";
-const WEB_WORKSPACE_STORAGE_KEYS = [
-  WEB_WORKSPACE_STORAGE_KEY,
-  WEB_WORKSPACE_STABLE_KEY,
-  "villa-space-unit02-r12-workspace-v2",
-  "villa-space-unit02-r12-workspace"
-];
+const DEFAULT_WORKSPACE_REVISION = publishedHome.defaultWorkspaceRevision;
+// Keep drafts scoped to their source dimensions, leaving older local edits untouched.
+const workspaceKey = `villa-space-${DEFAULT_WORKSPACE_REVISION}`;
+const WEB_WORKSPACE_STORAGE_KEY = `${workspaceKey}-current`;
+const WEB_WORKSPACE_STABLE_KEY = `${workspaceKey}-stable`;
+const WEB_WORKSPACE_DRAFT_KEY = `${workspaceKey}-draft`;
+const WEB_WORKSPACE_DISCARDED_BACKUP_KEY = `${workspaceKey}-discarded-backup`;
+const WEB_WORKSPACE_STORAGE_KEYS = [WEB_WORKSPACE_STORAGE_KEY, WEB_WORKSPACE_STABLE_KEY];
 const GITHUB_SOLIDIFY_OWNER = "lyx0599";
 const GITHUB_SOLIDIFY_REPO = "lyhpvilla";
 const GITHUB_SOLIDIFY_BRANCH = "main";
@@ -5823,7 +5821,7 @@ export function SpacePlanner({ data, initialViewMode = "2d" }: { data: SpaceData
             </button>
             {mobileMoreOpen && (
               <div className="absolute right-3 top-12 z-[100] w-[min(20rem,calc(100vw-1.5rem))] rounded-2xl border border-white/80 bg-white/98 p-2 text-sm font-semibold text-stone-700 shadow-[0_18px_46px_rgba(39,34,28,0.22)] backdrop-blur">
-                <a className="block w-full rounded-xl px-3 py-2.5 text-left hover:bg-stone-50" href={`${WORKSPACE_ASSET_BASE_PATH}/unit02-plans/`}>R12 · 02户四层与庭院平面图</a><a className="block w-full rounded-xl px-3 py-2.5 text-left hover:bg-stone-50" href={`${WORKSPACE_ASSET_BASE_PATH}/model-plans/index.html`}>R11历史四层平面图（镜像前方向）</a>
+                <a className="block w-full rounded-xl px-3 py-2.5 text-left hover:bg-stone-50" href={`${WORKSPACE_ASSET_BASE_PATH}/unit02-dimensions/`}>02户一二层图纸校核</a>
                 <button className="block w-full rounded-xl px-3 py-2.5 text-left hover:bg-stone-50" onClick={resetMobileCurrentView} type="button">重置视角</button>
                 <div className="mt-1 rounded-xl bg-stone-50 p-1">
                   <div className="grid grid-cols-3 gap-1 text-xs">

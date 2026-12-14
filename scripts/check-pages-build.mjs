@@ -74,7 +74,17 @@ if (!(await fileExists(releaseIdentityPath))) {
 }
 
 const indexPath = path.join(OUT_DIR, "index.html");
-if (await fileExists(indexPath) && !JSON.parse(await readFile(path.resolve("data/default-workspace.json"),"utf8")).defaultWorkspaceRevision.includes("R12-UNIT02-MIRROR")) {
+const isDimensions = JSON.parse(await readFile(path.resolve("data/default-workspace.json"),"utf8")).defaultWorkspaceRevision === "UNIT02-20261214-PLAN-DIMENSIONS";
+if (isDimensions) {
+  try {
+    await checkHtml("model-preview/index.html");
+    const {checkOutput} = await import('./unit02-dimensions-release.mjs');
+    checkOutput();
+  } catch (error) {
+    errors.push("02 dimensions publication verification: " + error.message);
+  }
+}
+if (!isDimensions && await fileExists(indexPath) && !JSON.parse(await readFile(path.resolve("data/default-workspace.json"),"utf8")).defaultWorkspaceRevision.includes("R12-UNIT02-MIRROR")) {
   const indexHtml = await readFile(indexPath, "utf8");
   if (!indexHtml.includes(`${BASE_PATH}/floor-plans/`)) {
     errors.push(`index.html does not contain ${BASE_PATH}/floor-plans/`);

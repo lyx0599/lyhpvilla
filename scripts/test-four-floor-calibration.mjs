@@ -9,6 +9,11 @@ import {buildModelInspectionCameras} from '../lib/model-inspection-cameras.ts';
 import {getModelDisplayBounds,getDisplayPercentBounds} from '../lib/model-display-bounds.ts';
 const read=p=>JSON.parse(fs.readFileSync(new URL(p,import.meta.url)));
 const bytes=fs.readFileSync(new URL('../data/default-workspace.json',import.meta.url)),m=JSON.parse(bytes);
+if(m.defaultWorkspaceRevision==='UNIT02-20261214-PLAN-DIMENSIONS'){
+  const {verify}=await import('./unit02-dimensions-release.mjs');
+  verify();
+  process.exit(0);
+}
 if(m.defaultWorkspaceRevision==='UNIFIED-JOINT-20261114-R09-GUARD-FOOT-FIT-CANDIDATE'){await import('./test-r09-publication.mjs');process.exit(0);}
 if(m.defaultWorkspaceRevision==='UNIFIED-JOINT-20261115-R11-1F-B-2F-REANCHOR-CANDIDATE'){await import('./test-r11-publication.mjs');process.exit(0);}
 if(m.defaultWorkspaceRevision==='UNIFIED-JOINT-20261128-R12-UNIT02-MIRROR-CANDIDATE'){await import('./test-r12-unit02-publication.mjs');process.exit(0);}

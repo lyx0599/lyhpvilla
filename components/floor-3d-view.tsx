@@ -2,7 +2,7 @@
 import {SourcePlanAssembly} from "./unit02-source-plan-assembly";
 import {inverseUnit02Structure} from "@/lib/unit02-camera-frame";
 import canonical02Table from "@/data/unit02-canonical-table-states.json";
-import canonical02 from "@/data/unit02-canonical-layout.json";
+import {mirrorUnit02Furniture} from "@/lib/unit02-camera-frame";
 import {OneFD003Fit} from "./onef-d003-fit";
 import joint1FFloor from "@/data/joint-1f-exact-floor.json";
 import {R02GuardSideSupports} from "./r02-guard-side-supports";
@@ -4744,7 +4744,7 @@ function OpeningMeshContents({
   const finished2FDoor = structure.floorId==='2F' && ['D-2F-003','D-2F-006'].includes(opening.id);
   const finishedB2Door = structure.floorId==='B2' && ['D-B2-001','D-B2-STORAGE-001','D-B2-LW-N','D-B2-LW-S'].includes(opening.id);
   const publicD004 = structure.floorId==='2F' && opening.id==='D-2F-004' && opening.hostId==='W-2F-013' && opening.width===850 && isDoor && opening.operation==='sliding' && Math.abs(host.start.y-host.end.y)<.001 && host.end.x<host.start.x;
-  const r08Door=isDoor&&opening.id===d005Contract.doorId&&(opening.verificationMeta?.sourceNote??'').startsWith(d005Contract.enableSourceNotePrefix);
+  const r08Door=isDoor&&structure.floorId==='1F'&&opening.id===d005Contract.doorId&&opening.hostId===d005Contract.hostId;
   const width = Math.max(0.2, opening.width * MM_TO_M);
   const windowDisplayMetrics = isDoor ? null : getWindow3DDisplayMetrics(host.height, opening.height, opening.sillHeightMm);
   const displayHeightMm = isDoor ? getDoor3DDisplayHeight(opening.height) : windowDisplayMetrics!.heightMm;
@@ -4906,6 +4906,20 @@ function OpeningMeshContents({
               : explorationDoorState
               ? designSwingAngle * explorationDoorState.currentAngle
               : designSwingAngle * ((opening as HouseDoor).defaultOpenAmount ?? 0);
+            if (opening.id === "D-1F-007" && doorVisual?.leafCount === 2 && doorVisual.primaryLeafWidthMm && doorVisual.primaryLeafWidthMm > 0 && doorVisual.primaryLeafWidthMm < opening.width) {
+              const mainWidth = doorVisual.primaryLeafWidthMm * MM_TO_M;
+              const secondaryWidth = width - mainWidth;
+              return (
+                <group>
+                  <group name="CAL5900-room-directed-D-1F-007" position={[width / 2, 0, 0]} rotation={[0, swingAngle, 0]}>
+                    <StyledDoorLeaf style={doorStyle} width={mainWidth} height={height} color={doorWoodColor} glassColor={doorGlassColor} hardwareColor={doorHardwareColor} leafDirection={-1} woodTexture={woodTexture} />
+                  </group>
+                  <group position={[-width / 2, 0, 0]}>
+                    <StyledDoorLeaf style={doorStyle} width={secondaryWidth} height={height} color={doorWoodColor} glassColor={doorGlassColor} hardwareColor={doorHardwareColor} leafDirection={1} woodTexture={woodTexture} />
+                  </group>
+                </group>
+              );
+            }
             if (doorStyle === "doubleLeafWood" || doorVisual?.leafCount === 2) {
               const leafWidth = width / 2;
               const openingAmount = opening.id==='D-2F-008' && operationQuery.has('d008')
@@ -7441,7 +7455,7 @@ function FineVariantFurniture3DGroup(props: FurnitureAssetGroupProps) {
   const persistedOpenAmount = props.item.cabinetInterior?.doorStates && Object.values(props.item.cabinetInterior.doorStates).some(Boolean) ? 1 : 0;
   const content = (
     <FurnitureFamily3D
-      item={{...reflowItem,...(canonical02.poses as Record<string,{position:Furniture["position"];name:string;note?:string}>)[reflowItem.id],...(reflowItem.id==="module-1f-table-001"?{position:(reflowQuery.get("dining")==="expanded"?canonical02Table.expanded:canonical02Table.closed).position,render3d:(reflowQuery.get("dining")==="expanded"?canonical02Table.expanded:canonical02Table.closed).render3d as unknown as Furniture["render3d"]}:{})}}
+      item={{...mirrorUnit02Furniture(reflowItem),...(reflowItem.id==="module-1f-table-001"?{position:(reflowQuery.get("dining")==="expanded"?canonical02Table.expanded:canonical02Table.closed).position,render3d:(reflowQuery.get("dining")==="expanded"?canonical02Table.expanded:canonical02Table.closed).render3d as unknown as Furniture["render3d"]}:{})}}
       asset={props.resolvedAsset}
       width={metrics.width}
       depth={metrics.depth}

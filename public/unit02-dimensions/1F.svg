@@ -1,0 +1,281 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="709.58 -2463.66 11790.42 14549.99" width="1800" height="2221" role="img" aria-labelledby="title desc">
+  <title id="title">02 户 · 一层建筑平面</title><desc id="desc">北上东右，轴线尺寸及洞口宽度以毫米表示。图测复核，非施工图。</desc>
+  <metadata>{&quot;source&quot;:&quot;data/default-workspace.json&quot;,&quot;revision&quot;:&quot;UNIT02-20261214-PLAN-DIMENSIONS&quot;,&quot;modelSha256&quot;:&quot;e9a07fea27d4b10b7720a26ea1e01d94efdf6c025c278c6ff90fb807eb716b1a&quot;,&quot;floor&quot;:&quot;1F&quot;,&quot;unit&quot;:&quot;mm&quot;,&quot;preview&quot;:false,&quot;scope&quot;:&quot;建筑平面图测复核，非施工图&quot;}</metadata>
+  <style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="709.58" y="-2463.66" width="11790.42" height="14549.99" rx="0" fill="#fcfbf7"/>
+<text x="1099.58" y="-1998.66" text-anchor="start" font-size="168" fill="#197678" font-weight="600" dominant-baseline="central" >林屿湖畔    /    02 户    ·    建筑核尺</text>
+<text x="1089.58" y="-1503.66" text-anchor="start" font-size="398" fill="#253b3d" font-weight="650" dominant-baseline="central" >一层平面</text>
+<text x="11300" y="-1498.66" text-anchor="end" font-size="180" fill="#ac512d" font-weight="600" dominant-baseline="central" >图测复核    /    非施工图</text>
+<text x="11810" y="-2073.66" text-anchor="middle" font-size="166" fill="#253b3d" font-weight="600" dominant-baseline="central" >北</text>
+<polygon points="11810,-1898.66 11655,-1373.66 11810,-1487.66 11965,-1373.66" fill="#253b3d" stroke="none" stroke-width="8"/>
+<polygon points="11810,-1813.66 11810,-1519.66 11916,-1433.66" fill="#fcfbf7" stroke="none" stroke-width="8"/>
+<line x1="1099.58" y1="-1128.66" x2="12110" y2="-1128.66" stroke="#98aaa4" stroke-width="9" />
+<g id="ROOM-1F-001" >
+<polygon points="8045.73,3278.07 8045.73,496.34 6532.47,496.34 6532.47,3278.07" fill="#f0f0e9" stroke="none" stroke-width="8"/>
+</g>
+<g id="ROOM-1F-002" >
+<polygon points="6532.47,3278.07 6532.47,496.34 3928.77,496.34 3928.77,3278.07" fill="#f0f0e9" stroke="none" stroke-width="8"/>
+</g>
+<g id="ROOM-1F-003" >
+<polygon points="3928.77,3278.07 3928.77,496.34 2159.58,496.34 2159.58,3278.07" fill="#e4efed" stroke="none" stroke-width="8"/>
+</g>
+<g id="ROOM-1F-004" >
+<polygon points="11050,9086.33 11050,5624.11 8001.22,5624.11 8001.22,9086.33" fill="#f6f1e7" stroke="none" stroke-width="8"/>
+</g>
+<g id="ROOM-1F-005" >
+<polygon points="8001.22,9086.33 8001.22,5624.11 7642.57,5624.11 7642.57,3567.37 8045.73,3567.37 8045.73,3278.07 2159.58,3278.07 2159.58,9086.33" fill="#f6f1e7" stroke="none" stroke-width="8"/>
+</g>
+<g id="ROOM-1F-006" >
+<polygon points="7642.57,3567.37 11050,3567.37 11050,5624.11 7642.57,5624.11" fill="#f0f0e9" stroke="none" stroke-width="8"/>
+</g>
+<g id="OPENING-B1-1F" >
+<polygon points="10920,3697.37 10920,5489.45 9391.34,5489.45 9391.34,4586.45 8108.64,4586.45 8108.64,3697.37" fill="#e3e8e5" stroke="#98aaa4" stroke-width="12"/>
+<line x1="10920" y1="3697.37" x2="10082.08" y2="3697.37" stroke="#197678" stroke-width="22" />
+<line x1="9351.34" y1="4626.45" x2="8108.64" y2="4626.45" stroke="#197678" stroke-width="22" />
+</g>
+<g id="ST-1F-001" >
+<polygon points="8108.64,4586.45 10171.1,4586.45 10171.1,3707.55 8108.64,3707.55" fill="#f6f7f3" stroke="#536966" stroke-width="13"/>
+<line x1="8366.45" y1="4586.45" x2="8366.45" y2="3707.55" stroke="#98aaa4" stroke-width="10" />
+<line x1="8624.26" y1="4586.45" x2="8624.26" y2="3707.55" stroke="#98aaa4" stroke-width="10" />
+<line x1="8882.06" y1="4586.45" x2="8882.06" y2="3707.55" stroke="#98aaa4" stroke-width="10" />
+<line x1="9139.87" y1="4586.45" x2="9139.87" y2="3707.55" stroke="#98aaa4" stroke-width="10" />
+<line x1="9397.68" y1="4586.45" x2="9397.68" y2="3707.55" stroke="#98aaa4" stroke-width="10" />
+<line x1="9655.49" y1="4586.45" x2="9655.49" y2="3707.55" stroke="#98aaa4" stroke-width="10" />
+<line x1="9913.29" y1="4586.45" x2="9913.29" y2="3707.55" stroke="#98aaa4" stroke-width="10" />
+<polygon points="10893.03,3707.55 10893.03,5489.45 10171.1,5489.45 10171.1,3707.55" fill="#ecede7" stroke="#98aaa4" stroke-width="12"/>
+<line x1="8273.64" y1="4147" x2="9985.48" y2="4147" stroke="#197678" stroke-width="19" />
+<polygon points="10026.73,4147 9921.73,4202 9921.73,4092" fill="#197678" stroke="none" stroke-width="8"/>
+<rect x="8965.87" y="4040" width="348" height="214" rx="58" fill="#fcfbf7"/>
+<text x="9139.87" y="4147" text-anchor="middle" font-size="138" fill="#197678" font-weight="600" dominant-baseline="central" >上2F</text>
+</g>
+<g id="ST-1F-002" >
+<polygon points="9391.34,5489.45 10171.1,5489.45 10171.1,4610.55 9391.34,4610.55" fill="#f6f7f3" stroke="#536966" stroke-width="13"/>
+<line x1="9586.28" y1="5489.45" x2="9586.28" y2="4610.55" stroke="#98aaa4" stroke-width="10" />
+<line x1="9781.22" y1="5489.45" x2="9781.22" y2="4610.55" stroke="#98aaa4" stroke-width="10" />
+<line x1="9976.16" y1="5489.45" x2="9976.16" y2="4610.55" stroke="#98aaa4" stroke-width="10" />
+<line x1="9453.72" y1="5050" x2="10100.92" y2="5050" stroke="#197678" stroke-width="19" />
+<polygon points="10116.52,5050 10011.52,5105 10011.52,4995" fill="#197678" stroke="none" stroke-width="8"/>
+<rect x="9607.22" y="4943" width="348" height="214" rx="58" fill="#fcfbf7"/>
+<text x="9781.22" y="5050" text-anchor="middle" font-size="138" fill="#197678" font-weight="600" dominant-baseline="central" >下B1</text>
+</g>
+<g id="W-1F-001" >
+<line x1="8155.73" y1="496.34" x2="7510.47" y2="496.34" stroke="#37494a" stroke-width="220" />
+<line x1="6660.47" y1="496.34" x2="6422.47" y2="496.34" stroke="#37494a" stroke-width="220" />
+</g>
+<g id="W-1F-002" >
+<line x1="6642.47" y1="496.34" x2="6000.62" y2="496.34" stroke="#37494a" stroke-width="220" />
+<line x1="4460.62" y1="496.34" x2="3647.58" y2="496.34" stroke="#37494a" stroke-width="220" />
+<line x1="2697.58" y1="496.34" x2="2049.58" y2="496.34" stroke="#37494a" stroke-width="220" />
+</g>
+<g id="W-1F-003" >
+<line x1="8045.73" y1="386.34" x2="8045.73" y2="1807.37" stroke="#37494a" stroke-width="220" />
+<line x1="8045.73" y1="3067.37" x2="8045.73" y2="3677.37" stroke="#37494a" stroke-width="220" />
+</g>
+<g id="W-1F-004" >
+<line x1="6532.47" y1="386.34" x2="6532.47" y2="3388.07" stroke="#37494a" stroke-width="220" />
+</g>
+<g id="W-1F-005" >
+<line x1="3928.77" y1="386.34" x2="3928.77" y2="3388.07" stroke="#37494a" stroke-width="220" />
+</g>
+<g id="W-1F-006" >
+<line x1="2159.58" y1="386.34" x2="2159.58" y2="3388.07" stroke="#37494a" stroke-width="220" />
+</g>
+<g id="W-1F-009" >
+<line x1="6642.47" y1="3278.07" x2="6379.62" y2="3278.07" stroke="#37494a" stroke-width="220" />
+<line x1="4081.62" y1="3278.07" x2="3787.58" y2="3278.07" stroke="#37494a" stroke-width="220" />
+<line x1="2987.58" y1="3278.07" x2="2049.58" y2="3278.07" stroke="#37494a" stroke-width="220" />
+</g>
+<g id="W-1F-010" >
+<line x1="11050" y1="3457.37" x2="11050" y2="9196.33" stroke="#37494a" stroke-width="220" />
+</g>
+<g id="W-1F-011" >
+<line x1="2159.58" y1="3168.07" x2="2159.58" y2="9196.33" stroke="#37494a" stroke-width="220" />
+</g>
+<g id="W-1F-012" >
+<line x1="11160" y1="5624.11" x2="9129.22" y2="5624.11" stroke="#37494a" stroke-width="220" />
+<line x1="8229.22" y1="5624.11" x2="7891.22" y2="5624.11" stroke="#37494a" stroke-width="220" />
+</g>
+<g id="W-1F-013" >
+<line x1="8001.22" y1="5514.11" x2="8001.22" y2="9196.33" stroke="#37494a" stroke-width="220" />
+</g>
+<g id="W-1F-014" >
+<line x1="11160" y1="9086.33" x2="10502" y2="9086.33" stroke="#37494a" stroke-width="220" />
+<line x1="8602" y1="9086.33" x2="7891.22" y2="9086.33" stroke="#37494a" stroke-width="220" />
+</g>
+<g id="W-1F-015" >
+<line x1="8111.22" y1="9086.33" x2="7127.12" y2="9086.33" stroke="#37494a" stroke-width="220" />
+<line x1="6227.12" y1="9086.33" x2="4717.58" y2="9086.33" stroke="#37494a" stroke-width="220" />
+<line x1="2717.58" y1="9086.33" x2="2049.58" y2="9086.33" stroke="#37494a" stroke-width="220" />
+</g>
+<g id="W-1F-016" >
+<line x1="7935.73" y1="3567.37" x2="11160" y2="3567.37" stroke="#37494a" stroke-width="220" />
+</g>
+<g id="D-1F-006" data-width="850">
+<polygon points="7510.47,496.34 6660.47,496.34 6660.47,-63.66 7510.47,-63.66" fill="#d4e9e5" stroke="#197678" stroke-width="14"/>
+<line x1="7510.47" y1="-63.66" x2="6660.47" y2="-63.66" stroke="#197678" stroke-width="67" />
+<line x1="7510.47" y1="-63.66" x2="6660.47" y2="-63.66" stroke="#fcfbf7" stroke-width="39" />
+<line x1="7510.47" y1="-63.66" x2="6660.47" y2="-63.66" stroke="#197678" stroke-width="9" />
+<line x1="7510.47" y1="496.34" x2="7510.47" y2="-63.66" stroke="#197678" stroke-width="20" />
+<line x1="6660.47" y1="496.34" x2="6660.47" y2="-63.66" stroke="#197678" stroke-width="20" />
+<line x1="7510.47" y1="496.34" x2="6660.47" y2="496.34" stroke="#197678" stroke-width="13" />
+<line x1="7227.13" y1="-16.66" x2="7227.13" y2="-110.66" stroke="#197678" stroke-width="18" />
+<line x1="6943.8" y1="-16.66" x2="6943.8" y2="-110.66" stroke="#197678" stroke-width="18" />
+</g>
+<g id="WIN-1F-004" data-width="1540">
+<line x1="6000.62" y1="496.34" x2="4460.62" y2="496.34" stroke="#197678" stroke-width="67" />
+<line x1="6000.62" y1="496.34" x2="4460.62" y2="496.34" stroke="#fcfbf7" stroke-width="39" />
+<line x1="6000.62" y1="496.34" x2="4460.62" y2="496.34" stroke="#197678" stroke-width="9" />
+<line x1="6000.62" y1="606.34" x2="4460.62" y2="606.34" stroke="#197678" stroke-width="17" />
+</g>
+<g id="WIN-1F-002" data-width="950">
+<line x1="3647.58" y1="496.34" x2="2697.58" y2="496.34" stroke="#197678" stroke-width="67" />
+<line x1="3647.58" y1="496.34" x2="2697.58" y2="496.34" stroke="#fcfbf7" stroke-width="39" />
+<line x1="3647.58" y1="496.34" x2="2697.58" y2="496.34" stroke="#197678" stroke-width="9" />
+<line x1="3647.58" y1="606.34" x2="2697.58" y2="606.34" stroke="#197678" stroke-width="17" />
+</g>
+<g id="D-1F-007" data-width="1260">
+<line x1="8045.73" y1="1807.37" x2="8045.73" y2="2167.37" stroke="#ac512d" stroke-width="32" />
+<path d="M8045.73,2167.37 A900 900 0 0 1 8945.73,3067.37" fill="none" stroke="#ac512d" stroke-width="12" stroke-dasharray="46 25"/>
+<line x1="8045.73" y1="3067.37" x2="8945.73" y2="3067.37" stroke="#ac512d" stroke-width="32" />
+</g>
+<g id="D-1F-004" data-width="2298">
+<line x1="6379.62" y1="3309.07" x2="5176.62" y2="3309.07" stroke="#197678" stroke-width="38" />
+<line x1="6379.62" y1="3309.07" x2="5176.62" y2="3309.07" stroke="#fcfbf7" stroke-width="13" />
+<line x1="4081.62" y1="3247.07" x2="5284.62" y2="3247.07" stroke="#197678" stroke-width="38" />
+<line x1="4081.62" y1="3247.07" x2="5284.62" y2="3247.07" stroke="#fcfbf7" stroke-width="13" />
+</g>
+<g id="D-1F-005" data-width="800">
+<path d="M2987.58,3278.07 A800 800 0 0 1 3787.58,2478.07" fill="none" stroke="#ac512d" stroke-width="12" stroke-dasharray="46 25"/>
+<line x1="3787.58" y1="3278.07" x2="3787.58" y2="2478.07" stroke="#ac512d" stroke-width="32" />
+</g>
+<g id="D-1F-003" data-width="900">
+<path d="M9129.22,5624.11 A900 900 0 0 1 8229.22,6524.11" fill="none" stroke="#ac512d" stroke-width="12" stroke-dasharray="46 25"/>
+<line x1="8229.22" y1="5624.11" x2="8229.22" y2="6524.11" stroke="#ac512d" stroke-width="32" />
+</g>
+<g id="BW-1F-003" data-width="1900">
+<polygon points="10502,9086.33 8602,9086.33 8602,9746.33 10502,9746.33" fill="#d4e9e5" stroke="#197678" stroke-width="14"/>
+<line x1="10502" y1="9746.33" x2="8602" y2="9746.33" stroke="#197678" stroke-width="67" />
+<line x1="10502" y1="9746.33" x2="8602" y2="9746.33" stroke="#fcfbf7" stroke-width="39" />
+<line x1="10502" y1="9746.33" x2="8602" y2="9746.33" stroke="#197678" stroke-width="9" />
+<line x1="10502" y1="9086.33" x2="10502" y2="9746.33" stroke="#197678" stroke-width="20" />
+<line x1="8602" y1="9086.33" x2="8602" y2="9746.33" stroke="#197678" stroke-width="20" />
+<line x1="10502" y1="9086.33" x2="8602" y2="9086.33" stroke="#197678" stroke-width="13" />
+<line x1="9868.67" y1="9699.33" x2="9868.67" y2="9793.33" stroke="#197678" stroke-width="18" />
+<line x1="9235.33" y1="9699.33" x2="9235.33" y2="9793.33" stroke="#197678" stroke-width="18" />
+</g>
+<g id="D-1F-002" data-width="900">
+<path d="M6227.12,9086.33 A900 900 0 0 1 7127.12,8186.33" fill="none" stroke="#ac512d" stroke-width="12" stroke-dasharray="46 25"/>
+<line x1="7127.12" y1="9086.33" x2="7127.12" y2="8186.33" stroke="#ac512d" stroke-width="32" />
+</g>
+<g id="WIN-1F-006" data-width="2000">
+<polygon points="4717.58,9086.33 2717.58,9086.33 2717.58,9676.33 4717.58,9676.33" fill="#d4e9e5" stroke="#197678" stroke-width="14"/>
+<line x1="4717.58" y1="9676.33" x2="2717.58" y2="9676.33" stroke="#197678" stroke-width="67" />
+<line x1="4717.58" y1="9676.33" x2="2717.58" y2="9676.33" stroke="#fcfbf7" stroke-width="39" />
+<line x1="4717.58" y1="9676.33" x2="2717.58" y2="9676.33" stroke="#197678" stroke-width="9" />
+<line x1="4717.58" y1="9086.33" x2="4717.58" y2="9676.33" stroke="#197678" stroke-width="20" />
+<line x1="2717.58" y1="9086.33" x2="2717.58" y2="9676.33" stroke="#197678" stroke-width="20" />
+<line x1="4717.58" y1="9086.33" x2="2717.58" y2="9086.33" stroke="#197678" stroke-width="13" />
+<line x1="4050.92" y1="9629.33" x2="4050.92" y2="9723.33" stroke="#197678" stroke-width="18" />
+<line x1="3384.25" y1="9629.33" x2="3384.25" y2="9723.33" stroke="#197678" stroke-width="18" />
+</g>
+<text x="7304.23" y="1748.12" text-anchor="middle" font-size="211" fill="#253b3d" font-weight="600" dominant-baseline="central" >玄关</text>
+<text x="5230.62" y="1887.21" text-anchor="middle" font-size="211" fill="#253b3d" font-weight="600" dominant-baseline="central" >厨房</text>
+<text x="3044.17" y="1664.67" text-anchor="middle" font-size="211" fill="#253b3d" font-weight="600" dominant-baseline="central" >卫生间</text>
+<text x="9525.61" y="7355.22" text-anchor="middle" font-size="211" fill="#253b3d" font-weight="600" dominant-baseline="central" >长辈房</text>
+<text x="4749.49" y="6240.28" text-anchor="middle" font-size="211" fill="#253b3d" font-weight="600" dominant-baseline="central" >客厅</text>
+<rect x="6537.11" y="102.62" width="1096.72" height="217.44" rx="40" fill="#fcfbf7"/>
+<text x="7085.47" y="211.34" text-anchor="middle" font-size="151" fill="#197678" font-weight="550" dominant-baseline="central" >飘窗 850×450</text>
+<rect x="4815.89" y="672.62" width="829.45" height="217.44" rx="40" fill="#fcfbf7"/>
+<text x="5230.62" y="781.34" text-anchor="middle" font-size="151" fill="#197678" font-weight="550" dominant-baseline="central" >北窗 1540</text>
+<rect x="2802.4" y="672.62" width="740.36" height="217.44" rx="40" fill="#fcfbf7"/>
+<text x="3172.58" y="781.34" text-anchor="middle" font-size="151" fill="#197678" font-weight="550" dominant-baseline="central" >北窗 950</text>
+<rect x="6849.33" y="2327.93" width="986.4" height="218.88" rx="40" fill="#fcfbf7"/>
+<text x="7342.53" y="2437.37" text-anchor="middle" font-size="152" fill="#ac512d" font-weight="550" dominant-baseline="central" >东入户 1260</text>
+<rect x="4813.42" y="3453.63" width="834.4" height="218.88" rx="40" fill="#fcfbf7"/>
+<text x="5230.62" y="3563.07" text-anchor="middle" font-size="152" fill="#ac512d" font-weight="550" dominant-baseline="central" >移门 2298</text>
+<rect x="3015.22" y="3453.63" width="744.72" height="218.88" rx="40" fill="#fcfbf7"/>
+<text x="3387.58" y="3563.07" text-anchor="middle" font-size="152" fill="#ac512d" font-weight="550" dominant-baseline="central" >卫门 800</text>
+<rect x="8382.86" y="5229.67" width="592.72" height="218.88" rx="40" fill="#fcfbf7"/>
+<text x="8679.22" y="5339.11" text-anchor="middle" font-size="152" fill="#ac512d" font-weight="550" dominant-baseline="central" >门 900</text>
+<rect x="8959.09" y="8692.61" width="1185.81" height="217.44" rx="40" fill="#fcfbf7"/>
+<text x="9552" y="8801.33" text-anchor="middle" font-size="151" fill="#197678" font-weight="550" dominant-baseline="central" >飘窗 1900×550</text>
+<rect x="6228.76" y="9261.89" width="896.72" height="218.88" rx="40" fill="#fcfbf7"/>
+<text x="6677.12" y="9371.33" text-anchor="middle" font-size="152" fill="#ac512d" font-weight="550" dominant-baseline="central" >南院门 900</text>
+<rect x="3124.68" y="8692.61" width="1185.81" height="217.44" rx="40" fill="#fcfbf7"/>
+<text x="3717.58" y="8801.33" text-anchor="middle" font-size="151" fill="#197678" font-weight="550" dominant-baseline="central" >飘窗 2000×480</text>
+<line x1="2159.58" y1="-503.66" x2="8045.73" y2="-503.66" stroke="#98aaa4" stroke-width="10" />
+<line x1="2159.58" y1="-568.66" x2="2159.58" y2="-438.66" stroke="#536966" stroke-width="11" />
+<line x1="2122.58" y1="-466.66" x2="2196.58" y2="-540.66" stroke="#536966" stroke-width="11" />
+<line x1="3928.77" y1="-568.66" x2="3928.77" y2="-438.66" stroke="#536966" stroke-width="11" />
+<line x1="3891.77" y1="-466.66" x2="3965.77" y2="-540.66" stroke="#536966" stroke-width="11" />
+<rect x="2816.41" y="-613.66" width="455.52" height="220" rx="0" fill="#fcfbf7"/>
+<text x="3044.17" y="-503.66" text-anchor="middle" font-size="158" fill="#253b3d" font-weight="550" dominant-baseline="central" >1769</text>
+<line x1="6532.47" y1="-568.66" x2="6532.47" y2="-438.66" stroke="#536966" stroke-width="11" />
+<line x1="6495.47" y1="-466.66" x2="6569.47" y2="-540.66" stroke="#536966" stroke-width="11" />
+<rect x="5002.86" y="-613.66" width="455.52" height="220" rx="0" fill="#fcfbf7"/>
+<text x="5230.62" y="-503.66" text-anchor="middle" font-size="158" fill="#253b3d" font-weight="550" dominant-baseline="central" >2604</text>
+<line x1="8045.73" y1="-568.66" x2="8045.73" y2="-438.66" stroke="#536966" stroke-width="11" />
+<line x1="8008.73" y1="-466.66" x2="8082.73" y2="-540.66" stroke="#536966" stroke-width="11" />
+<rect x="7061.34" y="-613.66" width="455.52" height="220" rx="0" fill="#fcfbf7"/>
+<text x="7289.1" y="-503.66" text-anchor="middle" font-size="158" fill="#253b3d" font-weight="550" dominant-baseline="central" >1513</text>
+<line x1="2159.58" y1="10126.33" x2="11050" y2="10126.33" stroke="#98aaa4" stroke-width="10" />
+<line x1="2159.58" y1="10061.33" x2="2159.58" y2="10191.33" stroke="#536966" stroke-width="11" />
+<line x1="2122.58" y1="10163.33" x2="2196.58" y2="10089.33" stroke="#536966" stroke-width="11" />
+<line x1="8001.22" y1="10061.33" x2="8001.22" y2="10191.33" stroke="#536966" stroke-width="11" />
+<line x1="7964.22" y1="10163.33" x2="8038.22" y2="10089.33" stroke="#536966" stroke-width="11" />
+<rect x="4852.64" y="10016.33" width="455.52" height="220" rx="0" fill="#fcfbf7"/>
+<text x="5080.4" y="10126.33" text-anchor="middle" font-size="158" fill="#253b3d" font-weight="550" dominant-baseline="central" >5842</text>
+<line x1="11050" y1="10061.33" x2="11050" y2="10191.33" stroke="#536966" stroke-width="11" />
+<line x1="11013" y1="10163.33" x2="11087" y2="10089.33" stroke="#536966" stroke-width="11" />
+<rect x="9297.85" y="10016.33" width="455.52" height="220" rx="0" fill="#fcfbf7"/>
+<text x="9525.61" y="10126.33" text-anchor="middle" font-size="158" fill="#253b3d" font-weight="550" dominant-baseline="central" >3049</text>
+<line x1="2159.58" y1="10556.33" x2="11050" y2="10556.33" stroke="#98aaa4" stroke-width="10" />
+<line x1="2159.58" y1="10491.33" x2="2159.58" y2="10621.33" stroke="#536966" stroke-width="11" />
+<line x1="2122.58" y1="10593.33" x2="2196.58" y2="10519.33" stroke="#536966" stroke-width="11" />
+<line x1="11050" y1="10491.33" x2="11050" y2="10621.33" stroke="#536966" stroke-width="11" />
+<line x1="11013" y1="10593.33" x2="11087" y2="10519.33" stroke="#536966" stroke-width="11" />
+<rect x="6377.03" y="10446.33" width="455.52" height="220" rx="0" fill="#fcfbf7"/>
+<text x="6604.79" y="10556.33" text-anchor="middle" font-size="158" fill="#253b3d" font-weight="550" dominant-baseline="central" >8890</text>
+<line x1="1669.58" y1="496.34" x2="1669.58" y2="9086.33" stroke="#98aaa4" stroke-width="10" />
+<line x1="1604.58" y1="496.34" x2="1734.58" y2="496.34" stroke="#536966" stroke-width="11" />
+<line x1="1706.58" y1="459.34" x2="1632.58" y2="533.34" stroke="#536966" stroke-width="11" />
+<line x1="1604.58" y1="3278.07" x2="1734.58" y2="3278.07" stroke="#536966" stroke-width="11" />
+<line x1="1706.58" y1="3241.07" x2="1632.58" y2="3315.07" stroke="#536966" stroke-width="11" />
+<rect x="1559.58" y="1659.45" width="220" height="455.52" rx="0" fill="#fcfbf7"/>
+<text x="1669.58" y="1887.21" text-anchor="middle" font-size="158" fill="#253b3d" font-weight="550" dominant-baseline="central" transform="rotate(-90 1669.58,1887.21)">2782</text>
+<line x1="1604.58" y1="9086.33" x2="1734.58" y2="9086.33" stroke="#536966" stroke-width="11" />
+<line x1="1706.58" y1="9049.33" x2="1632.58" y2="9123.33" stroke="#536966" stroke-width="11" />
+<rect x="1559.58" y="5954.44" width="220" height="455.52" rx="0" fill="#fcfbf7"/>
+<text x="1669.58" y="6182.2" text-anchor="middle" font-size="158" fill="#253b3d" font-weight="550" dominant-baseline="central" transform="rotate(-90 1669.58,6182.2)">5808</text>
+<line x1="1203.58" y1="496.34" x2="1203.58" y2="9086.33" stroke="#98aaa4" stroke-width="10" />
+<line x1="1138.58" y1="496.34" x2="1268.58" y2="496.34" stroke="#536966" stroke-width="11" />
+<line x1="1240.58" y1="459.34" x2="1166.58" y2="533.34" stroke="#536966" stroke-width="11" />
+<line x1="1138.58" y1="9086.33" x2="1268.58" y2="9086.33" stroke="#536966" stroke-width="11" />
+<line x1="1240.58" y1="9049.33" x2="1166.58" y2="9123.33" stroke="#536966" stroke-width="11" />
+<rect x="1093.58" y="4563.57" width="220" height="455.52" rx="0" fill="#fcfbf7"/>
+<text x="1203.58" y="4791.33" text-anchor="middle" font-size="158" fill="#253b3d" font-weight="550" dominant-baseline="central" transform="rotate(-90 1203.58,4791.33)">8590</text>
+<line x1="11560" y1="3567.37" x2="11560" y2="9086.33" stroke="#98aaa4" stroke-width="10" />
+<line x1="11495" y1="3567.37" x2="11625" y2="3567.37" stroke="#536966" stroke-width="11" />
+<line x1="11597" y1="3530.37" x2="11523" y2="3604.37" stroke="#536966" stroke-width="11" />
+<line x1="11495" y1="5624.11" x2="11625" y2="5624.11" stroke="#536966" stroke-width="11" />
+<line x1="11597" y1="5587.11" x2="11523" y2="5661.11" stroke="#536966" stroke-width="11" />
+<rect x="11450" y="4367.98" width="220" height="455.52" rx="0" fill="#fcfbf7"/>
+<text x="11560" y="4595.74" text-anchor="middle" font-size="158" fill="#253b3d" font-weight="550" dominant-baseline="central" transform="rotate(-90 11560,4595.74)">2057</text>
+<line x1="11495" y1="9086.33" x2="11625" y2="9086.33" stroke="#536966" stroke-width="11" />
+<line x1="11597" y1="9049.33" x2="11523" y2="9123.33" stroke="#536966" stroke-width="11" />
+<rect x="11450" y="7127.46" width="220" height="455.52" rx="0" fill="#fcfbf7"/>
+<text x="11560" y="7355.22" text-anchor="middle" font-size="158" fill="#253b3d" font-weight="550" dominant-baseline="central" transform="rotate(-90 11560,7355.22)">3462</text>
+<text x="9770" y="1276.34" text-anchor="middle" font-size="156" fill="#536966" font-weight="500" dominant-baseline="central" >西墙完成面至卫生间门洞</text>
+<text x="9770" y="1596.34" text-anchor="middle" font-size="232" fill="#253b3d" font-weight="600" dominant-baseline="central" >约 700 mm</text>
+<text x="9770" y="1876.34" text-anchor="middle" font-size="138" fill="#536966" font-weight="500" dominant-baseline="central" >门套未扣</text>
+<line x1="1099.58" y1="11006.33" x2="12110" y2="11006.33" stroke="#98aaa4" stroke-width="11" />
+<text x="1099.58" y="11316.33" text-anchor="start" font-size="169" fill="#253b3d" font-weight="550" dominant-baseline="central" >墙轴尺寸与洞口标宽均为毫米    ·    北上东右</text>
+<text x="1099.58" y="11656.33" text-anchor="start" font-size="151" fill="#536966" font-weight="450" dominant-baseline="central" >蓝绿色为窗与移门轨道    ·    赭色弧线为平开方向</text>
+<rect x="9900" y="11406.33" width="500" height="68" rx="0" fill="#253b3d"/>
+<rect x="10400" y="11406.33" width="500" height="68" rx="0" fill="#98aaa4"/>
+<rect x="10900" y="11406.33" width="500" height="68" rx="0" fill="#253b3d"/>
+<rect x="11400" y="11406.33" width="500" height="68" rx="0" fill="#98aaa4"/>
+<text x="9900" y="11248.33" text-anchor="middle" font-size="148" fill="#253b3d" font-weight="500" dominant-baseline="central" >0</text>
+<text x="10900" y="11248.33" text-anchor="middle" font-size="148" fill="#253b3d" font-weight="500" dominant-baseline="central" >1</text>
+<text x="11900" y="11248.33" text-anchor="middle" font-size="148" fill="#253b3d" font-weight="500" dominant-baseline="central" >2 m</text>
+</svg>

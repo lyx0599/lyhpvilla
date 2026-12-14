@@ -2,7 +2,14 @@
 import {SourcePlanAssembly} from "@/components/unit02-source-plan-assembly";
 import {useSearchParams} from 'next/navigation';
 import C from '@/data/b1-layout-r01.json';
-import M from '@/data/unit02-canonical-layout.json';
+import workspace from '@/data/default-workspace.json';
+import {inverseUnit02Structure,mirrorUnit02Furniture} from '@/lib/unit02-camera-frame';
+import type {WorkspaceDocument} from '@/types/workspace';
+
+// The local meshes use the source frame. Derive it from the live home.
+const home=workspace as unknown as WorkspaceDocument;
+const M={houseStructuresByFloor:{B1:inverseUnit02Structure(home.houseStructuresByFloor.B1)},
+  furniture:home.furniture.filter(f=>f.floorId==='B1').map(mirrorUnit02Furniture)};
 import {B1R03EntitySourceFrame} from './b1-r03-functional';
 const world=(x:number,y:number,z:number):[number,number,number]=>[(x-6000)/1000,z/1000,(y-4500)/1000];
 const unit=(x:string|null)=>Math.max(0,Math.min(1,Number(x??0)));

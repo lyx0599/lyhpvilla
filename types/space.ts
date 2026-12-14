@@ -996,6 +996,7 @@ export type HouseDoor = SyncObjectState & VerificationState & {
     hardwareColor?: string;
     glassColor?: string;
     leafCount?: 0 | 1 | 2;
+    primaryLeafWidthMm?: number;
     jambMode?: "standard" | "minimal" | "flush" | "portal";
     liningDepthMm?: number;
     revealWidthMm?: number;

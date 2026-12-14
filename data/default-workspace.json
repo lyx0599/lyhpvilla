@@ -1,7 +1,7 @@
 {
   "schemaVersion": 19,
   "dataRevision": "2026-08-03-unified-pbr-material-language-v1",
-  "defaultWorkspaceRevision": "UNIFIED-JOINT-20261128-R12-UNIT02-MIRROR-CANDIDATE",
+  "defaultWorkspaceRevision": "UNIT02-20261214-PLAN-DIMENSIONS",
   "savedAt": "2026-10-12T16:19:40.397Z",
   "saveMode": "manual",
   "selectedFloorId": "1F",
@@ -37742,7 +37742,7 @@
         {
           "id": "W-1F-001",
           "floorId": "1F",
-          "name": "玄关北侧墙 / 北院玻璃门承载墙",
+          "name": "玄关北墙 / 实体窗台飘窗",
           "kind": "straight",
           "geometryType": "line",
           "start": {
@@ -37755,7 +37755,7 @@
           },
           "thickness": 220,
           "height": 2800,
-          "length": 1513.2621024225095,
+          "length": 1513.26210242251,
           "verificationMeta": {
             "status": "estimated",
             "source": "visual-estimate",
@@ -38067,7 +38067,7 @@
           },
           "thickness": 220,
           "height": 2800,
-          "length": 3004.2715716167227,
+          "length": 3004.271571616722,
           "verificationMeta": {
             "status": "estimated",
             "source": "visual-estimate",
@@ -38797,7 +38797,7 @@
           "geometryType": "line",
           "hostId": "W-1F-009",
           "hostType": "wall",
-          "positionOnWall": 0.27912087912087913,
+          "positionOnWall": 0.2977098861731616,
           "width": 2298,
           "height": 2100,
           "openDirection": "leftIn",
@@ -38805,10 +38805,9 @@
           "material": "translucentGlass",
           "transparency": 0.45,
           "verificationMeta": {
-            "status": "drawing-derived",
-            "source": "developer-plan",
-            "toleranceMm": 80,
-            "sourceNote": " 本轮仅按用户5900净跨推定宿主坐标；原存在性/来源缺口保留，非新证实的交付洞口。"
+            "status": "estimated",
+            "source": "visual-estimate",
+            "sourceNote": "54 图 v430..620，约2300，双移门按两侧墙间居中，保留设计宽高及门型。"
           },
           "visual": {
             "style": "standard",
@@ -38823,19 +38822,18 @@
         {
           "id": "D-1F-005",
           "floorId": "1F",
-          "name": "1F卫生间900mm拱形长虹玻璃门（与厨房移门同墙平行）",
+          "name": "1F卫生间约800mm东铰内开长虹玻璃门",
           "geometryType": "line",
           "hostId": "W-1F-009",
           "hostType": "wall",
-          "positionOnWall": 0.8084079120879124,
-          "width": 900,
+          "positionOnWall": 0.7191784287099744,
+          "width": 800,
           "height": 2100,
-          "openDirection": "rightOut",
+          "openDirection": "leftIn",
           "verificationMeta": {
-            "status": "drawing-derived",
-            "source": "developer-plan",
-            "sourceNote": "R08-D005-room-aware-outward:以ROOM-1F-003北侧为内，右枢轴指宿主W009东端9073.256/3050，向客厅南侧外开0..72度，900x2100原叶/框/长虹玻璃/把手不缩；候选非现场门向确认，不再把旧rightIn客厅侧转称内开。门洞/宿主/墙/房界未动。 本轮仅按用户5900净跨推定宿主坐标；原存在性/来源缺口保留，非新证实的交付洞口。",
-            "toleranceMm": 30
+            "status": "estimated",
+            "source": "visual-estimate",
+            "sourceNote": "业主确认右铰向内推，台盆在左。图测西墙完成面至门洞近边约700，洞口约800，需复核门套和开启范围。"
           },
           "operation": "swing",
           "visual": {
@@ -38852,53 +38850,20 @@
           "transparency": 0.35
         },
         {
-          "id": "D-1F-006",
-          "floorId": "1F",
-          "name": "入户左侧通往北院900mm窄框玻璃门",
-          "geometryType": "line",
-          "hostId": "W-1F-001",
-          "hostType": "wall",
-          "positionOnWall": 0.5887281021897808,
-          "width": 900,
-          "height": 2100,
-          "openDirection": "leftIn",
-          "verificationMeta": {
-            "status": "drawing-derived",
-            "source": "developer-plan",
-            "sourceNote": "用户确认：西侧入户后，左侧为通往北院的900mm玻璃单开门。 本轮仅按用户5900净跨推定宿主坐标；原存在性/来源缺口保留，非新证实的交付洞口。",
-            "toleranceMm": 30
-          },
-          "operation": "swing",
-          "material": "glass",
-          "visual": {
-            "style": "slimGlass",
-            "frameColor": "#554c43",
-            "hardwareColor": "#7b6b59",
-            "glassColor": "#dce8e7",
-            "woodColor": "#8f704f",
-            "leafCount": 1,
-            "jambMode": "minimal",
-            "thresholdHeightMm": 18
-          },
-          "transparency": 0.78,
-          "defaultOpenAmount": 0
-        },
-        {
           "id": "D-1F-007",
           "floorId": "1F",
-          "name": "东侧900mm主入户门",
+          "name": "东侧主入户门（整洞约1260mm，南铰外拉）",
           "geometryType": "line",
           "hostId": "W-1F-003",
           "hostType": "wall",
-          "positionOnWall": 0.752,
-          "width": 900,
+          "positionOnWall": 0.6320455544616544,
+          "width": 1260,
           "height": 2100,
-          "openDirection": "leftIn",
+          "openDirection": "rightOut",
           "verificationMeta": {
-            "status": "drawing-derived",
-            "source": "developer-plan",
-            "sourceNote": "用户确认：从西侧主门进入，正面为玄关墙、右侧进入客厅。 本轮仅按用户5900净跨推定宿主坐标；原存在性/来源缺口保留，非新证实的交付洞口。",
-            "toleranceMm": 30
+            "status": "estimated",
+            "source": "visual-estimate",
+            "sourceNote": "唯一东入户，外侧面西，南铰外拉。图示整洞约1260，主扇约900，北副扇约360，扇宽与净宽待现场复核。"
           },
           "operation": "swing",
           "material": "solid",
@@ -38908,8 +38873,9 @@
             "frameColor": "#8f704f",
             "hardwareColor": "#8a6844",
             "glassColor": "#ddd1bd",
-            "leafCount": 1,
-            "jambMode": "minimal"
+            "leafCount": 2,
+            "jambMode": "minimal",
+            "primaryLeafWidthMm": 900
           }
         }
       ],
@@ -38917,18 +38883,17 @@
         {
           "id": "WIN-1F-002",
           "floorId": "1F",
-          "name": "1F卫生间北墙1200mm推拉窗",
+          "name": "卫生间北窗（图估950mm）",
           "geometryType": "line",
           "hostId": "W-1F-002",
           "hostType": "wall",
-          "positionOnWall": 0.7791208791208791,
-          "width": 1200,
+          "positionOnWall": 0.76834507189186,
+          "width": 950,
           "height": 1400,
           "verificationMeta": {
-            "status": "unverified",
-            "source": "other",
-            "sourceNote": "历史模型字段曾标为开发商图纸来源，但当前来源台账未找到可核对的对应原图。2026-10-30手册照片仅说明样板间非交付项及材料设备表，不证明本户窗洞；窗是否存在及尺寸待本户合同图纸或现场测量核实。 本轮仅按用户5900净跨推定宿主坐标；原存在性/来源缺口保留，非新证实的交付洞口。",
-            "toleranceMm": 80
+            "status": "estimated",
+            "source": "visual-estimate",
+            "sourceNote": "54 图 v650..729，西面 v763 至窗边约410，窗约950。PDF p5 同段约1040，暂从新图，高度沿用。"
           },
           "sillHeightMm": 1200,
           "operation": "sliding"
@@ -38936,40 +38901,20 @@
         {
           "id": "WIN-1F-004",
           "floorId": "1F",
-          "name": "Window 004",
+          "name": "厨房北窗（图示1540mm）",
           "geometryType": "line",
           "hostId": "W-1F-002",
           "hostType": "wall",
-          "positionOnWall": 0.27912087912087913,
-          "width": 1200,
+          "positionOnWall": 0.2977098861731616,
+          "width": 1540,
           "height": 1400,
-          "verificationMeta": {
-            "status": "drawing-derived",
-            "source": "developer-plan",
-            "toleranceMm": 80,
-            "sourceNote": " 本轮仅按用户5900净跨推定宿主坐标；原存在性/来源缺口保留，非新证实的交付洞口。"
-          },
-          "sillHeightMm": 1050,
-          "operation": "sliding"
-        },
-        {
-          "id": "WIN-1F-006",
-          "floorId": "1F",
-          "name": "客厅南院加宽半落地观景窗",
-          "geometryType": "line",
-          "hostId": "W-1F-015",
-          "hostType": "wall",
-          "positionOnWall": 0.7885714519140989,
-          "width": 2284.8,
-          "height": 1900,
           "verificationMeta": {
             "status": "estimated",
             "source": "visual-estimate",
-            "sourceNote": "按用户提供的半落地观景窗参考图调整，最终洞口等待开发商图纸及现场复核 本轮仅按用户5900净跨推定宿主坐标；原存在性/来源缺口保留，非新证实的交付洞口。 R16南门/相邻窗/实墙垛联合校正：旧3600仅工作估计，非成品硬宽或现场窗洞。实际源主墙侧窗组约cropX374..472（454行窗组线373..471，外侧前脸/东回玻璃另在492..519），本轮取374/472作为明确推定设计边；按同一5900尺度重定中心与宽，保半落地观景形式/高度1900。原图外凸部分不压成平窗洞宽、不并入室内，也未新增已建飘窗/板洞；外凸构造仍待本户资料。源选点±4px仅敏感性，不是实测公差。",
-            "toleranceMm": 100
+            "sourceNote": "PDF p5 北窗1540，54 图 v463..590 交叉核对。按厨房净跨中线定位，高度沿用。"
           },
-          "sillHeightMm": 550,
-          "operation": "fixed"
+          "sillHeightMm": 1050,
+          "operation": "sliding"
         }
       ],
       "bayWindows": [
@@ -38979,17 +38924,57 @@
           "name": "1F 卧室内开飘窗",
           "geometryType": "line",
           "wallId": "W-1F-014",
-          "positionOnWall": 0.5036496575626904,
-          "width": 1200,
+          "positionOnWall": 0.4913442805327265,
+          "width": 1900,
           "depth": 550,
           "height": 1400,
           "operation": "casement",
           "openDirection": "inward",
           "verificationMeta": {
             "status": "estimated",
-            "source": "manual-input",
-            "sourceNote": "用户明确要求内开飘窗 本轮仅按用户5900净跨推定宿主坐标；原存在性/来源缺口保留，非新证实的交付洞口。 R16南界联合源定位：卧室源飘窗窗组约X104..192，取中148；仅重绑中心，保已选1200×550×1400及内开形式。源图宽度不当该1200成品确认；非新增室内面积。",
-            "toleranceMm": 50
+            "source": "visual-estimate",
+            "sourceNote": "54 图 v81..238，东留约420，PDF p5 同段约1900。保留内开、原深550和高度，飘窗收纳家具未动，接口待核。"
+          },
+          "projectionDirection": "exterior"
+        },
+        {
+          "id": "D-1F-006",
+          "floorId": "1F",
+          "geometryType": "line",
+          "wallId": "W-1F-001",
+          "name": "玄关北侧实体窗台飘窗",
+          "sillHeightMm": 900,
+          "height": 1400,
+          "depth": 450,
+          "operation": "fixed",
+          "projectionDirection": "exterior",
+          "glazingModel": "threePaneBay",
+          "positionOnWall": 0.6345642971467214,
+          "width": 850,
+          "verificationMeta": {
+            "status": "estimated",
+            "source": "visual-estimate",
+            "sourceNote": "业主确认北侧只有实体飘窗。54 图 v337..407 约850，按厨房隔墙东面定位。PDF p5 旧版北窗分段不同。台高900、窗高1400、外飘450及固定玻璃是模型暂值，现场待核。"
+          }
+        },
+        {
+          "id": "WIN-1F-006",
+          "floorId": "1F",
+          "geometryType": "line",
+          "wallId": "W-1F-015",
+          "name": "客厅南院半高实体窗台观景飘窗",
+          "sillHeightMm": 550,
+          "height": 1900,
+          "depth": 480,
+          "operation": "fixed",
+          "projectionDirection": "exterior",
+          "glazingModel": "threePaneBay",
+          "positionOnWall": 0.7332940006054132,
+          "width": 2000,
+          "verificationMeta": {
+            "status": "estimated",
+            "source": "visual-estimate",
+            "sourceNote": "54 图南窗 v563..728，西留约430，外墙 u894 至窗 u933 约480。PDF p5 复核窗宽，投影深度待核。沿用原台高550、窗高1900与固定观景形式。"
           }
         }
       ],
@@ -39411,7 +39396,7 @@
           },
           "thickness": 220,
           "height": 2800,
-          "length": 1955.4063565115757,
+          "length": 2814.4708229237003,
           "verificationMeta": {
             "status": "estimated",
             "source": "visual-estimate",
@@ -39435,7 +39420,7 @@
           },
           "thickness": 220,
           "height": 2800,
-          "length": 2021.629727195139,
+          "length": 2880.6941936072653,
           "verificationMeta": {
             "status": "estimated",
             "source": "visual-estimate",
@@ -39483,7 +39468,7 @@
           },
           "thickness": 220,
           "height": 2800,
-          "length": 2095.1341464895813,
+          "length": 3456.9216215825136,
           "verificationMeta": {
             "status": "estimated",
             "source": "visual-estimate",
@@ -39507,7 +39492,7 @@
           },
           "thickness": 220,
           "height": 2800,
-          "length": 3044.099531244806,
+          "length": 3456.9216215825136,
           "verificationMeta": {
             "status": "estimated",
             "source": "visual-estimate",
@@ -39531,7 +39516,7 @@
           },
           "thickness": 160,
           "height": 2800,
-          "length": 1903.633582736069,
+          "length": 1490.8114923983612,
           "verificationMeta": {
             "status": "estimated",
             "source": "visual-estimate",
@@ -40700,14 +40685,14 @@
           "geometryType": "line",
           "hostId": "W-2F-001",
           "hostType": "wall",
-          "positionOnWall": 0.5,
-          "width": 1200,
+          "positionOnWall": 0.47590946266415357,
+          "width": 700,
           "height": 1400,
           "verificationMeta": {
             "status": "estimated",
             "source": "visual-estimate",
             "toleranceMm": 101.41160211453898,
-            "sourceNote": "R02随北围护宿主源注册纠错；宽1200/高1400/滑窗操作仅继承推定，未证本户尺寸型式，样板视频只作存在/位置参考。手读误差不含照片透视，非现场实测。"
+            "sourceNote": "R02随北围护宿主源注册纠错；宽1200/高1400/滑窗操作仅继承推定，未证本户尺寸型式，样板视频只作存在/位置参考。手读误差不含照片透视，非现场实测。 核尺02·2F｜按新图配准取整，沿原宿主定位。仅更新横向位置与宽度，历史尺寸以本次为准，非实测。"
           },
           "sillHeightMm": 1200,
           "operation": "sliding"
@@ -40719,14 +40704,14 @@
           "geometryType": "line",
           "hostId": "W-2F-002",
           "hostType": "wall",
-          "positionOnWall": 0.7449845679012346,
-          "width": 1200,
+          "positionOnWall": 0.75606837712804,
+          "width": 1690,
           "height": 1400,
           "verificationMeta": {
             "status": "drawing-derived",
             "source": "developer-plan",
             "toleranceMm": 80,
-            "sourceNote": " R04仅坐标/宿主注册，尺寸操作及历史来源保留，存在性未获新增证实。"
+            "sourceNote": " R04仅坐标/宿主注册，尺寸操作及历史来源保留，存在性未获新增证实。 核尺02·2F｜PDF第6页西内面起410，宽1690。仅更新横向位置与宽度，历史尺寸以本次为准，非实测。"
           },
           "sillHeightMm": 1200,
           "operation": "sliding"
@@ -40738,14 +40723,14 @@
           "geometryType": "line",
           "hostId": "W-2F-002",
           "hostType": "wall",
-          "positionOnWall": 0.24498456790123457,
-          "width": 1200,
+          "positionOnWall": 0.27259820254049094,
+          "width": 2380,
           "height": 1400,
           "verificationMeta": {
             "status": "drawing-derived",
             "source": "developer-plan",
             "toleranceMm": 80,
-            "sourceNote": " R04仅坐标/宿主注册，尺寸操作及历史来源保留，存在性未获新增证实。"
+            "sourceNote": " R04仅坐标/宿主注册，尺寸操作及历史来源保留，存在性未获新增证实。 核尺02·2F｜按新图配准取整，沿原宿主定位。仅更新横向位置与宽度，历史尺寸以本次为准，非实测。"
           },
           "sillHeightMm": 850,
           "operation": "sliding"
@@ -40755,18 +40740,18 @@
         {
           "id": "BW-2F-002",
           "floorId": "2F",
-          "name": "主卧南墙唯一1600×550mm外凸飘窗",
+          "name": "主卧南墙唯一2000×550mm外凸飘窗",
           "geometryType": "line",
           "wallId": "W-2F-020",
-          "positionOnWall": 0.44099789663461525,
-          "width": 1600,
+          "positionOnWall": 0.5241636434032718,
+          "width": 2000,
           "depth": 550,
           "height": 900,
           "verificationMeta": {
             "status": "estimated",
             "source": "manual-input",
             "toleranceMm": 80,
-            "sourceNote": "低窗台关系参考样板；450为明确设计推定，窗台/玻璃/坐榻复尺待定，非原开发商已确认窗台标高。 R04仅坐标/宿主注册，尺寸操作及历史来源保留，存在性未获新增证实。"
+            "sourceNote": "低窗台关系参考样板；450为明确设计推定，窗台/玻璃/坐榻复尺待定，非原开发商已确认窗台标高。 R04仅坐标/宿主注册，尺寸操作及历史来源保留，存在性未获新增证实。 核尺02·2F｜按新图配准取整，沿原宿主定位。仅更新横向位置与宽度，历史尺寸以本次为准，非实测。"
           },
           "notes": "坐榻嵌入外凸深度，不占用卧室室内净宽。 G02/R11接口：450窗台高为样板关系设计推定，非视频实测；玻璃高900保留，显示基面35与家具一致。三面玻璃内侧开放，不用整块玻璃盒替代飘窗。",
           "sillHeightMm": 450,
@@ -40781,14 +40766,14 @@
           "name": "衣帽间北窗下保留飘窗/台座（深度待实测）",
           "geometryType": "line",
           "wallId": "W-2F-002",
-          "positionOnWall": 0.24498456790123457,
-          "width": 1200,
+          "positionOnWall": 0.27259820254049094,
+          "width": 2380,
           "depth": 240,
           "height": 850,
           "verificationMeta": {
             "status": "estimated",
             "source": "manual-input",
-            "sourceNote": "用户确认衣帽间飘窗/台座保留；240mm仅为当前北端保护包络，不是现场实测深度。需复尺外凸、台高、侧垛、窗扇扫掠与帘轨。 R04仅坐标/宿主注册，尺寸操作及历史来源保留，存在性未获新增证实。",
+            "sourceNote": "用户确认衣帽间飘窗/台座保留；240mm仅为当前北端保护包络，不是现场实测深度。需复尺外凸、台高、侧垛、窗扇扫掠与帘轨。 R04仅坐标/宿主注册，尺寸操作及历史来源保留，存在性未获新增证实。 核尺02·2F｜按对应北窗同心同宽，台座实宽及深度待核。仅更新横向位置与宽度，历史尺寸以本次为准，非实测。",
             "toleranceMm": 160
           },
           "notes": "保留样板间窗下台座关系；不得套用主卧BW-2F-002的550mm外凸。 G02/R11接口：外凸方向按真实host与室内边界判定；玻璃改三面壳，室内侧开放，原850玻璃高度和默认台高不变。",

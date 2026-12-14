@@ -1,17 +1,16 @@
 {
-  "revision": "UNIFIED-JOINT-20261128-R12-UNIT02-MIRROR-CANDIDATE",
-  "modelFileSha256": "16001f8ad88fc22da3ed7343a0002ce3907f1339f45eddf0009f190b767a1c83",
-  "sourceBundleSha256": "d832700cc0e7032ee7426afb46aa5fb37259c906cf8e4f415c441ddc9b02487f",
-  "sourceFileCount": 437,
-  "parentModelSha256": "f499eea10c268abce76be40fc2212341615e4f646f92c6c5c442179f95b6a6c2",
+  "revision": "UNIT02-20261214-PLAN-DIMENSIONS",
+  "modelFileSha256": "e9a07fea27d4b10b7720a26ea1e01d94efdf6c025c278c6ff90fb807eb716b1a",
+  "sourceBundleSha256": "b48694072e3bc5ff4987085428a9fc4890f983f4ec6b6aa1fb89e552d6095f76",
+  "sourceFileCount": 609,
+  "parentModelSha256": "16001f8ad88fc22da3ed7343a0002ce3907f1339f45eddf0009f190b767a1c83",
   "rootDataRevision": "2026-08-03-unified-pbr-material-language-v1",
-  "rootDefaultWorkspaceRevision": "UNIFIED-JOINT-20261128-R12-UNIT02-MIRROR-CANDIDATE",
-  "scope": "PMO-adopted R12 unit02 whole-model mirror; limited review, retained boundaries in release manifest",
-  "applyEnabled": true,
-  "publishEnabled": true,
-  "status": "PMO_ADOPTED_R12_UNIT02_DESIGN_RELEASE",
+  "rootDefaultWorkspaceRevision": "UNIT02-20261214-PLAN-DIMENSIONS",
+  "scope": "02 户 1F、2F 按图核尺，尺寸为推定值，非施工定尺。",
+  "status": "UNIT02_PLAN_DIMENSIONS_ESTIMATED",
   "sourceIdentityExclusions": [
     "data/b1-reflow-identity.json",
+    "scripts/fixtures/unit02-20261214-dimensions.lock.json",
     "public/release-manifest.json"
   ]
 }
