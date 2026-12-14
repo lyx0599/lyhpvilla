@@ -4838,11 +4838,12 @@ function OpeningMeshContents({
             ).map((panelSide) => {
               const isSingleSlidingLeaf = doorVisual?.leafCount === 1;
               const balconyRebind=structure.floorId==='2F'&&['D-2F-009','D-2F-010'].includes(opening.id);
+              const kitchenSlide=structure.floorId==="1F"&&opening.id==="D-1F-004"&&!isSingleSlidingLeaf;
               const openingAmount = (balconyRebind?secondFloorDoorOperation[opening.id]:undefined) ?? explorationDoorState?.currentAngle ?? (opening as HouseDoor).defaultOpenAmount ?? 0;
               const panelWidth = width * (isSingleSlidingLeaf ? 0.98 : 0.54);
               const panelOffset = isSingleSlidingLeaf
                 ? panelSide * width * openingAmount * 0.52
-                : balconyRebind ? panelSide*width*.23+(panelSide===-1?width*.46*openingAmount:0) : panelSide * width * (0.23 + openingAmount * 0.25);
+                : (balconyRebind || kitchenSlide) ? panelSide*width*.23+(panelSide===-1?width*.46*openingAmount:0) : panelSide * width * (0.23 + openingAmount * 0.25);
               return (
               <group
                 key={`${opening.id}-sliding-panel-${panelSide}`}

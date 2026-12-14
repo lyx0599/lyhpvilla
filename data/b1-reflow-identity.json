@@ -1,7 +1,7 @@
 {
   "revision": "UNIT02-20261214-PLAN-DIMENSIONS",
   "modelFileSha256": "e9a07fea27d4b10b7720a26ea1e01d94efdf6c025c278c6ff90fb807eb716b1a",
-  "sourceBundleSha256": "b48694072e3bc5ff4987085428a9fc4890f983f4ec6b6aa1fb89e552d6095f76",
+  "sourceBundleSha256": "e0de7ceda84f534a03e66ad36aece978d66305a3038fb283a0e25b2516d4b135",
   "sourceFileCount": 609,
   "parentModelSha256": "16001f8ad88fc22da3ed7343a0002ce3907f1339f45eddf0009f190b767a1c83",
   "rootDataRevision": "2026-08-03-unified-pbr-material-language-v1",
