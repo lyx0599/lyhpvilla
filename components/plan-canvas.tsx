@@ -2541,7 +2541,7 @@ export function PlanCanvas({
         kind: "column",
         label: "立柱",
         name: column.name,
-        detail: `Φ${column.radius * 2} x ${column.height} mm${column.supportsFloorId ? ` · 支撑${column.supportsFloorId}` : ""}`
+        detail: column.outline ? column.name : `Φ${column.radius * 2} x ${column.height} mm${column.supportsFloorId ? ` · 支撑${column.supportsFloorId}` : ""}`
       });
     });
     houseStructure.fences.forEach((fence) => {
@@ -3842,7 +3842,7 @@ export function PlanCanvas({
           />
         ))}
         {(houseStructure.columns ?? []).map((column) => (
-          <circle
+          column.outline ? <polygon key={column.id} points={column.outline.map(p=>p.x+","+p.y).join(" ")} fill="#485551"/> : <circle
             key={`projection-column-${column.id}`}
             cx={column.center.x}
             cy={column.center.y}
@@ -4514,7 +4514,7 @@ export function PlanCanvas({
             strokeWidth={34}
             textAnchor="middle"
           >
-            Φ{column.radius * 2} mm
+            {column.outline ? column.name : `Φ${column.radius*2} mm`}
           </text>
         ))}
         {houseStructure.doors.map((door) => {
@@ -4594,6 +4594,7 @@ export function PlanCanvas({
         {houseStructure.stairs.map((stair) => statusLine(stair.id, stair.start, stair.end, stair, 74))}
         {houseStructure.columns.map((column) => {
           const style = paint(column);
+          if(column.outline) return <polygon key={column.id} points={column.outline.map(p=>p.x+","+p.y).join(" ")} fill="none" stroke={style.color} strokeWidth={54}/>;
           return <circle key={`verification-${column.id}`} data-verification-state={style.state} cx={column.center.x} cy={column.center.y} fill="none" r={column.radius + 64} stroke={style.color} strokeDasharray={style.dasharray} strokeWidth={54} opacity={0.9} />;
         })}
         {houseStructure.doors.map((door) => {
@@ -4616,7 +4617,7 @@ export function PlanCanvas({
           const points = [segment.start, segment.end, { x: segment.end.x + segment.normal.x * bayWindow.depth, y: segment.end.y + segment.normal.y * bayWindow.depth }, { x: segment.start.x + segment.normal.x * bayWindow.depth, y: segment.start.y + segment.normal.y * bayWindow.depth }];
           return <polygon key={`verification-${bayWindow.id}`} data-verification-state={style.state} points={points.map((point) => `${point.x},${point.y}`).join(" ")} fill="none" stroke={style.color} strokeDasharray={style.dasharray} strokeWidth={54} opacity={0.9} />;
         })}
-        {houseStructure.skylights.map((skylight) => {
+        {houseStructure.skylights.filter(s=>!s.hidden).map((skylight) => {
           const style = paint(skylight);
           return <rect key={`verification-${skylight.id}`} data-verification-state={style.state} x={skylight.center.x - skylight.width / 2} y={skylight.center.y - skylight.depth / 2} width={skylight.width} height={skylight.depth} fill="none" stroke={style.color} strokeDasharray={style.dasharray} strokeWidth={54} opacity={0.9} transform={`rotate(${skylight.rotation} ${skylight.center.x} ${skylight.center.y})`} />;
         })}
@@ -6024,7 +6025,7 @@ export function PlanCanvas({
                   const locked = objectIsLocked(column.id);
                   const stroke = locked ? "#9ca3af" : isSelected ? "#2563eb" : isHovered ? "#334155" : "#1f2937";
                   const fill = locked ? "#9ca3af" : isSelected ? "#dbeafe" : isHovered ? "#e2e8f0" : "#3f3f46";
-                  const message = `${column.name} · Φ${column.radius * 2} mm${column.supportsFloorId ? ` · 支撑${column.supportsFloorId}` : ""}`;
+                  const message = column.outline ? column.name : `${column.name} · Φ${column.radius * 2} mm${column.supportsFloorId ? ` · 支撑${column.supportsFloorId}` : ""}`;
                   return (
                     <g key={column.id}>
                       <circle
@@ -6050,6 +6051,8 @@ export function PlanCanvas({
                           selectStructureObject(column.id, `${column.name} · 拖动立柱`);
                         }}
                       />
+                      {column.outline ? <polygon points={column.outline.map(p=>p.x+","+p.y).join(" ")}
+                        fill={fill} stroke={stroke} strokeWidth={24} pointerEvents="none"/> : <>
                       <circle
                         cx={column.center.x}
                         cy={column.center.y}
@@ -6086,6 +6089,7 @@ export function PlanCanvas({
                         y1={column.center.y - column.radius * 0.56}
                         y2={column.center.y + column.radius * 0.56}
                       />
+                      </>}
                     </g>
                   );
                 })}
@@ -6220,7 +6224,7 @@ export function PlanCanvas({
                   );
                 })}
 
-                {houseStructure.skylights.map((skylight) => {
+                {houseStructure.skylights.filter(s=>!s.hidden).map((skylight) => {
                   const isSelected = isObjectSelected(skylight.id);
                   const isHovered = isObjectHovered(skylight.id);
                   const operationLabel = skylight.operation === "electricOperable" ? "电动可活动" : skylight.openable ? "可开启" : "固定";

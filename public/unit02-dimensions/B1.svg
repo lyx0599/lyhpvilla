@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1550 -2470 11780 15840" width="1800" height="2420" role="img"><title>02 户 · B1 地下室建筑轮廓</title><metadata>{&quot;source&quot;:&quot;data/default-workspace.json&quot;,&quot;revision&quot;:&quot;UNIT02-20261214-FOUR-FLOOR-DIMENSIONS&quot;,&quot;modelSha256&quot;:&quot;e0d3b3ab1c0936ec2c67fd96467232fd389e40249e5013f0410a88d96167bce5&quot;,&quot;floor&quot;:&quot;B1&quot;,&quot;unit&quot;:&quot;mm&quot;,&quot;preview&quot;:false,&quot;scope&quot;:&quot;建筑轮廓按图校核，非施工图&quot;}</metadata><style>text{font-family:"PingFang SC","Microsoft YaHei",sans-serif}</style><rect x="-1550" y="-2470" width="11780" height="15840" fill="#fcfbf7"/>
+<text x="-1070" y="-1850" font-size="190" fill="#197678" text-anchor="start">林屿湖畔    /    02 户     ·     建筑核尺</text>
+<text x="-1070" y="-1200" font-size="410" fill="#253b3d" text-anchor="start">B1   夹层与挑空</text>
+<text x="9350" y="-1360" font-size="250" fill="#253b3d" text-anchor="middle">北 ↑</text>
+<text x="9350" y="-1850" font-size="190" fill="#ac512d" text-anchor="end">图测复核    /    非施工图</text>
+<polygon points="0,0 4070,0 4070,2020 5610,2020 5610,4460 8680,4460 8680,11570 0,11570" fill="#f1ede4" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<polygon points="0,9840 8680,9840 8680,11570 0,11570" fill="#e3eeea" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<polygon points="0,5890 3240,5890 3240,9560 2390,9560 2390,10270 3240,10270 3240,11570 0,11570" fill="#fffefa" stroke="#197678" stroke-width="22" stroke-dasharray="84 48"/>
+<line x1="4180" y1="-110" x2="-110" y2="-110" stroke="#37494a" stroke-width="220"/>
+<line x1="4180" y1="-110" x2="4180" y2="1910" stroke="#37494a" stroke-width="220"/>
+<line x1="5720" y1="1910" x2="4180" y2="1910" stroke="#37494a" stroke-width="220"/>
+<line x1="5720" y1="1910" x2="5720" y2="4350" stroke="#37494a" stroke-width="220"/>
+<line x1="8790" y1="4350" x2="5720" y2="4350" stroke="#37494a" stroke-width="220"/>
+<line x1="8790" y1="4350" x2="8790" y2="11680" stroke="#37494a" stroke-width="220"/>
+<line x1="8790" y1="11680" x2="3240" y2="11680" stroke="#37494a" stroke-width="220"/>
+<line x1="3240" y1="11680" x2="-110" y2="11680" stroke="#37494a" stroke-width="220"/>
+<line x1="-110" y1="-110" x2="-110" y2="11680" stroke="#37494a" stroke-width="220"/>
+<line x1="0" y1="5890" x2="3240" y2="5890" stroke="#197678" stroke-width="90"/>
+<line x1="3240" y1="5890" x2="3240" y2="9560" stroke="#197678" stroke-width="90"/>
+<line x1="3240" y1="10270" x2="3240" y2="11570" stroke="#197678" stroke-width="90"/>
+<polygon points="8660,4480 8660,6694.86 5510.52,6694.86 5510.52,4480" fill="#e3e3dc" stroke="#536966" stroke-width="19" stroke-dasharray="none"/>
+<text x="7060" y="5540" font-size="238" fill="#253b3d" text-anchor="middle">原梯洞</text>
+<text x="7060" y="5870" font-size="170" fill="#536966" text-anchor="middle">楼梯与平台保留</text>
+<polygon points="2420,9590 3210,9590 3210,10240 2790,10240 2790,9890 2420,9890" fill="#253b3d" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<text x="2815" y="9355" font-size="200" fill="#253b3d" text-anchor="middle">A · L 形</text>
+<polygon points="5700,9590 6310,9590 6310,10010 5700,10010" fill="#253b3d" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<text x="6005" y="9240" font-size="200" fill="#253b3d" text-anchor="middle">B · 矩形</text>
+<line x1="0" y1="12100" x2="8680" y2="12100" stroke="#536966" stroke-width="16"/>
+<line x1="0" y1="11960" x2="0" y2="12240" stroke="#253b3d" stroke-width="16"/>
+<line x1="8680" y1="11960" x2="8680" y2="12240" stroke="#253b3d" stroke-width="16"/>
+<text x="4340" y="12410" font-size="215" fill="#253b3d" text-anchor="middle">内面总宽   8680</text>
+<line x1="-590" y1="0" x2="-590" y2="11570" stroke="#536966" stroke-width="16"/>
+<line x1="-720" y1="0" x2="-460" y2="0" stroke="#253b3d" stroke-width="16"/>
+<line x1="-720" y1="11570" x2="-460" y2="11570" stroke="#253b3d" stroke-width="16"/>
+<text transform="translate(-790 5700) rotate(-90)" text-anchor="middle" font-size="220" fill="#253b3d">内面总长   11570</text>
+<text x="1980" y="-455" font-size="200" fill="#536966" text-anchor="middle">北侧净宽   4070</text>
+<text x="7100" y="4050" font-size="192" fill="#536966" text-anchor="middle">楼梯北墙</text>
+<text x="1600" y="7300" font-size="288" fill="#197678" text-anchor="middle">挑空</text>
+<text x="1600" y="7740" font-size="215" fill="#197678" text-anchor="middle">约 17.8 ㎡</text>
+<text x="1600" y="8180" font-size="172" fill="#197678" text-anchor="middle">至 A 柱外包面  3240 mm</text>
+<text x="5910" y="11030" font-size="212" fill="#197678" text-anchor="middle">南井范围 · 顶部开口待核</text>
+<text x="-1070" y="13020" font-size="170" fill="#536966" text-anchor="start">单位 mm    ·    柱形按图示，井口及梁板待现场核实。内部家具与拟建隔断不在本图范围内。</text>
+</svg>

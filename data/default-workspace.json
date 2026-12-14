@@ -1,7 +1,7 @@
 {
   "schemaVersion": 19,
   "dataRevision": "2026-08-03-unified-pbr-material-language-v1",
-  "defaultWorkspaceRevision": "UNIT02-20261214-PLAN-DIMENSIONS",
+  "defaultWorkspaceRevision": "UNIT02-20261214-FOUR-FLOOR-DIMENSIONS",
   "savedAt": "2026-10-12T16:19:40.397Z",
   "saveMode": "manual",
   "selectedFloorId": "1F",
@@ -684,7 +684,7 @@
         "primaryMaterial": "warmOak",
         "secondaryMaterial": "warmWhiteMineral",
         "accentMaterial": "brushedBronze",
-        "visibleIn3d": true,
+        "visibleIn3d": false,
         "selectableIn3d": true,
         "childrenMode": "grouped",
         "styleSource": "manual",
@@ -819,7 +819,9 @@
         "toleranceMm": 50,
         "sourceNote": "B2 第二轮功能模型：外廓沿用现有方案估算；内部模块为功能预留，不替代现场复尺。",
         "notes": "建筑边界、柱位、大板桌和湿吧外廓本轮未修改。"
-      }
+      },
+      "hidden": true,
+      "visible": false
     },
     {
       "id": "furn-b2-activity-outdoor-pegboard-001",
@@ -986,7 +988,7 @@
       "color": "#78736a",
       "render3d": {
         "assetType": "generic",
-        "visibleIn3d": true,
+        "visibleIn3d": false,
         "selectableIn3d": true,
         "detailLevel": "presentation",
         "primaryMaterial": "clearGlass",
@@ -1001,7 +1003,9 @@
         "sourceNote": "B2 第二轮功能模型：外廓沿用现有方案估算；内部模块为功能预留，不替代现场复尺。",
         "notes": "建筑边界、柱位、大板桌和湿吧外廓本轮未修改。"
       },
-      "displayContainerId": "furn-b2-castle-independent-case-20261113"
+      "displayContainerId": "furn-b2-castle-independent-case-20261113",
+      "hidden": true,
+      "visible": false
     },
     {
       "id": "furn-b2-study-slab-table-001",
@@ -1043,7 +1047,7 @@
         "primaryMaterial": "darkWalnut",
         "secondaryMaterial": "darkWalnut",
         "accentMaterial": "blackTitanium",
-        "visibleIn3d": true,
+        "visibleIn3d": false,
         "selectableIn3d": true,
         "childrenMode": "grouped",
         "styleSource": "manual",
@@ -1068,7 +1072,9 @@
         "needsSmartControl": false,
         "relatedCircuit": "常规插座回路",
         "notes": "R1独立候选：原定位不继承，接口随新位置待重定；未改源MEP图元或新增未选设备。"
-      }
+      },
+      "hidden": true,
+      "visible": false
     },
     {
       "id": "furn-plant-001",
@@ -4345,8 +4351,8 @@
         "exhaust": false
       },
       "position": {
-        "x": 30.060067758638823,
-        "y": 108.15904444444445,
+        "x": 30.666666666666664,
+        "y": 105.23698368049786,
         "rotation": 0,
         "flipX": true
       },
@@ -8311,7 +8317,7 @@
         "primaryMaterial": "travertine",
         "secondaryMaterial": "warmOak",
         "accentMaterial": "brushedBronze",
-        "visibleIn3d": true,
+        "visibleIn3d": false,
         "selectableIn3d": true,
         "childrenMode": "grouped",
         "variantId": "floating",
@@ -8415,13 +8421,15 @@
         "installationHeightMm": 850,
         "notes": "给排水、电源和镜柜中心线随浴室柜旋转与移动同步。"
       },
-      "hostWallId": "W-B1-015",
       "clearanceMeta": {
         "frontMm": 700,
         "sideMm": 100,
         "serviceMm": 400
       },
-      "lightingDesignExcluded": true
+      "lightingDesignExcluded": true,
+      "hidden": true,
+      "visible": false,
+      "previousHostWallId": "W-B1-015"
     },
     {
       "id": "furn-b1-bath-toilet-001",
@@ -8455,7 +8463,7 @@
         "primaryMaterial": "warmWhiteCeramic",
         "secondaryMaterial": "brushedBronze",
         "accentMaterial": "travertine",
-        "visibleIn3d": true,
+        "visibleIn3d": false,
         "selectableIn3d": true,
         "childrenMode": "grouped",
         "variantId": "proceduralDefault",
@@ -8544,7 +8552,9 @@
         "frontMm": 700,
         "sideMm": 200,
         "serviceMm": 400
-      }
+      },
+      "hidden": true,
+      "visible": false
     },
     {
       "id": "furn-1f-living-main-sofa-001",
@@ -8826,7 +8836,7 @@
         "primaryMaterial": "warmWhiteCeramic",
         "secondaryMaterial": "smokedGlass",
         "accentMaterial": "blackTitanium",
-        "visibleIn3d": true,
+        "visibleIn3d": false,
         "selectableIn3d": true,
         "childrenMode": "grouped",
         "variantId": "washerDryerStack",
@@ -8869,7 +8879,9 @@
         "sideMm": 100,
         "serviceMm": 600
       },
-      "hostWallId": "W-B1-003"
+      "hostWallId": "W-B1-003",
+      "hidden": true,
+      "visible": false
     },
     {
       "id": "furn-b1-laundry-cleaning-cabinet-001",
@@ -8910,7 +8922,7 @@
         "primaryMaterial": "oatTaupeLacquer",
         "secondaryMaterial": "warmWhiteMineral",
         "accentMaterial": "brushedBronze",
-        "visibleIn3d": true,
+        "visibleIn3d": false,
         "selectableIn3d": true,
         "childrenMode": "grouped",
         "variantId": "b1CleaningStorageCabinet",
@@ -9163,7 +9175,9 @@
         },
         "constructionCloseout": "候选位不锁 W-B1-001/W-B1-016；复核完成面、洗烘实物、门前 800mm 操作带、防水、通风、回路和检修后再下单。"
       },
-      "hostWallId": "W-B1-L02"
+      "hidden": true,
+      "visible": false,
+      "previousHostWallId": "W-B1-L02"
     },
     {
       "id": "furn-b1-activity-piano-001",
@@ -9205,7 +9219,7 @@
         "primaryMaterial": "oatTaupeLacquer",
         "secondaryMaterial": "warmWhiteMineral",
         "accentMaterial": "brushedBronze",
-        "visibleIn3d": true,
+        "visibleIn3d": false,
         "selectableIn3d": true,
         "childrenMode": "grouped",
         "variantId": "b1R06LessOpen",
@@ -9426,7 +9440,9 @@
           "status": "candidate-sync-pending-field-verify"
         },
         "constructionCloseout": "候选贴 W-B1-009；复核完成面、基层、背板、防倾倒、照明和休闲通道后再定分格。"
-      }
+      },
+      "hidden": true,
+      "visible": false
     },
     {
       "id": "furn-2f-master-nightstand-north-001",
@@ -11233,7 +11249,7 @@
         "primaryMaterial": "darkWalnut",
         "secondaryMaterial": "travertine",
         "accentMaterial": "brushedBronze",
-        "visibleIn3d": true,
+        "visibleIn3d": false,
         "selectableIn3d": true,
         "childrenMode": "grouped",
         "styleSource": "manual",
@@ -11263,7 +11279,9 @@
         "toleranceMm": 50,
         "sourceNote": "B2 第二轮功能模型：外廓沿用现有方案估算；内部模块为功能预留，不替代现场复尺。",
         "notes": "建筑边界、柱位、大板桌和湿吧外廓本轮未修改。"
-      }
+      },
+      "hidden": true,
+      "visible": false
     },
     {
       "id": "OUT-N-KITCHEN-ISLAND",
@@ -13440,11 +13458,13 @@
       "render3d": {
         "assetType": "generic",
         "detailLevel": "draft",
-        "visibleIn3d": true,
+        "visibleIn3d": false,
         "selectableIn3d": true,
         "variantId": "b2UnselectedIntent",
         "variationSeed": 3921514156
-      }
+      },
+      "hidden": true,
+      "visible": false
     },
     {
       "id": "furn-b2-sports-camping-storage-candidate-20261030",
@@ -13541,13 +13561,15 @@
       "render3d": {
         "assetType": "diningChair",
         "detailLevel": "draft",
-        "visibleIn3d": true,
+        "visibleIn3d": false,
         "selectableIn3d": true,
         "variantId": "b2SourceChairDesign",
         "variationSeed": 3313799846,
         "elevationMm": 127.5
       },
-      "constructionNote": "已采纳方案设计；尺寸为待核模型值，非实物现状、现场复尺或接口实施批准。保550×400×850研究椅外廓，沿西东方向拉出300；daily4用外排，party6加中排，不缩人体或删除邻椅。"
+      "constructionNote": "已采纳方案设计；尺寸为待核模型值，非实物现状、现场复尺或接口实施批准。保550×400×850研究椅外廓，沿西东方向拉出300；daily4用外排，party6加中排，不缩人体或删除邻椅。",
+      "hidden": true,
+      "visible": false
     },
     {
       "id": "furn-b2-chair-west-3-candidate-20261030",
@@ -13574,13 +13596,15 @@
       "render3d": {
         "assetType": "diningChair",
         "detailLevel": "draft",
-        "visibleIn3d": true,
+        "visibleIn3d": false,
         "selectableIn3d": true,
         "variantId": "b2SourceChairDesign",
         "variationSeed": 1490573768,
         "elevationMm": 127.5
       },
-      "constructionNote": "已采纳方案设计；尺寸为待核模型值，非实物现状、现场复尺或接口实施批准。保550×400×850研究椅外廓，沿西东方向拉出300；daily4用外排，party6加中排，不缩人体或删除邻椅。"
+      "constructionNote": "已采纳方案设计；尺寸为待核模型值，非实物现状、现场复尺或接口实施批准。保550×400×850研究椅外廓，沿西东方向拉出300；daily4用外排，party6加中排，不缩人体或删除邻椅。",
+      "hidden": true,
+      "visible": false
     },
     {
       "id": "furn-b2-chair-east-1-candidate-20261030",
@@ -13607,13 +13631,15 @@
       "render3d": {
         "assetType": "diningChair",
         "detailLevel": "draft",
-        "visibleIn3d": true,
+        "visibleIn3d": false,
         "selectableIn3d": true,
         "variantId": "b2SourceChairDesign",
         "variationSeed": 1776660556,
         "elevationMm": 127.5
       },
-      "constructionNote": "已采纳方案设计；尺寸为待核模型值，非实物现状、现场复尺或接口实施批准。保550×400×850研究椅外廓，沿西东方向拉出300；daily4用外排，party6加中排，不缩人体或删除邻椅。"
+      "constructionNote": "已采纳方案设计；尺寸为待核模型值，非实物现状、现场复尺或接口实施批准。保550×400×850研究椅外廓，沿西东方向拉出300；daily4用外排，party6加中排，不缩人体或删除邻椅。",
+      "hidden": true,
+      "visible": false
     },
     {
       "id": "furn-b2-chair-east-3-candidate-20261030",
@@ -13640,13 +13666,15 @@
       "render3d": {
         "assetType": "diningChair",
         "detailLevel": "draft",
-        "visibleIn3d": true,
+        "visibleIn3d": false,
         "selectableIn3d": true,
         "variantId": "b2SourceChairDesign",
         "variationSeed": 443260266,
         "elevationMm": 127.5
       },
-      "constructionNote": "已采纳方案设计；尺寸为待核模型值，非实物现状、现场复尺或接口实施批准。保550×400×850研究椅外廓，沿西东方向拉出300；daily4用外排，party6加中排，不缩人体或删除邻椅。"
+      "constructionNote": "已采纳方案设计；尺寸为待核模型值，非实物现状、现场复尺或接口实施批准。保550×400×850研究椅外廓，沿西东方向拉出300；daily4用外排，party6加中排，不缩人体或删除邻椅。",
+      "hidden": true,
+      "visible": false
     },
     {
       "id": "furn-b2-castle-independent-case-20261113",
@@ -13896,13 +13924,15 @@
         "flipX": true
       },
       "render3d": {
-        "visibleIn3d": true,
+        "visibleIn3d": false,
         "assetType": "generic",
         "variantId": "S02-explicit-open-rack",
         "elevationMm": 0,
         "variationSeed": 2339333908
       },
-      "note": "S02独立概念；必须用同源逐件架体，不套整柜外壳。重物低位，轻物上层；板/支承/载荷与取物未验收。"
+      "note": "S02独立概念；必须用同源逐件架体，不套整柜外壳。重物低位，轻物上层；板/支承/载荷与取物未验收。",
+      "hidden": true,
+      "visible": false
     },
     {
       "id": "furn-b2-nstore-south-open-rack-s02",
@@ -13955,7 +13985,7 @@
       "render3d": {
         "assetType": "generic",
         "variantId": "b2R4NewDesign",
-        "visibleIn3d": true,
+        "visibleIn3d": false,
         "selectableIn3d": true,
         "elevationMm": 0,
         "variationSeed": 2119793545
@@ -13965,7 +13995,9 @@
         "status": "estimated",
         "source": "manual-input",
         "sourceNote": "正常取用体量研究；现围护/完成面与固定、含水通风/五金载荷待核。"
-      }
+      },
+      "hidden": true,
+      "visible": false
     },
     {
       "id": "furn-b2-south-wine-cold-run-s07",
@@ -13989,7 +14021,7 @@
       "render3d": {
         "assetType": "generic",
         "variantId": "S07-explicit-parts",
-        "visibleIn3d": true,
+        "visibleIn3d": false,
         "selectableIn3d": true,
         "elevationMm": 0,
         "variationSeed": 1017991297
@@ -13999,7 +14031,9 @@
         "source": "manual-input",
         "sourceNote": "最新真人关系候选，非产品/承载/本户柱位或施工批准"
       },
-      "note": "按本包显式部件显示；玻璃/抽托/把手外廓完整，不套整体柜壳。"
+      "note": "按本包显式部件显示；玻璃/抽托/把手外廓完整，不套整体柜壳。",
+      "hidden": true,
+      "visible": false
     },
     {
       "id": "furn-b2-west-glass-run-s07",
@@ -35259,273 +35293,210 @@
       },
       "walls": [
         {
-          "id": "W-B2-001",
+          "id": "W-B2-LW-N-OUTER",
           "floorId": "B2",
-          "name": "Wall 001",
+          "name": "北端外墙",
           "kind": "straight",
           "geometryType": "line",
           "start": {
-            "x": 8045.728428383278,
-            "y": 1119.2768542599633
+            "x": 6440,
+            "y": -892.629
           },
           "end": {
-            "x": 6581.092238307916,
-            "y": 1119.2768542599633
+            "x": 2150,
+            "y": -892.629
           },
           "thickness": 220,
           "height": 2800,
-          "length": 1464.6361900753614,
+          "length": 4290,
           "verificationMeta": {
             "status": "estimated",
             "source": "visual-estimate",
-            "toleranceMm": 80,
-            "sourceNote": " R05按用户5900上层基准对B2原图室内门线/采光井单尺度注册；未证本中间套同版，非现场/封闭/结构许可。"
-          },
-          "surfaceFinish": {
-            "material": "mineralSilicatePaint",
-            "name": "推荐米灰墙面",
-            "baseColor": "#d9d6cf",
-            "roughness": 0.94
-          }
-        },
-        {
-          "id": "W-B2-003",
-          "floorId": "B2",
-          "name": "Wall 003",
-          "kind": "straight",
-          "geometryType": "line",
-          "start": {
-            "x": 8045.728428383278,
-            "y": 1119.2768542599633
-          },
-          "end": {
-            "x": 8045.728428383278,
-            "y": 3567.371
-          },
-          "thickness": 220,
-          "height": 2800,
-          "length": 2448.0941457400368,
-          "verificationMeta": {
-            "status": "estimated",
-            "source": "visual-estimate",
-            "toleranceMm": 80,
-            "sourceNote": " R05按用户5900上层基准对B2原图室内门线/采光井单尺度注册；未证本中间套同版，非现场/封闭/结构许可。"
-          },
-          "surfaceFinish": {
-            "material": "mineralSilicatePaint",
-            "name": "推荐米灰墙面",
-            "baseColor": "#d9d6cf",
-            "roughness": 0.94
-          }
-        },
-        {
-          "id": "W-B2-004",
-          "floorId": "B2",
-          "name": "Wall 004",
-          "kind": "straight",
-          "geometryType": "line",
-          "start": {
-            "x": 2159.5828812920827,
-            "y": -959.4415247925572
-          },
-          "end": {
-            "x": 2159.5828812920827,
-            "y": 11039.78290238548
-          },
-          "thickness": 220,
-          "height": 2800,
-          "length": 11999.224427178036,
-          "verificationMeta": {
-            "status": "estimated",
-            "source": "visual-estimate",
-            "toleranceMm": 80,
-            "sourceNote": " R05按用户5900上层基准对B2原图室内门线/采光井单尺度注册；未证本中间套同版，非现场/封闭/结构许可。"
-          },
-          "surfaceFinish": {
-            "material": "mineralSilicatePaint",
-            "name": "推荐米灰墙面",
-            "baseColor": "#d9d6cf",
-            "roughness": 0.94
-          }
-        },
-        {
-          "id": "W-B2-007",
-          "floorId": "B2",
-          "name": "Wall 007",
-          "kind": "straight",
-          "geometryType": "line",
-          "start": {
-            "x": 11050,
-            "y": 3567.371
-          },
-          "end": {
-            "x": 8045.728428383278,
-            "y": 3567.371
-          },
-          "thickness": 220,
-          "height": 2800,
-          "length": 3004.2715716167227,
-          "verificationMeta": {
-            "status": "estimated",
-            "source": "visual-estimate",
-            "toleranceMm": 80,
-            "sourceNote": " R05按用户5900上层基准对B2原图室内门线/采光井单尺度注册；未证本中间套同版，非现场/封闭/结构许可。"
-          },
-          "surfaceFinish": {
-            "material": "mineralSilicatePaint",
-            "name": "推荐米灰墙面",
-            "baseColor": "#d9d6cf",
-            "roughness": 0.94
-          }
-        },
-        {
-          "id": "W-B2-008",
-          "floorId": "B2",
-          "name": "Wall 008",
-          "kind": "straight",
-          "geometryType": "line",
-          "start": {
-            "x": 11050,
-            "y": 3567.371
-          },
-          "end": {
-            "x": 11050,
-            "y": 11039.78290238548
-          },
-          "thickness": 220,
-          "height": 2800,
-          "length": 7472.411902385479,
-          "verificationMeta": {
-            "status": "estimated",
-            "source": "visual-estimate",
-            "toleranceMm": 80,
-            "sourceNote": " R05按用户5900上层基准对B2原图室内门线/采光井单尺度注册；未证本中间套同版，非现场/封闭/结构许可。"
-          },
-          "surfaceFinish": {
-            "material": "mineralSilicatePaint",
-            "name": "推荐米灰墙面",
-            "baseColor": "#d9d6cf",
-            "roughness": 0.94
-          }
-        },
-        {
-          "id": "W-B2-010",
-          "floorId": "B2",
-          "name": "Wall 010",
-          "kind": "straight",
-          "geometryType": "line",
-          "start": {
-            "x": 11050,
-            "y": 11039.78290238548
-          },
-          "end": {
-            "x": 8399.125595995529,
-            "y": 11039.78290238548
-          },
-          "thickness": 220,
-          "height": 2800,
-          "length": 2650.874404004471,
-          "verificationMeta": {
-            "status": "estimated",
-            "source": "visual-estimate",
-            "toleranceMm": 80,
-            "sourceNote": " R05按用户5900上层基准对B2原图室内门线/采光井单尺度注册；未证本中间套同版，非现场/封闭/结构许可。"
-          },
-          "surfaceFinish": {
-            "material": "mineralSilicatePaint",
-            "name": "推荐米灰墙面",
-            "baseColor": "#d9d6cf",
-            "roughness": 0.94
-          }
-        },
-        {
-          "id": "W-B2-011",
-          "floorId": "B2",
-          "name": "Wall 011",
-          "kind": "straight",
-          "geometryType": "line",
-          "start": {
-            "x": 8399.125595995529,
-            "y": 11039.78290238548
-          },
-          "end": {
-            "x": 2159.5828812920827,
-            "y": 11039.78290238548
-          },
-          "thickness": 220,
-          "height": 2800,
-          "length": 6239.542714703446,
-          "verificationMeta": {
-            "status": "estimated",
-            "source": "visual-estimate",
-            "toleranceMm": 80,
-            "sourceNote": " R05按用户5900上层基准对B2原图室内门线/采光井单尺度注册；未证本中间套同版，非现场/封闭/结构许可。"
-          },
-          "surfaceFinish": {
-            "material": "mineralSilicatePaint",
-            "name": "推荐米灰墙面",
-            "baseColor": "#d9d6cf",
-            "roughness": 0.94
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。保留模型墙厚，按内边界推导墙轴。"
           }
         },
         {
           "id": "W-B2-LW-N-WEST",
           "floorId": "B2",
-          "name": "北采光井东围护候选",
+          "name": "北井东侧折墙",
           "kind": "straight",
           "geometryType": "line",
           "start": {
-            "x": 6581.092238307916,
-            "y": -959.4415247925572
+            "x": 6440,
+            "y": -892.629
           },
           "end": {
-            "x": 6581.092238307916,
-            "y": 1119.2768542599633
+            "x": 6440,
+            "y": 1127.371
           },
           "thickness": 220,
           "height": 2800,
-          "length": 2078.7183790525205,
+          "length": 2020,
           "verificationMeta": {
             "status": "estimated",
             "source": "visual-estimate",
-            "sourceNote": "R05按用户5900上层基准对B2原图室内门线/采光井单尺度注册；未证本中间套同版，非现场/封闭/结构许可。",
-            "toleranceMm": 200
-          },
-          "surfaceFinish": {
-            "material": "mineralSilicatePaint",
-            "name": "推荐米灰墙面",
-            "baseColor": "#d9d6cf",
-            "roughness": 0.94
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。保留模型墙厚，按内边界推导墙轴。"
           }
         },
         {
-          "id": "W-B2-LW-N-OUTER",
+          "id": "W-B2-001",
           "floorId": "B2",
-          "name": "北采光井北外界候选",
+          "name": "北侧折入墙",
           "kind": "straight",
           "geometryType": "line",
           "start": {
-            "x": 6581.092238307916,
-            "y": -959.4415247925572
+            "x": 7980,
+            "y": 1127.371
           },
           "end": {
-            "x": 2159.5828812920827,
-            "y": -959.4415247925572
+            "x": 6440,
+            "y": 1127.371
           },
           "thickness": 220,
           "height": 2800,
-          "length": 4421.509357015833,
+          "length": 1540,
           "verificationMeta": {
             "status": "estimated",
             "source": "visual-estimate",
-            "sourceNote": "R05按用户5900上层基准对B2原图室内门线/采光井单尺度注册；未证本中间套同版，非现场/封闭/结构许可。",
-            "toleranceMm": 200
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。保留模型墙厚，按内边界推导墙轴。"
+          }
+        },
+        {
+          "id": "W-B2-003",
+          "floorId": "B2",
+          "name": "车库入户所在墙",
+          "kind": "straight",
+          "geometryType": "line",
+          "start": {
+            "x": 7980,
+            "y": 1127.371
           },
-          "surfaceFinish": {
-            "material": "mineralSilicatePaint",
-            "name": "推荐米灰墙面",
-            "baseColor": "#d9d6cf",
-            "roughness": 0.94
+          "end": {
+            "x": 7980,
+            "y": 3567.371
+          },
+          "thickness": 220,
+          "height": 2800,
+          "length": 2440,
+          "verificationMeta": {
+            "status": "estimated",
+            "source": "visual-estimate",
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。保留模型墙厚，按内边界推导墙轴。"
+          }
+        },
+        {
+          "id": "W-B2-007",
+          "floorId": "B2",
+          "name": "楼梯北墙",
+          "kind": "straight",
+          "geometryType": "line",
+          "start": {
+            "x": 11050,
+            "y": 3567.371
+          },
+          "end": {
+            "x": 7980,
+            "y": 3567.371
+          },
+          "thickness": 220,
+          "height": 2800,
+          "length": 3070,
+          "verificationMeta": {
+            "status": "estimated",
+            "source": "visual-estimate",
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。保留模型墙厚，按内边界推导墙轴。"
+          }
+        },
+        {
+          "id": "W-B2-008",
+          "floorId": "B2",
+          "name": "东侧外墙",
+          "kind": "straight",
+          "geometryType": "line",
+          "start": {
+            "x": 11050,
+            "y": 3567.371
+          },
+          "end": {
+            "x": 11050,
+            "y": 10897.371
+          },
+          "thickness": 220,
+          "height": 2800,
+          "length": 7329.999999999999,
+          "verificationMeta": {
+            "status": "estimated",
+            "source": "visual-estimate",
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。保留模型墙厚，按内边界推导墙轴。"
+          }
+        },
+        {
+          "id": "W-B2-010",
+          "floorId": "B2",
+          "name": "南井东段",
+          "kind": "straight",
+          "geometryType": "line",
+          "start": {
+            "x": 11050,
+            "y": 10897.371
+          },
+          "end": {
+            "x": 5500,
+            "y": 10897.371
+          },
+          "thickness": 220,
+          "height": 2800,
+          "length": 5550,
+          "verificationMeta": {
+            "status": "estimated",
+            "source": "visual-estimate",
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。保留模型墙厚，按内边界推导墙轴。"
+          }
+        },
+        {
+          "id": "W-B2-011",
+          "floorId": "B2",
+          "name": "南井西段",
+          "kind": "straight",
+          "geometryType": "line",
+          "start": {
+            "x": 5500,
+            "y": 10897.371
+          },
+          "end": {
+            "x": 2150,
+            "y": 10897.371
+          },
+          "thickness": 220,
+          "height": 2800,
+          "length": 3350,
+          "verificationMeta": {
+            "status": "estimated",
+            "source": "visual-estimate",
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。保留模型墙厚，按内边界推导墙轴。"
+          }
+        },
+        {
+          "id": "W-B2-004",
+          "floorId": "B2",
+          "name": "西侧外墙",
+          "kind": "straight",
+          "geometryType": "line",
+          "start": {
+            "x": 2150,
+            "y": -892.629
+          },
+          "end": {
+            "x": 2150,
+            "y": 10897.371
+          },
+          "thickness": 220,
+          "height": 2800,
+          "length": 11790,
+          "verificationMeta": {
+            "status": "estimated",
+            "source": "visual-estimate",
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。保留模型墙厚，按内边界推导墙轴。"
           }
         },
         {
@@ -35535,16 +35506,16 @@
           "kind": "straight",
           "geometryType": "line",
           "start": {
-            "x": 6581.092238307916,
+            "x": 6460,
             "y": 1000
           },
           "end": {
-            "x": 2159.5828812920827,
+            "x": 2150,
             "y": 1000
           },
           "thickness": 120,
           "height": 2400,
-          "length": 4421.509357015833,
+          "length": 4310,
           "verificationMeta": {
             "status": "estimated",
             "source": "manual-input",
@@ -35563,56 +35534,55 @@
           "id": "ROOM-B2-001",
           "floorId": "B2",
           "roomNumber": "R-B2-001",
-          "name": "客厅",
+          "name": "会客区",
           "spaceType": "Room",
           "geometryType": "polygon",
           "boundary": [
             {
-              "x": 2159.5828812920827,
-              "y": 5681.488562165143
+              "x": 2150,
+              "y": 1000
             },
             {
-              "x": 7642.571,
-              "y": 5681.488562165143
+              "x": 6440,
+              "y": 1000
+            },
+            {
+              "x": 6440,
+              "y": 1127.371
+            },
+            {
+              "x": 7980,
+              "y": 1127.371
+            },
+            {
+              "x": 7980,
+              "y": 3567.371
             },
             {
               "x": 7642.571,
               "y": 3567.371
             },
             {
-              "x": 8045.728428383278,
-              "y": 3567.371
+              "x": 7642.571,
+              "y": 6042.229
             },
             {
-              "x": 8045.728428383278,
-              "y": 1119.2768542599633
-            },
-            {
-              "x": 6581.092238307916,
-              "y": 1119.2768542599633
-            },
-            {
-              "x": 6581.092238307916,
-              "y": 1000
-            },
-            {
-              "x": 2159.5828812920827,
-              "y": 1000
+              "x": 2150,
+              "y": 6042.229
             }
           ],
-          "area": 26528903.65689681,
+          "area": 28364954.869918,
           "sourceWallIds": [
+            "W-B2-LW-N-WEST",
             "W-B2-001",
             "W-B2-003",
             "W-B2-004",
-            "W-B2-LW-N-WEST",
             "W-B2-NSTORE-TV-R4"
           ],
           "verificationMeta": {
             "status": "estimated",
             "source": "visual-estimate",
-            "toleranceMm": 80,
-            "sourceNote": " R05按用户5900上层基准对B2原图室内门线/采光井单尺度注册；未证本中间套同版，非现场/封闭/结构许可。 房界为轴界，不是净面积；梯下储物是楼梯体积下的子区，不重复计入室内合计。"
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。开放区域分界用于显示地面，不代表新增隔墙。"
           },
           "surfaceFinishes": {
             "floor": {
@@ -35705,44 +35675,35 @@
           "id": "ROOM-B2-005",
           "floorId": "B2",
           "roomNumber": "R-B2-004",
-          "name": "书房",
+          "name": "聚会区",
           "spaceType": "Room",
           "geometryType": "polygon",
           "boundary": [
             {
-              "x": 11050,
-              "y": 9086.328531244806
+              "x": 5500,
+              "y": 6042.229
             },
             {
               "x": 11050,
               "y": 6042.229
             },
             {
-              "x": 7642.571,
-              "y": 6042.229
+              "x": 11050,
+              "y": 9057.371
             },
             {
-              "x": 7642.571,
-              "y": 5681.488562165143
-            },
-            {
-              "x": 6468.322845801996,
-              "y": 5681.488562165143
-            },
-            {
-              "x": 6468.322845801996,
-              "y": 9086.328531244806
+              "x": 5500,
+              "y": 9057.371
             }
           ],
-          "area": 14370680.070681341,
+          "area": 16734038.099999998,
           "sourceWallIds": [
             "W-B2-008"
           ],
           "verificationMeta": {
             "status": "estimated",
             "source": "visual-estimate",
-            "sourceNote": "用户自然语言设计意图 R05按用户5900上层基准对B2原图室内门线/采光井单尺度注册；未证本中间套同版，非现场/封闭/结构许可。 房界为轴界，不是净面积；梯下储物是楼梯体积下的子区，不重复计入室内合计。",
-            "toleranceMm": 50
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。开放区域分界用于显示地面，不代表新增隔墙。"
           },
           "surfaceFinishes": {
             "floor": {
@@ -35781,31 +35742,30 @@
           "geometryType": "polygon",
           "boundary": [
             {
-              "x": 6468.322845801996,
-              "y": 9086.328531244806
+              "x": 2150,
+              "y": 6042.229
             },
             {
-              "x": 6468.322845801996,
-              "y": 5681.488562165143
+              "x": 5500,
+              "y": 6042.229
             },
             {
-              "x": 2159.5828812920827,
-              "y": 5681.488562165143
+              "x": 5500,
+              "y": 9057.371
             },
             {
-              "x": 2159.5828812920827,
-              "y": 9086.328531244806
+              "x": 2150,
+              "y": 9057.371
             }
           ],
-          "area": 14670570.047534242,
+          "area": 10100725.699999996,
           "sourceWallIds": [
             "W-B2-004"
           ],
           "verificationMeta": {
             "status": "estimated",
             "source": "visual-estimate",
-            "toleranceMm": 80,
-            "sourceNote": " R05按用户5900上层基准对B2原图室内门线/采光井单尺度注册；未证本中间套同版，非现场/封闭/结构许可。 房界为轴界，不是净面积；梯下储物是楼梯体积下的子区，不重复计入室内合计。"
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。开放区域分界用于显示地面，不代表新增隔墙。"
           },
           "surfaceFinishes": {
             "floor": {
@@ -35839,28 +35799,28 @@
           "id": "ROOM-B2-SOUTH-INT",
           "floorId": "B2",
           "roomNumber": "R-B2-001",
-          "name": "南侧联用室内扩展｜西界沿主体墙延长假设",
+          "name": "南井范围",
           "spaceType": "Room",
           "geometryType": "polygon",
           "boundary": [
             {
-              "x": 11050,
-              "y": 9086.328531244806
+              "x": 2150,
+              "y": 9057.371
             },
             {
               "x": 11050,
-              "y": 11039.78290238548
+              "y": 9057.371
             },
             {
-              "x": 2159.5828812920827,
-              "y": 11039.78290238548
+              "x": 11050,
+              "y": 10897.371
             },
             {
-              "x": 2159.5828812920827,
-              "y": 9086.328531244806
+              "x": 2150,
+              "y": 10897.371
             }
           ],
-          "area": 17367024.18180385,
+          "area": 16375999.999999996,
           "sourceWallIds": [
             "W-B2-008",
             "W-B2-010",
@@ -35870,8 +35830,7 @@
           "verificationMeta": {
             "status": "estimated",
             "source": "visual-estimate",
-            "toleranceMm": 80,
-            "sourceNote": " R05按用户5900上层基准对B2原图室内门线/采光井单尺度注册；未证本中间套同版，非现场/封闭/结构许可。 房界为轴界，不是净面积；梯下储物是楼梯体积下的子区，不重复计入室内合计。"
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。开放区域分界用于显示地面，不代表新增隔墙。"
           },
           "surfaceFinishes": {
             "floor": {
@@ -35906,39 +35865,38 @@
           "id": "ROOM-B2-NSTORE-R4",
           "floorId": "B2",
           "roomNumber": "R-B2-NSTORE-R4",
-          "name": "北TV后可进入集中储藏室｜B",
+          "name": "北侧储藏区",
           "spaceType": "Room",
           "geometryType": "polygon",
           "boundary": [
             {
-              "x": 6581.092238307916,
-              "y": -959.4415247925572
+              "x": 2150,
+              "y": -892.629
             },
             {
-              "x": 6581.092238307916,
+              "x": 6440,
+              "y": -892.629
+            },
+            {
+              "x": 6440,
               "y": 1000
             },
             {
-              "x": 2159.5828812920827,
+              "x": 2150,
               "y": 1000
-            },
-            {
-              "x": 2159.5828812920827,
-              "y": -959.4415247925572
             }
           ],
-          "area": 8663689.036395663,
+          "area": 8119378.41,
           "sourceWallIds": [
-            "W-B2-LW-N-WEST",
             "W-B2-LW-N-OUTER",
+            "W-B2-LW-N-WEST",
             "W-B2-004",
             "W-B2-NSTORE-TV-R4"
           ],
           "verificationMeta": {
             "status": "estimated",
             "source": "visual-estimate",
-            "toleranceMm": 80,
-            "sourceNote": " R05按用户5900上层基准对B2原图室内门线/采光井单尺度注册；未证本中间套同版，非现场/封闭/结构许可。 房界为轴界，不是净面积；梯下储物是楼梯体积下的子区，不重复计入室内合计。"
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。开放区域分界用于显示地面，不代表新增隔墙。"
           },
           "surfaceFinishes": {
             "floor": {
@@ -36019,52 +35977,88 @@
         {
           "id": "COL-B2-001",
           "floorId": "B2",
-          "name": "B2圆柱立柱 / 支撑B1",
+          "name": "A 柱 · L 形 790 × 650",
           "geometryType": "point",
-          "columnType": "cylindrical",
+          "columnType": "polygon",
           "center": {
-            "x": 6468.322845801996,
-            "y": 6080.257696828987
+            "x": 5075,
+            "y": 9132.371
           },
-          "radius": 360,
+          "outline": [
+            {
+              "x": 4680,
+              "y": 8807.371
+            },
+            {
+              "x": 5470,
+              "y": 8807.371
+            },
+            {
+              "x": 5470,
+              "y": 9457.371
+            },
+            {
+              "x": 5050,
+              "y": 9457.371
+            },
+            {
+              "x": 5050,
+              "y": 9107.371
+            },
+            {
+              "x": 4680,
+              "y": 9107.371
+            }
+          ],
+          "radius": 395,
           "height": 2800,
-          "material": "reinforcedConcrete",
-          "supportsFloorId": "B1",
-          "visualStyle": "showroomLightStone",
-          "finishColor": "#d9d1c5",
-          "accentColor": "#9b7650",
+          "material": "unknown",
           "editable": true,
           "removable": true,
           "verificationMeta": {
             "status": "estimated",
             "source": "visual-estimate",
-            "toleranceMm": 150
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。沿用本层模型高度，柱形取自图示，柱芯及承载关系未核。"
           }
         },
         {
           "id": "COL-B2-002",
           "floorId": "B2",
-          "name": "B2 C02柜端圆角饰面柱位设计假设（非本户结构实测）",
+          "name": "B 柱 · 矩形 610 × 420",
           "geometryType": "point",
-          "columnType": "cylindrical",
+          "columnType": "polygon",
           "center": {
-            "x": 9800,
-            "y": 6300
+            "x": 8265,
+            "y": 9017.371
           },
-          "radius": 360,
+          "outline": [
+            {
+              "x": 7960,
+              "y": 8807.371
+            },
+            {
+              "x": 8570,
+              "y": 8807.371
+            },
+            {
+              "x": 8570,
+              "y": 9227.371
+            },
+            {
+              "x": 7960,
+              "y": 9227.371
+            }
+          ],
+          "radius": 305,
           "height": 2800,
           "material": "unknown",
-          "visualStyle": "showroomLightStone",
-          "finishColor": "#d9d1c5",
-          "accentColor": "#9b7650",
           "editable": true,
           "removable": true,
           "verificationMeta": {
             "status": "estimated",
-            "source": "other",
-            "sourceNote": "20261113 C02柜端使用侧设计定位假设，统一墙轴框架中心2200/6300；参考固定西侧展示柜端关系。源视频无本户永久墙轴/洞角共标，不能形成像素到毫米变换；半径360/高2800为保留的未核饰面包络，不代表结构柱芯。旧±500无测量依据已撤去。C03梯旁墙端另列观察；不推断B1同轴柱。仅隔离候选，不授权现场移柱。 柱芯材质、是否承重及是否支撑B1均未知；仅当前饰面代理，模型不声明钢筋混凝土承重柱。"
-          },
-          "geometryRole": "unverified-finish-proxy"
+            "source": "visual-estimate",
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。沿用本层模型高度，柱形取自图示，柱芯及承载关系未核。"
+          }
         }
       ],
       "fences": [],
@@ -36077,15 +36071,14 @@
           "geometryType": "line",
           "hostId": "W-B2-003",
           "hostType": "wall",
-          "positionOnWall": 0.525,
+          "positionOnWall": 0.5409836065573771,
           "width": 900,
           "height": 2100,
           "openDirection": "leftIn",
           "verificationMeta": {
-            "status": "drawing-derived",
-            "source": "developer-plan",
-            "toleranceMm": 80,
-            "sourceNote": " 保留旧来源不当本轮实测或已证交付洞口；仅候选宿主坐标联动。"
+            "status": "estimated",
+            "source": "visual-estimate",
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。中心按车库门图示定位，保留原门宽及方向，门洞净宽待复核。"
           },
           "operation": "swing",
           "material": "solid",
@@ -36109,7 +36102,7 @@
           "geometryType": "line",
           "hostId": "W-B2-NSTORE-TV-R4",
           "hostType": "wall",
-          "positionOnWall": 0.1472556508955013,
+          "positionOnWall": 0.12296983758700696,
           "width": 1040,
           "height": 2140,
           "operation": "swing",
@@ -36126,7 +36119,100 @@
       "bayWindows": [],
       "skylights": [],
       "outdoors": [],
-      "outdoorZones": []
+      "outdoorZones": [],
+      "basementPlan": {
+        "innerBoundary": [
+          {
+            "x": 2260,
+            "y": -782.629
+          },
+          {
+            "x": 6330,
+            "y": -782.629
+          },
+          {
+            "x": 6330,
+            "y": 1237.371
+          },
+          {
+            "x": 7870,
+            "y": 1237.371
+          },
+          {
+            "x": 7870,
+            "y": 3677.371
+          },
+          {
+            "x": 10940,
+            "y": 3677.371
+          },
+          {
+            "x": 10940,
+            "y": 10787.371
+          },
+          {
+            "x": 2260,
+            "y": 10787.371
+          }
+        ],
+        "voidBoundary": [
+          {
+            "x": 2260,
+            "y": 5107.371
+          },
+          {
+            "x": 5500,
+            "y": 5107.371
+          },
+          {
+            "x": 5500,
+            "y": 8777.371
+          },
+          {
+            "x": 4650,
+            "y": 8777.371
+          },
+          {
+            "x": 4650,
+            "y": 9487.371
+          },
+          {
+            "x": 5500,
+            "y": 9487.371
+          },
+          {
+            "x": 5500,
+            "y": 10787.371
+          },
+          {
+            "x": 2260,
+            "y": 10787.371
+          }
+        ],
+        "registration": "北上东右，内角 X10940 / Y3677.371 对齐楼梯北墙与东墙。墙厚沿用 220 mm，图测待核。",
+        "southWell": [
+          {
+            "x": 2260,
+            "y": 9057.371
+          },
+          {
+            "x": 10940,
+            "y": 9057.371
+          },
+          {
+            "x": 10940,
+            "y": 10787.371
+          },
+          {
+            "x": 2260,
+            "y": 10787.371
+          }
+        ],
+        "origin": {
+          "x": 2260,
+          "y": -782.629
+        }
+      }
     },
     "B1": {
       "floorId": "B1",
@@ -36144,105 +36230,101 @@
       },
       "walls": [
         {
-          "id": "W-B1-001",
+          "id": "W-B1-002",
           "floorId": "B1",
-          "name": "Wall 001",
+          "name": "北端外墙",
           "kind": "straight",
           "geometryType": "line",
           "start": {
-            "x": 8045.728428383278,
-            "y": 496.3386651501696
+            "x": 6440,
+            "y": -892.629
           },
           "end": {
-            "x": 5992.728428383278,
-            "y": 496.3386651501696
+            "x": 2150,
+            "y": -892.629
           },
           "thickness": 220,
           "height": 2800,
-          "length": 2052.9999999999995,
+          "length": 4290,
           "verificationMeta": {
             "status": "estimated",
-            "source": "manual-input",
-            "sourceNote": "用户精修第 3 轮空间调整 R06：宣传页无B1；外壳按1F共同结构轴/统一梯核推定，原夹层方案依新空间重布局，弧保原半径/角度刚移非XY缩放；非原图B1/实测/楼板承载批准。",
-            "toleranceMm": 50
+            "source": "visual-estimate",
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。保留模型墙厚，按内边界推导墙轴。"
           }
         },
         {
-          "id": "W-B1-002",
+          "id": "W-B1-NW-RETURN",
           "floorId": "B1",
-          "name": "Wall 002",
+          "name": "北井东侧折墙",
           "kind": "straight",
           "geometryType": "line",
           "start": {
-            "x": 5992.728428383278,
-            "y": 496.3386651501696
+            "x": 6440,
+            "y": -892.629
           },
           "end": {
-            "x": 2159.5828812920827,
-            "y": 496.3386651501696
+            "x": 6440,
+            "y": 1127.371
           },
           "thickness": 220,
           "height": 2800,
-          "length": 3833.145547091195,
+          "length": 2020,
           "verificationMeta": {
             "status": "estimated",
-            "source": "manual-input",
-            "sourceNote": "用户精修第 3 轮空间调整 R06：宣传页无B1；外壳按1F共同结构轴/统一梯核推定，原夹层方案依新空间重布局，弧保原半径/角度刚移非XY缩放；非原图B1/实测/楼板承载批准。",
-            "toleranceMm": 50
+            "source": "visual-estimate",
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。保留模型墙厚，按内边界推导墙轴。"
+          }
+        },
+        {
+          "id": "W-B1-001",
+          "floorId": "B1",
+          "name": "北侧折入墙",
+          "kind": "straight",
+          "geometryType": "line",
+          "start": {
+            "x": 7980,
+            "y": 1127.371
+          },
+          "end": {
+            "x": 6440,
+            "y": 1127.371
+          },
+          "thickness": 220,
+          "height": 2800,
+          "length": 1540,
+          "verificationMeta": {
+            "status": "estimated",
+            "source": "visual-estimate",
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。保留模型墙厚，按内边界推导墙轴。"
           }
         },
         {
           "id": "W-B1-003",
           "floorId": "B1",
-          "name": "Wall 003",
+          "name": "东侧边界",
           "kind": "straight",
           "geometryType": "line",
           "start": {
-            "x": 8045.728428383278,
-            "y": 496.3386651501696
+            "x": 7980,
+            "y": 1127.371
           },
           "end": {
-            "x": 8045.728428383278,
+            "x": 7980,
             "y": 3567.371
           },
           "thickness": 220,
           "height": 2800,
-          "length": 3071.0323348498305,
+          "length": 2440,
           "verificationMeta": {
             "status": "estimated",
-            "source": "manual-input",
-            "toleranceMm": 80,
-            "sourceNote": " R06：宣传页无B1；外壳按1F共同结构轴/统一梯核推定，原夹层方案依新空间重布局，弧保原半径/角度刚移非XY缩放；非原图B1/实测/楼板承载批准。"
-          }
-        },
-        {
-          "id": "W-B1-004",
-          "floorId": "B1",
-          "name": "Wall 004",
-          "kind": "straight",
-          "geometryType": "line",
-          "start": {
-            "x": 2159.5828812920827,
-            "y": 496.3386651501696
-          },
-          "end": {
-            "x": 2159.5828812920827,
-            "y": 3567.371
-          },
-          "thickness": 220,
-          "height": 2800,
-          "length": 3071.0323348498305,
-          "verificationMeta": {
-            "status": "estimated",
-            "source": "manual-input",
-            "toleranceMm": 80,
-            "sourceNote": " R06：宣传页无B1；外壳按1F共同结构轴/统一梯核推定，原夹层方案依新空间重布局，弧保原半径/角度刚移非XY缩放；非原图B1/实测/楼板承载批准。"
+            "source": "visual-estimate",
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。保留模型墙厚，按内边界推导墙轴。"
           }
         },
         {
           "id": "W-B1-005",
           "floorId": "B1",
-          "name": "Wall 005",
+          "name": "楼梯北墙",
           "kind": "straight",
           "geometryType": "line",
           "start": {
@@ -36250,23 +36332,22 @@
             "y": 3567.371
           },
           "end": {
-            "x": 8045.728428383278,
+            "x": 7980,
             "y": 3567.371
           },
           "thickness": 220,
           "height": 2800,
-          "length": 3004.2715716167227,
+          "length": 3070,
           "verificationMeta": {
             "status": "estimated",
-            "source": "manual-input",
-            "toleranceMm": 80,
-            "sourceNote": " R06：宣传页无B1；外壳按1F共同结构轴/统一梯核推定，原夹层方案依新空间重布局，弧保原半径/角度刚移非XY缩放；非原图B1/实测/楼板承载批准。"
+            "source": "visual-estimate",
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。保留模型墙厚，按内边界推导墙轴。"
           }
         },
         {
           "id": "W-B1-007",
           "floorId": "B1",
-          "name": "Wall 007",
+          "name": "东侧外墙",
           "kind": "straight",
           "geometryType": "line",
           "start": {
@@ -36275,512 +36356,163 @@
           },
           "end": {
             "x": 11050,
-            "y": 9086.328531244806
+            "y": 10897.371
           },
           "thickness": 220,
           "height": 2800,
-          "length": 5518.957531244806,
-          "surfaceFinishByRoomId": {
-            "ROOM-B1-004": {
-              "material": "mineralPaint",
-              "name": "D01 米灰低反光矿物墙面推荐",
-              "baseColor": "#d2cfc7",
-              "textureAccent": "#c6c3bc",
-              "roughness": 0.92,
-              "textureScale": 1.2,
-              "materialRole": "wallBase",
-              "materialToken": "warmWhiteMineral"
-            }
-          },
+          "length": 7329.999999999999,
           "verificationMeta": {
             "status": "estimated",
-            "source": "manual-input",
-            "toleranceMm": 80,
-            "sourceNote": " R06：宣传页无B1；外壳按1F共同结构轴/统一梯核推定，原夹层方案依新空间重布局，弧保原半径/角度刚移非XY缩放；非原图B1/实测/楼板承载批准。"
+            "source": "visual-estimate",
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。保留模型墙厚，按内边界推导墙轴。"
           }
         },
         {
           "id": "W-B1-009",
           "floorId": "B1",
-          "name": "Wall 009",
+          "name": "南井东段",
           "kind": "straight",
           "geometryType": "line",
           "start": {
             "x": 11050,
-            "y": 9086.328531244806
+            "y": 10897.371
           },
           "end": {
-            "x": 8001.221252894539,
-            "y": 9086.328531244806
+            "x": 5500,
+            "y": 10897.371
           },
           "thickness": 220,
           "height": 2800,
-          "length": 3048.7787471054608,
+          "length": 5550,
           "verificationMeta": {
             "status": "estimated",
-            "source": "manual-input",
-            "toleranceMm": 80,
-            "sourceNote": " R06：宣传页无B1；外壳按1F共同结构轴/统一梯核推定，原夹层方案依新空间重布局，弧保原半径/角度刚移非XY缩放；非原图B1/实测/楼板承载批准。"
+            "source": "visual-estimate",
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。保留模型墙厚，按内边界推导墙轴。"
           }
         },
         {
           "id": "W-B1-010",
           "floorId": "B1",
-          "name": "Wall 010",
+          "name": "南井西段",
           "kind": "straight",
           "geometryType": "line",
           "start": {
-            "x": 8001.221252894539,
-            "y": 9086.328531244806
+            "x": 5500,
+            "y": 10897.371
           },
           "end": {
-            "x": 4875.181111228193,
-            "y": 9086.328531244806
+            "x": 2150,
+            "y": 10897.371
           },
           "thickness": 220,
           "height": 2800,
-          "length": 3126.0401416663462,
-          "surfaceFinishByRoomId": {
-            "ROOM-B1-004": {
-              "material": "mineralPaint",
-              "name": "D01 米灰低反光矿物墙面推荐",
-              "baseColor": "#d2cfc7",
-              "textureAccent": "#c6c3bc",
-              "roughness": 0.92,
-              "textureScale": 1.2,
-              "materialRole": "wallBase",
-              "materialToken": "warmWhiteMineral"
-            }
-          },
+          "length": 3350,
           "verificationMeta": {
             "status": "estimated",
-            "source": "manual-input",
-            "toleranceMm": 80,
-            "sourceNote": " R06：宣传页无B1；外壳按1F共同结构轴/统一梯核推定，原夹层方案依新空间重布局，弧保原半径/角度刚移非XY缩放；非原图B1/实测/楼板承载批准。"
+            "source": "visual-estimate",
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。保留模型墙厚，按内边界推导墙轴。"
           }
         },
         {
-          "id": "W-B1-012",
+          "id": "W-B1-004",
           "floorId": "B1",
-          "name": "Wall 012 · 木扶手透明玻璃护栏",
+          "name": "西侧外墙",
           "kind": "straight",
           "geometryType": "line",
           "start": {
-            "x": 5959.15195738944,
-            "y": 6303.267033183466
+            "x": 2150,
+            "y": -892.629
           },
           "end": {
-            "x": 4875.181111228193,
-            "y": 6192.29020292594
+            "x": 2150,
+            "y": 10897.371
           },
-          "thickness": 90,
-          "height": 1100,
-          "length": 1089.636935947721,
-          "barrierType": "railing",
-          "material": "glass",
-          "openness": 0.88,
+          "thickness": 220,
+          "height": 2800,
+          "length": 11790,
           "verificationMeta": {
             "status": "estimated",
-            "source": "manual-input",
-            "toleranceMm": 80,
-            "sourceNote": " R06：宣传页无B1；外壳按1F共同结构轴/统一梯核推定，原夹层方案依新空间重布局，弧保原半径/角度刚移非XY缩放；非原图B1/实测/楼板承载批准。"
-          }
-        },
-        {
-          "id": "W-B1-013",
-          "floorId": "B1",
-          "name": "R02 · 右下上缘研究护栏，尾长2250",
-          "kind": "straight",
-          "geometryType": "line",
-          "start": {
-            "x": 4875.181111228193,
-            "y": 6192.29020292594
-          },
-          "end": {
-            "x": 2625.181111228194,
-            "y": 6192.29020292594
-          },
-          "thickness": 90,
-          "height": 1100,
-          "length": 2249.999999999999,
-          "barrierType": "railing",
-          "material": "glass",
-          "openness": 0.88,
-          "verificationMeta": {
-            "status": "estimated",
-            "source": "manual-input",
-            "sourceNote": "R02：用户已选右尾2250mm（X6650→8900），仅长度确定。现场板边/临空高差/锚固与承载未证；1100高90厚沿源显示，不是实测或施工许可。未合模。 R06：宣传页无B1；外壳按1F共同结构轴/统一梯核推定，原夹层方案依新空间重布局，弧保原半径/角度刚移非XY缩放；非原图B1/实测/楼板承载批准。",
-            "toleranceMm": 80
+            "source": "visual-estimate",
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。保留模型墙厚，按内边界推导墙轴。"
           }
         },
         {
           "id": "W-B1-014",
           "floorId": "B1",
-          "name": "Wall 014 · 木扶手透明玻璃护栏",
+          "name": "挑空北边玻璃栏杆",
           "kind": "straight",
           "geometryType": "line",
           "start": {
-            "x": 2159.5828812920827,
-            "y": 3567.371
+            "x": 2260,
+            "y": 5107.371
           },
           "end": {
-            "x": 6063.299594588251,
-            "y": 3567.331129390049
+            "x": 5500,
+            "y": 5107.371
           },
           "thickness": 90,
           "height": 1100,
-          "length": 3903.7167134997776,
-          "barrierType": "railing",
-          "material": "glass",
-          "openness": 0.88,
+          "length": 3240,
           "verificationMeta": {
             "status": "estimated",
-            "source": "manual-input",
-            "toleranceMm": 80,
-            "sourceNote": " R06：宣传页无B1；外壳按1F共同结构轴/统一梯核推定，原夹层方案依新空间重布局，弧保原半径/角度刚移非XY缩放；非原图B1/实测/楼板承载批准。"
-          }
-        },
-        {
-          "id": "AW-B1-014",
-          "floorId": "B1",
-          "name": "Arc Wall 014 · 木扶手透明玻璃护栏",
-          "kind": "arc",
-          "geometryType": "arc",
-          "center": {
-            "x": 7379.193727885555,
-            "y": 4987.3728998861625
+            "source": "visual-estimate",
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。边线齐 A 柱外包面，栏杆构造待定。"
           },
-          "radius": 1936,
-          "startAngle": 227.18,
-          "endAngle": 137.18,
-          "thickness": 90,
-          "height": 1100,
-          "direction": "counterclockwise",
-          "length": 3041.06168867492,
-          "barrierType": "railing",
           "material": "glass",
-          "openness": 0.88,
-          "verificationMeta": {
-            "status": "estimated",
-            "source": "manual-input",
-            "toleranceMm": 80,
-            "sourceNote": " R06：宣传页无B1；外壳按1F共同结构轴/统一梯核推定，原夹层方案依新空间重布局，弧保原半径/角度刚移非XY缩放；非原图B1/实测/楼板承载批准。"
-          }
+          "barrierType": "railing",
+          "openness": 0.88
         },
         {
-          "id": "W-B1-015",
+          "id": "W-B1-013",
           "floorId": "B1",
-          "name": "Wall 015",
+          "name": "回廊玻璃栏杆 · A 柱北段",
           "kind": "straight",
           "geometryType": "line",
           "start": {
-            "x": 5992.728428383278,
-            "y": 496.3386651501696
+            "x": 5500,
+            "y": 5107.371
           },
           "end": {
-            "x": 5992.728428383278,
-            "y": 1784.935364768358
-          },
-          "thickness": 220,
-          "height": 2800,
-          "length": 1288.5966996181885,
-          "verificationMeta": {
-            "status": "unverified",
-            "source": "manual-input",
-            "sourceNote": "20261113最小布局纠错：条件式轻隔墙设计，承托/基层/结构身份/防潮/实际净高未知；仅在原模型楼面投影内，不借栏杆承重，非实测/施工批准。",
-            "toleranceMm": 80
-          }
-        },
-        {
-          "id": "W-B1-016",
-          "floorId": "B1",
-          "name": "R01 卫浴/洗衣分隔轻墙（原设计墙内移100）",
-          "kind": "straight",
-          "geometryType": "line",
-          "start": {
-            "x": 5992.728428383278,
-            "y": 1784.935364768358
-          },
-          "end": {
-            "x": 8045.728428383278,
-            "y": 1784.935364768358
-          },
-          "thickness": 120,
-          "height": 2800,
-          "length": 2052.9999999999995,
-          "verificationMeta": {
-            "status": "unverified",
-            "source": "manual-input",
-            "sourceNote": "20261113最小布局纠错：条件式轻隔墙设计，承托/基层/结构身份/防潮/实际净高未知；仅在原模型楼面投影内，不借栏杆承重，非实测/施工批准。",
-            "toleranceMm": 80
-          }
-        },
-        {
-          "id": "W-B1-R01-E",
-          "floorId": "B1",
-          "name": "R02 · 右端研究护栏，X8900（非外墙）",
-          "kind": "straight",
-          "geometryType": "line",
-          "start": {
-            "x": 2625.181111228194,
-            "y": 6192.29020292594
-          },
-          "end": {
-            "x": 2625.181111228194,
-            "y": 9086.328531244806
+            "x": 5500,
+            "y": 8777.371
           },
           "thickness": 90,
           "height": 1100,
-          "length": 2894.0383283188658,
-          "barrierType": "railing",
-          "material": "glass",
-          "openness": 0.88,
+          "length": 3669.999999999999,
           "verificationMeta": {
             "status": "estimated",
-            "source": "manual-input",
-            "sourceNote": "R02：用户已选右尾2250mm（X6650→8900），仅长度确定。现场板边/临空高差/锚固与承载未证；1100高90厚沿源显示，不是实测或施工许可。未合模。 R06：宣传页无B1；外壳按1F共同结构轴/统一梯核推定，原夹层方案依新空间重布局，弧保原半径/角度刚移非XY缩放；非原图B1/实测/楼板承载批准。",
-            "toleranceMm": 80
-          }
+            "source": "visual-estimate",
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。边线齐 A 柱外包面，栏杆构造待定。"
+          },
+          "material": "glass",
+          "barrierType": "railing",
+          "openness": 0.88
         },
         {
-          "id": "W-B1-R01-S",
+          "id": "W-B1-012",
           "floorId": "B1",
-          "name": "R02 · 下缘研究护栏2250，接原W010",
+          "name": "回廊玻璃栏杆 · A 柱南段",
           "kind": "straight",
           "geometryType": "line",
           "start": {
-            "x": 2625.181111228194,
-            "y": 9086.328531244806
+            "x": 5500,
+            "y": 9487.371
           },
           "end": {
-            "x": 4875.181111228193,
-            "y": 9086.328531244806
+            "x": 5500,
+            "y": 10787.371
           },
           "thickness": 90,
           "height": 1100,
-          "length": 2249.999999999999,
-          "barrierType": "railing",
-          "material": "glass",
-          "openness": 0.88,
+          "length": 1300,
           "verificationMeta": {
             "status": "estimated",
-            "source": "manual-input",
-            "sourceNote": "R02：用户已选右尾2250mm（X6650→8900），仅长度确定。现场板边/临空高差/锚固与承载未证；1100高90厚沿源显示，不是实测或施工许可。未合模。 R06：宣传页无B1；外壳按1F共同结构轴/统一梯核推定，原夹层方案依新空间重布局，弧保原半径/角度刚移非XY缩放；非原图B1/实测/楼板承载批准。",
-            "toleranceMm": 80
-          }
-        },
-        {
-          "id": "W-B1-L01",
-          "floorId": "B1",
-          "name": "R01 条件式独立轻隔墙 W-B1-L01",
-          "kind": "straight",
-          "geometryType": "line",
-          "start": {
-            "x": 5992.728428383278,
-            "y": 1784.935364768358
+            "source": "visual-estimate",
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。边线齐 A 柱外包面，栏杆构造待定。"
           },
-          "end": {
-            "x": 5656.984183079433,
-            "y": 1784.935364768358
-          },
-          "thickness": 90,
-          "height": 2800,
-          "length": 335.74424530384476,
-          "surfaceFinish": {
-            "material": "mineralPaint",
-            "name": "D01 米灰低反光矿物墙面推荐",
-            "baseColor": "#d2cfc7",
-            "textureAccent": "#c6c3bc",
-            "roughness": 0.92,
-            "textureScale": 1.2,
-            "materialToken": "warmWhiteMineral",
-            "materialRole": "wallBase"
-          },
-          "verificationMeta": {
-            "status": "unverified",
-            "source": "manual-input",
-            "toleranceMm": 80,
-            "sourceNote": "20261113最小布局纠错：条件式轻隔墙设计，承托/基层/结构身份/防潮/实际净高未知；仅在原模型楼面投影内，不借栏杆承重，非实测/施工批准。"
-          }
-        },
-        {
-          "id": "W-B1-L02",
-          "floorId": "B1",
-          "name": "R01 条件式独立轻隔墙 W-B1-L02",
-          "kind": "straight",
-          "geometryType": "line",
-          "start": {
-            "x": 5656.984183079433,
-            "y": 1784.935364768358
-          },
-          "end": {
-            "x": 5656.984183079433,
-            "y": 2600
-          },
-          "thickness": 90,
-          "height": 2800,
-          "length": 815.0646352316419,
-          "surfaceFinish": {
-            "material": "mineralPaint",
-            "name": "D01 米灰低反光矿物墙面推荐",
-            "baseColor": "#d2cfc7",
-            "textureAccent": "#c6c3bc",
-            "roughness": 0.92,
-            "textureScale": 1.2,
-            "materialToken": "warmWhiteMineral",
-            "materialRole": "wallBase"
-          },
-          "verificationMeta": {
-            "status": "unverified",
-            "source": "manual-input",
-            "toleranceMm": 80,
-            "sourceNote": "20261113最小布局纠错：条件式轻隔墙设计，承托/基层/结构身份/防潮/实际净高未知；仅在原模型楼面投影内，不借栏杆承重，非实测/施工批准。"
-          }
-        },
-        {
-          "id": "W-B1-L03",
-          "floorId": "B1",
-          "name": "R01 条件式独立轻隔墙 W-B1-L03",
-          "kind": "straight",
-          "geometryType": "line",
-          "start": {
-            "x": 5656.984183079433,
-            "y": 2600
-          },
-          "end": {
-            "x": 5656.984183079433,
-            "y": 3567.371
-          },
-          "thickness": 90,
-          "height": 2800,
-          "length": 967.3710000000001,
-          "surfaceFinish": {
-            "material": "mineralPaint",
-            "name": "D01 米灰低反光矿物墙面推荐",
-            "baseColor": "#d2cfc7",
-            "textureAccent": "#c6c3bc",
-            "roughness": 0.92,
-            "textureScale": 1.2,
-            "materialToken": "warmWhiteMineral",
-            "materialRole": "wallBase"
-          },
-          "verificationMeta": {
-            "status": "unverified",
-            "source": "manual-input",
-            "toleranceMm": 80,
-            "sourceNote": "20261113最小布局纠错：条件式轻隔墙设计，承托/基层/结构身份/防潮/实际净高未知；仅在原模型楼面投影内，不借栏杆承重，非实测/施工批准。"
-          }
-        },
-        {
-          "id": "W-B1-L04",
-          "floorId": "B1",
-          "name": "R01 条件式独立轻隔墙 W-B1-L04",
-          "kind": "straight",
-          "geometryType": "line",
-          "start": {
-            "x": 6897.855079008059,
-            "y": 2600
-          },
-          "end": {
-            "x": 5656.984183079433,
-            "y": 2600
-          },
-          "thickness": 90,
-          "height": 2800,
-          "length": 1240.870895928626,
-          "surfaceFinish": {
-            "material": "mineralPaint",
-            "name": "D01 米灰低反光矿物墙面推荐",
-            "baseColor": "#d2cfc7",
-            "textureAccent": "#c6c3bc",
-            "roughness": 0.92,
-            "textureScale": 1.2,
-            "materialToken": "warmWhiteMineral",
-            "materialRole": "wallBase"
-          },
-          "verificationMeta": {
-            "status": "unverified",
-            "source": "manual-input",
-            "toleranceMm": 80,
-            "sourceNote": "20261113最小布局纠错：条件式轻隔墙设计，承托/基层/结构身份/防潮/实际净高未知；仅在原模型楼面投影内，不借栏杆承重，非实测/施工批准。"
-          },
-          "finishTrimFlushRanges": [
-            {
-              "startOffsetMm": 1190.870895928626,
-              "endOffsetMm": 1240.870895928626,
-              "side": "right",
-              "sourceObjectId": "D-B1-GUEST-R01",
-              "note": "R06迁移：按当前L04末端保留真实50mm收口段；只将南侧低位饰条凸出收至墙芯南面。旧1250..1300绝对偏移已失效，本轮重新核实际门叶/把手/饰条，不继承旧P1证书。"
-            }
-          ]
-        },
-        {
-          "id": "W-B1-L05",
-          "floorId": "B1",
-          "name": "R01 条件式独立轻隔墙 W-B1-L05",
-          "kind": "straight",
-          "geometryType": "line",
-          "start": {
-            "x": 6897.855079008059,
-            "y": 2600
-          },
-          "end": {
-            "x": 6897.855079008059,
-            "y": 3567.371
-          },
-          "thickness": 90,
-          "height": 2800,
-          "length": 967.3710000000001,
-          "surfaceFinish": {
-            "material": "mineralPaint",
-            "name": "D01 米灰低反光矿物墙面推荐",
-            "baseColor": "#d2cfc7",
-            "textureAccent": "#c6c3bc",
-            "roughness": 0.92,
-            "textureScale": 1.2,
-            "materialToken": "warmWhiteMineral",
-            "materialRole": "wallBase"
-          },
-          "verificationMeta": {
-            "status": "unverified",
-            "source": "manual-input",
-            "toleranceMm": 80,
-            "sourceNote": "20261113最小布局纠错：条件式轻隔墙设计，承托/基层/结构身份/防潮/实际净高未知；仅在原模型楼面投影内，不借栏杆承重，非实测/施工批准。"
-          }
-        },
-        {
-          "id": "W-B1-L06",
-          "floorId": "B1",
-          "name": "R01 条件式独立轻隔墙 W-B1-L06",
-          "kind": "straight",
-          "geometryType": "line",
-          "start": {
-            "x": 8045.728428383278,
-            "y": 3567.371
-          },
-          "end": {
-            "x": 6897.855079008059,
-            "y": 3567.371
-          },
-          "thickness": 90,
-          "height": 2800,
-          "length": 1147.8733493752184,
-          "surfaceFinish": {
-            "material": "mineralPaint",
-            "name": "D01 米灰低反光矿物墙面推荐",
-            "baseColor": "#d2cfc7",
-            "textureAccent": "#c6c3bc",
-            "roughness": 0.92,
-            "textureScale": 1.2,
-            "materialToken": "warmWhiteMineral",
-            "materialRole": "wallBase"
-          },
-          "verificationMeta": {
-            "status": "unverified",
-            "source": "manual-input",
-            "toleranceMm": 80,
-            "sourceNote": "20261113最小布局纠错：条件式轻隔墙设计，承托/基层/结构身份/防潮/实际净高未知；仅在原模型楼面投影内，不借栏杆承重，非实测/施工批准。"
-          }
+          "material": "glass",
+          "barrierType": "railing",
+          "openness": 0.88
         }
       ],
       "rooms": [
@@ -36788,39 +36520,36 @@
           "id": "ROOM-B1-001",
           "floorId": "B1",
           "roomNumber": "R-B1-001",
-          "name": "独立盥洗卫生间（无淋浴）",
+          "name": "北侧折入区",
           "spaceType": "Room",
           "geometryType": "polygon",
           "boundary": [
             {
-              "x": 8045.728428383278,
-              "y": 1784.935364768358
+              "x": 6440,
+              "y": 1127.371
             },
             {
-              "x": 8045.728428383278,
-              "y": 496.3386651501696
+              "x": 7980,
+              "y": 1127.371
             },
             {
-              "x": 5992.728428383278,
-              "y": 496.3386651501696
+              "x": 7980,
+              "y": 3567.371
             },
             {
-              "x": 5992.728428383278,
-              "y": 1784.935364768358
+              "x": 6440,
+              "y": 3567.371
             }
           ],
-          "area": 2645489.0243161405,
+          "area": 3757600.0000000037,
           "sourceWallIds": [
             "W-B1-001",
-            "W-B1-015",
-            "W-B1-016",
             "W-B1-003"
           ],
           "verificationMeta": {
-            "status": "unverified",
-            "source": "manual-input",
-            "toleranceMm": 80,
-            "sourceNote": "20261113最小布局纠错：条件式轻隔墙设计，承托/基层/结构身份/防潮/实际净高未知；仅在原模型楼面投影内，不借栏杆承重，非实测/施工批准。"
+            "status": "estimated",
+            "source": "visual-estimate",
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。开放区域分界用于显示地面，不代表新增隔墙。"
           },
           "surfaceFinishes": {
             "floor": {
@@ -36854,50 +36583,37 @@
           "id": "ROOM-B1-002",
           "floorId": "B1",
           "roomNumber": "R-B1-002",
-          "name": "半开敞客房 / 家庭储备",
+          "name": "北侧开放区",
           "spaceType": "Room",
           "geometryType": "polygon",
           "boundary": [
             {
-              "x": 5992.728428383278,
-              "y": 1784.935364768358
+              "x": 2150,
+              "y": -892.629
             },
             {
-              "x": 5992.728428383278,
-              "y": 496.3386651501696
+              "x": 6440,
+              "y": -892.629
             },
             {
-              "x": 2159.5828812920827,
-              "y": 496.3386651501696
-            },
-            {
-              "x": 2159.5828812920827,
+              "x": 6440,
               "y": 3567.371
             },
             {
-              "x": 5656.984183079433,
+              "x": 2150,
               "y": 3567.371
-            },
-            {
-              "x": 5656.984183079433,
-              "y": 1784.935364768358
             }
           ],
-          "area": 11173271.412149176,
+          "area": 19133400.000000004,
           "sourceWallIds": [
             "W-B1-002",
-            "W-B1-004",
-            "W-B1-014",
-            "W-B1-L01",
-            "W-B1-L02",
-            "W-B1-L03",
-            "W-B1-015"
+            "W-B1-NW-RETURN",
+            "W-B1-004"
           ],
           "verificationMeta": {
-            "status": "unverified",
-            "source": "manual-input",
-            "toleranceMm": 80,
-            "sourceNote": "20261113最小布局纠错：条件式轻隔墙设计，承托/基层/结构身份/防潮/实际净高未知；仅在原模型楼面投影内，不借栏杆承重，非实测/施工批准。"
+            "status": "estimated",
+            "source": "visual-estimate",
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。开放区域分界用于显示地面，不代表新增隔墙。"
           },
           "surfaceFinishes": {
             "floor": {
@@ -36931,138 +36647,36 @@
           "id": "ROOM-B1-003",
           "floorId": "B1",
           "roomNumber": "R-B1-003",
-          "name": "走廊",
+          "name": "挑空北侧回廊",
           "spaceType": "Room",
           "geometryType": "polygon",
           "boundary": [
             {
-              "x": 5666.960727885555,
-              "y": 5890.894899886162
-            },
-            {
-              "x": 5729.719727885555,
-              "y": 6000.945899886162
-            },
-            {
-              "x": 5799.541727885555,
-              "y": 6106.656899886161
-            },
-            {
-              "x": 5864.529121412057,
-              "y": 6192.29020292594
-            },
-            {
-              "x": 7708.784254334965,
-              "y": 6192.29020292594
-            },
-            {
-              "x": 7825.169041133056,
-              "y": 6042.229
-            },
-            {
-              "x": 7642.571,
-              "y": 6042.229
+              "x": 2150,
+              "y": 3567.371
             },
             {
               "x": 7642.571,
               "y": 3567.371
             },
             {
-              "x": 8045.728428383278,
-              "y": 3567.371
+              "x": 7642.571,
+              "y": 5107.371
             },
             {
-              "x": 6063.299727885555,
-              "y": 3567.330899886162
-            },
-            {
-              "x": 5973.241727885554,
-              "y": 3656.4348998861633
-            },
-            {
-              "x": 5889.204727885555,
-              "y": 3751.2388998861634
-            },
-            {
-              "x": 5811.547727885554,
-              "y": 3851.334899886163
-            },
-            {
-              "x": 5740.603727885555,
-              "y": 3956.2958998861623
-            },
-            {
-              "x": 5676.676727885555,
-              "y": 4065.6728998861627
-            },
-            {
-              "x": 5620.039727885556,
-              "y": 4178.995899886161
-            },
-            {
-              "x": 5570.935727885555,
-              "y": 4295.780899886163
-            },
-            {
-              "x": 5529.574727885556,
-              "y": 4415.527899886162
-            },
-            {
-              "x": 5496.134727885554,
-              "y": 4537.722899886162
-            },
-            {
-              "x": 5470.757727885555,
-              "y": 4661.843899886163
-            },
-            {
-              "x": 5453.553727885555,
-              "y": 4787.357899886162
-            },
-            {
-              "x": 5444.594727885555,
-              "y": 4913.728899886161
-            },
-            {
-              "x": 5443.920727885554,
-              "y": 5040.415899886163
-            },
-            {
-              "x": 5451.533727885555,
-              "y": 5166.874899886162
-            },
-            {
-              "x": 5467.400727885555,
-              "y": 5292.565899886163
-            },
-            {
-              "x": 5491.454727885555,
-              "y": 5416.949899886163
-            },
-            {
-              "x": 5523.591727885556,
-              "y": 5539.493899886163
-            },
-            {
-              "x": 5563.675727885555,
-              "y": 5659.673899886161
-            },
-            {
-              "x": 5611.532727885555,
-              "y": 5776.974899886162
+              "x": 2150,
+              "y": 5107.371
             }
           ],
-          "area": 5357349.12071837,
+          "area": 8458559.34,
           "sourceWallIds": [
-            "W-B1-014",
-            "AW-B1-014",
-            "W-B1-012"
+            "W-B1-004",
+            "W-B1-014"
           ],
           "verificationMeta": {
             "status": "estimated",
-            "source": "manual-input",
-            "sourceNote": "R03已认可讨论目标的模型候选；原弧参数保留，边界与面积是设计推导，非现场实测，结构/高程/局部闭合另核。 R06共享外壳映射及旧夹层设计重布局；非B1独立图纸。轴界面积非净面积，楼板/承托/标高另核。",
-            "toleranceMm": 80
+            "source": "visual-estimate",
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。开放区域分界用于显示地面，不代表新增隔墙。"
           },
           "surfaceFinishes": {
             "floor": {
@@ -37125,51 +36739,37 @@
           "id": "ROOM-B1-004",
           "floorId": "B1",
           "roomNumber": "R-B1-004",
-          "name": "活动区",
+          "name": "艺术回廊",
           "spaceType": "Room",
           "geometryType": "polygon",
           "boundary": [
             {
-              "x": 11050,
-              "y": 9086.328531244806
-            },
-            {
-              "x": 11050,
+              "x": 5500,
               "y": 6042.229
             },
             {
-              "x": 7825.169041133056,
+              "x": 7642.571,
               "y": 6042.229
             },
             {
-              "x": 7708.784254334965,
-              "y": 6192.29020292594
+              "x": 7642.571,
+              "y": 10897.371
             },
             {
-              "x": 2625.181111228194,
-              "y": 6192.29020292594
-            },
-            {
-              "x": 2625.181111228194,
-              "y": 9086.328531244806
+              "x": 5500,
+              "y": 10897.371
             }
           ],
-          "area": 24874403.206725348,
+          "area": 10402486.450081993,
           "sourceWallIds": [
-            "W-B1-005",
-            "W-B1-007",
             "W-B1-009",
-            "W-B1-010",
-            "W-B1-012",
             "W-B1-013",
-            "W-B1-R01-E",
-            "W-B1-R01-S"
+            "W-B1-012"
           ],
           "verificationMeta": {
             "status": "estimated",
-            "source": "manual-input",
-            "sourceNote": "R02：用户已选右尾2250mm（X6650→8900），仅长度确定。现场板边/临空高差/锚固与承载未证；1100高90厚沿源显示，不是实测或施工许可。未合模。 R06共享外壳映射及旧夹层设计重布局；非B1独立图纸。轴界面积非净面积，楼板/承托/标高另核。",
-            "toleranceMm": 80
+            "source": "visual-estimate",
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。开放区域分界用于显示地面，不代表新增隔墙。"
           },
           "surfaceFinishes": {
             "floor": {
@@ -37267,58 +36867,36 @@
           "id": "ROOM-B1-006",
           "floorId": "B1",
           "roomNumber": "R-B1-006",
-          "name": "独立洗衣家政房",
+          "name": "东侧与南井",
           "spaceType": "Room",
           "geometryType": "polygon",
           "boundary": [
             {
-              "x": 6897.855079008059,
-              "y": 3567.371
+              "x": 7642.571,
+              "y": 6042.229
+            },
+            {
+              "x": 11050,
+              "y": 6042.229
+            },
+            {
+              "x": 11050,
+              "y": 10897.371
             },
             {
               "x": 7642.571,
-              "y": 3567.371
-            },
-            {
-              "x": 8045.728428383278,
-              "y": 3567.371
-            },
-            {
-              "x": 8045.728428383278,
-              "y": 1784.935364768358
-            },
-            {
-              "x": 5992.728428383278,
-              "y": 1784.935364768358
-            },
-            {
-              "x": 5656.984183079433,
-              "y": 1784.935364768358
-            },
-            {
-              "x": 5656.984183079433,
-              "y": 2600
-            },
-            {
-              "x": 6897.855079008059,
-              "y": 2600
+              "y": 10897.371
             }
           ],
-          "area": 3057400.3468187163,
+          "area": 16543551.649918005,
           "sourceWallIds": [
-            "W-B1-003",
-            "W-B1-016",
-            "W-B1-L01",
-            "W-B1-L02",
-            "W-B1-L04",
-            "W-B1-L05",
-            "W-B1-L06"
+            "W-B1-007",
+            "W-B1-009"
           ],
           "verificationMeta": {
-            "status": "unverified",
-            "source": "manual-input",
-            "toleranceMm": 80,
-            "sourceNote": "20261113最小布局纠错：条件式轻隔墙设计，承托/基层/结构身份/防潮/实际净高未知；仅在原模型楼面投影内，不借栏杆承重，非实测/施工批准。"
+            "status": "estimated",
+            "source": "visual-estimate",
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。开放区域分界用于显示地面，不代表新增隔墙。"
           },
           "surfaceFinishes": {
             "floor": {
@@ -37352,38 +36930,35 @@
           "id": "ROOM-B1-007",
           "floorId": "B1",
           "roomNumber": "R-B1-007",
-          "name": "公共入口前室（外侧留空）",
+          "name": "楼梯前区",
           "spaceType": "Room",
           "geometryType": "polygon",
           "boundary": [
             {
-              "x": 6897.855079008059,
-              "y": 3567.371
+              "x": 5500,
+              "y": 5107.371
             },
             {
-              "x": 6897.855079008059,
-              "y": 2600
+              "x": 7642.571,
+              "y": 5107.371
             },
             {
-              "x": 5656.984183079433,
-              "y": 2600
+              "x": 7642.571,
+              "y": 6042.229
             },
             {
-              "x": 5656.984183079433,
-              "y": 3567.371
+              "x": 5500,
+              "y": 6042.229
             }
           ],
-          "area": 1200382.519465371,
+          "area": 2002999.6399179995,
           "sourceWallIds": [
-            "W-B1-L04",
-            "W-B1-L03",
-            "W-B1-L05"
+            "W-B1-013"
           ],
           "verificationMeta": {
-            "status": "unverified",
-            "source": "manual-input",
-            "toleranceMm": 80,
-            "sourceNote": "20261113最小布局纠错：条件式轻隔墙设计，承托/基层/结构身份/防潮/实际净高未知；仅在原模型楼面投影内，不借栏杆承重，非实测/施工批准。"
+            "status": "estimated",
+            "source": "visual-estimate",
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。开放区域分界用于显示地面，不代表新增隔墙。"
           },
           "surfaceFinishes": {
             "floor": {
@@ -37501,92 +37076,97 @@
           }
         }
       ],
-      "columns": [],
-      "fences": [],
-      "outdoorSurfaces": [],
-      "doors": [
+      "columns": [
         {
-          "id": "D-B1-001",
+          "id": "COL-B1-001",
           "floorId": "B1",
-          "name": "R01 盥洗门｜浴侧全行程移门850洞口",
-          "geometryType": "line",
-          "hostId": "W-B1-016",
-          "hostType": "wall",
-          "positionOnWall": 0.2802868972235753,
-          "width": 850,
-          "height": 2100,
-          "openDirection": "leftIn",
+          "name": "A 柱 · L 形 790 × 650",
+          "geometryType": "point",
+          "columnType": "polygon",
+          "center": {
+            "x": 5075,
+            "y": 9132.371
+          },
+          "outline": [
+            {
+              "x": 4680,
+              "y": 8807.371
+            },
+            {
+              "x": 5470,
+              "y": 8807.371
+            },
+            {
+              "x": 5470,
+              "y": 9457.371
+            },
+            {
+              "x": 5050,
+              "y": 9457.371
+            },
+            {
+              "x": 5050,
+              "y": 9107.371
+            },
+            {
+              "x": 4680,
+              "y": 9107.371
+            }
+          ],
+          "radius": 395,
+          "height": 2800,
+          "material": "unknown",
+          "editable": true,
+          "removable": true,
           "verificationMeta": {
-            "status": "unverified",
-            "source": "manual-input",
-            "toleranceMm": 80,
-            "sourceNote": "20261113最小布局纠错：条件式轻隔墙设计，承托/基层/结构身份/防潮/实际净高未知；仅在原模型楼面投影内，不借栏杆承重，非实测/施工批准。"
-          },
-          "operation": "sliding",
-          "visual": {
-            "style": "standard",
-            "woodColor": "#918e87",
-            "frameColor": "#8a8174",
-            "hardwareColor": "#8a6844",
-            "leafCount": 1
-          },
-          "material": "solid"
-        },
-        {
-          "id": "D-B1-LAUNDRY-R01",
-          "floorId": "B1",
-          "name": "R01 洗衣门｜向前室开启900洞口",
-          "geometryType": "line",
-          "hostId": "W-B1-L04",
-          "hostType": "wall",
-          "positionOnWall": 0.40294280544457195,
-          "width": 900,
-          "height": 2100,
-          "openDirection": "leftOut",
-          "operation": "swing",
-          "material": "solid",
-          "visual": {
-            "style": "standard",
-            "woodColor": "#918e87",
-            "frameColor": "#8a8174",
-            "hardwareColor": "#8a6844",
-            "leafCount": 1
-          },
-          "verificationMeta": {
-            "status": "unverified",
-            "source": "manual-input",
-            "toleranceMm": 80,
-            "sourceNote": "20261113最小布局纠错：条件式轻隔墙设计，承托/基层/结构身份/防潮/实际净高未知；仅在原模型楼面投影内，不借栏杆承重，非实测/施工批准。"
+            "status": "estimated",
+            "source": "visual-estimate",
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。沿用本层模型高度，柱形取自图示，柱芯及承载关系未核。"
           }
         },
         {
-          "id": "D-B1-GUEST-R01",
+          "id": "COL-B1-002",
           "floorId": "B1",
-          "name": "R01 客房门｜向客房开启900洞口",
-          "geometryType": "line",
-          "hostId": "W-B1-L03",
-          "hostType": "wall",
-          "positionOnWall": 0.4961901896997119,
-          "width": 900,
-          "height": 2100,
-          "openDirection": "rightIn",
-          "operation": "swing",
-          "material": "solid",
-          "visual": {
-            "style": "standard",
-            "woodColor": "#918e87",
-            "frameColor": "#8a8174",
-            "hardwareColor": "#8a6844",
-            "leafCount": 1
+          "name": "B 柱 · 矩形 610 × 420",
+          "geometryType": "point",
+          "columnType": "polygon",
+          "center": {
+            "x": 8265,
+            "y": 9017.371
           },
+          "outline": [
+            {
+              "x": 7960,
+              "y": 8807.371
+            },
+            {
+              "x": 8570,
+              "y": 8807.371
+            },
+            {
+              "x": 8570,
+              "y": 9227.371
+            },
+            {
+              "x": 7960,
+              "y": 9227.371
+            }
+          ],
+          "radius": 305,
+          "height": 2800,
+          "material": "unknown",
+          "editable": true,
+          "removable": true,
           "verificationMeta": {
-            "status": "unverified",
-            "source": "manual-input",
-            "toleranceMm": 80,
-            "sourceNote": "20261113最小布局纠错：条件式轻隔墙设计，承托/基层/结构身份/防潮/实际净高未知；仅在原模型楼面投影内，不借栏杆承重，非实测/施工批准。"
+            "status": "estimated",
+            "source": "visual-estimate",
+            "sourceNote": "02 户地下平面图测，按梯间东北内角对齐。原梯、平台和洞口不变。非实测。沿用本层模型高度，柱形取自图示，柱芯及承载关系未核。"
           }
         }
       ],
+      "fences": [],
+      "outdoorSurfaces": [],
+      "doors": [],
       "windows": [],
       "bayWindows": [],
       "skylights": [
@@ -37614,7 +37194,9 @@
             "source": "visual-estimate",
             "toleranceMm": 150,
             "sourceNote": " R06沿同一北宿主边重布中心，开口真宽深不同比缩；没有B1原图，不新增已实施/交付断言。 R08纠正R06误套同一北宿主：本窗实际注册W-B1-002；原宿主站位同比，法向偏距不缩，800×560×120不变；首北窗为避回墙端另留50推定收边。属当前设计候选，未确认交付洞口/楼板结构或电动安装。 R12跨层审计：上层1F楼面投影遮挡及与YARD北690/南730历史表示差未解决；本窗保原R08物理位置/尺寸作为设计定位参照，未确认贯通采光构造。"
-          }
+          },
+          "hidden": true,
+          "visible": false
         },
         {
           "id": "SKY-B1-W002-002",
@@ -37640,7 +37222,9 @@
             "source": "visual-estimate",
             "toleranceMm": 150,
             "sourceNote": " R06沿同一北宿主边重布中心，开口真宽深不同比缩；没有B1原图，不新增已实施/交付断言。 R08纠正R06误套同一北宿主：本窗实际注册W-B1-002；原宿主站位同比，法向偏距不缩，800×560×120不变；首北窗为避回墙端另留50推定收边。属当前设计候选，未确认交付洞口/楼板结构或电动安装。 R12跨层审计：上层1F楼面投影遮挡及与YARD北690/南730历史表示差未解决；本窗保原R08物理位置/尺寸作为设计定位参照，未确认贯通采光构造。"
-          }
+          },
+          "hidden": true,
+          "visible": false
         },
         {
           "id": "SKY-B1-W002-003",
@@ -37666,7 +37250,9 @@
             "source": "visual-estimate",
             "toleranceMm": 150,
             "sourceNote": " R06沿同一北宿主边重布中心，开口真宽深不同比缩；没有B1原图，不新增已实施/交付断言。 R08纠正R06误套同一北宿主：本窗实际注册W-B1-002；原宿主站位同比，法向偏距不缩，800×560×120不变；首北窗为避回墙端另留50推定收边。属当前设计候选，未确认交付洞口/楼板结构或电动安装。 R12跨层审计：上层1F楼面投影遮挡及与YARD北690/南730历史表示差未解决；本窗保原R08物理位置/尺寸作为设计定位参照，未确认贯通采光构造。"
-          }
+          },
+          "hidden": true,
+          "visible": false
         },
         {
           "id": "SKY-B1-W009-001",
@@ -37692,7 +37278,9 @@
             "source": "visual-estimate",
             "toleranceMm": 150,
             "sourceNote": " R06沿同一北宿主边重布中心，开口真宽深不同比缩；没有B1原图，不新增已实施/交付断言。 R08纠正R06误套同一北宿主：本窗实际注册W-B1-009；原宿主站位同比，法向偏距不缩，800×560×120不变；首北窗为避回墙端另留50推定收边。属当前设计候选，未确认交付洞口/楼板结构或电动安装。 R12跨层审计：上层1F楼面投影遮挡及与YARD北690/南730历史表示差未解决；本窗保原R08物理位置/尺寸作为设计定位参照，未确认贯通采光构造。"
-          }
+          },
+          "hidden": true,
+          "visible": false
         },
         {
           "id": "SKY-B1-W009-002",
@@ -37718,11 +37306,106 @@
             "source": "visual-estimate",
             "toleranceMm": 150,
             "sourceNote": " R06沿同一北宿主边重布中心，开口真宽深不同比缩；没有B1原图，不新增已实施/交付断言。 R08纠正R06误套同一北宿主：本窗实际注册W-B1-009；原宿主站位同比，法向偏距不缩，800×560×120不变；首北窗为避回墙端另留50推定收边。属当前设计候选，未确认交付洞口/楼板结构或电动安装。 R12跨层审计：上层1F楼面投影遮挡及与YARD北690/南730历史表示差未解决；本窗保原R08物理位置/尺寸作为设计定位参照，未确认贯通采光构造。"
-          }
+          },
+          "hidden": true,
+          "visible": false
         }
       ],
       "outdoors": [],
-      "outdoorZones": []
+      "outdoorZones": [],
+      "basementPlan": {
+        "innerBoundary": [
+          {
+            "x": 2260,
+            "y": -782.629
+          },
+          {
+            "x": 6330,
+            "y": -782.629
+          },
+          {
+            "x": 6330,
+            "y": 1237.371
+          },
+          {
+            "x": 7870,
+            "y": 1237.371
+          },
+          {
+            "x": 7870,
+            "y": 3677.371
+          },
+          {
+            "x": 10940,
+            "y": 3677.371
+          },
+          {
+            "x": 10940,
+            "y": 10787.371
+          },
+          {
+            "x": 2260,
+            "y": 10787.371
+          }
+        ],
+        "voidBoundary": [
+          {
+            "x": 2260,
+            "y": 5107.371
+          },
+          {
+            "x": 5500,
+            "y": 5107.371
+          },
+          {
+            "x": 5500,
+            "y": 8777.371
+          },
+          {
+            "x": 4650,
+            "y": 8777.371
+          },
+          {
+            "x": 4650,
+            "y": 9487.371
+          },
+          {
+            "x": 5500,
+            "y": 9487.371
+          },
+          {
+            "x": 5500,
+            "y": 10787.371
+          },
+          {
+            "x": 2260,
+            "y": 10787.371
+          }
+        ],
+        "registration": "北上东右，内角 X10940 / Y3677.371 对齐楼梯北墙与东墙。墙厚沿用 220 mm，图测待核。",
+        "southWell": [
+          {
+            "x": 2260,
+            "y": 9057.371
+          },
+          {
+            "x": 10940,
+            "y": 9057.371
+          },
+          {
+            "x": 10940,
+            "y": 10787.371
+          },
+          {
+            "x": 2260,
+            "y": 10787.371
+          }
+        ],
+        "origin": {
+          "x": 2260,
+          "y": -782.629
+        }
+      }
     },
     "1F": {
       "floorId": "1F",
@@ -39597,8 +39280,8 @@
           },
           "finishTrimFlushRanges": [
             {
-              "startOffsetMm": 675.245,
-              "endOffsetMm": 2277.245,
+              "startOffsetMm": 873.8349834690343,
+              "endOffsetMm": 2475.8349834690343,
               "side": "right",
               "sourceObjectId": "furn-2f-master-bay-bench-001",
               "note": "R12仅指定新实体接触段齐平装饰线；墙芯/对侧/区间外保持，不缩柜间/身体。 R09当前宿主重绑：按BW-2F-002实际洞口中心×本墙当前长度，1600安装口两侧各1mm设计让缝；仅该侧凸出装饰线局部齐平，墙芯/窗/坐榻尺寸、对侧与区间外保持。原旧轴偏移区间只保历史，不作新定位。待新位置native三态交对复核。"

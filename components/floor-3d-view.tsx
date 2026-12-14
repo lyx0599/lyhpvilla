@@ -4559,6 +4559,17 @@ function ColumnMesh({
   const height = Math.max(0.2, column.height * MM_TO_M);
   const showroomStone = column.visualStyle === "showroomLightStone";
   const concealed = column.visualStyle === "concealedByFinish";
+  if (column.outline?.length) {
+    const shape = new THREE.Shape(column.outline.map(p => toShapePoint(p, structure)));
+    return <mesh name={column.id} userData={{auditEntityId:column.id,auditKind:"column"}}
+      castShadow receiveShadow rotation={[-Math.PI/2,0,0]}
+      onClick={e=>{e.stopPropagation();onSelect(column.id);}}
+      onPointerOver={e=>{e.stopPropagation();onHover(column.id);}}
+      onPointerOut={e=>{e.stopPropagation();onClearHover(column.id);}}>
+      <extrudeGeometry args={[shape,{depth:height,bevelEnabled:false}]}/>
+      <meshStandardMaterial color={selected ? "#2563eb" : "#b7ab96"} roughness={0.8}/>
+    </mesh>;
+  }
   const tableColumn = column.id === "COL-B2-001";
   const stairColumn = column.id === "COL-B2-002";
   const revealCount = tableColumn ? 4 : 6;
@@ -11583,7 +11594,7 @@ function Floor3DScene({
       {houseStructure.floorId==='1F'&&<R15Proxies furniture={furniture}/>} 
       {houseStructure.floorId==='B2'&&!hasB2SpaceFurniture('furn-b2-study-handwash-001')&&<B2WestPeople/>}
       {houseStructure.floorId==='B2'&&!hasB2SpaceFurniture('furn-b2-study-handwash-001')&&<B2FullDesignLayer/>}
-      {houseStructure.floorId==='B2'&&<Area6623Roof/>}
+      {houseStructure.floorId==='B2'&&!houseStructure.basementPlan&&<Area6623Roof/>}
       <LocalClippingController />
       <RenderToneMapping presentationMode={presentationMode} mobilePresentationMode={mobilePresentationMode} mobileQuality={mobileQuality} exposure={toneMappingExposure} staticPreview={staticPreview} />
       <SceneReflectionEnvironment presentationMode={presentationMode} intensity={reflectionEnvironmentIntensity} />
@@ -14235,7 +14246,7 @@ export function Floor3DView({
       data-render-preflight-errors={currentRenderPreflight.errorCount}
       data-render-preflight-warnings={currentRenderPreflight.warningCount}
     >
-      {['B1','1F','YARD'].includes(floor.id)&&houseStructuresByFloor.B1?.skylights.some(w=>w.verificationMeta?.status==='unverified')&&<div className="pointer-events-none absolute bottom-2 left-2 z-20 max-w-md rounded bg-white/95 px-3 py-1 text-xs text-[#883971]" data-testid="unadopted-cross-floor-skylight-note">洋红线框仅为采光定位参照：构造未采用，非已实施窗；跨层通光关系待核。</div>}
+      {['B1','1F','YARD'].includes(floor.id)&&houseStructuresByFloor.B1?.skylights.some(w=>!w.hidden&&w.verificationMeta?.status==='unverified')&&<div className="pointer-events-none absolute bottom-2 left-2 z-20 max-w-md rounded bg-white/95 px-3 py-1 text-xs text-[#883971]" data-testid="unadopted-cross-floor-skylight-note">洋红线框仅为采光定位参照：构造未采用，非已实施窗；跨层通光关系待核。</div>}
       <Canvas
         // Keep the renderer and its GPU resource identity stable while the
         // user switches floors. The scene contents can update in-place; a

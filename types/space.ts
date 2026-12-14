@@ -1232,7 +1232,8 @@ export type HouseColumn = SyncObjectState & VerificationState & {
   floorId: FloorId;
   name: string;
   geometryType: "point";
-  columnType: "cylindrical";
+  columnType: "cylindrical" | "polygon";
+  outline?: MmPoint[];
   center: MmPoint;
   radius: number;
   height: number;
@@ -1263,6 +1264,7 @@ export type HouseStructureObject =
   | OutdoorZone;
 
 export type HouseStructure = {
+  basementPlan?: { origin: MmPoint; innerBoundary: MmPoint[]; voidBoundary: MmPoint[]; southWell: MmPoint[]; registration: string };
   floorId: FloorId;
   /** Canonical storey height. Falls back to the dominant real wall height for legacy data. */
   storyHeightMm?: number;

@@ -9,7 +9,7 @@ import {buildModelInspectionCameras} from '../lib/model-inspection-cameras.ts';
 import {getModelDisplayBounds,getDisplayPercentBounds} from '../lib/model-display-bounds.ts';
 const read=p=>JSON.parse(fs.readFileSync(new URL(p,import.meta.url)));
 const bytes=fs.readFileSync(new URL('../data/default-workspace.json',import.meta.url)),m=JSON.parse(bytes);
-if(m.defaultWorkspaceRevision==='UNIT02-20261214-PLAN-DIMENSIONS'){
+if(m.defaultWorkspaceRevision==='UNIT02-20261214-FOUR-FLOOR-DIMENSIONS'){
   const {verify}=await import('./unit02-dimensions-release.mjs');
   verify();
   process.exit(0);

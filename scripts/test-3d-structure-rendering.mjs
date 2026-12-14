@@ -54,13 +54,23 @@ assert.deepEqual(
   "Ordinary 3D windows must keep their real height and derived sill."
 );
 
-const b1 = workspace.houseStructuresByFloor.B1;
-const b1Door = b1.doors.find((door) => door.hostId === "W-B1-016");
-assert.ok(b1Door, "B1 W-B1-016 door fixture must exist.");
-assert.ok(renderedOpeningIds.includes(b1Door.id), "B1 W-B1-016 door must create a visible 3D wall opening.");
+// The two service rooms in the old north wing are not part of the new shell.
+const currentB1 = workspace.houseStructuresByFloor.B1;
+assert.ok(!currentB1.walls.some(w=>w.id==='W-B1-016'||w.kind==='arc'));
+assert.deepEqual(currentB1.columns.map(c=>c.outline), workspace.houseStructuresByFloor.B2.columns.map(c=>c.outline));
+assert.deepEqual(currentB1.columns.map(c=>c.outline.length),[6,4]);
+assert.ok(renderedOpeningIds.includes('D-B2-001'));
+assert.equal(currentB1.basementPlan.voidBoundary[1].x-currentB1.basementPlan.origin.x,3240);
 
-// Current opening coverage is checked above. The following1250mm storage regression belongs to the immutable older release.
+// Keep the original hosted door regression with the matching historical layout.
 const historicalWorkspace=readHistoricalWorkspace();
+const b1 = historicalWorkspace.houseStructuresByFloor.B1;
+const b1Door = b1.doors.find(door=>door.hostId==='W-B1-016');
+assert.ok(b1Door, "B1 W-B1-016 door fixture must exist.");
+const host=b1.walls.find(w=>w.id===b1Door.hostId);
+const panels=getHostedOpeningCuts(b1,host.id,'wall',Math.hypot(host.end.x-host.start.x,host.end.y-host.start.y),host.height);
+assert.ok(panels.some(p=>p.id===b1Door.id), "B1 W-B1-016 door must create a visible 3D wall opening.");
+
 const b2 = historicalWorkspace.houseStructuresByFloor.B2;
 assert.equal(b2.walls.some((wall) => wall.id === "W-B2-009"), false, "The user-confirmed nonexistent B2 Wall 009 must stay removed.");
 assert.ok(b2.walls.some((wall) => wall.id === "W-B2-STORAGE-001"), "The under-stair storage east partition must render.");

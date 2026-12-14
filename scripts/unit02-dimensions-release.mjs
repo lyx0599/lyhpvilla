@@ -8,7 +8,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 
 export const root=fileURLToPath(new URL('../',import.meta.url));
-export const revision='UNIT02-20261214-PLAN-DIMENSIONS';
+export const revision='UNIT02-20261214-FOUR-FLOOR-DIMENSIONS';
 export const lockPath='scripts/fixtures/unit02-20261214-dimensions.lock.json';
 export const parent='875a948faa307145b82dcda399d587c4f19902ff';
 const parentCatalog='745a64a4a31f905dc4a28ff4b75bc0b1694526ebe1757982e6b6259929f0c28b';
@@ -18,7 +18,7 @@ const archiveHash='170a901cfcc92f446d11b562fa3b5098cdd4d502da3e324986096fd4c1a33
 const modelPath='data/default-workspace.json';
 const plans='public/unit02-dimensions/';
 const levels=['B2','B1','1F','2F','YARD'];
-const protectedModelHash='1eabcd1008801bd1bb73514c0731dd81b6ecf6968ad829a5ca2def1ef9914787';
+const protectedModelHash='980be97b0f46d98c93d3a70daffd833a327a8338b6b2848fbde31848a1ebaf4f';
 export const sha=bytes=>createHash('sha256').update(bytes).digest('hex');
 const digest=data=>sha(JSON.stringify(data));
 const stable=value=>JSON.stringify(value,(_k,v)=>v&&typeof v==='object'&&!Array.isArray(v)
@@ -88,7 +88,7 @@ function checkModel(m){
   assert.equal(new Set(m.furniture.map(f=>f.id)).size,111);
   assert.ok(m.furniture.every(f=>f.position.flipX===true),'Missing 02 furniture reflection');
   assert.equal(immutableModel(m),protectedModelHash,
-    'R12 furniture, B1/B2, yard, stairs, coordinates or other protected fields changed');
+    'Reviewed inventory, basement, yard, stair or reference data changed');
   const mirror=json('data/unit02-mirror.json');
   assert.ok(mirror.enabled && mirror.axisPlanXmm===6000 && mirror.targetFrame==='unit02-world');
   for(const id of levels){
@@ -111,6 +111,14 @@ function checkModel(m){
       assert.deepEqual(r.boundary,h.rooms.find(x=>x.id===r.roomId)?.boundary,'Ceiling mismatch: '+r.roomId);
     }
   }
+  const [b1,b2]=['B1','B2'].map(k=>m.houseStructuresByFloor[k]);
+  assert.deepEqual(b1.basementPlan,b2.basementPlan);
+  assert.deepEqual(b1.columns.map(c=>c.outline),b2.columns.map(c=>c.outline));
+  assert.deepEqual(b1.columns.map(c=>c.outline.length),[6,4]);
+  assert.deepEqual(b1.walls.filter(w=>w.barrierType==='railing'&&w.start.x===w.end.x).map(w=>w.start.x),[5500,5500]);
+  assert.ok(b1.walls.every(w=>w.kind!=='arc'));
+  const slab=json('data/b1-reflow-floor.json');
+  for(const room of b1.rooms)assert.ok(slab.rooms[room.id].positions.length>=9,room.id);
   // The legacy build and Pages commands start Node without TS flags.
   execFileSync(process.execPath,['--experimental-strip-types','scripts/check-unit02-dimension-data.mjs'],{cwd:root,stdio:['ignore','pipe','inherit']});
 }
@@ -118,7 +126,7 @@ function checkPlans(modelSha){
   const index=text(plans+'index.html');
   assert.ok(index.includes(revision) && index.includes('非施工'),'Missing estimate/version note in plan index');
   assert.doesNotMatch(index,/(?:href|src)=["']\/|旧数据试绘/);
-  for(const floor of ['1F','2F']){
+  for(const floor of ['1F','2F','B1','B2']){
     const svg=text(plans+floor+'.svg');
     const raw=svg.match(/<metadata\b[^>]*>([\s\S]*?)<\/metadata>/)?.[1];
     assert.ok(raw && svg.includes(modelSha),floor+' SVG missing model binding');
@@ -145,7 +153,7 @@ export function compiledIdentity(source){
   return {revision,modelFileSha256:source.get(modelPath),sourceBundleSha256:digest(input),
     sourceFileCount:input.length,parentModelSha256:parentModel,
     rootDataRevision:json(modelPath).dataRevision,rootDefaultWorkspaceRevision:revision,
-    scope:'02 户 1F、2F 按图核尺，尺寸为推定值，非施工定尺。',
+    scope:'02 户 四层按图核尺，尺寸为推定值，非施工定尺。',
     status:'UNIT02_PLAN_DIMENSIONS_ESTIMATED',sourceIdentityExclusions:excluded};
 }
 export function fingerprint(source,changes){
@@ -156,7 +164,7 @@ export function fingerprint(source,changes){
   const modelSha256=source.get(modelPath);
   checkModel(model);
   checkPlans(modelSha256);
-  const files=['index.html','1F.svg','2F.svg'].map(file=>{
+  const files=['index.html','1F.svg','2F.svg','B1.svg','B2.svg'].map(file=>{
     const sha256=source.get(plans+file);
     assert.ok(sha256,'Missing gallery file from Git inventory: '+file);
     return {file,sha256};
@@ -170,7 +178,7 @@ export function verify(){
   const proof=fingerprint(currentCatalog(),lock.changes);
   assert.equal(text(lockPath),encode(proof),'Fingerprint is stale or not canonically encoded');
   assert.deepEqual(proof,lock,'Source differs from the approved dimensions fingerprint');
-  console.log('Verified 02 dimensions',proof.modelSha256,'parent R12, protected model fields, source inventory and both floor plans');
+  console.log('Verified 02 dimensions',proof.modelSha256,'parent R12, protected model fields, source inventory and four floor plans');
   return proof;
 }
 export function release(proof){
@@ -182,7 +190,7 @@ export function release(proof){
     parentCommit:parent,parentModelSha256:parentModel,sourceBundleSha256:proof.sourceSha256,
     sourceFileCount:proof.sourceFileCount,fingerprintSha256:sha(read(lockPath)),axisPlanXmm:6000,
     integrationStatus:'unit02-plan-dimensions-estimated',
-    scope:'02 户 1F、2F 建筑平面图测尺寸复核。保留原家具、地下层、庭院及楼梯。图测推定，非施工定尺。',
+    scope:'02 户 四层建筑图测复核。地下室按内面与原梯对齐，冲突家具暂隐藏，楼梯和院面保持。图测推定，非施工定尺。',
     plans:{path:'unit02-dimensions/',files:proof.files},
     floors:Object.fromEntries(levels.map(id=>[id,{walls:model.houseStructuresByFloor[id].walls.length,
       furniture:model.furniture.filter(item=>item.floorId===id).length}]))
@@ -227,5 +235,5 @@ export function checkOutput(){
     assert.ok(site.includes(revision),p+' missing model revision in compiled page');
     assert.doesNotMatch(html,/href="\/(?:unit02-dimensions|unit02-plans|model-preview|model-plans)\//);
   }
-  console.log('Verified dimensions Pages menus, release identity, 1F/2F projections and immutable R12 archive');
+  console.log('Verified dimensions Pages menus, release identity, four floor projections and immutable R12 archive');
 }

@@ -9,7 +9,7 @@ const source = 'data/default-workspace.json';
 const raw = readFileSync(source);
 const data = JSON.parse(raw);
 const sha = createHash('sha256').update(raw).digest('hex');
-const target = 'UNIT02-20261214-PLAN-DIMENSIONS';
+const target = 'UNIT02-20261214-FOUR-FLOOR-DIMENSIONS';
 const revision = data.defaultWorkspaceRevision;
 const args = process.argv.slice(2);
 const preview = args.length === 2 && args[0] === '--preview';
@@ -281,7 +281,58 @@ function sheet(floor) {
   return content.join('\n');
 }
 
-const floors=['1F','2F'];
+// The basement sheets project the same registered inner faces and columns as the scene.
+function basementSheet(floor){
+  const h=data.houseStructuresByFloor[floor], {origin,innerBoundary,voidBoundary,southWell}=h.basementPlan;
+  const first=floor==='B1', parts=[];
+  const x=v=>n(v-origin.x),y=v=>n(v-origin.y);
+  const pts=ps=>ps.map(p=>x(p.x)+','+y(p.y)).join(' ');
+  const label=(a,b,t,size=220,color=ink,anchor='middle')=>parts.push(`<text x="${a}" y="${b}" font-size="${size}" fill="${color}" text-anchor="${anchor}">${xml(t)}</text>`);
+  const line=(a,b,c,d,color=ink,w=16)=>parts.push(`<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="${color}" stroke-width="${w}"/>`);
+  const poly=(ps,c,stroke='none',width=0,dash='none')=>parts.push(`<polygon points="${pts(ps)}" fill="${c}" stroke="${stroke}" stroke-width="${width}" stroke-dasharray="${dash}"/>`);
+  const meta=xml(JSON.stringify({source,revision,modelSha256:sha,floor,unit:'mm',preview,scope:'建筑轮廓按图校核，非施工图'}));
+  parts.push(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1550 -2470 11780 15840" width="1800" height="2420" role="img"><title>02 户 · ${floor} 地下室建筑轮廓</title><metadata>${meta}</metadata><style>text{font-family:"PingFang SC","Microsoft YaHei",sans-serif}</style><rect x="-1550" y="-2470" width="11780" height="15840" fill="${paper}"/>`);
+  label(-1070,-1850,'林屿湖畔    /    02 户     ·     建筑核尺',190,sea,'start');
+  label(-1070,-1200,first?'B1   夹层与挑空':'B2   地下二层',410,ink,'start');
+  label(9350,-1360,'北 ↑',250); label(9350,-1850,'图测复核    /    非施工图',190,clay,'end');
+  poly(innerBoundary,'#f1ede4');poly(southWell,'#e3eeea');
+  poly(voidBoundary,first?'#fffefa':'#e2eeea',sea,22,'84 48');
+  for(const w of h.walls){
+    const c=w.barrierType==='railing'?sea:wall;
+    line(x(w.start.x),y(w.start.y),x(w.end.x),y(w.end.y),c,w.thickness);
+  }
+  for(const door of h.doors){
+    const w=h.walls.find(w=>w.id===door.hostId);
+    const a=x(w.start.x+(w.end.x-w.start.x)*door.positionOnWall),b=y(w.start.y+(w.end.y-w.start.y)*door.positionOnWall);
+    const dx=door.width/2*(w.end.x-w.start.x)/w.length,dy=door.width/2*(w.end.y-w.start.y)/w.length;
+    line(a-dx,b-dy,a+dx,b+dy,paper,w.thickness+6);
+    line(a-dx,b-dy,a+dx,b+dy,clay,24);
+    if(w.id==='W-B2-003') label(a+420,b+70,'车库门 · 宽度待核',188,clay,'start');
+  }
+  const stair=data.stairOpenings.find(o=>o.id==='OPENING-B2-B1').polygon;
+  poly(stair,'#e3e3dc',soft,19);
+  label(7060,5540,first?'原梯洞':'上方原梯洞',238);
+  label(7060,5870,'楼梯与平台保留',170,soft);
+  for(const [i,col] of h.columns.entries()){
+    poly(col.outline,ink);
+    label(x(col.center.x),y(col.center.y)-560,i?'B · 矩形':'A · L 形',200);
+  }
+  const W=Math.max(...innerBoundary.map(p=>x(p.x))),D=Math.max(...innerBoundary.map(p=>y(p.y)));
+  line(0,12100,W,12100,soft);line(0,11960,0,12240);line(W,11960,W,12240);
+  label(W/2,12410,'内面总宽   '+W,215);
+  line(-590,0,-590,D,soft);line(-720,0,-460,0);line(-720,D,-460,D);
+  parts.push(`<text transform="translate(-790 5700) rotate(-90)" text-anchor="middle" font-size="220" fill="${ink}">内面总长   ${D}</text>`);
+  label(1980,-455,'北侧净宽   '+x(innerBoundary[1].x),200,soft);
+  label(7100,4050,'楼梯北墙',192,soft);
+  label(1600,7300,first?'挑空':'上方挑空投影',288,sea);
+  label(1600,7740,'约 17.8 ㎡',215,sea);
+  label(1600,8180,'至 A 柱外包面  '+x(voidBoundary[1].x)+' mm',172,sea);
+  label(5910,11030,'南井范围 · 顶部开口待核',212,sea);
+  label(-1070,13020,'单位 mm    ·    柱形按图示，井口及梁板待现场核实。内部家具与拟建隔断不在本图范围内。',170,soft,'start');
+  return parts.join('\n')+'\n</svg>';
+}
+
+const floors=['1F','2F','B1','B2'];
 const index=`<!doctype html>
 <html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>02 户 · 室内平面核尺</title>
@@ -296,12 +347,12 @@ header{padding:12px 4%;border-bottom:1px solid #e2e5dd}h2{font-size:19px;margin:
 <nav><a href="../../">返回首页</a><a href="../model-preview/?floor=B1">地下一层</a><a href="../model-preview/?floor=B2">地下二层</a><a href="../model-preview/?floor=YARD">庭院</a></nav>
 <h1>02 户 · 室内平面核尺</h1>
 <p>${preview?'旧数据试绘。':''}图测复核，非施工图。尺寸单位为毫米。点按平面可打开原图放大查看。</p>
-<div class="links"><a href="#1F">一层</a><a href="#2F">二层</a></div>
-${floors.map((id,i)=>`<section id="${id}"><header><h2>${i?'二层':'一层'}</h2>
+<div class="links"><a href="#1F">一层</a><a href="#2F">二层</a><a href="#B1">地下一层</a><a href="#B2">地下二层</a></div>
+${floors.map((id,i)=>`<section id="${id}"><header><h2>${['一层','二层','地下一层','地下二层'][i]}</h2>
 <div class="links"><a href="../model-preview/?floor=${id}&amp;audit=1">查看模型</a><a href="./${id}.svg">打开原图 ↗</a></div></header>
-<a href="./${id}.svg" class="sheet"><img src="./${id}.svg" alt="${i?'二层':'一层'}房间、门窗洞口、楼梯及轴线尺寸平面图"></a></section>`).join('\n')}
+<a href="./${id}.svg" class="sheet"><img src="./${id}.svg" alt="${['一层','二层','地下一层','地下二层'][i]}房间、门窗洞口、楼梯及轴线尺寸平面图"></a></section>`).join('\n')}
 <footer>图纸版本　${xml(revision)}</footer></main></body></html>`;
-const files=floors.map(f=>[f+'.svg',sheet(f)]);
+const files=floors.map(f=>[f+'.svg',f.startsWith('B')?basementSheet(f):sheet(f)]);
 files.push(['index.html',index]);
 mkdirSync(out,{recursive:true});
 for(const [name,body] of files)writeFileSync(join(out,name),body+'\n');

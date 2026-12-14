@@ -59,10 +59,10 @@ function buildSourceInspectionCameras(floor:FloorId,structure:HouseStructure,vie
     }
   }
   if(floor==='B1') {
-    roomView('ROOM-B1-002','北部偶住与洗烘俯视');
-    roomView('ROOM-B1-004','阅读与便携柜完整区域');
+    roomView('ROOM-B1-002','北侧空间俯视');
+    roomView('ROOM-B1-004','直线挑空与回廊');
     const objectView=(id:string,label:string,from:[number,number,number])=>{
-      const f=furniture.find(f=>f.id===id);if(!f)return;
+      const f=furniture.find(f=>f.id===id);if(!f||f.hidden)return;
       const cs=structure.coordinateSystem,cx=cs.origin.x+f.position.x/100*cs.width,cy=cs.origin.y+f.position.y/100*cs.height,a=(f.position.rotation??0)*Math.PI/180;
       const points=[-1,1].flatMap(x=>[-1,1].map(y=>{const dx=x*f.dimensions.width*5,dy=y*f.dimensions.depth*5;return{x:cx+dx*Math.cos(a)-dy*Math.sin(a),y:cy+dx*Math.sin(a)+dy*Math.cos(a)};}));
       make(id,label,region(points,500),false,from);

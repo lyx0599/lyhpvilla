@@ -74,7 +74,7 @@ if (!(await fileExists(releaseIdentityPath))) {
 }
 
 const indexPath = path.join(OUT_DIR, "index.html");
-const isDimensions = JSON.parse(await readFile(path.resolve("data/default-workspace.json"),"utf8")).defaultWorkspaceRevision === "UNIT02-20261214-PLAN-DIMENSIONS";
+const isDimensions = JSON.parse(await readFile(path.resolve("data/default-workspace.json"),"utf8")).defaultWorkspaceRevision === "UNIT02-20261214-FOUR-FLOOR-DIMENSIONS";
 if (isDimensions) {
   try {
     await checkHtml("model-preview/index.html");

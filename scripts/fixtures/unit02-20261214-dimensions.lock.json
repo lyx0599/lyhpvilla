@@ -1,12 +1,12 @@
 {
-  "revision": "UNIT02-20261214-PLAN-DIMENSIONS",
+  "revision": "UNIT02-20261214-FOUR-FLOOR-DIMENSIONS",
   "parentCommit": "875a948faa307145b82dcda399d587c4f19902ff",
   "parentModelSha256": "16001f8ad88fc22da3ed7343a0002ce3907f1339f45eddf0009f190b767a1c83",
   "parentPublicationSha256": "170a901cfcc92f446d11b562fa3b5098cdd4d502da3e324986096fd4c1a33d00",
-  "modelSha256": "e9a07fea27d4b10b7720a26ea1e01d94efdf6c025c278c6ff90fb807eb716b1a",
+  "modelSha256": "e0d3b3ab1c0936ec2c67fd96467232fd389e40249e5013f0410a88d96167bce5",
   "axisPlanXmm": 6000,
-  "sourceSha256": "e0de7ceda84f534a03e66ad36aece978d66305a3038fb283a0e25b2516d4b135",
-  "sourceFileCount": 609,
+  "sourceSha256": "9cdba08d09a104098f17d41d0bfe4e7fe8410abb8f36f5555fdb4ea4cfed7189",
+  "sourceFileCount": 611,
   "fingerprintExclusions": [
     "data/b1-reflow-identity.json",
     "scripts/fixtures/unit02-20261214-dimensions.lock.json",
@@ -26,27 +26,42 @@
     {
       "path": "components/floor-3d-view.tsx",
       "beforeSha256": "13e9c2e5e588df561e33307689e0e4ec7109a0dc11ebb560084704de41402068",
-      "afterSha256": "8395206c24dae6bdc7e2b2744f9edfaadb4fad6e1e8cbd62e84d4a8f0c38096e"
+      "afterSha256": "1cd2253fc765bff76889368c8f26d77fd23f88e74ecd2be3471cde66c2e76c49"
     },
     {
       "path": "components/model-preview.tsx",
       "beforeSha256": "807fef5034c0cd9bf8888e519fba820cb25cea7f1e5d10240990ec59a23198de",
-      "afterSha256": "d962f2c2315dc6911ba55a70d7c179fc83ed0ca04f8facf3a413a43e18d6d03f"
+      "afterSha256": "6295f1d2d70bc85bddca11826d904a7d6d925195dc1b61d4a549e197d13808dd"
+    },
+    {
+      "path": "components/plan-canvas.tsx",
+      "beforeSha256": "08a239df0c91614a3fa9c5984292418ca194791b26149dab15e139dbb8e1faaf",
+      "afterSha256": "cc89ecdd6ae05d912c95c3498e952ec27e7e8223b62956fd7520f48e6740d255"
     },
     {
       "path": "components/space-planner.tsx",
       "beforeSha256": "1adfc78fda00137d430a77ed621a6c16e6f4905bd11f093b975e9df0122eb219",
-      "afterSha256": "8e84984995f1376bd202cd43ebf6aca94ed7b77ad6a5dfc78d40ef2e2226b16a"
+      "afterSha256": "10ce96f867ebe1eb5baad104f55e87379f48baf39862861d2245c91fec256d5d"
+    },
+    {
+      "path": "data/b1-reflow-floor.json",
+      "beforeSha256": "28b385e81033d17a4c64d57be3e61e5f1c091a86511f9225312a4553f6f338ae",
+      "afterSha256": "4951359b6d149cf85e2dad62e781048170b52679f59f1bfd55b3f12a3da89edf"
     },
     {
       "path": "data/b1-reflow-identity.json",
       "beforeSha256": "2c8e11427b7384cc1d07c96430c9a6caf5baf54c51bd66d6624d6fb63ffb75fd",
-      "afterSha256": "7a17ba31afaabae1566f582ba5a98f1021242e79b5bcb7d21764cc1d9d27044e"
+      "afterSha256": "62741d178b59aedfd4f4ff54692be3c4c9e220578e51b08dd1f3038c36583e76"
     },
     {
       "path": "data/default-workspace.json",
       "beforeSha256": "16001f8ad88fc22da3ed7343a0002ce3907f1339f45eddf0009f190b767a1c83",
-      "afterSha256": "e9a07fea27d4b10b7720a26ea1e01d94efdf6c025c278c6ff90fb807eb716b1a"
+      "afterSha256": "e0d3b3ab1c0936ec2c67fd96467232fd389e40249e5013f0410a88d96167bce5"
+    },
+    {
+      "path": "data/stair-ceiling-apertures.json",
+      "beforeSha256": "61a59b0bdaa95130483ef092f5d6d07dc23e6b0f866ace24b260ddf5fdad9f1f",
+      "afterSha256": "4ccf7570499e6f0cfd16d7832a8e4034051236447919da0e9fe5d8a45fccfc77"
     },
     {
       "path": "data/unit02-canonical-layout.json",
@@ -57,6 +72,11 @@
       "path": "data/unit02-source-model.json",
       "beforeSha256": "f499eea10c268abce76be40fc2212341615e4f646f92c6c5c442179f95b6a6c2",
       "afterSha256": null
+    },
+    {
+      "path": "lib/model-inspection-cameras.ts",
+      "beforeSha256": "d164d80453e4dce3615ec391666310a534d744925b2f6c7b27dd87fc885c0dd0",
+      "afterSha256": "c3eab41d62d4b2020fdd4e6a7f9622b72fcf5c322a02d5c4f982dfab41c1fb5f"
     },
     {
       "path": "public/home-walk/app.js",
@@ -331,17 +351,27 @@
     {
       "path": "public/unit02-dimensions/1F.svg",
       "beforeSha256": null,
-      "afterSha256": "ca4ff13db77c03b9053716c6e59bf477ac6397eca9fa2d4b469dfa33312e0002"
+      "afterSha256": "95d16c48ed2d432070c6e05b8e7d605eaeb7699e977af5ea68af6a7f9e238002"
     },
     {
       "path": "public/unit02-dimensions/2F.svg",
       "beforeSha256": null,
-      "afterSha256": "7cc95fd997fc59879b401f7eb65e8d1b5ec64ad53769e39895c97a936f3858fd"
+      "afterSha256": "1b1d996d6d7e1b198468ce5e3ebde06274e7acea0a15d424331e6283a1b77a74"
+    },
+    {
+      "path": "public/unit02-dimensions/B1.svg",
+      "beforeSha256": null,
+      "afterSha256": "f7922bd9d81028c67567acc430a6307efda985109897a2149e14e402a7d680fc"
+    },
+    {
+      "path": "public/unit02-dimensions/B2.svg",
+      "beforeSha256": null,
+      "afterSha256": "37e8b74e983050600320a47e2d1e49ace24d00e6197633ccf1ab9f7e384f36d7"
     },
     {
       "path": "public/unit02-dimensions/index.html",
       "beforeSha256": null,
-      "afterSha256": "ecdd78a6b034dd3756f3f4745ece6ea2f6c8579c8dba7f8fa95e37db3af86fb3"
+      "afterSha256": "0955a9eeb96269cf72281f8a4661a34c940249c41d987f9aa58a733c5c594be6"
     },
     {
       "path": "public/unit02-plans/1F-closed.svg",
@@ -396,7 +426,7 @@
     {
       "path": "scripts/check-pages-build.mjs",
       "beforeSha256": "be434b2a6354d3390330a35bb73411a66020caeb73635d60ff6bef2acb37ae2b",
-      "afterSha256": "10a4beb0375d9664a6d5aee263bd1af2290478389479886c1552dd76461f42cd"
+      "afterSha256": "e1673b9159ac50b4e3661378f4af54e903a008608e75111c46a20d5ebf242485"
     },
     {
       "path": "scripts/check-unit02-dimension-data.mjs",
@@ -406,41 +436,54 @@
     {
       "path": "scripts/generate-unit02-dimensions.mjs",
       "beforeSha256": null,
-      "afterSha256": "d0219b55e93d13ec144b5b864f965f006c745a285efb0f66b97f99c3a2f5e6c2"
+      "afterSha256": "23f659808760b31de0a95be4d9a2f2023fae1cf145b8418f3242f0a8a117ed1f"
+    },
+    {
+      "path": "scripts/test-3d-structure-rendering.mjs",
+      "beforeSha256": "45c06263de9b9f1f78f87349d9ed089920b02dd6cfcba9a392fd22b8dacbcea3",
+      "afterSha256": "3f800224c1a7af4d805745e8151225b92c80bce80ec14033c2fa15023d46706a"
     },
     {
       "path": "scripts/test-four-floor-calibration.mjs",
       "beforeSha256": "53d5472862abe65243b501ed495d8eff2c42b73d8490672af486ca1a55041041",
-      "afterSha256": "0baa59000168b98ca163e0726762f11cd20b0642734ed98fa7a38f2dde020e34"
+      "afterSha256": "7a569e8dac6625b556544c8ac905048e6245c8a2630235e14144e7c9582e3fa3"
     },
     {
       "path": "scripts/unit02-dimensions-release.mjs",
       "beforeSha256": null,
-      "afterSha256": "2ecdecd9c1639a30a904715f780918f9bec6e7e04b3a7a331b37c28385e53417"
+      "afterSha256": "8d697c666fccdd0fec56f711d6d65a7e7b742dbaca5196d10551d8c24e4715fe"
     },
     {
       "path": "scripts/write-release-manifest.mjs",
       "beforeSha256": "a1725fbeca18f7cdeecfa776957b3106c72ab6877dbdc58cb496e24fcc7b8234",
-      "afterSha256": "498616a8b30cefba62f68e8f2e1e3082c5e021686b3390f05c49b37385c40e5f"
+      "afterSha256": "bc967730af341fa6a98813ece48ee8949f2940b4cc3f076904289443f7aeb7f2"
     },
     {
       "path": "types/space.ts",
       "beforeSha256": "c778d384a1ba1b9f270351b6014f2fee7528619e5f6785ecbea1749d1ab9a3c8",
-      "afterSha256": "b67bbbad70100a9f0b9f4c21d4d918093a720e80f622259ed9110b30af833413"
+      "afterSha256": "4b7d4f0a13ebac92cdb1f3418c7d08f648a9bbc680282eb16938d49082bc47cd"
     }
   ],
   "files": [
     {
       "file": "index.html",
-      "sha256": "ecdd78a6b034dd3756f3f4745ece6ea2f6c8579c8dba7f8fa95e37db3af86fb3"
+      "sha256": "0955a9eeb96269cf72281f8a4661a34c940249c41d987f9aa58a733c5c594be6"
     },
     {
       "file": "1F.svg",
-      "sha256": "ca4ff13db77c03b9053716c6e59bf477ac6397eca9fa2d4b469dfa33312e0002"
+      "sha256": "95d16c48ed2d432070c6e05b8e7d605eaeb7699e977af5ea68af6a7f9e238002"
     },
     {
       "file": "2F.svg",
-      "sha256": "7cc95fd997fc59879b401f7eb65e8d1b5ec64ad53769e39895c97a936f3858fd"
+      "sha256": "1b1d996d6d7e1b198468ce5e3ebde06274e7acea0a15d424331e6283a1b77a74"
+    },
+    {
+      "file": "B1.svg",
+      "sha256": "f7922bd9d81028c67567acc430a6307efda985109897a2149e14e402a7d680fc"
+    },
+    {
+      "file": "B2.svg",
+      "sha256": "37e8b74e983050600320a47e2d1e49ace24d00e6197633ccf1ab9f7e384f36d7"
     }
   ]
 }

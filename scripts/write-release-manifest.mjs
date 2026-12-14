@@ -5,7 +5,7 @@ import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const bytes=fs.readFileSync(path.join(root,'data/default-workspace.json')),model=JSON.parse(bytes);
-if(model.defaultWorkspaceRevision==='UNIT02-20261214-PLAN-DIMENSIONS'){
+if(model.defaultWorkspaceRevision==='UNIT02-20261214-FOUR-FLOOR-DIMENSIONS'){
   const {writeRelease}=await import('./unit02-dimensions-release.mjs');
   writeRelease();
   process.exit(0);
