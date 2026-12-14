@@ -3,9 +3,9 @@
   "parentCommit": "875a948faa307145b82dcda399d587c4f19902ff",
   "parentModelSha256": "16001f8ad88fc22da3ed7343a0002ce3907f1339f45eddf0009f190b767a1c83",
   "parentPublicationSha256": "170a901cfcc92f446d11b562fa3b5098cdd4d502da3e324986096fd4c1a33d00",
-  "modelSha256": "e0d3b3ab1c0936ec2c67fd96467232fd389e40249e5013f0410a88d96167bce5",
+  "modelSha256": "6d94d917a559c9cd3ec44a185df4b91bb98344e79111adabaa324c738820d578",
   "axisPlanXmm": 6000,
-  "sourceSha256": "9cdba08d09a104098f17d41d0bfe4e7fe8410abb8f36f5555fdb4ea4cfed7189",
+  "sourceSha256": "c21b5870a9dc4a8ab5a86a457cb6e250931190f2bbf085e6ff5a9da07e138d11",
   "sourceFileCount": 611,
   "fingerprintExclusions": [
     "data/b1-reflow-identity.json",
@@ -19,6 +19,11 @@
       "afterSha256": "bbfe00e9c37c9cd507faf86d9d8aea2ce3842a9fd578f21b39c6465c78b08c7e"
     },
     {
+      "path": "components/current-furniture-plan-outline.tsx",
+      "beforeSha256": "37b3131e8b4349807a58626757431807e6afd70ca3e99842d1ea2548f356a80e",
+      "afterSha256": "39e61551432051894f3f064ab7c8463e90a10770821041114c4f2e76ed827944"
+    },
+    {
       "path": "components/editor/top-navigation.tsx",
       "beforeSha256": "64fd5dd73fb35afb23e34882e8b32d00d6fb8de02f4dd2253803f5f684d0e060",
       "afterSha256": "30c5b208a1ae0ab4ac0cf3808e98a497ee8bed8d5159497b872b95ce46b7b4ae"
@@ -26,17 +31,22 @@
     {
       "path": "components/floor-3d-view.tsx",
       "beforeSha256": "13e9c2e5e588df561e33307689e0e4ec7109a0dc11ebb560084704de41402068",
-      "afterSha256": "1cd2253fc765bff76889368c8f26d77fd23f88e74ecd2be3471cde66c2e76c49"
+      "afterSha256": "b963a753326c6d71839a453cf93ee06929ae0e5c41dc92b884595a0b9832b895"
+    },
+    {
+      "path": "components/furniture-3d/research-1f-contract.tsx",
+      "beforeSha256": "91bc71389fc62c49fc208989cef6dde1807ca78e71996fb17674a6788cc9a3ca",
+      "afterSha256": "9c7fc6a57f916a130b774ae970cf98f266578c961a33b424bcca1ee85b8509cd"
     },
     {
       "path": "components/model-preview.tsx",
       "beforeSha256": "807fef5034c0cd9bf8888e519fba820cb25cea7f1e5d10240990ec59a23198de",
-      "afterSha256": "6295f1d2d70bc85bddca11826d904a7d6d925195dc1b61d4a549e197d13808dd"
+      "afterSha256": "7e9f3a0594ce07fd775f0ca324089d60272c5dd9809d9366a299a7bbb59ad21f"
     },
     {
       "path": "components/plan-canvas.tsx",
       "beforeSha256": "08a239df0c91614a3fa9c5984292418ca194791b26149dab15e139dbb8e1faaf",
-      "afterSha256": "cc89ecdd6ae05d912c95c3498e952ec27e7e8223b62956fd7520f48e6740d255"
+      "afterSha256": "4c05ff0cf31b51f6af1aa3895f5e3b04ad896488e168cea8f51bf8900a085c99"
     },
     {
       "path": "components/space-planner.tsx",
@@ -51,12 +61,12 @@
     {
       "path": "data/b1-reflow-identity.json",
       "beforeSha256": "2c8e11427b7384cc1d07c96430c9a6caf5baf54c51bd66d6624d6fb63ffb75fd",
-      "afterSha256": "62741d178b59aedfd4f4ff54692be3c4c9e220578e51b08dd1f3038c36583e76"
+      "afterSha256": "fb604831fc480f5c0eac59c8712dbb954602b2b5d7809fae1b1e963a30a87169"
     },
     {
       "path": "data/default-workspace.json",
       "beforeSha256": "16001f8ad88fc22da3ed7343a0002ce3907f1339f45eddf0009f190b767a1c83",
-      "afterSha256": "e0d3b3ab1c0936ec2c67fd96467232fd389e40249e5013f0410a88d96167bce5"
+      "afterSha256": "6d94d917a559c9cd3ec44a185df4b91bb98344e79111adabaa324c738820d578"
     },
     {
       "path": "data/stair-ceiling-apertures.json",
@@ -76,7 +86,7 @@
     {
       "path": "lib/model-inspection-cameras.ts",
       "beforeSha256": "d164d80453e4dce3615ec391666310a534d744925b2f6c7b27dd87fc885c0dd0",
-      "afterSha256": "c3eab41d62d4b2020fdd4e6a7f9622b72fcf5c322a02d5c4f982dfab41c1fb5f"
+      "afterSha256": "2d86a31d69f5d74a2e2f47fb933351261da5e4e9c8d8e2bb6fe06db835ac1354"
     },
     {
       "path": "public/home-walk/app.js",
@@ -351,22 +361,22 @@
     {
       "path": "public/unit02-dimensions/1F.svg",
       "beforeSha256": null,
-      "afterSha256": "95d16c48ed2d432070c6e05b8e7d605eaeb7699e977af5ea68af6a7f9e238002"
+      "afterSha256": "1c11427ddd87523e908a130b0757bcf3f2c293c38c766479752dc5f09d7cdd76"
     },
     {
       "path": "public/unit02-dimensions/2F.svg",
       "beforeSha256": null,
-      "afterSha256": "1b1d996d6d7e1b198468ce5e3ebde06274e7acea0a15d424331e6283a1b77a74"
+      "afterSha256": "eabf093b131805ec7590b27b62b8d718cd6bdb2e3fbb9abe7f92eeba1ccf4c82"
     },
     {
       "path": "public/unit02-dimensions/B1.svg",
       "beforeSha256": null,
-      "afterSha256": "f7922bd9d81028c67567acc430a6307efda985109897a2149e14e402a7d680fc"
+      "afterSha256": "e0fc3d09b385ebb24dfe72a32fffbb6bbabece10e6ec1a597085a86225ce4f55"
     },
     {
       "path": "public/unit02-dimensions/B2.svg",
       "beforeSha256": null,
-      "afterSha256": "37e8b74e983050600320a47e2d1e49ace24d00e6197633ccf1ab9f7e384f36d7"
+      "afterSha256": "c327184d48ea7df1d972b7e877668e381c6a83c75b39c20cfe2e4e1539179790"
     },
     {
       "path": "public/unit02-dimensions/index.html",
@@ -451,7 +461,7 @@
     {
       "path": "scripts/unit02-dimensions-release.mjs",
       "beforeSha256": null,
-      "afterSha256": "8d697c666fccdd0fec56f711d6d65a7e7b742dbaca5196d10551d8c24e4715fe"
+      "afterSha256": "a7ac83b27e7fb2582b1b8e5531f2518989bd0c2c958389e5659fb7df6b09e1cf"
     },
     {
       "path": "scripts/write-release-manifest.mjs",
@@ -471,19 +481,19 @@
     },
     {
       "file": "1F.svg",
-      "sha256": "95d16c48ed2d432070c6e05b8e7d605eaeb7699e977af5ea68af6a7f9e238002"
+      "sha256": "1c11427ddd87523e908a130b0757bcf3f2c293c38c766479752dc5f09d7cdd76"
     },
     {
       "file": "2F.svg",
-      "sha256": "1b1d996d6d7e1b198468ce5e3ebde06274e7acea0a15d424331e6283a1b77a74"
+      "sha256": "eabf093b131805ec7590b27b62b8d718cd6bdb2e3fbb9abe7f92eeba1ccf4c82"
     },
     {
       "file": "B1.svg",
-      "sha256": "f7922bd9d81028c67567acc430a6307efda985109897a2149e14e402a7d680fc"
+      "sha256": "e0fc3d09b385ebb24dfe72a32fffbb6bbabece10e6ec1a597085a86225ce4f55"
     },
     {
       "file": "B2.svg",
-      "sha256": "37e8b74e983050600320a47e2d1e49ace24d00e6197633ccf1ab9f7e384f36d7"
+      "sha256": "c327184d48ea7df1d972b7e877668e381c6a83c75b39c20cfe2e4e1539179790"
     }
   ]
 }

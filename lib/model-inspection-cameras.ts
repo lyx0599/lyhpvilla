@@ -50,12 +50,12 @@ function buildSourceInspectionCameras(floor:FloorId,structure:HouseStructure,vie
     if(up&&door&&wall&&'start'in wall&&'end'in wall){const eye=explorationScenePoint({x:up.start.x+190,y:up.start.y},structure),aim=explorationScenePoint({x:wall.start.x+(wall.end.x-wall.start.x)*door.positionOnWall,y:wall.start.y+(wall.end.y-wall.start.y)*door.positionOnWall},structure);views.push({id:'current-2F-public-route',name:'上达公区与客卫分流｜真实模型',floor,scope:'floor',mode:'perspective',cameraPosition:{x:eye.x,y:1.67,z:eye.z},target:{x:aim.x,y:1.0,z:aim.z},fov:70,description:'从真实楼梯上达口朝公区客卫看；虚拟机位，公区路线/楼面另核，不以看见门代全程通行。'});}
   }
   if(floor==='B2'){
-    roomView('ROOM-B2-005','四席桌岛与收纳区｜当前方案');
+    roomView('ROOM-B2-005','大板桌、卡座与五椅');
     roomView('ROOM-B2-001','客厅与入户｜当前模型');
     const f=furniture.find(f=>f.id==='furn-b2-sports-camping-storage-candidate-20261030');
     if(f){const cs=structure.coordinateSystem,cx=cs.origin.x+f.position.x/100*cs.width,cy=cs.origin.y+f.position.y/100*cs.height,a=(f.position.rotation??0)*Math.PI/180;
       const points=[-1,1].flatMap(x=>[-1,1].map(y=>{const dx=x*f.dimensions.width*5,dy=y*f.dimensions.depth*5;return{x:cx+dx*Math.cos(a)-dy*Math.sin(a),y:cy+dx*Math.sin(a)+dy*Math.cos(a)};}));
-      make('east-deep','东侧深挂与取物｜实际模型',region(points,650),false,[-1.5,.8,.25]);
+      make('east-deep','A 柱南侧置物架',region(points,650),false,[-1.5,.8,.25]);
     }
   }
   if(floor==='B1') {
@@ -67,8 +67,8 @@ function buildSourceInspectionCameras(floor:FloorId,structure:HouseStructure,vie
       const points=[-1,1].flatMap(x=>[-1,1].map(y=>{const dx=x*f.dimensions.width*5,dy=y*f.dimensions.depth*5;return{x:cx+dx*Math.cos(a)-dy*Math.sin(a),y:cy+dx*Math.sin(a)+dy*Math.cos(a)};}));
       make(id,label,region(points,500),false,from);
     };
-    objectView('furn-b1-activity-bookshelf-001','阅读柜正面与单门局部',[1.5,.65,.25]);
-    objectView('furn-b1-activity-piano-001','便携柜正面与单门局部',[.15,.65,-1.5]);
+    objectView('furn-b1-activity-bookshelf-001','柱北浅书柜',[1.5,.65,.25]);
+    objectView('furn-b1-activity-piano-001','钢琴与琴凳',[.15,.65,-1.5]);
     objectView('furn-b1-guest-bed-001','偶住沙发床与展开包络',[.15,1.2,1.1]);
   }
   if(floor==='2F') {

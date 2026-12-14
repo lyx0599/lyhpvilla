@@ -7467,7 +7467,7 @@ function FineVariantFurniture3DGroup(props: FurnitureAssetGroupProps) {
   const persistedOpenAmount = props.item.cabinetInterior?.doorStates && Object.values(props.item.cabinetInterior.doorStates).some(Boolean) ? 1 : 0;
   const content = (
     <FurnitureFamily3D
-      item={{...mirrorUnit02Furniture(reflowItem),...(reflowItem.id==="module-1f-table-001"?{position:(reflowQuery.get("dining")==="expanded"?canonical02Table.expanded:canonical02Table.closed).position,render3d:(reflowQuery.get("dining")==="expanded"?canonical02Table.expanded:canonical02Table.closed).render3d as unknown as Furniture["render3d"]}:{})}}
+      item={{...mirrorUnit02Furniture(reflowItem),...(reflowItem.id==="module-1f-table-001"?{position:(reflowQuery.get("dining")==="expanded"?canonical02Table.expanded:canonical02Table.closed).position,render3d:reflowQuery.get("dining")==="expanded" ? canonical02Table.expanded.render3d as unknown as Furniture["render3d"] : reflowItem.render3d}:{})}}
       asset={props.resolvedAsset}
       width={metrics.width}
       depth={metrics.depth}
@@ -9199,7 +9199,123 @@ function B2R7ChairOutline(props:FurnitureAssetGroupProps){
  const m=useFineAssetMetrics(props);return <SelectableFurnitureGroup props={props} position={m.position} groupY={m.groupY} rotation={m.rotation}><R7ChairStudyOutline id={props.item.id} width={m.width} depth={m.depth} height={m.height}/></SelectableFurnitureGroup>;
 }
 function B2BoundParts(props:FurnitureAssetGroupProps){const m=useFineAssetMetrics(props);return <SelectableFurnitureGroup props={props} position={m.position} groupY={m.groupY} rotation={m.rotation}><B2WestParts id={props.item.id} height={m.height}/></SelectableFurnitureGroup>;}
+// Use the registered 02 positions directly. Legacy pieces with the same IDs
+// were authored in a different coordinate system and must not supply geometry.
+function BasementFurniture(props: FurnitureAssetGroupProps) {
+  const {item,structure}=props;
+  const {x,z}=getFurnitureScenePosition(item,structure);
+  const {width,depth,height}=item.dimensions;
+  const w=width/100,d=depth/100,h=height/100;
+  const kind=item.render3d?.variantId?.slice("basement-".length);
+  const walnut="#73513f", dark="#3e332c", stone="#d5ccbc", linen="#dbcfb9";
+  const c=item.color;
+  const parts:ReactNode[]=[];
+  // Model in local metres, bottom origin. +Z is the front at zero rotation.
+  function box(a:number,b:number,l:number,u:number,y:number,v:number,color:string,r=.006){
+    parts.push(<RoundedBoxMesh key={parts.length} args={[a,b,l]} position={[u,y,v]} color={color} radius={Math.min(r,a*.44,b*.44,l*.44)} smoothness={1} roughness={.74}/>);
+  }
+  function disc(a:number,b:number,l:number,y:number,color:string,u=0,v=0){
+    parts.push(<mesh castShadow receiveShadow key={parts.length} position={[u,y,v]} scale={[a/2,b,l/2]}><cylinderGeometry args={[1,1,1,48]}/><meshStandardMaterial color={color} roughness={.74}/></mesh>);
+  }
+  function legs(y:number){
+    for(const a of [-1,1]) for(const b of [-1,1])box(.042,y,.042,a*w*.405,y/2,b*d*.38,walnut);
+  }
+  if(kind==="rug"||kind==="step"||kind==="stone"||kind==="tv"){
+    box(w,h,d,0,h/2,0,kind==="tv"?"#252829":c,.014);
+  }else if(kind==="ovalRug"){
+    disc(w,h,d,h/2,c);
+  }else if(kind==="sofa"||kind==="booth"){
+    const arm=kind==="booth"?0:.115;
+    const n=Math.ceil(w/1.1),s=(w-2*arm)/n;
+    box(w-.07,.15,d-.09,0,.075,0,dark);
+    box(w,.16,d,0,.23,0,c,.035);
+    for(let i=0;i<n;i++){
+      const center=(i+.5-n/2)*s;
+      box(s-.006,.14,d-.13,center,.38,.065,c,.047);
+      box(s-.006,h-.31,.16,center,(h+.31)/2,-d/2+.08,c,.05);
+    }
+    if(arm)for(const a of [-1,1])box(arm,.32,d,a*(w-arm)/2,.47,0,c,.042);
+  }else if(kind==="swivel"){
+    disc(w*.62,.18,d*.62,.09,dark);
+    disc(w,.26,d,.31,c);
+    parts.push(<mesh castShadow key="curved-back" position={[0,(h+.33)/2,0]} scale={[w/2-.055,1,d/2-.055]}>
+      <cylinderGeometry args={[1,1,h-.33,32,1,true,1.31,3.66]}/><meshStandardMaterial color={c} side={THREE.DoubleSide}/>
+    </mesh>);
+    for(let i=-9;i<=9;i++)disc(.113,h-.33,.113,(h+.33)/2,c,(w/2-.057)*Math.sin(i*.2),-(d/2-.057)*Math.cos(i*.2));
+  }else if(kind==="chair"||kind==="bench"){
+    const seat=kind==="chair"?.45:h;
+    legs(seat-.08);
+    box(w,.08,d,0,seat-.04,0,kind==="chair"?linen:c,.028);
+    if(kind==="chair"){
+      for(const a of [-1,1])box(.036,h-seat,.04,a*w*.43,(h+seat)/2,-d/2+.025,walnut);
+      box(w,.185,.05,0,h-.0925,-d/2+.025,walnut,.023);
+    }
+  }else if(kind==="round"){
+    disc(w,.035,d,h-.0175,walnut);
+    disc(.043,h-.035,.043,(h-.035)/2,dark);
+    disc(w*.68,.018,d*.68,.009,dark);
+  }else if(kind==="table"||kind==="desk"){
+    box(w,.055,d,0,h-.0275,0,walnut,.014);
+    for(const a of [-1,1])box(.08,h-.055,d*.62,a*w*.34,(h-.055)/2,0,walnut);
+  }else if(kind==="laundry"||kind==="appliance"){
+    box(w,h,d-.025,0,h/2,-.0125,c,.02);
+    if(kind==="appliance")box(w,h,.025,0,h/2,d/2-.0125,"#948e85",.008);
+    if(kind==="laundry")for(const y of [.246,.746]){
+      box(w,.085,.024,0,y*h+.38,d/2-.012,stone);
+      parts.push(<mesh key={y} position={[0,y*h,d/2-.013]} rotation={[Math.PI/2,0,0]}><cylinderGeometry args={[.217,.217,.026,36]}/><meshStandardMaterial color="#3c4140"/></mesh>);
+    }
+  }else if(kind==="wash"||kind==="vanity"){
+    box(w,h-.06,d,0,(h-.06)/2,0,kind==="wash"?stone:walnut);
+    box(w,.06,d,0,h-.03,0,stone,.015);
+    box(w*.76,.006,d*.64,0,h-.002,0,"#aa9f8c");
+  }else if(kind==="toilet"){
+    box(w,.75,.16,0,.375,-d/2+.08,c,.04);
+    disc(w*.75,.38,d-.15,.19,c,0,.075);
+    disc(w*.9,.06,d-.15,.41,"#faf6ed",0,.075);
+  }else if(kind==="piano"||kind==="fire"){
+    const piano=kind==="piano";
+    box(w,h,piano?d*.58:d,0,h/2,piano?-d*.21:0,c,.016);
+    if(piano){
+      box(w,.12,d*.42,0,.72,d*.29,dark);
+      box(w*.86,.035,d*.32,0,.7975,d*.32,"#ebe6d9");
+      for(let i=0;i<35;i++)if(i%7!==2&&i%7!==6)box(.015,.016,.1,(i-17)*w*.024,.82,d*.245,dark);
+      for(const a of [-1,1])box(.075,.66,.08,a*(w/2-.05),.33,d*.36,dark);
+    }else box(w*.84,h*.64,.006,0,h*.5,d/2-.002,"#292621");
+  }else if(kind==="screen"){
+    box(w,h,d*.45,0,h/2,-d*.275,walnut);
+    for(let i=0;i<22;i++)box(.031,h,d*.55,(i-10.5)*w/22,h/2,d*.225,c);
+  }else{
+    const open=kind==="bookshelf"||kind==="display";
+    const n=item.id==="furn-b2-castle-independent-case-20261113" ? 1 : Math.ceil(w/(open ? .85 : .57)),s=w/n;
+    box(w,h,.022,0,h/2,-d/2+.011,walnut);
+    for(let i=0;i<=n;i++)box(.018,h,d,(i/n-.5)*(w-.018),h/2,0,walnut);
+    for(const a of [.01,h-.01])box(w,.02,d,0,a,0,walnut);
+    if(open){
+      const count=kind==="display"||item.name.includes("行李箱")?2:Math.max(2,Math.ceil(h/.38));
+      for(let i=1;i<count;i++)box(w,.025,d,0,i*h/count,0,walnut);
+      if(kind==="display")box(w,.11,d,0,.055,0,dark);
+    }else{
+      for(let i=0;i<n;i++){
+        const center=(i+.5-n/2)*s;
+        const bedside=item.name.includes("床头柜")&&i===(item.name.includes("左侧")?n-1:0);
+        if(bedside){
+          for(const y of [.135,.376])box(s-.022,.232,.027,center,y,d/2-.014,c);
+          box(.4,.026,d-.03,center,.506,.015,stone);
+          box(s-.022,h-.86,.025,center,(h+.86)/2,d/2-.013,c);
+        }else box(s-.013,h-.045,.029,center,(h+.025)/2,d/2-.015,c);
+      }
+    }
+  }
+  return <SelectableFurnitureGroup props={props} position={{x,z}} rotation={-item.position.rotation*Math.PI/180} groupY={getFurnitureActualElevation(item)+.035+h/2}>
+    <group position={[0,-h/2,0]} scale={[-1,1,1]}>{parts}</group>
+  </SelectableFurnitureGroup>;
+}
+
 function ResolvedFurnitureAsset(props: ResolvedFurnitureAssetProps) {
+  if(props.item.render3d?.variantId?.startsWith("basement-")){
+    if(!resolveVisibility(props.item).visible3d)return null;
+    return <BasementFurniture {...props} resolvedAsset={resolve3DAsset(props.item)}/>;
+  }
   if(props.item.id==='furn-b1-laundry-washer-001')return <B1LayoutWasher/>;
   if(props.item.id==='furn-b1-laundry-cleaning-cabinet-001')return <B1LayoutCleaning/>;
   if(props.item.render3d?.variantId==='b1R06LessOpen')return <><B1R06Cabinet id={props.item.id}/>{props.item.id==='furn-b1-activity-bookshelf-001'&&<B1D01Ceiling/>}</>;
@@ -11592,8 +11708,8 @@ function Floor3DScene({
       <ScenePerformanceMonitor mode={presentationMode ? "presentation" : "edit"} interactionActive={cameraInteractionActive} />
       <DesignEvidenceAudit renderedSceneInputs={{houseStructure,furniture,stairSystems,stairLandings,stairOpenings}}/><NativeStairSection cutPlanYMm={(()=>{const sys=stairSystems.find(x=>x.upperFloorId===houseStructure.floorId);if(!sys)return undefined;return houseStructuresByFloor[sys.lowerFloorId]?.stairs.find(x=>x.id===sys.lowerFlightId)?.start.y;})()}/>{houseStructure.floorId==='B1'&&<B1ReflowActor/>}
       {houseStructure.floorId==='1F'&&<R15Proxies furniture={furniture}/>} 
-      {houseStructure.floorId==='B2'&&!hasB2SpaceFurniture('furn-b2-study-handwash-001')&&<B2WestPeople/>}
-      {houseStructure.floorId==='B2'&&!hasB2SpaceFurniture('furn-b2-study-handwash-001')&&<B2FullDesignLayer/>}
+      {houseStructure.floorId==='B2'&&!houseStructure.basementPlan&&!hasB2SpaceFurniture('furn-b2-study-handwash-001')&&<B2WestPeople/>}
+      {houseStructure.floorId==='B2'&&!houseStructure.basementPlan&&!hasB2SpaceFurniture('furn-b2-study-handwash-001')&&<B2FullDesignLayer/>}
       {houseStructure.floorId==='B2'&&!houseStructure.basementPlan&&<Area6623Roof/>}
       <LocalClippingController />
       <RenderToneMapping presentationMode={presentationMode} mobilePresentationMode={mobilePresentationMode} mobileQuality={mobileQuality} exposure={toneMappingExposure} staticPreview={staticPreview} />

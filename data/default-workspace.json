@@ -287,541 +287,136 @@
         "source": "inferred"
       },
       "hidden": true,
-      "retiredByDesignRevision": "B2-NORTH-TV-STORAGE-20261113-R4"
+      "retiredByDesignRevision": "B2-NORTH-TV-STORAGE-20261113-R4",
+      "visible": false
     },
     {
       "id": "furn-b2-living-large-tv-001",
-      "code": "TV-B2-02",
-      "name": "B2 客厅 100寸大屏幕电视",
+      "code": "FURN_B2_LIVING_LARGE_TV_001",
+      "name": "100英寸电视",
       "type": "custom",
-      "moduleCategory": "living",
       "floorId": "B2",
       "roomId": "ROOM-B2-001",
+      "position": {
+        "x": 33,
+        "y": 12.115233333333334,
+        "rotation": 0,
+        "flipX": true
+      },
       "dimensions": {
         "width": 221.4,
         "depth": 6,
         "height": 124.5,
         "unit": "cm"
       },
-      "material": "100 寸 16:9 超薄黑色电视 + 窄边金属框",
-      "note": "R7已采纳北墙TV设计：100寸2214×1245及800下沿保持，朝南安装；面向北坐眼研究。 已纳入独立合模候选；非采购或施工批准。 R05绑定家具重排研究；尺寸保持；电视改西墙避北井门，炉型/热距及骑行实际接口仍待核。 非完整操作/施工通过。 R4真实原生网格静态重叠修正，仅刚移EW-40/NS0mm；原物尺寸不缩。 R4北TV/后藏室同版落位，R05避北井门仅历史，当前北门已退役。",
-      "constructionNote": "R7已采纳北墙TV设计：100寸2214×1245及800下沿保持，朝南安装；面向北坐眼研究。 已纳入独立合模候选；非采购或施工批准。 安装、完成面、固定、可开门/服务与接口重新复核。",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": true,
-        "exhaust": false
-      },
-      "position": {
-        "x": 31,
-        "y": 12.666666666666666,
-        "rotation": 0,
-        "flipX": true
-      },
-      "color": "#111827",
+      "material": "哑黑玻璃",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。贴北库电视墙南面，避开西墙壁炉",
+      "color": "#43392f",
       "render3d": {
         "assetType": "generic",
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "blackTitanium",
-        "secondaryMaterial": "smokedGlass",
-        "accentMaterial": "blackTitanium",
+        "variantId": "basement-tv",
+        "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "variantId": "tv100InchDisplay",
-        "variationSeed": 950508696,
-        "styleSource": "manual",
-        "elevationMm": 800,
-        "styleLocked": true,
-        "primaryMaterialResourceId": "showroomDarkBronze",
-        "accentMaterialResourceId": "showroomDarkBronze"
-      },
-      "mepMeta": {
-        "needsSocket": true,
-        "socketCount": 4,
-        "socketHeight": 300,
-        "needsSwitch": false,
-        "switchControl": [],
-        "needsLighting": false,
-        "lightingType": "none",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": true,
-        "needsVentilation": false,
-        "needsSmartControl": true,
-        "relatedCircuit": "客厅影音回路",
-        "notes": "R7对象已移动；旧电源/灯光/网络坐标不作施工依据，未选择新增设备或回路。"
-      },
-      "hostWallId": "W-B2-NSTORE-TV-R4"
+        "variationSeed": 47516507,
+        "elevationMm": 565
+      }
     },
     {
+      "id": "furn-b2-sofa-residence-four-reference-20261031-r7",
+      "code": "FURN_B2_SOFA_RESIDENCE_FOUR_REFERENCE_20261031_R7",
+      "name": "观影大皮沙发",
       "type": "sofa",
-      "moduleCategory": "living",
-      "moduleType": "sofa",
       "floorId": "B2",
       "roomId": "ROOM-B2-001",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": true,
-        "exhaust": false
-      },
-      "color": "#171717",
-      "id": "furn-b2-sofa-residence-four-reference-20261031-r7",
-      "code": "B2-R7-REF-RESIDENCE4",
-      "name": "新选型参考｜RESIDENCE官方四人皮沙发（未选购）",
-      "dimensions": {
-        "width": 260,
-        "depth": 108,
-        "height": 85,
-        "unit": "cm"
-      },
       "position": {
-        "x": 31,
-        "y": 44.44444444444444,
+        "x": 33,
+        "y": 49.47078888888889,
         "rotation": 180,
         "flipX": true
       },
-      "material": "官方Globe全粒面皮参考；颜色/等级/软硬/价格/当地供货未选",
-      "note": "替换旧3050×1120研究对象，不是旧沙发偷缩。官方4-seat/2600×1080×850；扶手各300，推算内宽2000即四人各500mm，紧凑四席非宽裕四席。官方座深620、座高410，人体/试坐仍待核。 R05绑定家具重排研究；尺寸保持；电视改西墙避北井门，炉型/热距及骑行实际接口仍待核。 非完整操作/施工通过。 R4北TV/后藏室同版落位，R05避北井门仅历史，当前北门已退役。",
-      "constructionNote": "新设计参考，不是采购或定型批准。北墙TV配朝北沙发，真实眼位仅研究假设；不得恢复旧b2FourSeatLeather资产或旧座位数。",
+      "dimensions": {
+        "width": 320,
+        "depth": 105,
+        "height": 85,
+        "unit": "cm"
+      },
+      "material": "焦糖棕哑光皮革",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。朝北看电视，单排3至4人",
+      "color": "#aa704d",
       "render3d": {
         "assetType": "sofa",
-        "variantId": "b2ResidenceFourReferenceR7",
-        "detailLevel": "draft",
+        "variantId": "basement-sofa",
+        "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "primaryMaterial": "cognacLeather",
-        "secondaryMaterial": "blackTitanium",
-        "childrenMode": "grouped",
-        "variationSeed": 1221952607
+        "variationSeed": 2063637959,
+        "elevationMm": 0
       }
     },
     {
       "id": "furn-b2-entry-slim-foyer-cabinet-001",
-      "code": "EC-B2-01",
-      "name": "B2 入户正对轻薄开放玄关屏风",
-      "type": "entryCabinet",
-      "catalogId": "storage-entry-cabinet",
-      "moduleCategory": "storage",
-      "moduleType": "entryCabinet",
+      "code": "FURN_B2_ENTRY_SLIM_FOYER_CABINET_001",
+      "name": "玄关换鞋屏风",
+      "type": "custom",
       "floorId": "B2",
       "roomId": "ROOM-B2-001",
-      "dimensions": {
-        "width": 120,
-        "depth": 20,
-        "height": 240,
-        "unit": "cm"
-      },
-      "material": "推荐灰褐哑光封闭柜/少量古铜收口；非用户已选",
-      "note": "R7已采纳北墙TV设计：保1200×200×2400轻薄玄关/屏风，移入户西侧，不与北墙电视重叠。 已纳入独立合模候选；非采购或施工批准。 R05绑定家具重排研究；尺寸保持；电视改西墙避北井门，炉型/热距及骑行实际接口仍待核。 非完整操作/施工通过。 全案R1仅材质推荐；原落位、外廓、开合机构保留。 R4新设计退役：功能已明确分配到北库/墙板/新TV背景；原尺寸留历史，不作现行实体。",
-      "constructionNote": "R7已采纳北墙TV设计：保1200×200×2400轻薄玄关/屏风，移入户西侧，不与北墙电视重叠。 已纳入独立合模候选；非采购或施工批准。 安装、完成面、固定、可开门/服务与接口重新复核。",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": true,
-        "exhaust": false
-      },
       "position": {
-        "x": 62.083333333333336,
-        "y": 38.888888888888886,
+        "x": 54.416666666666664,
+        "y": 23.526344444444444,
         "rotation": 270,
         "flipX": true
       },
-      "color": "#78736a",
-      "cabinetHeight": {
-        "kind": "tall",
-        "source": "explicit"
+      "dimensions": {
+        "width": 176,
+        "depth": 12,
+        "height": 220,
+        "unit": "cm"
       },
-      "clearanceMeta": {
-        "frontMm": 0,
-        "doorSwingMm": 0,
-        "notes": "开放式固定屏风，无柜门开启面；与左侧贴墙柜作为同一L形组合校核，门墙至屏风西侧完成面净距约930mm。"
-      },
-      "cabinetDesign": {
-        "template": "entryCabinet",
-        "title": "B2 入户正对轻薄开放玄关",
-        "designThinking": "正面屏风承担入户端景与换鞋功能，北端直接延伸至北墙；它与向西布置的贴墙玄关共同形成左转L，右侧完整打开给观影区。",
-        "recommendedPlacement": "南侧1000mm功能段中心对准 D-B2-001 门洞，屏风西侧完成面距门墙室内完成面约930mm；北端约808mm延伸至 W-B2-001 室内完成面，并与左侧贴墙柜平接。",
-        "layoutNotes": [
-          "总长约1808mm、深200mm、高2400mm",
-          "南侧1000mm开放挂衣、圆角镜与换鞋凳",
-          "北端约808mm下部薄板、上部约40%通透格栅",
-          "北端到墙、左侧接930mm贴墙玄关，转角留20mm阴影缝"
-        ],
-        "zones": [
-          {
-            "id": "open-hanging",
-            "label": "开放挂衣",
-            "role": "外套 / 包",
-            "widthPercent": 42,
-            "heightPercent": 68,
-            "detail": "挂衣杆与挂钩直接面向入户，满足日常2-4人及周末客衣临时悬挂。"
-          },
-          {
-            "id": "shoe-drawers",
-            "label": "悬浮换鞋",
-            "role": "常穿鞋 / 拖鞋",
-            "widthPercent": 42,
-            "heightPercent": 32,
-            "detail": "换鞋凳下保留单层鞋抽，底部悬空便于清洁。"
-          },
-          {
-            "id": "living-back",
-            "label": "圆角镜端景",
-            "role": "整理 / 随手置物",
-            "widthPercent": 20,
-            "heightPercent": 72,
-            "detail": "正对门保持浅色、轻薄和完整，衣物不暴露给观影区。"
-          },
-          {
-            "id": "tv-wall-link",
-            "label": "通透到墙段",
-            "role": "玄关边界 / 左转L收口",
-            "widthPercent": 32,
-            "heightPercent": 100,
-            "detail": "下部薄板遮挡杂物，上部疏格栅借景；北端接墙并与西侧贴墙柜组成真正的左转L。"
-          }
-        ],
-        "cautionNotes": [
-          "开放式正面不设置柜门，挂衣不得侵占门前净空。",
-          "与左侧贴墙柜采用20mm阴影缝和隐藏连接，转角不留断口。",
-          "延伸段上部保持通透，避免形成封闭窄走廊。"
-        ],
-        "functionalModelVersion": "b2-material-cabinet-v1",
-        "manufacturingReadability": [
-          "真实端板",
-          "悬浮鞋抽",
-          "开放挂衣杆",
-          "开放层板",
-          "香槟古铜细节",
-          "局部茶玻镜面"
-        ],
-        "outerEnvelopeStatus": "estimated",
-        "lightingCabinetContract": {
-          "version": "b2-lighting-cabinet-contract-v1",
-          "userGroup": "柜体/镜前",
-          "fixtureIds": [
-            "L-B2-CAB-ENTRY-SCREEN-001"
-          ],
-          "powerIds": [
-            "MEP-B2-CAB-ENTRY-SCREEN-POWER-001"
-          ],
-          "waterSupplyIds": [],
-          "drainageIds": [],
-          "inspectionIds": [],
-          "notes": "开放挂衣/端景灯带与屏风同对象绑定；不侵入入户门净空。"
-        }
-      },
+      "material": "烟熏胡桃木，哑面",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。北端接墙，东面挂钥匙，南端绕行。北端退到内墙面Y2020，避让主模北库门至X4190。不能连开储藏门",
+      "color": "#85634d",
       "render3d": {
         "assetType": "entryCabinet",
-        "variantId": "b2OpenFoyerRack",
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "warmOak",
-        "secondaryMaterial": "warmWhiteMineral",
-        "accentMaterial": "brushedBronze",
-        "visibleIn3d": false,
+        "variantId": "basement-screen",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
         "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "styleSource": "manual",
-        "styleLocked": true,
-        "variationSeed": 426484516,
-        "cabinetMaterialOverrides": {
-          "door": "warmWhiteMineral",
-          "carcass": "warmOak",
-          "countertop": "warmOak",
-          "glass": "clearGlass",
-          "hardware": "brushedBronze"
-        }
-      },
-      "mepMeta": {
-        "needsSocket": true,
-        "socketCount": 1,
-        "socketHeight": 300,
-        "needsSwitch": false,
-        "switchControl": [],
-        "needsLighting": true,
-        "lightingType": "decorative",
-        "lightColorTemperature": "3000K",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": false,
-        "needsVentilation": false,
-        "needsSmartControl": false,
-        "relatedCircuit": "玄关柜灯带回路",
-        "notes": "R7对象已移动；旧电源/灯光/网络坐标不作施工依据，未选择新增设备或回路。"
-      },
-      "verificationMeta": {
-        "status": "estimated",
-        "source": "manual-input",
-        "toleranceMm": 50,
-        "sourceNote": "B2 第二轮功能模型：外廓沿用现有方案估算；内部模块为功能预留，不替代现场复尺。",
-        "notes": "建筑边界、柱位、大板桌和湿吧外廓本轮未修改。"
-      },
-      "hidden": true,
-      "retiredByDesignRevision": "B2-NORTH-TV-STORAGE-20261113-R4"
+        "variationSeed": 2639734563,
+        "elevationMm": 0
+      }
     },
     {
       "id": "furn-b2-entry-left-wall-foyer-001",
-      "code": "EC-B2-02",
-      "name": "B2 入户左侧贴墙开放玄关",
-      "type": "entryCabinet",
-      "catalogId": "storage-entry-cabinet",
-      "moduleCategory": "storage",
-      "moduleType": "entryCabinet",
+      "code": "FURN_B2_ENTRY_LEFT_WALL_FOYER_001",
+      "name": "玄关挂衣鞋柜",
+      "type": "custom",
       "floorId": "B2",
       "roomId": "ROOM-B2-001",
-      "dimensions": {
-        "width": 93,
-        "depth": 35,
-        "height": 240,
-        "unit": "cm"
-      },
-      "material": "推荐灰褐哑光封闭柜/少量古铜收口；非用户已选",
-      "note": "沿 W-B2-001 北墙贴墙布置，东端从 W-B2-003 转角起，西端与正对面屏风东侧完成面平接；长度930mm、深350mm，不进入门洞和930mm入户净空。 R05绑定家具重排研究；尺寸保持；电视改西墙避北井门，炉型/热距及骑行实际接口仍待核。 非完整操作/施工通过。 R4真实原生网格静态重叠修正，仅刚移EW0/NS20mm；原物尺寸不缩。 全案R1仅材质推荐；原落位、外廓、开合机构保留。 R4北TV/后藏室同版落位，R05避北井门仅历史，当前北门已退役。",
-      "constructionNote": "930x350x2400mm贴墙开放玄关；600mm挂衣段 + 330mm开放层板/随手台，下部悬浮鞋抽；西端以20mm阴影缝接正面屏风。",
-      "hostWallId": "W-B2-003",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": true,
-        "exhaust": false
-      },
       "position": {
-        "x": 64,
-        "y": 33.72222222222222,
-        "rotation": 90,
+        "x": 60.041666666666664,
+        "y": 17.0819,
+        "rotation": 0,
         "flipX": true
       },
-      "color": "#78736a",
-      "cabinetHeight": {
-        "kind": "tall",
-        "source": "explicit"
+      "dimensions": {
+        "width": 121,
+        "depth": 60,
+        "height": 220,
+        "unit": "cm"
       },
-      "clearanceMeta": {
-        "frontMm": 0,
-        "doorSwingMm": 0,
-        "notes": "开放式贴墙构件，无柜门开启面；与正面屏风作为同一L形组合校核。"
-      },
-      "cabinetDesign": {
-        "template": "entryCabinet",
-        "title": "B2 左侧贴墙开放玄关",
-        "designThinking": "把外套、包和常穿鞋收在进门左手墙面；柜体保持浅、开放和悬浮，与正面屏风连续但不形成压迫走廊。",
-        "recommendedPlacement": "紧贴 W-B2-001 北墙，西端对齐 W-B2-003 内墙面，东端与正面屏风西侧边连接。",
-        "layoutNotes": [
-          "长度930mm、深350mm、高2400mm",
-          "600mm开放挂衣 + 330mm开放层板",
-          "下部悬浮鞋抽并预留常穿鞋位",
-          "东端20mm阴影缝连接正面屏风"
-        ],
-        "zones": [
-          {
-            "id": "wall-hanging",
-            "label": "贴墙挂衣",
-            "role": "外套 / 包 / 帽",
-            "widthPercent": 65,
-            "heightPercent": 70,
-            "detail": "开放挂衣直接服务车库入户，不设置厚重柜门。"
-          },
-          {
-            "id": "wall-shelves",
-            "label": "开放层板",
-            "role": "钥匙 / 小包 / 装饰",
-            "widthPercent": 35,
-            "heightPercent": 62,
-            "detail": "靠转角布置窄层板和随手台，保持转角轻薄。"
-          },
-          {
-            "id": "wall-shoes",
-            "label": "悬浮鞋抽",
-            "role": "常穿鞋 / 拖鞋",
-            "widthPercent": 100,
-            "heightPercent": 24,
-            "detail": "柜底悬空并设置感应灯，避免木平台。"
-          }
-        ],
-        "cautionNotes": [
-          "柜背必须贴墙，不得悬浮离墙。",
-          "不得侵占门扇开启和930mm入户净空。",
-          "与正面屏风的转角必须连续，不能出现独立短柜。"
-        ],
-        "functionalModelVersion": "b2-material-cabinet-v1",
-        "manufacturingReadability": [
-          "开放挂衣",
-          "悬浮鞋抽",
-          "两层开放层板",
-          "端板",
-          "隐藏连接",
-          "香槟古铜细节"
-        ],
-        "outerEnvelopeStatus": "estimated",
-        "lightingCabinetContract": {
-          "version": "b2-lighting-cabinet-contract-v1",
-          "userGroup": "柜体/镜前",
-          "fixtureIds": [
-            "L-B2-CAB-ENTRY-WALL-001"
-          ],
-          "powerIds": [
-            "MEP-B2-CAB-ENTRY-WALL-POWER-001"
-          ],
-          "waterSupplyIds": [],
-          "drainageIds": [],
-          "inspectionIds": [],
-          "notes": "挂衣/鞋抽灯带与贴墙玄关同对象绑定；悬浮鞋抽底部优先 emissive。"
-        }
-      },
+      "material": "烟熏胡桃木，哑面",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。车库门内右手北墙",
+      "color": "#85634d",
       "render3d": {
         "assetType": "entryCabinet",
-        "variantId": "b2LeftWallFoyerRun",
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "warmOak",
-        "secondaryMaterial": "warmWhiteMineral",
-        "accentMaterial": "brushedBronze",
-        "visibleIn3d": false,
+        "variantId": "basement-entryCabinet",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
         "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "styleSource": "manual",
-        "styleLocked": true,
-        "variationSeed": 426484517,
-        "cabinetMaterialOverrides": {
-          "door": "warmWhiteMineral",
-          "carcass": "warmOak",
-          "countertop": "warmOak",
-          "glass": "clearGlass",
-          "hardware": "brushedBronze"
-        }
-      },
-      "mepMeta": {
-        "needsSocket": true,
-        "socketCount": 1,
-        "socketHeight": 300,
-        "needsSwitch": false,
-        "switchControl": [],
-        "needsLighting": true,
-        "lightingType": "decorative",
-        "lightColorTemperature": "3000K",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": false,
-        "needsVentilation": false,
-        "needsSmartControl": false,
-        "relatedCircuit": "玄关柜灯带回路",
-        "notes": "预留挂衣区感应灯和悬浮鞋抽底灯电源。；B2 lighting-cabinet contract v1 绑定对象：L-B2-CAB-ENTRY-WALL-001、MEP-B2-CAB-ENTRY-WALL-POWER-001。"
-      },
-      "constructionMeta": {
-        "customMade": true,
-        "installType": "customCabinet",
-        "reserveSize": "93x35x240cm",
-        "wallDependency": "全长贴 W-B2-001 北墙安装，西端对齐 W-B2-003 内墙面，东端接正面屏风西侧边。",
-        "floorDependency": "按完成面标高校核，悬浮鞋抽底标高约180mm",
-        "ceilingDependency": "顶部收口与2400mm屏风齐平",
-        "waterproofRequired": false,
-        "inspectionAccessRequired": false,
-        "purchaseCategory": "定制柜体/硬装",
-        "supplierType": "全屋定制/木作供应商",
-        "notes": "贴墙开放构造，不设木平台；东端阴影缝连接正面屏风。"
-      },
-      "cabinetInterior": {
-        "schemaVersion": 1,
-        "template": "entry",
-        "panelThicknessMm": 18,
-        "interiorWidthMm": 894,
-        "interiorHeightMm": 2364,
-        "interiorDepthMm": 332,
-        "openingMode": "open",
-        "doorCount": 1,
-        "doorStates": {},
-        "modules": [
-          {
-            "id": "b2-foyer-left-hanging",
-            "kind": "hanging",
-            "label": "贴墙挂衣段",
-            "x": 20,
-            "y": 1450,
-            "z": 20,
-            "width": 560,
-            "height": 55,
-            "depth": 270,
-            "adjustable": true,
-            "materialPart": "hardware"
-          },
-          {
-            "id": "b2-foyer-left-open-shelf-01",
-            "kind": "open",
-            "label": "贴墙开放层板 01",
-            "x": 620,
-            "y": 1350,
-            "z": 20,
-            "width": 250,
-            "height": 40,
-            "depth": 290,
-            "adjustable": true,
-            "materialPart": "carcass"
-          },
-          {
-            "id": "b2-foyer-left-open-shelf-02",
-            "kind": "open",
-            "label": "贴墙开放层板 02",
-            "x": 620,
-            "y": 1610,
-            "z": 20,
-            "width": 250,
-            "height": 40,
-            "depth": 290,
-            "adjustable": true,
-            "materialPart": "carcass"
-          },
-          {
-            "id": "b2-foyer-left-shoe-pullout",
-            "kind": "pullout",
-            "label": "悬浮鞋抽/拖鞋位",
-            "x": 20,
-            "y": 260,
-            "z": 18,
-            "width": 560,
-            "height": 165,
-            "depth": 270,
-            "adjustable": true,
-            "materialPart": "hardware"
-          },
-          {
-            "id": "b2-foyer-left-end-panel",
-            "kind": "divider",
-            "label": "L 形转角端板",
-            "x": 0,
-            "y": 0,
-            "z": 16,
-            "width": 18,
-            "height": 2364,
-            "depth": 316,
-            "adjustable": true,
-            "materialPart": "carcass"
-          }
-        ],
-        "notes": [
-          "外廓尺寸状态：estimated；不作为定制下单尺寸。",
-          "贴墙柜为开放功能模型；20mm 阴影缝、门扇包络和墙完成面仍需现场放样。"
-        ],
-        "createdFrom": "saved"
-      },
-      "verificationMeta": {
-        "status": "estimated",
-        "source": "manual-input",
-        "toleranceMm": 50,
-        "sourceNote": "B2 第二轮功能模型：外廓沿用现有方案估算；内部模块为功能预留，不替代现场复尺。",
-        "notes": "建筑边界、柱位、大板桌和湿吧外廓本轮未修改。"
-      },
-      "hidden": true,
-      "visible": false
+        "variationSeed": 2902030273,
+        "elevationMm": 0
+      }
     },
     {
       "id": "furn-b2-activity-outdoor-pegboard-001",
@@ -1009,72 +604,35 @@
     },
     {
       "id": "furn-b2-study-slab-table-001",
-      "code": "DT-B2-01",
-      "name": "B2 2米低桌｜与洗手高台同轴",
+      "code": "FURN_B2_STUDY_SLAB_TABLE_001",
+      "name": "直边大板桌",
       "type": "table",
-      "moduleCategory": "decor",
-      "moduleType": "table",
       "floorId": "B2",
-      "roomId": "ROOM-B2-003",
+      "roomId": "ROOM-B2-005",
+      "position": {
+        "x": 82.625,
+        "y": 86.0819,
+        "rotation": 90,
+        "flipX": true
+      },
       "dimensions": {
-        "width": 200,
-        "depth": 90,
+        "width": 240,
+        "depth": 95,
         "height": 75,
         "unit": "cm"
       },
-      "material": "整块实木大板桌面 + 黑钛金属桌脚 + 四把暖胡桃木靠背椅",
-      "note": "保留原参考尺寸；为南柜前正常接近及操作空间，随同轴高低台向西北调整。具体产品及现场位置仍待核。",
-      "constructionNote": "仅四人独立送审候选；四把完整源椅保留，偶六和备用椅依后续真人确认取消。非采购、结构承重或施工批准。",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": true,
-        "exhaust": false
-      },
-      "position": {
-        "x": 46.08333333333333,
-        "y": 95.55555555555556,
-        "rotation": 0,
-        "flipX": true
-      },
-      "color": "#b9824d",
+      "material": "烟熏胡桃木，哑面",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。长轴南北，长2400宽950，避免桌腿压卡座",
+      "color": "#85634d",
       "render3d": {
         "assetType": "slabTable",
-        "variantId": "b2-west-layout-r2",
-        "seatCount": 4,
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "darkWalnut",
-        "secondaryMaterial": "darkWalnut",
-        "accentMaterial": "blackTitanium",
-        "visibleIn3d": false,
+        "variantId": "basement-table",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
         "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "styleSource": "manual",
-        "styleLocked": true,
-        "variationSeed": 839482481,
-        "accentMaterialResourceId": "showroomDarkBronze"
-      },
-      "mepMeta": {
-        "needsSocket": true,
-        "socketCount": 1,
-        "socketHeight": 300,
-        "needsSwitch": false,
-        "switchControl": [],
-        "needsLighting": false,
-        "lightingType": "none",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": false,
-        "needsVentilation": false,
-        "needsSmartControl": false,
-        "relatedCircuit": "常规插座回路",
-        "notes": "R1独立候选：原定位不继承，接口随新位置待重定；未改源MEP图元或新增未选设备。"
-      },
-      "hidden": true,
-      "visible": false
+        "variationSeed": 368407623,
+        "elevationMm": 0
+      }
     },
     {
       "id": "furn-plant-001",
@@ -7228,7 +6786,7 @@
     {
       "id": "module-1f-table-001",
       "code": "TB-001",
-      "name": "1F唯一主餐桌｜1350收拢/1750展开候选｜保留原六椅",
+      "name": "1F唯一主餐桌｜1350收拢/1750展开候选｜日常四把无扶手椅",
       "type": "table",
       "catalogId": "living-dining-table",
       "moduleCategory": "living",
@@ -7242,7 +6800,7 @@
         "unit": "cm"
       },
       "material": "小圆变大圆桌面与餐椅目标；传动机制/转盘/SKU未定",
-      "note": "方案B两态分开摆位；日常1350桌心7605/7250，聚餐先收拢移至7350/5300再展开1750，原六椅分别重摆。不得原位展开套用日常椅位。",
+      "note": "日常直径1350，桌心4395/7250，四把无扶手椅。聚餐先移开四椅，收拢移桌至4650/5300，再展开至1750并按原聚餐方案摆六椅。",
       "constructionNote": "新默认删除旧长桌宿主及其L1/L2合并椅；不得继续调用旧八席动作状态。收拢/展开模型分开，旧N1证据不转称新摆位通过；伸缩机构仅两态尺寸，不渲染虚构内部机械。",
       "serviceRequirements": {
         "water": false,
@@ -7270,7 +6828,7 @@
         "variantId": "roundPedestal",
         "variationSeed": 4139729988,
         "styleSource": "manual",
-        "seatCount": 6,
+        "seatCount": 4,
         "closedDiameterCm": 135,
         "expandedSizeCm": "175x175",
         "expandedSeatCount": 6,
@@ -7347,39 +6905,6 @@
               ]
             },
             {
-              "id": "R3",
-              "kind": "chair",
-              "parent": "round-table",
-              "centerMm": [
-                7605,
-                8125
-              ],
-              "angleDeg": 90,
-              "dimensionsMm": [
-                495,
-                540
-              ],
-              "heightMm": 820,
-              "polygonMm": [
-                [
-                  7875.000000000002,
-                  7904.999999999999
-                ],
-                [
-                  7875,
-                  8400
-                ],
-                [
-                  7335,
-                  8400
-                ],
-                [
-                  7335.000000000002,
-                  7904.999999999999
-                ]
-              ]
-            },
-            {
               "id": "R4",
               "kind": "chair",
               "parent": "round-table",
@@ -7442,39 +6967,6 @@
                 [
                   7172.753360521192,
                   6688.673140978202
-                ]
-              ]
-            },
-            {
-              "id": "R6",
-              "kind": "chair",
-              "parent": "round-table",
-              "centerMm": [
-                7605,
-                6375
-              ],
-              "angleDeg": 270,
-              "dimensionsMm": [
-                495,
-                540
-              ],
-              "heightMm": 820,
-              "polygonMm": [
-                [
-                  7335,
-                  6595.000000000001
-                ],
-                [
-                  7335,
-                  6100
-                ],
-                [
-                  7875,
-                  6099.999999999999
-                ],
-                [
-                  7875,
-                  6595
                 ]
               ]
             }
@@ -7714,847 +7206,131 @@
     },
     {
       "id": "furn-b1-room-seasonal-wardrobe-001",
-      "code": "CAB-B1-RESERVE-01",
-      "name": "B1 家庭储备收纳柜（床品 / 行李 / 挂衣 / 囤货，600深候选）",
-      "type": "wardrobe",
-      "catalogId": "storage-wardrobe",
-      "moduleCategory": "storage",
-      "moduleType": "wardrobe",
+      "code": "FURN_B1_ROOM_SEASONAL_WARDROBE_001",
+      "name": "四人换季衣被柜",
+      "type": "custom",
       "floorId": "B1",
       "roomId": "ROOM-B1-002",
-      "dimensions": {
-        "width": 250,
-        "depth": 60,
-        "height": 260,
-        "unit": "cm"
-      },
-      "material": "D01 灰褐哑光柜体推荐，封闭门板，少量古铜五金；样板/基材与单价待核",
-      "note": "保留600mm深度的家庭主要储备柜候选：床品、行李大件、少量换季挂衣、家庭囤货、客人临时包衣；沿西侧内完成面约2500×600×2600mm。历史2750高版本的墙向2700→2500长度比较，按矩形外廓体积约减少7.4%；此数仅属旧版本等高比较，不是当前2600高版本的总容积变化，不接受用450深度替代。 用户已选C011方案A：行李、床品、囤货分区与可调内部模块；不扩柜，不把模型尺寸或防潮条件视为实测/已验证。 B1-TRUE-SIZE-MIGRATION-R01-ON-ARCH-R08-20261110：仅固定建筑R06上的真尺寸独立迁移候选；非现场/施工/已合模。",
-      "constructionNote": "B1-AREA6623-R06-TRUE-SIZE-REFLOW-R01-20261113：真尺寸与内部构件不缩放；当前中心EW9420.417/NS2250.000，旋转90°。模型设计候选，非现场或施工定位；旧绝对定位文字不再作为本轮定位。",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": true,
-        "exhaust": false
-      },
       "position": {
-        "x": 21.49652401076736,
-        "y": 25,
-        "rotation": 270,
+        "x": 29.833333333333332,
+        "y": 29.97078888888889,
+        "rotation": 180,
         "flipX": true
       },
-      "color": "#918e87",
-      "wardrobeDesign": {
-        "template": "wardrobe",
-        "title": "B1 家庭储备收纳柜",
-        "designThinking": "B1 沙发床侧家庭储备收纳；与另一侧阅读休闲区分开，不恢复办公主场语义。",
-        "recommendedPlacement": "沿 W-B1-004 原候选墙位；外廓和完成面待复尺",
-        "layoutNotes": [
-          "两扇等宽暖白矿物移门，浅橡木内腔与古铜细节",
-          "床品、行李、换季挂衣、囤货和客人临时物品分区；模块可调",
-          "清洁用品留在 B1 洗衣家政柜，不与床品衣物混放",
-          "C011方案A已选：按行李/床品/囤货组织可调层板；保留原固定竖隔板，箱体实物、防潮与取用包络待核。"
-        ],
-        "zones": [
-          {
-            "id": "reserve-bedding",
-            "label": "床品 / 客人临时衣物",
-            "role": "bedding-guest",
-            "widthPercent": 28,
-            "heightPercent": 78,
-            "detail": "被褥、床单、客人临时衣物包"
-          },
-          {
-            "id": "reserve-hanging",
-            "label": "少量换季挂衣",
-            "role": "seasonal-hanging",
-            "widthPercent": 24,
-            "heightPercent": 62,
-            "detail": "少量短衣挂放，避免折叠"
-          },
-          {
-            "id": "reserve-luggage",
-            "label": "行李大件",
-            "role": "luggage",
-            "widthPercent": 24,
-            "heightPercent": 78,
-            "detail": "行李箱、收纳箱和压缩袋"
-          },
-          {
-            "id": "reserve-pantry",
-            "label": "家庭囤货",
-            "role": "household-stock",
-            "widthPercent": 24,
-            "heightPercent": 62,
-            "detail": "可调层板放家庭储备物品"
-          }
-        ],
-        "cautionNotes": [
-          "收起/展开沙发床均须可到达柜门和床品格",
-          "柜门开启与展开床沿、楼梯通行净距待现场复核",
-          "外廓为模型候选，不能按现有 reserveSize 直接下单"
-        ]
+      "dimensions": {
+        "width": 252,
+        "depth": 64,
+        "height": 220,
+        "unit": "cm"
       },
+      "material": "烟熏胡桃木，哑面",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。琴背侧，三组840",
+      "color": "#85634d",
       "render3d": {
         "assetType": "wardrobe",
+        "variantId": "basement-wardrobe",
         "detailLevel": "standard",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "oatTaupeLacquer",
-        "secondaryMaterial": "warmWhiteMineral",
-        "accentMaterial": "brushedBronze",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "variantId": "slidingPanels",
-        "variationSeed": 28581990,
-        "styleSource": "manual",
-        "cabinetMaterialOverrides": {
-          "carcass": "oatTaupeLacquer",
-          "door": "oatTaupeLacquer",
-          "hardware": "brushedBronze"
-        },
-        "cabinetVisual": {
-          "openingMode": "sliding",
-          "frontStyle": "slab",
-          "handleStyle": "edgePull",
-          "allDoorPanels": true,
-          "doorCount": 2,
-          "interiorLighting": true,
-          "topGapMm": 40,
-          "plinthSetbackMm": 80,
-          "panelThicknessMm": 18,
-          "trackCenterDistanceMm": 45,
-          "bays": [
-            {
-              "id": "reserve-left-door",
-              "widthRatio": 1
-            },
-            {
-              "id": "reserve-right-door",
-              "widthRatio": 1
-            }
-          ],
-          "accessPlanId": "b1-reserve-two-sliding-equal-bays"
-        }
-      },
-      "mepMeta": {
-        "needsSocket": true,
-        "socketCount": 1,
-        "socketHeight": 300,
-        "needsSwitch": true,
-        "switchControl": [
-          "柜内灯带门控/感应"
-        ],
-        "needsLighting": true,
-        "lightingType": "cabinetStrip",
-        "lightColorTemperature": "3000K",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": false,
-        "needsVentilation": true,
-        "needsSmartControl": true,
-        "relatedCircuit": "常规插座回路",
-        "notes": "贴 W-B1-004 布置，复核柜体深度、挑空栏杆边界和房间通道；地下室需做防潮封边，柜内预留除湿机或通风电源。"
-      },
-      "constructionMeta": {
-        "customMade": true,
-        "installType": "customCabinet",
-        "reserveSize": "250x60x260cm candidate; prior wall run 270x60x275cm",
-        "wallDependency": "候选贴 W-B1-004；墙体、挑空栏杆、床侧通道和完成面均待复尺。",
-        "floorDependency": "按完成面标高校核落地尺寸",
-        "ceilingDependency": "柜体到顶时与吊顶、灯带电源和检修空间协同",
-        "waterproofRequired": false,
-        "inspectionAccessRequired": true,
-        "purchaseCategory": "定制柜体/硬装",
-        "supplierType": "全屋定制/木作供应商",
-        "notes": "600mm深度保留；2500mm墙向长度较旧2700mm候选少200mm，约7.4%矩形外廓体积取舍。挂衣、行李和床品模块仍须按实际箱体/衣物复核。"
-      },
-      "constructionAnchors": {
-        "points": [
-          {
-            "id": "furn-b1-room-seasonal-wardrobe-001-service-power",
-            "type": "power",
-            "label": "柜体检修插座",
-            "positionMm": {
-              "x": -918,
-              "y": 300,
-              "z": -264
-            },
-            "installationHeightMm": 300
-          },
-          {
-            "id": "furn-b1-room-seasonal-wardrobe-001-lighting-power",
-            "type": "power",
-            "label": "柜内灯带电源",
-            "positionMm": {
-              "x": 918,
-              "y": 2280,
-              "z": -252
-            },
-            "installationHeightMm": 2280
-          }
-        ],
-        "installationHeightMm": 0,
-        "notes": "柜体电源点随定制柜移动和旋转同步。"
-      },
-      "hostWallId": "W-B1-004",
-      "cabinetHeight": {
-        "kind": "fullHeight",
-        "topClosureMm": 50,
-        "source": "storyHeight"
-      },
-      "cabinetInterior": {
-        "schemaVersion": 1,
-        "template": "wardrobe",
-        "panelThicknessMm": 18,
-        "interiorWidthMm": 2464,
-        "interiorHeightMm": 2564,
-        "interiorDepthMm": 510,
-        "openingMode": "sliding",
-        "doorCount": 2,
-        "doorStates": {
-          "leftHalfOpen": false,
-          "rightHalfOpen": false
-        },
-        "modules": [
-          {
-            "id": "reserve-left-divider",
-            "kind": "divider",
-            "label": "左右半柜固定竖隔板",
-            "adjustable": false,
-            "x": 1200,
-            "y": 0,
-            "z": 0,
-            "width": 18,
-            "height": 2350,
-            "depth": 510
-          },
-          {
-            "id": "reserve-left-luggage-top",
-            "kind": "shelf",
-            "label": "左半柜行李大空腔上层板（空腔非实体箱）",
-            "adjustable": true,
-            "x": 18,
-            "y": 850,
-            "z": 0,
-            "width": 1164,
-            "height": 18,
-            "depth": 510
-          },
-          {
-            "id": "reserve-left-bedding-mid",
-            "kind": "shelf",
-            "label": "左半柜床品 / 客人临时衣物层板",
-            "adjustable": true,
-            "x": 18,
-            "y": 1450,
-            "z": 0,
-            "width": 1164,
-            "height": 18,
-            "depth": 510
-          },
-          {
-            "id": "reserve-left-bedding-top",
-            "kind": "shelf",
-            "label": "左半柜低频被褥层板",
-            "adjustable": true,
-            "x": 18,
-            "y": 2050,
-            "z": 0,
-            "width": 1164,
-            "height": 18,
-            "depth": 510
-          },
-          {
-            "id": "reserve-right-divider",
-            "kind": "divider",
-            "label": "右半柜挂衣 / 囤货竖隔板",
-            "adjustable": false,
-            "x": 1868,
-            "y": 0,
-            "z": 0,
-            "width": 18,
-            "height": 2350,
-            "depth": 510
-          },
-          {
-            "id": "reserve-right-hanging",
-            "kind": "hanging",
-            "label": "右半柜少量换季挂衣（650mm段）",
-            "adjustable": true,
-            "x": 1218,
-            "y": 850,
-            "z": 0,
-            "width": 632,
-            "height": 1500,
-            "depth": 510
-          },
-          {
-            "id": "reserve-right-guest-bag",
-            "kind": "shelf",
-            "label": "右半柜底部客人临时包 / 衣物层板",
-            "adjustable": true,
-            "x": 1218,
-            "y": 720,
-            "z": 0,
-            "width": 632,
-            "height": 18,
-            "depth": 510
-          },
-          {
-            "id": "reserve-right-stock-1",
-            "kind": "shelf",
-            "label": "右半柜家庭囤货可调层板",
-            "adjustable": true,
-            "x": 1886,
-            "y": 300,
-            "z": 0,
-            "width": 560,
-            "height": 18,
-            "depth": 510
-          },
-          {
-            "id": "reserve-right-stock-2",
-            "kind": "shelf",
-            "label": "右半柜家庭囤货可调层板 2",
-            "adjustable": true,
-            "x": 1886,
-            "y": 800,
-            "z": 0,
-            "width": 560,
-            "height": 18,
-            "depth": 510
-          },
-          {
-            "id": "reserve-right-stock-3",
-            "kind": "shelf",
-            "label": "右半柜家庭囤货可调层板 3",
-            "adjustable": true,
-            "x": 1886,
-            "y": 1300,
-            "z": 0,
-            "width": 560,
-            "height": 18,
-            "depth": 510
-          },
-          {
-            "id": "reserve-right-stock-4",
-            "kind": "shelf",
-            "label": "右半柜家庭囤货可调层板 4",
-            "adjustable": true,
-            "x": 1886,
-            "y": 1800,
-            "z": 0,
-            "width": 560,
-            "height": 18,
-            "depth": 510
-          }
-        ],
-        "notes": [
-          "柜门关闭时保持简模；打开或选中对象时表达内部模块。",
-          "清洁剂和清洁工具不放入此柜，另由 furn-b1-laundry-cleaning-cabinet-001 承担。",
-          "柜体仍为候选外廓，防潮、背通风、门扇和检修待复尺。",
-          "外柜保留600mm；扣除18mm背板、24mm门板、45mm双轨中心距和3mm容差后，显式内部模块有效深度统一按510mm，层板、竖隔板、挂杆和底部行李空腔用于家庭讨论版，未替代木作深化。",
-          "用户选方案A可调分区。可调层板与固定竖隔板的结构身份维持现源，未改变任何模块尺寸或固定方式。",
-          "R01整装：柜高2750→2600，内部已有模块最高2350保持；腾出源顶与天窗框交接余量，非现场下单高度。"
-        ],
-        "createdFrom": "b1-storage-candidate-20260909",
-        "accessPlanId": "b1-reserve-two-sliding-equal-bays",
-        "accessStates": {
-          "closed": "两扇等宽移门关闭",
-          "leftHalfOpen": "左半柜可取床品/行李（与右半互斥）",
-          "rightHalfOpen": "右半柜可取挂衣/囤货（与左半互斥）"
-        }
-      },
-      "cabinetDesign": {
-        "template": "wardrobe",
-        "title": "B1 家庭储备收纳柜",
-        "designThinking": "B1 沙发床侧家庭储备收纳；与另一侧阅读休闲区分开，不恢复办公主场语义。",
-        "recommendedPlacement": "沿 W-B1-004 原候选墙位；外廓和完成面待复尺",
-        "layoutNotes": [
-          "两扇等宽暖白矿物移门，浅橡木内腔与古铜细节",
-          "床品、行李、换季挂衣、囤货和客人临时物品分区；模块可调",
-          "清洁用品留在 B1 洗衣家政柜，不与床品衣物混放",
-          "C011方案A已选：按行李/床品/囤货组织可调层板；保留原固定竖隔板，箱体实物、防潮与取用包络待核。"
-        ],
-        "zones": [
-          {
-            "id": "reserve-bedding",
-            "label": "床品 / 客人临时衣物",
-            "role": "bedding-guest",
-            "widthPercent": 28,
-            "heightPercent": 78,
-            "detail": "被褥、床单、客人临时衣物包"
-          },
-          {
-            "id": "reserve-hanging",
-            "label": "少量换季挂衣",
-            "role": "seasonal-hanging",
-            "widthPercent": 24,
-            "heightPercent": 62,
-            "detail": "少量短衣挂放，避免折叠"
-          },
-          {
-            "id": "reserve-luggage",
-            "label": "行李大件",
-            "role": "luggage",
-            "widthPercent": 24,
-            "heightPercent": 78,
-            "detail": "行李箱、收纳箱和压缩袋"
-          },
-          {
-            "id": "reserve-pantry",
-            "label": "家庭囤货",
-            "role": "household-stock",
-            "widthPercent": 24,
-            "heightPercent": 62,
-            "detail": "可调层板放家庭储备物品"
-          }
-        ],
-        "cautionNotes": [
-          "收起/展开沙发床均须可到达柜门和床品格",
-          "柜门开启与展开床沿、楼梯通行净距待现场复核",
-          "外廓为模型候选，不能按现有 reserveSize 直接下单"
-        ]
-      },
-      "verificationMeta": {
-        "status": "estimated",
-        "source": "official-product-family-reference-plus-model-geometry",
-        "sourceNote": "沙发床参考公开ILB400尺寸；储备柜为模型候选，600深保留，2500墙向长度与W-B1-004内侧及展开通路共同校核；现场完成面、最终门扇与厂家图待复尺。",
-        "toleranceMm": 80
-      },
-      "lightingCabinetContract": {
-        "schemaVersion": 1,
-        "revision": "b1-storage-candidate-20260909",
-        "category": "家庭储备收纳",
-        "purposeCapacity": "床品、客人临时衣物包、行李大件、少量换季挂衣、家庭囤货；清洁用品独立在洗衣家政柜。",
-        "doorAppearance": "两扇等宽暖白矿物移门，浅橡木柜体，古铜双轨；左右半柜互斥半开，门扇与展开沙发床净距待复尺。",
-        "interiorLayout": {
-          "source": "cabinetInterior",
-          "template": "wardrobe",
-          "moduleCount": 11,
-          "doorCount": 2,
-          "state": "left-right-half-open-mutually-exclusive",
-          "accessPlanId": "b1-reserve-two-sliding-equal-bays"
-        },
-        "materialHardware": {
-          "stylePreset": "modernNatural",
-          "carcass": "warmOak",
-          "door": "warmWhiteMineral",
-          "hardware": "brushedBronze",
-          "lightingTemperature": "3000K"
-        },
-        "lightingMepInspection": {
-          "lightingIntent": "cabinet-strip-door-sensor",
-          "requiredFixtureFamily": "cabinet-strip",
-          "existingLightIds": [
-            "L-B1-V1-08"
-          ],
-          "existingControlGroupIds": [
-            "CG-B1-B1-002-WARDROBE"
-          ],
-          "power": "柜内灯带驱动与检修口可达；回路由专业复核",
-          "waterSupply": "none",
-          "drainage": "none",
-          "ventilationAndDehumidification": "柜背通风或除湿设备电源，防潮封边",
-          "inspection": "门控/感应、驱动、电源、柜背和顶柜检修；施工前确认柜门与沙发床状态",
-          "status": "candidate-sync-pending-field-verify"
-        },
-        "constructionCloseout": "候选贴 W-B1-004；复核完成面、踢脚、顶封、固定基层、柜门开启、沙发床展开和楼梯通道后再下单。"
+        "variationSeed": 1534776420,
+        "elevationMm": 0
       }
     },
     {
       "id": "furn-b1-guest-bed-001",
-      "code": "SF-B1-01",
-      "name": "B1 Osvald类200×105沙发／150×200睡面候选（产品未选定）",
+      "code": "FURN_B1_GUEST_BED_001",
+      "name": "北井沙发床",
       "type": "sofa",
-      "moduleCategory": "living",
-      "moduleType": "sofa",
       "floorId": "B1",
       "roomId": "ROOM-B1-002",
-      "dimensions": {
-        "width": 200,
-        "depth": 105,
-        "height": 87,
-        "unit": "cm"
-      },
-      "material": "米灰耐磨布艺 + 浅橡木底座（候选）",
-      "note": "B1-R03-FUNCTIONAL Osvald类完整外廓研究：沙发2000×1050×870，厂家床1500×2000，维持2000×1700安装/运动预约；机构为自建保守运动代理，不冒厂家CAD或全程实测。床品先从原北侧宽格取出，经侧道和南侧脚道暂放既有阅读座，后展开，转换时不与主通行并行。 B1-TRUE-SIZE-MIGRATION-R01-ON-ARCH-R08-20261110：仅固定建筑R06上的真尺寸独立迁移候选；非现场/施工/已合模。 R01为独立前室与客房门平移(+250,-50)mm；关闭2000×1050、睡面2000×1500、展开预留2000×1700均不变，非OEM。",
-      "constructionNote": "B1-AREA6623-R06-TRUE-SIZE-REFLOW-R01-20261113：真尺寸与内部构件不缩放；当前中心EW7410.000/NS1425.000，旋转0°。模型设计候选，非现场或施工定位；旧绝对定位文字不再作为本轮定位。",
       "position": {
-        "x": 38.25,
-        "y": 15.833333333333334,
+        "x": 35.791666666666664,
+        "y": -2.3403222222222224,
         "rotation": 0,
         "flipX": true
       },
-      "color": "#d8cabc",
+      "dimensions": {
+        "width": 212,
+        "depth": 104,
+        "height": 88,
+        "unit": "cm"
+      },
+      "material": "焦糖棕哑光皮革",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。面向南，夹在两柜之间。日常收起。夜间床面1230,180,2822,2170。保留两侧床头格，北房间无脚凳和矮几",
+      "color": "#aa704d",
       "render3d": {
         "assetType": "sofa",
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "warmOak",
-        "secondaryMaterial": "beigeFabric",
-        "accentMaterial": "beigeFabric",
+        "variantId": "basement-sofa",
+        "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "childrenMode": "merged",
-        "variantId": "lowCurvedSofa",
-        "variationSeed": 2742920275,
-        "styleSource": "manual",
-        "sofaBedState": "folded-sofa",
-        "sofaBedStateSource": "operatingStates.currentDisplay",
-        "sofaBedExpandedDepthCm": 150,
-        "sofaBedExpandedOuterDepthCm": 170,
-        "sofaBedSleepSurfaceWidthCm": 200,
-        "sofaBedSleepSurfaceDepthCm": 150,
-        "sofaBedBackThicknessCm": 17,
-        "sofaBedFixedBack": "rear-wall-anchor-candidate",
-        "sofaBedExpansionDirection": "single-sided-forward",
-        "sofaBedSleepSurfaceStartsAtRear": true,
-        "sofaBedMechanism": "splitback-product-family-candidate",
-        "sofaBedEnvelopeSource": "design-reserve-not-manufacturer-dimension"
-      },
-      "mepMeta": {
-        "needsSocket": false,
-        "socketCount": 0,
-        "socketHeight": 0,
-        "needsSwitch": false,
-        "switchControl": [],
-        "needsLighting": false,
-        "lightingType": "none",
-        "lightColorTemperature": "3000K",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": false,
-        "needsVentilation": false,
-        "needsSmartControl": false,
-        "relatedCircuit": "B1房间常规回路",
-        "notes": "沙发床不设固定床头基层或专用床头灯；L-B1-V1-06/07 保留为候选墙面阅读光，最终随成品和展开面复核。"
-      },
-      "constructionMeta": {
-        "customMade": false,
-        "installType": "finishedFurniture",
-        "reserveSize": "180x95x85cm folded; 180x200x85cm open candidate",
-        "wallDependency": "",
-        "floorDependency": "按完成面标高校核收起/展开外廓",
-        "ceilingDependency": "",
-        "waterproofRequired": false,
-        "inspectionAccessRequired": false,
-        "purchaseCategory": "成品家具候选",
-        "supplierType": "沙发床成品供应商",
-        "notes": "选型未定；展开睡眠面、翻折机构、靠墙退让、门柜碰撞和楼梯通行须现场样品/实测确认。"
-      },
-      "operatingStates": {
-        "schemaVersion": 1,
-        "currentDisplay": "folded-sofa",
-        "states": [
-          {
-            "id": "folded-sofa",
-            "label": "收起：2000×1050×870mm",
-            "dimensionsCm": {
-              "width": 200,
-              "depth": 105,
-              "height": 87
-            },
-            "render3dImplemented": true
-          },
-          {
-            "id": "expanded-bed",
-            "label": "展开：150×200cm睡面；200×170cm设计预留外廓",
-            "dimensionsCm": {
-              "width": 200,
-              "depth": 170,
-              "height": 85
-            },
-            "sleepSurfaceCm": {
-              "width": 150,
-              "depth": 200
-            },
-            "backThicknessCm": 17,
-            "render3dImplemented": true,
-            "envelopeType": "design-reserve"
-          }
-        ],
-        "clearanceChecks": [
-          "收起2000×1050、睡面2000×1500、设计展开预留2000×1700分别表达；不是OEM中间机构批准。",
-          "当前包络与通道按本轮候选及原生动作核对，不沿用旧635/798文字。"
-        ]
+        "variationSeed": 2713008606,
+        "elevationMm": 0
       }
     },
     {
       "id": "furn-b1-bath-vanity-001",
-      "code": "VA-B1-01",
-      "name": "B1 迷你洗手台",
-      "type": "vanity",
-      "moduleCategory": "bath",
-      "moduleType": "vanity",
+      "code": "FURN_B1_BATH_VANITY_001",
+      "name": "窗前石材台盆",
+      "type": "custom",
       "floorId": "B1",
-      "roomId": "ROOM-B1-001",
-      "dimensions": {
-        "width": 45,
-        "depth": 28,
-        "height": 105,
-        "unit": "cm"
-      },
-      "material": "暖木/防潮台盆柜 + 同宽高柜式方形镜柜",
-      "note": "B1-R03-FUNCTIONAL basin: Duravit D-Neo073940400x220; installed450x280 includes rim/tap allowance and trap/service zone, wallhung not a floor-filled vanity 新独立研究，未合模；所有建筑墙轴/房界/弧与2250保持。 B1-TRUE-SIZE-MIGRATION-R01-ON-ARCH-R08-20261110：仅固定建筑R06上的真尺寸独立迁移候选；非现场/施工/已合模。",
-      "constructionNote": "B1-AREA6623-R06-TRUE-SIZE-REFLOW-R01-20261113：真尺寸与内部构件不缩放；当前中心EW5747.272/NS1000.000，旋转90°。模型设计候选，非现场或施工定位；旧绝对定位文字不再作为本轮定位。",
+      "roomId": "ROOM-B1-006",
       "position": {
-        "x": 52.106070236527316,
-        "y": 11.11111111111111,
-        "rotation": 270,
+        "x": 75.41666666666667,
+        "y": 98.1930111111111,
+        "rotation": 180,
         "flipX": true
       },
-      "color": "#d8d1c6",
-      "render3d": {
-        "assetType": "bathroomVanity",
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "travertine",
-        "secondaryMaterial": "warmOak",
-        "accentMaterial": "brushedBronze",
-        "visibleIn3d": false,
-        "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "variantId": "floating",
-        "variationSeed": 2522337442,
-        "styleSource": "manual",
-        "wetAreaVisual": {
-          "fixtureKind": "vanity",
-          "basinCount": 1,
-          "floating": true,
-          "mirrorStyle": "none",
-          "frameFinish": "bronze",
-          "mirrorHeightMm": 950,
-          "mirrorCabinetDepthMm": 110
-        }
-      },
-      "mepMeta": {
-        "needsSocket": true,
-        "socketCount": 2,
-        "socketHeight": 1100,
-        "needsSwitch": true,
-        "switchControl": [
-          "镜前灯"
-        ],
-        "needsLighting": true,
-        "lightingType": "mirrorLight",
-        "lightColorTemperature": "3000K",
-        "needsWaterSupply": true,
-        "waterSupplyType": "hotCold",
-        "needsDrainage": true,
-        "drainageType": "cabinetDrain",
-        "needsNetwork": false,
-        "needsVentilation": false,
-        "needsSmartControl": false,
-        "relatedCircuit": "防溅/防水回路",
-        "notes": "450x350mm 小台盆，墙排优先；取消镜柜及镜柜灯电源。"
-      },
-      "constructionMeta": {
-        "customMade": true,
-        "installType": "customCabinet",
-        "reserveSize": "45x35x82cm",
-        "wallDependency": "绑定 W-B1-001，安装前按墙面完成面复尺并复核收口。",
-        "floorDependency": "复核完成面标高、排水坡度与固定基层",
-        "ceilingDependency": "",
-        "waterproofRequired": true,
-        "inspectionAccessRequired": true,
-        "purchaseCategory": "定制柜体/硬装",
-        "supplierType": "全屋定制/木作供应商",
-        "notes": "450x350mm 小台盆，墙排优先；取消镜柜及镜柜灯电源。"
-      },
-      "constructionAnchors": {
-        "points": [
-          {
-            "id": "furn-b1-bath-vanity-001-cold",
-            "type": "coldWater",
-            "label": "台盆冷水",
-            "positionMm": {
-              "x": -60,
-              "y": 550,
-              "z": -202
-            },
-            "installationHeightMm": 550
-          },
-          {
-            "id": "furn-b1-bath-vanity-001-hot",
-            "type": "hotWater",
-            "label": "台盆热水",
-            "positionMm": {
-              "x": 60,
-              "y": 550,
-              "z": -202
-            },
-            "installationHeightMm": 550
-          },
-          {
-            "id": "furn-b1-bath-vanity-001-drain",
-            "type": "drain",
-            "label": "台盆排水",
-            "positionMm": {
-              "x": 0,
-              "y": 500,
-              "z": -182
-            },
-            "installationHeightMm": 500
-          },
-          {
-            "id": "furn-b1-bath-vanity-001-power",
-            "type": "power",
-            "label": "镜柜及吹风插座",
-            "positionMm": {
-              "x": 270,
-              "y": 1100,
-              "z": -221
-            },
-            "installationHeightMm": 1100
-          }
-        ],
-        "openingSizeMm": {
-          "width": 220,
-          "depth": 180
-        },
-        "installationHeightMm": 850,
-        "notes": "给排水、电源和镜柜中心线随浴室柜旋转与移动同步。"
-      },
-      "clearanceMeta": {
-        "frontMm": 700,
-        "sideMm": 100,
-        "serviceMm": 400
-      },
-      "lightingDesignExcluded": true,
-      "hidden": true,
-      "visible": false,
-      "previousHostWallId": "W-B1-015"
-    },
-    {
-      "id": "furn-b1-bath-toilet-001",
-      "code": "WC-B1-01",
-      "name": "B1 卫生间智能马桶",
-      "type": "toilet",
-      "moduleCategory": "bath",
-      "moduleType": "toilet",
-      "floorId": "B1",
-      "roomId": "ROOM-B1-001",
       "dimensions": {
-        "width": 45,
-        "depth": 75,
+        "width": 70,
+        "depth": 54,
         "height": 85,
         "unit": "cm"
       },
-      "material": "暖白陶瓷",
-      "note": "B1-R03-FUNCTIONAL wc: Duravit D-Neo close-coupled bowl370x650 and cistern395 wide; full study envelope450x750 includes tank, rear valves and side allowance; no hidden cistern borrowed from a wall 新独立研究，未合模；所有建筑墙轴/房界/弧与2250保持。 B1-TRUE-SIZE-MIGRATION-R01-ON-ARCH-R08-20261110：仅固定建筑R06上的真尺寸独立迁移候选；非现场/施工/已合模。",
-      "constructionNote": "B1-AREA6623-R06-TRUE-SIZE-REFLOW-R01-20261113：真尺寸与内部构件不缩放；当前中心EW4454.272/NS946.339，旋转270°。模型设计候选，非现场或施工定位；旧绝对定位文字不再作为本轮定位。",
+      "material": "浅暖灰石材",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。南玻璃西半，镜子在西侧",
+      "color": "#c6beb1",
+      "render3d": {
+        "assetType": "bathroomVanity",
+        "variantId": "basement-vanity",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 3876536421,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b1-bath-toilet-001",
+      "code": "FURN_B1_BATH_TOILET_001",
+      "name": "坐便器",
+      "type": "custom",
+      "floorId": "B1",
+      "roomId": "ROOM-B1-006",
       "position": {
-        "x": 62.881070236527314,
-        "y": 10.514874057224107,
-        "rotation": 90,
+        "x": 70.25,
+        "y": 91.08189999999999,
+        "rotation": 270,
         "flipX": true
       },
-      "color": "#fbf8f1",
+      "dimensions": {
+        "width": 48,
+        "depth": 70,
+        "height": 75,
+        "unit": "cm"
+      },
+      "material": "暖白陶瓷",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。靠西墙，坐姿朝东。南移70，为入口留位",
+      "color": "#e1d7c8",
       "render3d": {
         "assetType": "toilet",
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "warmWhiteCeramic",
-        "secondaryMaterial": "brushedBronze",
-        "accentMaterial": "travertine",
-        "visibleIn3d": false,
+        "variantId": "basement-toilet",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
         "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "variantId": "proceduralDefault",
-        "variationSeed": 1835543140,
-        "styleSource": "manual",
-        "wetAreaVisual": {
-          "fixtureKind": "toilet",
-          "toiletType": "smart"
-        }
-      },
-      "mepMeta": {
-        "needsSocket": true,
-        "socketCount": 1,
-        "socketHeight": 300,
-        "needsSwitch": false,
-        "switchControl": [],
-        "needsLighting": false,
-        "lightingType": "none",
-        "needsWaterSupply": true,
-        "waterSupplyType": "cold",
-        "needsDrainage": true,
-        "drainageType": "wallDrain",
-        "needsNetwork": false,
-        "needsVentilation": false,
-        "needsSmartControl": true,
-        "relatedCircuit": "防溅/防水回路",
-        "notes": "复核坑距、角阀、防溅插座和检修口。"
-      },
-      "constructionMeta": {
-        "customMade": false,
-        "installType": "floorStanding",
-        "reserveSize": "68x74x76cm",
-        "wallDependency": "绑定 W-B1-015，安装前按墙面完成面复尺并复核收口。",
-        "floorDependency": "复核完成面标高、排水坡度与固定基层",
-        "ceilingDependency": "",
-        "waterproofRequired": true,
-        "inspectionAccessRequired": true,
-        "purchaseCategory": "卫浴设备",
-        "supplierType": "卫浴设备供应商",
-        "notes": "复核坑距、角阀、防溅插座和检修口。"
-      },
-      "constructionAnchors": {
-        "points": [
-          {
-            "id": "furn-b1-bath-toilet-001-cold",
-            "type": "coldWater",
-            "label": "马桶角阀",
-            "positionMm": {
-              "x": -231,
-              "y": 200,
-              "z": -207
-            },
-            "installationHeightMm": 200
-          },
-          {
-            "id": "furn-b1-bath-toilet-001-drain",
-            "type": "drain",
-            "label": "马桶排污中心",
-            "positionMm": {
-              "x": 0,
-              "y": 0,
-              "z": -148
-            },
-            "installationHeightMm": 0
-          },
-          {
-            "id": "furn-b1-bath-toilet-001-power",
-            "type": "power",
-            "label": "智能马桶防溅插座",
-            "positionMm": {
-              "x": 231,
-              "y": 300,
-              "z": -237
-            },
-            "installationHeightMm": 300
-          }
-        ],
-        "openingSizeMm": {
-          "width": 300,
-          "depth": 300
-        },
-        "notes": "排污坑距、角阀和防溅插座绑定马桶本体。"
-      },
-      "hostWallId": "W-B1-003",
-      "clearanceMeta": {
-        "frontMm": 700,
-        "sideMm": 200,
-        "serviceMm": 400
-      },
-      "hidden": true,
-      "visible": false
+        "variationSeed": 1151848638,
+        "elevationMm": 0
+      }
     },
     {
       "id": "furn-1f-living-main-sofa-001",
@@ -8799,650 +7575,99 @@
     },
     {
       "id": "furn-b1-laundry-washer-001",
-      "code": "WM-B1-01",
-      "name": "B1 洗烘叠放机组",
-      "type": "appliance",
-      "catalogId": "appliance-washing-machine",
-      "moduleCategory": "appliance",
-      "moduleType": "washingMachine",
+      "code": "FURN_B1_LAUNDRY_WASHER_001",
+      "name": "叠放洗烘机组",
+      "type": "custom",
       "floorId": "B1",
       "roomId": "ROOM-B1-006",
+      "position": {
+        "x": 88.125,
+        "y": 89.30412222222222,
+        "rotation": 90,
+        "flipX": true
+      },
       "dimensions": {
-        "width": 65,
-        "depth": 70,
+        "width": 70,
+        "depth": 73,
         "height": 190,
         "unit": "cm"
       },
-      "material": "暖白金属面板 + 深色玻璃舱门",
-      "note": "B1-R03-FUNCTIONAL washerNiche: 完整叠放安装外廓650W×700D×1900H，机身/关门/开门分别核对，外露设备正面，不假造罩门。 新独立研究，未合模；所有建筑墙轴/房界/弧与2250保持。 B1-TRUE-SIZE-MIGRATION-R01-ON-ARCH-R08-20261110：仅固定建筑R06上的真尺寸独立迁移候选；非现场/施工/已合模。 R01新洗衣房内刚体转为朝北，中心(4600,2800)，原尺寸不变；新围合下的整机/上机检修另核。",
-      "constructionNote": "B1-AREA6623-R06-TRUE-SIZE-REFLOW-R01-20261113：真尺寸与内部构件不缩放；当前中心EW4600.000/NS2950.000，旋转180°。模型设计候选，非现场或施工定位；旧绝对定位文字不再作为本轮定位。",
-      "serviceRequirements": {
-        "water": true,
-        "drainage": true,
-        "power": true,
-        "exhaust": false
-      },
-      "position": {
-        "x": 61.666666666666664,
-        "y": 32.77777777777778,
-        "rotation": 180,
-        "flipX": true
-      },
-      "color": "#e7e5e4",
+      "material": "暖灰哑光",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。东墙，门向西，开机门与洗狗错时",
+      "color": "#c6beb1",
       "render3d": {
         "assetType": "generic",
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "warmWhiteCeramic",
-        "secondaryMaterial": "smokedGlass",
-        "accentMaterial": "blackTitanium",
-        "visibleIn3d": false,
+        "variantId": "basement-laundry",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
         "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "variantId": "washerDryerStack",
-        "variationSeed": 110101,
-        "styleSource": "manual"
-      },
-      "mepMeta": {
-        "needsSocket": true,
-        "socketCount": 1,
-        "socketHeight": 1300,
-        "needsSwitch": false,
-        "switchControl": [],
-        "needsLighting": false,
-        "lightingType": "none",
-        "needsWaterSupply": true,
-        "waterSupplyType": "cold",
-        "needsDrainage": true,
-        "drainageType": "floorDrain",
-        "needsNetwork": false,
-        "needsVentilation": true,
-        "needsSmartControl": false,
-        "relatedCircuit": "B1 洗衣机独立回路",
-        "notes": "下洗衣、上烘干，使用原厂叠放连接件并设置防倾倒；分别预留电源、排水和散热检修。"
-      },
-      "constructionMeta": {
-        "customMade": false,
-        "installType": "floorStanding",
-        "reserveSize": "60x62x170cm",
-        "wallDependency": "",
-        "floorDependency": "完成面找平并设置可靠排水。",
-        "ceilingDependency": "",
-        "waterproofRequired": true,
-        "inspectionAccessRequired": true,
-        "purchaseCategory": "家电",
-        "supplierType": "洗衣设备供应商",
-        "notes": "下洗衣、上烘干，使用原厂叠放连接件并设置防倾倒；分别预留电源、排水和散热检修。"
-      },
-      "clearanceMeta": {
-        "frontMm": 900,
-        "sideMm": 100,
-        "serviceMm": 600
-      },
-      "hostWallId": "W-B1-003",
-      "hidden": true,
-      "visible": false
+        "variationSeed": 715951343,
+        "elevationMm": 0
+      }
     },
     {
       "id": "furn-b1-laundry-cleaning-cabinet-001",
-      "code": "CAB-B1-LAUNDRY-01",
-      "name": "B1 洗衣家政柜（清洁 / 脏衣 / 叠衣 / 检修）",
+      "code": "FURN_B1_LAUNDRY_CLEANING_CABINET_001",
+      "name": "洗护间内家政高柜",
       "type": "cabinet",
-      "catalogId": "storage-cleaning-cabinet",
-      "moduleCategory": "storage",
-      "moduleType": "cabinet",
       "floorId": "B1",
       "roomId": "ROOM-B1-006",
-      "dimensions": {
-        "width": 38,
-        "depth": 42.5,
-        "height": 210,
-        "unit": "cm"
-      },
-      "material": "D01 灰褐哑光柜体推荐，封闭门板，少量古铜五金；样板/基材与单价待核",
-      "note": "B1-R03-FUNCTIONAL cleaning: same380width/2100height as source; complete depth425 includes original350body, back gap and handles; no reduction of storage to fake fit 新独立研究，未合模；所有建筑墙轴/房界/弧与2250保持。 B1-TRUE-SIZE-MIGRATION-R01-ON-ARCH-R08-20261110：仅固定建筑R06上的真尺寸独立迁移候选；非现场/施工/已合模。 R01独立洗衣房内转为朝东，整柜刚体旋转平移；不改380×425×2100与内部模块。",
-      "constructionNote": "B1-AREA6623-R06-TRUE-SIZE-REFLOW-R01-20261113：真尺寸与内部构件不缩放；当前中心EW6050.000/NS2100.000，旋转90°。模型设计候选，非现场或施工定位；旧绝对定位文字不再作为本轮定位。",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": true,
-        "exhaust": true
-      },
       "position": {
-        "x": 49.583333333333336,
-        "y": 23.333333333333332,
-        "rotation": 270,
+        "x": 87.58333333333333,
+        "y": 96.97078888888888,
+        "rotation": 90,
         "flipX": true
       },
-      "color": "#918e87",
+      "dimensions": {
+        "width": 62,
+        "depth": 60,
+        "height": 220,
+        "unit": "cm"
+      },
+      "material": "烟熏胡桃木，哑面",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。东墙与洗烘齐面，背留130",
+      "color": "#85634d",
       "render3d": {
         "assetType": "cabinet",
+        "variantId": "basement-cabinet",
         "detailLevel": "standard",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "oatTaupeLacquer",
-        "secondaryMaterial": "warmWhiteMineral",
-        "accentMaterial": "brushedBronze",
-        "visibleIn3d": false,
+        "visibleIn3d": true,
         "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "variantId": "b1CleaningStorageCabinet",
-        "variationSeed": 410101,
-        "styleSource": "manual",
-        "cabinetMaterialOverrides": {
-          "carcass": "oatTaupeLacquer",
-          "door": "oatTaupeLacquer",
-          "hardware": "brushedBronze"
-        },
-        "cabinetVisual": {
-          "openingMode": "swing",
-          "frontStyle": "slab",
-          "handleStyle": "edgePull",
-          "allDoorPanels": true,
-          "doorCount": 1,
-          "interiorLighting": true,
-          "topGapMm": 40,
-          "sideGapMm": 20,
-          "plinthSetbackMm": 70
-        }
-      },
-      "mepMeta": {
-        "needsSocket": true,
-        "socketCount": 2,
-        "socketHeight": 300,
-        "needsSwitch": false,
-        "switchControl": [],
-        "needsLighting": false,
-        "lightingType": "none",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "needsNetwork": false,
-        "needsVentilation": true,
-        "needsSmartControl": false,
-        "relatedCircuit": "B1 洗衣机独立回路",
-        "notes": "保留清洁设备电源与柜内通风需求；洗烘进排水、地漏和检修仍待专业复尺。B1/2F常驻分工已选，精确位置、供排水/电源接口及最终机型能力待核；接受自动上下水不代表接口可接。"
-      },
-      "constructionMeta": {
-        "customMade": true,
-        "installType": "customCabinet",
-        "reserveSize": "38x35x210cm",
-        "wallDependency": "当前仅为洗衣房家政柜候选占位；不锁 W-B1-001/W-B1-016 完成面或设备侧边。",
-        "floorDependency": "按完成面标高校核落地尺寸",
-        "ceilingDependency": "柜顶与吊顶检修空间协同",
-        "waterproofRequired": true,
-        "inspectionAccessRequired": true,
-        "purchaseCategory": "定制柜体/硬装",
-        "supplierType": "全屋定制/木作供应商",
-        "notes": "洗烘机组、脏衣/叠衣和管线检修为功能预留，具体 MEP 必须现场专业复尺。"
-      },
-      "clearanceMeta": {
-        "frontMm": 800,
-        "sideMm": 80,
-        "serviceMm": 300
-      },
-      "cabinetInterior": {
-        "schemaVersion": 1,
-        "template": "storage",
-        "panelThicknessMm": 18,
-        "interiorWidthMm": 344,
-        "interiorHeightMm": 2064,
-        "interiorDepthMm": 332,
-        "openingMode": "swing",
-        "doorCount": 1,
-        "doorStates": {},
-        "modules": [
-          {
-            "id": "housework-broom-clearance",
-            "kind": "clearance",
-            "label": "拖把 / 长柄工具净空",
-            "adjustable": true,
-            "x": 0,
-            "y": 0,
-            "z": 0,
-            "width": 140,
-            "height": 1980,
-            "depth": 300
-          },
-          {
-            "id": "housework-vacuum",
-            "kind": "appliance",
-            "label": "吸尘器位",
-            "adjustable": true,
-            "x": 0,
-            "y": 0,
-            "z": 0,
-            "width": 140,
-            "height": 300,
-            "depth": 300
-          },
-          {
-            "id": "housework-robot-dehumidifier",
-            "kind": "appliance",
-            "label": "扫地机 / 除湿设备位",
-            "adjustable": true,
-            "x": 0,
-            "y": 320,
-            "z": 0,
-            "width": 140,
-            "height": 260,
-            "depth": 300
-          },
-          {
-            "id": "housework-dirty-laundry",
-            "kind": "pullout",
-            "label": "脏衣抽拉篮",
-            "adjustable": true,
-            "x": 150,
-            "y": 0,
-            "z": 0,
-            "width": 194,
-            "height": 360,
-            "depth": 280
-          },
-          {
-            "id": "housework-pipe-service",
-            "kind": "plumbing",
-            "label": "洗烘管线 / 地漏检修占位",
-            "adjustable": true,
-            "x": 150,
-            "y": 390,
-            "z": 0,
-            "width": 194,
-            "height": 480,
-            "depth": 260
-          },
-          {
-            "id": "housework-folding-shelf",
-            "kind": "shelf",
-            "label": "叠衣层板",
-            "adjustable": true,
-            "x": 150,
-            "y": 900,
-            "z": 0,
-            "width": 194,
-            "height": 18,
-            "depth": 300
-          },
-          {
-            "id": "housework-detergent-shelf",
-            "kind": "shelf",
-            "label": "清洁剂与耗材层板",
-            "adjustable": true,
-            "x": 150,
-            "y": 1250,
-            "z": 0,
-            "width": 194,
-            "height": 18,
-            "depth": 300
-          },
-          {
-            "id": "housework-tool-pullout",
-            "kind": "pullout",
-            "label": "工具 / 备用耗材抽拉位",
-            "adjustable": true,
-            "x": 150,
-            "y": 1500,
-            "z": 0,
-            "width": 194,
-            "height": 420,
-            "depth": 280
-          }
-        ],
-        "notes": [
-          "当前窄柜外廓不足以证明完整洗衣柜容量；模块是复尺前的功能程序。",
-          "洗烘机组仍是独立设备对象，柜内只显示邻接管线和检修占位。",
-          "关闭状态不生成内部层板、挂杆或设备盒。",
-          "housework-robot-dehumidifier的140×260×300mm功能占位不代表基站适配。基站外廓、洗烘门扇、柜门、检修及搬出包络另核；不新增1F/B2专用基站。",
-          "R03保持原380宽/2100高，完整深425含背通风/原350体/把手，现模型专用渲染不侵墙。"
-        ],
-        "createdFrom": "saved"
-      },
-      "cabinetDesign": {
-        "template": "tallCabinet",
-        "title": "B1 洗衣家政柜",
-        "designThinking": "B1洗衣家政与清洁后勤；家庭储藏/可变睡眠和活动阅读分工保留。机器人基站仅以洗衣房附近为候选区，不固定在当前窄柜内。",
-        "recommendedPlacement": "洗衣/盥洗候选区设备侧；不锁当前窄柜占位",
-        "layoutNotes": [
-          "暖白矿物柜门降低地下层压迫感",
-          "浅橡木内腔与 emissive 灯带只做局部提示"
-        ],
-        "zones": [
-          {
-            "id": "housework-tools",
-            "label": "清洁工具",
-            "role": "broom-vacuum",
-            "widthPercent": 42,
-            "heightPercent": 92,
-            "detail": "吸尘器、拖把、扫地机/除湿设备"
-          },
-          {
-            "id": "laundry-service",
-            "label": "洗衣后勤",
-            "role": "laundry-support",
-            "widthPercent": 58,
-            "heightPercent": 92,
-            "detail": "脏衣、叠衣、耗材、管线和检修"
-          }
-        ],
-        "cautionNotes": [
-          "当前尺寸不够支撑设备下单",
-          "洗烘、水、电、地漏和通风由专业复尺确认",
-          "柜门开合要与 800mm 操作带联动"
-        ]
-      },
-      "verificationMeta": {
-        "status": "estimated",
-        "source": "manual-input",
-        "sourceNote": "B1 洗衣家政柜；外廓仍为模块化估算，现场完成面、厂家尺寸和固定基层复尺后再升级。",
-        "toleranceMm": 80
-      },
-      "lightingCabinetContract": {
-        "schemaVersion": 1,
-        "revision": "b1-lighting-cabinet-contract-v1-20260812",
-        "category": "综合储物",
-        "purposeCapacity": "吸尘器、拖把、长柄工具、清洁剂、脏衣、叠衣与洗烘邻接检修的功能程序。机器人基站在洗衣房附近另核；现窄柜及柜内设备位不代表已适配基站。",
-        "doorAppearance": "一扇暖白矿物平板门，浅橡木内腔，古铜 edge-pull；门扇通风、散热和设备检修需与洗烘设备型号联动。",
-        "interiorLayout": {
-          "source": "cabinetInterior",
-          "template": "storage",
-          "moduleCount": 8,
-          "doorCount": 1,
-          "state": "open-on-select-or-door"
-        },
-        "materialHardware": {
-          "stylePreset": "modernNatural",
-          "carcass": "warmOak",
-          "door": "warmWhiteMineral",
-          "hardware": "brushedBronze",
-          "lightingTemperature": "3000K"
-        },
-        "lightingMepInspection": {
-          "lightingIntent": "cabinet-strip-door-sensor",
-          "requiredFixtureFamily": "cabinet-strip",
-          "existingLightIds": [],
-          "adjacentTaskLightIds": [
-            "L-B1-V1-03"
-          ],
-          "existingControlGroupIds": [
-            "CG-B1-B1-001-LAUNDRY"
-          ],
-          "power": "吸尘器/扫地机/除湿设备与柜内灯带电源；不得与洗烘负荷混接，回路待专业核定",
-          "waterSupply": "洗烘进水和台盆水点仅作邻接占位，必须由给排水专业复核",
-          "drainage": "洗烘排水、地漏、坡向、检修和防水仅作邻接占位，必须现场闭合",
-          "ventilationAndDehumidification": "柜内通风、设备散热、除湿机排水与检修必须同时成立",
-          "inspection": "柜门、脏衣抽拉、管线避让、地漏/排水、洗烘侧板和灯带驱动均需可检修",
-          "status": "missing-dedicated-binding-pending-main-lighting-consumer"
-        },
-        "constructionCloseout": "候选位不锁 W-B1-001/W-B1-016；复核完成面、洗烘实物、门前 800mm 操作带、防水、通风、回路和检修后再下单。"
-      },
-      "hidden": true,
-      "visible": false,
-      "previousHostWallId": "W-B1-L02"
+        "variationSeed": 2471187379,
+        "elevationMm": 0
+      }
     },
     {
       "id": "furn-b1-activity-piano-001",
-      "code": "CAB-B1-LEISURE-02",
-      "name": "B1 可调便携乐器 / 常读书架（原旧 ID）",
-      "type": "cabinet",
-      "catalogId": "storage-bookshelf",
-      "moduleCategory": "storage",
-      "moduleType": "bookshelf",
+      "code": "FURN_B1_ACTIVITY_PIANO_001",
+      "name": "直立钢琴",
+      "type": "custom",
       "floorId": "B1",
-      "roomId": "ROOM-B1-004",
-      "hostWallId": "W-B1-010",
-      "dimensions": {
-        "width": 180,
-        "depth": 35,
-        "height": 200,
-        "unit": "cm"
-      },
-      "material": "D01 灰褐哑光柜体推荐，封闭门板，少量古铜五金；样板/基材与单价待核",
-      "note": "1.8m 休闲侧书架候选：常读书、便携乐器可调位、少量封闭小件与展示留白；旧 ID 仅为引用兼容，不恢复钢琴或办公文件语义。 R06少开放格明确推荐：原模块/有效净深保留，按R06合同短分扇平开、另一门关闭；非用户定比例或五金批准。 B1-TRUE-SIZE-MIGRATION-R01-ON-ARCH-R08-20261110：仅固定建筑R06上的真尺寸独立迁移候选；非现场/施工/已合模。",
-      "constructionNote": "B1-AREA6623-R06-TRUE-SIZE-REFLOW-R01-20261113：真尺寸与内部构件不缩放；当前中心EW6100.000/NS8776.329，旋转180°。模型设计候选，非现场或施工定位；旧绝对定位文字不再作为本轮定位。",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": false,
-        "exhaust": false
-      },
+      "roomId": "ROOM-B1-002",
       "position": {
-        "x": 49.166666666666664,
-        "y": 97.51476145827563,
-        "rotation": 180,
+        "x": 26.833333333333332,
+        "y": 39.304122222222226,
+        "rotation": 0,
         "flipX": true
       },
-      "color": "#918e87",
+      "dimensions": {
+        "width": 156,
+        "depth": 60,
+        "height": 125,
+        "unit": "cm"
+      },
+      "material": "深棕黑哑光钢琴",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。琴键朝南，书房隔墙侧",
+      "color": "#43392f",
       "render3d": {
-        "assetType": "bookshelf",
+        "assetType": "generic",
+        "variantId": "basement-piano",
         "detailLevel": "standard",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "oatTaupeLacquer",
-        "secondaryMaterial": "warmWhiteMineral",
-        "accentMaterial": "brushedBronze",
-        "visibleIn3d": false,
+        "visibleIn3d": true,
         "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "variantId": "b1R06LessOpen",
-        "variationSeed": 410102,
-        "styleSource": "manual",
-        "cabinetVisual": {
-          "openingMode": "swing",
-          "allDoorPanels": false,
-          "doorCount": 4,
-          "layout": "panels",
-          "displayContents": true,
-          "interiorLighting": false
-        },
-        "cabinetMaterialOverrides": {
-          "carcass": "oatTaupeLacquer",
-          "door": "oatTaupeLacquer",
-          "hardware": "brushedBronze"
-        }
-      },
-      "mepMeta": {
-        "needsSocket": false,
-        "socketCount": 0,
-        "socketHeight": 300,
-        "needsSwitch": false,
-        "switchControl": [],
-        "needsLighting": false,
-        "lightingType": "none",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "needsNetwork": false,
-        "needsVentilation": false,
-        "needsSmartControl": false,
-        "relatedCircuit": "常规插座回路",
-        "notes": "常读书格与展示格可接活动区常规灯带；便携乐器位不设固定机电，地下层回路和防潮条件施工前复核。"
-      },
-      "constructionMeta": {
-        "customMade": true,
-        "installType": "wallSecured",
-        "reserveSize": "180x35x200cm",
-        "wallDependency": "贴 W-B1-009 定位，安装前按墙面完成面复尺并固定防倾倒。",
-        "floorDependency": "按完成面标高校核落地尺寸",
-        "ceilingDependency": "",
-        "waterproofRequired": false,
-        "inspectionAccessRequired": false,
-        "purchaseCategory": "定制柜体/硬装",
-        "supplierType": "全屋定制/木作供应商",
-        "notes": "活动区阅读书架，与乐器墙和懒人沙发形成休闲角。"
-      },
-      "clearanceMeta": {
-        "frontMm": 700,
-        "sideMm": 120
-      },
-      "cabinetInterior": {
-        "schemaVersion": 1,
-        "template": "bookshelf",
-        "panelThicknessMm": 18,
-        "interiorWidthMm": 1764,
-        "interiorHeightMm": 1964,
-        "interiorDepthMm": 332,
-        "openingMode": "swing",
-        "doorCount": 4,
-        "doorStates": {},
-        "modules": [
-          {
-            "id": "portable-small-closed",
-            "kind": "closed",
-            "label": "封闭小件 / 乐器配件格",
-            "adjustable": true,
-            "x": 0,
-            "y": 0,
-            "z": 0,
-            "width": 860,
-            "height": 260,
-            "depth": 310
-          },
-          {
-            "id": "portable-books-bottom",
-            "kind": "shelf",
-            "label": "常读书格底层板",
-            "adjustable": true,
-            "x": 0,
-            "y": 280,
-            "z": 0,
-            "width": 860,
-            "height": 18,
-            "depth": 310
-          },
-          {
-            "id": "portable-books-top",
-            "kind": "shelf",
-            "label": "常读书格顶层板",
-            "adjustable": true,
-            "x": 0,
-            "y": 1946,
-            "z": 0,
-            "width": 860,
-            "height": 18,
-            "depth": 310
-          },
-          {
-            "id": "portable-divider-01",
-            "kind": "divider",
-            "label": "阅读 / 便携乐器竖向分隔板",
-            "adjustable": false,
-            "x": 860,
-            "y": 0,
-            "z": 0,
-            "width": 18,
-            "height": 1964,
-            "depth": 310
-          },
-          {
-            "id": "portable-instrument-top",
-            "kind": "shelf",
-            "label": "便携乐器位顶层板",
-            "adjustable": true,
-            "x": 900,
-            "y": 1350,
-            "z": 0,
-            "width": 864,
-            "height": 18,
-            "depth": 310
-          },
-          {
-            "id": "portable-display-top",
-            "kind": "shelf",
-            "label": "展示留白顶层板",
-            "adjustable": true,
-            "x": 900,
-            "y": 1946,
-            "z": 0,
-            "width": 864,
-            "height": 18,
-            "depth": 310
-          }
-        ],
-        "notes": [
-          "常读书、便携乐器、封闭小件和展示留白可按物品尺寸调整。",
-          "不固定钢琴；柜内模块表达候选功能，不替代现场量具和成品选型。"
-        ],
-        "createdFrom": "b1-storage-candidate-20260909"
-      },
-      "cabinetDesign": {
-        "template": "bookshelf",
-        "title": "B1 可调便携乐器 / 常读书架",
-        "designThinking": "以阅读和轻松休闲为主，便携乐器只保留可调整位置，不恢复旧钢琴或办公语义。",
-        "recommendedPlacement": "W-B1-009 原候选墙位；不改变楼梯、墙体或门窗",
-        "layoutNotes": [
-          "开放常读书格顺手可取",
-          "便携乐器位按实际种类调整",
-          "底部封闭小件，顶部保留少量展示留白"
-        ],
-        "zones": [
-          {
-            "id": "portable-books",
-            "label": "常读书",
-            "role": "open-reference",
-            "widthPercent": 49,
-            "heightPercent": 78,
-            "detail": "日常阅读书籍"
-          },
-          {
-            "id": "portable-instrument",
-            "label": "便携乐器可调位",
-            "role": "portable-instrument",
-            "widthPercent": 49,
-            "heightPercent": 52,
-            "detail": "品类未定，按尺寸复核"
-          }
-        ],
-        "cautionNotes": [
-          "不恢复钢琴或固定乐器基层",
-          "与 2.8m 综合柜、矮架、懒人沙发和楼梯通道做实体包络复核",
-          "外廓和模块均为候选"
-        ]
-      },
-      "verificationMeta": {
-        "status": "estimated",
-        "source": "manual-input",
-        "sourceNote": "B1 可调便携乐器 / 常读书架；180×35×200cm 为模型候选，现场完成面、厂家尺寸和固定基层复尺后再升级。",
-        "toleranceMm": 80
-      },
-      "lightingCabinetContract": {
-        "schemaVersion": 1,
-        "revision": "b1-storage-candidate-20260909",
-        "category": "便携乐器与阅读书架",
-        "purposeCapacity": "常读书、便携乐器可调位、封闭小件、少量展示留白；不承担办公文件、打印耗材或固定钢琴。",
-        "doorAppearance": "开放层板与底部封闭小件格，浅橡木、暖白背板、古铜细节；防倾倒和背板检修待复尺。",
-        "interiorLayout": {
-          "source": "cabinetInterior",
-          "template": "bookshelf",
-          "moduleCount": 6,
-          "doorCount": 4,
-          "state": "open-always"
-        },
-        "materialHardware": {
-          "stylePreset": "modernNatural",
-          "carcass": "warmOak",
-          "door": "warmWhiteMineral",
-          "hardware": "brushedBronze",
-          "lightingTemperature": "3000K"
-        },
-        "lightingMepInspection": {
-          "lightingIntent": "reading-display-supplement",
-          "requiredFixtureFamily": "cabinet-strip",
-          "existingLightIds": [
-            "L-B1-ACT-02"
-          ],
-          "existingControlGroupIds": [
-            "CG-B1-B1-004-ACT"
-          ],
-          "power": "活动区常规回路；不设固定乐器专用电源",
-          "waterSupply": "none",
-          "drainage": "none",
-          "ventilationAndDehumidification": "地下层防潮封边与背部通风待复核",
-          "inspection": "层板灯带、驱动、背板和防倾倒检修",
-          "status": "candidate-sync-pending-field-verify"
-        },
-        "constructionCloseout": "候选贴 W-B1-009；复核完成面、基层、背板、防倾倒、照明和休闲通道后再定分格。"
-      },
-      "hidden": true,
-      "visible": false
+        "variationSeed": 1292277534,
+        "elevationMm": 0
+      }
     },
     {
       "id": "furn-2f-master-nightstand-north-001",
@@ -9701,7 +7926,7 @@
         "primaryMaterial": "greigeLinen",
         "secondaryMaterial": "greigeLinen",
         "accentMaterial": "darkWalnut",
-        "visibleIn3d": true,
+        "visibleIn3d": false,
         "selectableIn3d": true,
         "childrenMode": "grouped",
         "variantId": "beanBag",
@@ -9749,92 +7974,40 @@
       "clearanceMeta": {
         "frontMm": 700,
         "sideMm": 450
-      }
+      },
+      "hidden": true,
+      "visible": false
     },
     {
       "id": "furn-b1-activity-rug-001",
-      "code": "RG-B1-ACT-01",
-      "name": "B1 活动区低绒分区地毯",
+      "code": "FURN_B1_ACTIVITY_RUG_001",
+      "name": "北井低绒阅读地毯",
       "type": "custom",
-      "catalogId": "decor-rug",
-      "moduleCategory": "decor",
-      "moduleType": "rug",
       "floorId": "B1",
-      "roomId": "ROOM-B1-004",
-      "dimensions": {
-        "width": 270,
-        "depth": 210,
-        "height": 2,
-        "unit": "cm"
-      },
-      "material": "暖灰燕麦色低绒织物 + 深米灰窄边",
-      "note": "以地毯定义活动区中心，覆盖懒人沙发和低矮茶几的主要使用范围；四周保留通行带。 B1-TRUE-SIZE-MIGRATION-R01-ON-ARCH-R08-20261110：仅固定建筑R06上的真尺寸独立迁移候选；非现场/施工/已合模。",
-      "constructionNote": "B1-AREA6623-R06-TRUE-SIZE-REFLOW-R01-20261113：真尺寸与内部构件不缩放；当前中心EW3500.000/NS7400.000，旋转0°。模型设计候选，非现场或施工定位；旧绝对定位文字不再作为本轮定位。",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": false,
-        "exhaust": false
-      },
+      "roomId": "ROOM-B1-002",
       "position": {
-        "x": 70.83333333333333,
-        "y": 82.22222222222223,
+        "x": 34.020833333333336,
+        "y": 11.915233333333335,
         "rotation": 0,
         "flipX": true
       },
-      "color": "#9d9184",
+      "dimensions": {
+        "width": 259.5,
+        "depth": 133,
+        "height": 0.8,
+        "unit": "cm"
+      },
+      "material": "浅亚麻羊毛",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。沙发前",
+      "color": "#e1d7c8",
       "render3d": {
         "assetType": "generic",
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "beigeFabric",
-        "secondaryMaterial": "beigeFabric",
-        "accentMaterial": "blackTitanium",
+        "variantId": "basement-rug",
+        "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "variantId": "areaRug",
-        "styleSource": "manual",
-        "styleLocked": true,
-        "variationSeed": 225701
-      },
-      "mepMeta": {
-        "needsSocket": false,
-        "socketCount": 0,
-        "socketHeight": 0,
-        "needsSwitch": false,
-        "switchControl": [],
-        "needsLighting": false,
-        "lightingType": "none",
-        "lightColorTemperature": "2700K",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": false,
-        "needsVentilation": false,
-        "needsSmartControl": false,
-        "relatedCircuit": "无",
-        "notes": "活动区软装分区，不遮挡检修与通行。"
-      },
-      "constructionMeta": {
-        "customMade": false,
-        "installType": "finishedFurniture",
-        "reserveSize": "270x210x0.2cm",
-        "wallDependency": "",
-        "floorDependency": "地面完成面平整度和防潮处理完成后铺设",
-        "ceilingDependency": "",
-        "waterproofRequired": false,
-        "inspectionAccessRequired": false,
-        "purchaseCategory": "软装成品",
-        "supplierType": "软装供应商",
-        "notes": "活动区软装分区，不遮挡检修与通行。"
-      },
-      "verificationMeta": {
-        "status": "estimated",
-        "source": "manual-input",
-        "sourceNote": "B1活动区氛围修复方案：用低绒地毯定义核心休闲区域",
-        "toleranceMm": 50
+        "variationSeed": 2163117859,
+        "elevationMm": 0
       }
     },
     {
@@ -9876,7 +8049,7 @@
         "primaryMaterial": "warmGreyStone",
         "secondaryMaterial": "warmGreyStone",
         "accentMaterial": "blackTitanium",
-        "visibleIn3d": true,
+        "visibleIn3d": false,
         "selectableIn3d": true,
         "childrenMode": "grouped",
         "variantId": "travertineBlock",
@@ -9921,7 +8094,9 @@
       "clearanceMeta": {
         "frontMm": 650,
         "sideMm": 450
-      }
+      },
+      "hidden": true,
+      "visible": false
     },
     {
       "id": "furn-b1-activity-small-shelf-001",
@@ -10008,7 +8183,8 @@
         "source": "manual-input",
         "sourceNote": "用户自然语言设计意图",
         "toleranceMm": 50
-      }
+      },
+      "visible": false
     },
     {
       "id": "furn-b2-under-stair-room-shell-001",
@@ -10063,7 +8239,8 @@
         "ceilingDependency": "本柜不在真实梯下；净高按本位置实测"
       },
       "hidden": true,
-      "retiredByDesignRevision": "B2-NORTH-TV-STORAGE-20261113-R4"
+      "retiredByDesignRevision": "B2-NORTH-TV-STORAGE-20261113-R4",
+      "visible": false
     },
     {
       "id": "furn-b2-under-stair-shelf-001",
@@ -10152,7 +8329,8 @@
       },
       "cabinetDesign": {},
       "hidden": true,
-      "retiredByDesignRevision": "B2-NORTH-TV-STORAGE-20261113-R4"
+      "retiredByDesignRevision": "B2-NORTH-TV-STORAGE-20261113-R4",
+      "visible": false
     },
     {
       "id": "furn-b2-under-stair-shelf-002",
@@ -10240,7 +8418,8 @@
         "toleranceMm": 50
       },
       "hidden": true,
-      "retiredByDesignRevision": "B2-NORTH-TV-STORAGE-20261113-R4"
+      "retiredByDesignRevision": "B2-NORTH-TV-STORAGE-20261113-R4",
+      "visible": false
     },
     {
       "id": "furn-b2-under-stair-shelf-003",
@@ -10328,7 +8507,8 @@
         "toleranceMm": 50
       },
       "hidden": true,
-      "retiredByDesignRevision": "B2-NORTH-TV-STORAGE-20261113-R4"
+      "retiredByDesignRevision": "B2-NORTH-TV-STORAGE-20261113-R4",
+      "visible": false
     },
     {
       "id": "furn-b1-activity-floor-lamp-001",
@@ -10368,7 +8548,7 @@
         "primaryMaterial": "beigeFabric",
         "secondaryMaterial": "beigeFabric",
         "accentMaterial": "blackTitanium",
-        "visibleIn3d": true,
+        "visibleIn3d": false,
         "selectableIn3d": true,
         "childrenMode": "grouped",
         "variantId": "floorLamp",
@@ -10428,322 +8608,40 @@
           }
         ],
         "notes": "插座靠墙侧布置，电线不跨越活动通道。"
-      }
+      },
+      "hidden": true,
+      "visible": false
     },
     {
       "id": "furn-b1-activity-bookshelf-001",
-      "code": "CAB-B1-LEISURE-01",
-      "name": "B1 阅读与轻松休闲综合收纳柜（原 2.8m 综合柜）",
-      "type": "cabinet",
-      "catalogId": "storage-tall-cabinet",
-      "moduleCategory": "storage",
-      "moduleType": "bookshelf",
+      "code": "FURN_B1_ACTIVITY_BOOKSHELF_001",
+      "name": "柱北浅书柜",
+      "type": "custom",
       "floorId": "B1",
-      "roomId": "ROOM-B1-004",
-      "hostWallId": "W-B1-007",
-      "dimensions": {
-        "width": 270,
-        "depth": 45,
-        "height": 240,
-        "unit": "cm"
-      },
-      "material": "D01 灰褐哑光柜体推荐，封闭门板，少量古铜五金；样板/基材与单价待核",
-      "note": "另一侧独立阅读休闲区的 2.8m 综合收纳候选：常读书顺手取用、便携乐器可调位、封闭零碎收纳和少量展示留白；清除办公主场、文件和打印耗材语义。外廓 280×45×240cm（2800×450×2400mm）仍为估算。 R06少开放格明确推荐：原模块/有效净深保留，按R06合同短分扇平开、另一门关闭；非用户定比例或五金批准。 B1-TRUE-SIZE-MIGRATION-R01-ON-ARCH-R08-20261110：仅固定建筑R06上的真尺寸独立迁移候选；非现场/施工/已合模。",
-      "constructionNote": "B1-AREA6623-R06-TRUE-SIZE-REFLOW-R01-20261113：真尺寸与内部构件不缩放；当前中心EW1310.000/NS7415.000，旋转270°。模型设计候选，非现场或施工定位；旧绝对定位文字不再作为本轮定位。",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": false,
-        "exhaust": false
-      },
+      "roomId": "ROOM-B1-002",
       "position": {
-        "x": 89.08333333333333,
-        "y": 82.38888888888889,
-        "rotation": 90,
+        "x": 20.291666666666668,
+        "y": 7.0819,
+        "rotation": 270,
         "flipX": true
       },
-      "color": "#918e87",
+      "dimensions": {
+        "width": 64,
+        "depth": 35,
+        "height": 210,
+        "unit": "cm"
+      },
+      "material": "烟熏胡桃木，哑面",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。西墙，避开墙垛；旧长柜替换",
+      "color": "#85634d",
       "render3d": {
-        "assetType": "cabinet",
+        "assetType": "bookshelf",
+        "variantId": "basement-bookshelf",
         "detailLevel": "standard",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "oatTaupeLacquer",
-        "secondaryMaterial": "warmWhiteMineral",
-        "accentMaterial": "brushedBronze",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "variantId": "b1R06LessOpen",
-        "variationSeed": 97420152,
-        "styleSource": "manual",
-        "elevationMm": 0,
-        "cabinetVisual": {
-          "openingMode": "swing",
-          "frontStyle": "slab",
-          "handleStyle": "edgePull",
-          "allDoorPanels": false,
-          "layout": "panels",
-          "doorCount": 10,
-          "gridColumns": 3,
-          "gridRows": 4,
-          "displayContents": true,
-          "interiorLighting": true,
-          "topGapMm": 40,
-          "sideGapMm": 20,
-          "plinthSetbackMm": 80
-        },
-        "cabinetMaterialOverrides": {
-          "carcass": "oatTaupeLacquer",
-          "door": "oatTaupeLacquer",
-          "hardware": "brushedBronze"
-        }
-      },
-      "mepMeta": {
-        "needsSocket": true,
-        "socketCount": 2,
-        "socketHeight": 0,
-        "needsSwitch": true,
-        "switchControl": [
-          "开放层板灯带"
-        ],
-        "needsLighting": true,
-        "lightingType": "cabinetStrip",
-        "lightColorTemperature": "3000K",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": true,
-        "needsVentilation": false,
-        "needsSmartControl": false,
-        "relatedCircuit": "常规插座回路",
-        "notes": "常读书格与展示格灯带、柜内电源和背板检修留位；便携乐器位不设固定乐器基层或专用电源，回路施工前复核。"
-      },
-      "constructionMeta": {
-        "customMade": true,
-        "installType": "wallSecured",
-        "reserveSize": "280x45x240cm",
-        "wallDependency": "候选贴 W-B1-007；不得以当前 drawing-derived 墙长下单，现场复尺后再定分格和固定基层。",
-        "floorDependency": "按完成面标高校核落地尺寸",
-        "ceilingDependency": "",
-        "waterproofRequired": false,
-        "inspectionAccessRequired": true,
-        "purchaseCategory": "定制柜体/硬装",
-        "supplierType": "全屋定制/木作供应商",
-        "notes": "柜内电源、数据、灯带驱动和背板检修均为预留项；开放/封闭比例可在选中柜体后调整。"
-      },
-      "verificationMeta": {
-        "status": "estimated",
-        "source": "manual-input",
-        "sourceNote": "B1 阅读与轻松休闲综合收纳柜；280×45×240cm 为模型候选，现场完成面、厂家尺寸和固定基层复尺后再升级。",
-        "toleranceMm": 80
-      },
-      "cabinetInterior": {
-        "schemaVersion": 1,
-        "template": "bookshelf",
-        "panelThicknessMm": 18,
-        "interiorWidthMm": 2664,
-        "interiorHeightMm": 2364,
-        "interiorDepthMm": 432,
-        "openingMode": "swing",
-        "doorCount": 10,
-        "doorStates": {},
-        "modules": [
-          {
-            "id": "leisure-closed-small",
-            "kind": "closed",
-            "label": "封闭零碎收纳",
-            "adjustable": true,
-            "x": 0,
-            "y": 0,
-            "z": 0,
-            "width": 850,
-            "height": 260,
-            "depth": 400
-          },
-          {
-            "id": "leisure-books-bottom",
-            "kind": "shelf",
-            "label": "常读书格底层板",
-            "adjustable": true,
-            "x": 0,
-            "y": 280,
-            "z": 0,
-            "width": 850,
-            "height": 18,
-            "depth": 400
-          },
-          {
-            "id": "leisure-books-top",
-            "kind": "shelf",
-            "label": "常读书格顶层板",
-            "adjustable": true,
-            "x": 0,
-            "y": 2100,
-            "z": 0,
-            "width": 850,
-            "height": 18,
-            "depth": 400
-          },
-          {
-            "id": "leisure-divider-01",
-            "kind": "divider",
-            "label": "常读书 / 便携乐器竖向分隔板",
-            "adjustable": false,
-            "x": 850,
-            "y": 0,
-            "z": 0,
-            "width": 18,
-            "height": 2364,
-            "depth": 400
-          },
-          {
-            "id": "leisure-instrument-top",
-            "kind": "shelf",
-            "label": "便携乐器位顶层板",
-            "adjustable": true,
-            "x": 868,
-            "y": 1200,
-            "z": 0,
-            "width": 850,
-            "height": 18,
-            "depth": 400
-          },
-          {
-            "id": "leisure-adjustable-books",
-            "kind": "shelf",
-            "label": "可调常读书层板",
-            "adjustable": true,
-            "x": 868,
-            "y": 1400,
-            "z": 0,
-            "width": 850,
-            "height": 18,
-            "depth": 400
-          },
-          {
-            "id": "leisure-display-top",
-            "kind": "shelf",
-            "label": "展示留白顶层板",
-            "adjustable": true,
-            "x": 1736,
-            "y": 2346,
-            "z": 0,
-            "width": 928,
-            "height": 18,
-            "depth": 400
-          },
-          {
-            "id": "leisure-divider-02",
-            "kind": "divider",
-            "label": "便携乐器 / 展示留白竖向分隔板",
-            "adjustable": false,
-            "x": 1718,
-            "y": 0,
-            "z": 0,
-            "width": 18,
-            "height": 2364,
-            "depth": 400
-          },
-          {
-            "id": "leisure-closed-misc",
-            "kind": "closed",
-            "label": "封闭小件 / 配件",
-            "adjustable": true,
-            "x": 1736,
-            "y": 0,
-            "z": 0,
-            "width": 928,
-            "height": 600,
-            "depth": 400
-          }
-        ],
-        "notes": [
-          "柜门关闭时保持简模；打开或选中时表达书格、便携乐器位、封闭零碎和展示留白。",
-          "便携乐器种类未定，模块可调整；不表达固定钢琴。",
-          "R01全案研究：宽2800→2700，保三功能段，净850/850/928；固定竖板18。移出源墙体蒙皮、南端留缝；非下单尺寸。"
-        ],
-        "createdFrom": "b1-storage-candidate-20260909"
-      },
-      "cabinetDesign": {
-        "template": "bookshelf",
-        "title": "B1 阅读与轻松休闲综合收纳柜",
-        "designThinking": "B1 休闲区与沙发床储备区分开；以常读书、便携乐器、封闭零碎和少量展示留白为主。",
-        "recommendedPlacement": "W-B1-007 原候选墙位；不改变墙体、楼梯或门窗",
-        "layoutNotes": [
-          "暖白矿物门板 + 浅橡木开放格",
-          "开放常读书格顺手可取，封闭零碎降低视觉杂乱",
-          "便携乐器位置可调，不做固定基层"
-        ],
-        "zones": [
-          {
-            "id": "leisure-books",
-            "label": "常读书",
-            "role": "open-reference",
-            "widthPercent": 32,
-            "heightPercent": 78,
-            "detail": "顺手可取的常读书"
-          },
-          {
-            "id": "leisure-instrument",
-            "label": "便携乐器可调位",
-            "role": "portable-instrument",
-            "widthPercent": 32,
-            "heightPercent": 52,
-            "detail": "种类未定，按尺寸调整"
-          },
-          {
-            "id": "leisure-misc-display",
-            "label": "封闭零碎 / 展示留白",
-            "role": "closed-misc-display",
-            "widthPercent": 36,
-            "heightPercent": 64,
-            "detail": "小件封闭，少量集中展示"
-          }
-        ],
-        "cautionNotes": [
-          "不恢复固定钢琴位或旧办公设备",
-          "不得把 B2 电视游戏用途迁入 B1",
-          "墙长、门扇、基层、灯带和通道均待现场复尺"
-        ]
-      },
-      "lightingCabinetContract": {
-        "schemaVersion": 1,
-        "revision": "b1-storage-candidate-20260909",
-        "category": "阅读与轻松休闲收纳",
-        "purposeCapacity": "常读书、可调便携乐器、封闭零碎、少量集中展示；不承担办公文件、打印耗材或固定钢琴。",
-        "doorAppearance": "开放/封闭组合，浅橡木柜体、暖白矿物门板、古铜 edge-pull；门扇与活动通道待复尺。",
-        "interiorLayout": {
-          "source": "cabinetInterior",
-          "template": "bookshelf",
-          "moduleCount": 9,
-          "doorCount": 10,
-          "state": "open-on-select-or-door"
-        },
-        "materialHardware": {
-          "stylePreset": "modernNatural",
-          "carcass": "warmOak",
-          "door": "warmWhiteMineral",
-          "hardware": "brushedBronze",
-          "lightingTemperature": "3000K"
-        },
-        "lightingMepInspection": {
-          "lightingIntent": "cabinet-strip-reading-display-emissive",
-          "requiredFixtureFamily": "cabinet-strip",
-          "existingLightIds": [
-            "L-B1-ACT-02"
-          ],
-          "existingControlGroupIds": [
-            "CG-B1-B1-004-ACT"
-          ],
-          "power": "常读书格/展示格灯带驱动与背板检修留位；便携乐器位不设专用电源，回路待复核",
-          "waterSupply": "none",
-          "drainage": "none",
-          "ventilationAndDehumidification": "背板离墙/防潮封边；地下层除湿条件待复核",
-          "inspection": "柜门、层板灯带、驱动、背板和固定基层检修",
-          "status": "candidate-sync-pending-field-verify"
-        },
-        "constructionCloseout": "候选贴 W-B1-007；按实际墙长、基层、吊顶/风口/检修和休闲通道复核后再定分格。"
+        "variationSeed": 3610811470,
+        "elevationMm": 0
       }
     },
     {
@@ -11124,164 +9022,72 @@
         "notes": "R7对象已移动；旧电源/灯光/网络坐标不作施工依据，未选择新增设备或回路。"
       },
       "hidden": true,
-      "retiredByDesignRevision": "B2-NORTH-TV-STORAGE-20261113-R4"
+      "retiredByDesignRevision": "B2-NORTH-TV-STORAGE-20261113-R4",
+      "visible": false
     },
     {
       "id": "furn-b2-study-wine-cabinet-001",
-      "code": "WC-B2-01",
-      "name": "独立酒水杯具柜｜低位瓶杯层与双门服务",
+      "code": "FURN_B2_STUDY_WINE_CABINET_001",
+      "name": "酒柜",
       "type": "cabinet",
-      "moduleCategory": "storage",
-      "moduleType": "cabinet",
-      "floorId": "B2",
-      "roomId": "ROOM-B2-SOUTH-INT",
-      "dimensions": {
-        "width": 80,
-        "depth": 62.9,
-        "height": 240,
-        "unit": "cm"
-      },
-      "material": "推荐灰褐哑光封闭柜/少量古铜收口；非用户已选",
-      "note": "R3保原完整外柜尺寸与4瓶4杯声明参考实体；瓶杯内排下移、新增1360杯层板，尺寸/数量不缩。原库存未盘点，层板/玻璃及防倾倒须选型。 S07原独立柜不再占中间，物品转连续东展示/南酒柜，旧尺寸留历史。",
-      "constructionNote": "酒杯和酒水保留；新位置仅模型值，防倾覆/电气/检修按现场及选型深化，不再包含71043。",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": true,
-        "exhaust": false
-      },
-      "position": {
-        "x": 70.83333333333333,
-        "y": 117.66425447094977,
-        "rotation": 180,
-        "flipX": true
-      },
-      "color": "#78736a",
-      "render3d": {
-        "assetType": "cabinet",
-        "variantId": "b2-west-layout-r2",
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "darkWalnut",
-        "secondaryMaterial": "smokedGlass",
-        "accentMaterial": "brushedBronze",
-        "visibleIn3d": false,
-        "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "styleSource": "manual",
-        "styleLocked": true,
-        "variationSeed": 2379525704,
-        "cabinetMaterialOverrides": {
-          "door": "smokedGlass",
-          "carcass": "darkWalnut",
-          "countertop": "darkWalnut",
-          "glass": "smokedGlass",
-          "hardware": "brushedBronze"
-        }
-      },
-      "mepMeta": {
-        "needsSocket": true,
-        "socketCount": 1,
-        "socketHeight": 300,
-        "needsSwitch": true,
-        "switchControl": [
-          "模块照明"
-        ],
-        "needsLighting": true,
-        "lightingType": "decorative",
-        "lightColorTemperature": "3000K",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": false,
-        "needsVentilation": true,
-        "needsSmartControl": false,
-        "relatedCircuit": "常规插座回路",
-        "notes": "R1独立候选：原定位不继承，接口随新位置待重定；未改源MEP图元或新增未选设备。"
-      },
-      "verificationMeta": {
-        "status": "estimated",
-        "source": "manual-input",
-        "toleranceMm": 50,
-        "sourceNote": "B2 第二轮功能模型：外廓沿用现有方案估算；内部模块为功能预留，不替代现场复尺。",
-        "notes": "建筑边界、柱位、大板桌和湿吧外廓本轮未修改。"
-      },
-      "hidden": true,
-      "retiredByDesignRevision": "B2-SW-LINEAR-LAYOUT-20261113-S07"
-    },
-    {
-      "id": "furn-b2-study-handwash-001",
-      "code": "HW-B2-01",
-      "name": "B2 洗手高台｜与2米低桌同轴",
-      "type": "vanity",
-      "moduleCategory": "bath",
-      "moduleType": "vanity",
       "floorId": "B2",
       "roomId": "ROOM-B2-005",
-      "dimensions": {
-        "width": 127,
-        "depth": 65,
-        "height": 90,
-        "unit": "cm"
-      },
-      "material": "推荐灰褐哑光封闭柜/少量古铜收口；非用户已选",
-      "note": "保留原参考尺寸；为南柜前正常接近及操作空间，随同轴高低台向西北调整。具体产品及现场位置仍待核。",
-      "constructionNote": "S07西东向高台候选；150mm落差由900/750参考推导，非真人指定成品。旧DN50/漏水盘/传感器仅旧未建概念并已退役，当前仅盆底接口与可拆检修口；现场水点、排水口、坡度、泵送、电源、防水均未确认，禁止沿旧锚点施工。",
-      "serviceRequirements": {
-        "water": true,
-        "drainage": true,
-        "power": true,
-        "exhaust": false
-      },
       "position": {
-        "x": 59.708333333333336,
-        "y": 95.55555555555556,
+        "x": 69.45833333333333,
+        "y": 69.30412222222222,
         "rotation": 0,
         "flipX": true
       },
-      "color": "#78736a",
+      "dimensions": {
+        "width": 65,
+        "depth": 60,
+        "height": 88,
+        "unit": "cm"
+      },
+      "material": "烟熏胡桃木，哑面",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。楼梯南水台，盆向北、冰箱和酒向南。为主模梯界整体南移420。酒柜及柱侧展示合计目标20至30瓶",
+      "color": "#85634d",
+      "render3d": {
+        "assetType": "cabinet",
+        "variantId": "basement-cabinet",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 2118302145,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b2-study-handwash-001",
+      "code": "FURN_B2_STUDY_HANDWASH_001",
+      "name": "归家小洗手台",
+      "type": "custom",
+      "floorId": "B2",
+      "roomId": "ROOM-B2-005",
+      "position": {
+        "x": 60.083333333333336,
+        "y": 69.30412222222222,
+        "rotation": 180,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 60,
+        "depth": 60,
+        "height": 88,
+        "unit": "cm"
+      },
+      "material": "浅暖灰石材",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。楼梯南水台，盆向北、冰箱和酒向南。为主模梯界整体南移420。酒柜及柱侧展示合计目标20至30瓶",
+      "color": "#c6beb1",
       "render3d": {
         "assetType": "bathroomVanity",
-        "variantId": "S07-water-island-without-fridge-with-drawer",
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "darkWalnut",
-        "secondaryMaterial": "travertine",
-        "accentMaterial": "brushedBronze",
-        "visibleIn3d": false,
+        "variantId": "basement-vanity",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
         "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "styleSource": "manual",
-        "styleLocked": true,
-        "wetAreaVisual": {
-          "fixtureKind": "vanity",
-          "basinCount": 1,
-          "basinShape": "rectangular",
-          "floating": true,
-          "mirrorStyle": "cabinet",
-          "frameFinish": "bronze",
-          "mirrorHeightMm": 580,
-          "mirrorCabinetDepthMm": 110
-        },
-        "variationSeed": 1539144998,
-        "cabinetMaterialOverrides": {
-          "door": "darkWalnut",
-          "carcass": "darkWalnut",
-          "countertop": "travertine",
-          "glass": "smokedGlass",
-          "hardware": "brushedBronze"
-        }
-      },
-      "verificationMeta": {
-        "status": "estimated",
-        "source": "manual-input",
-        "toleranceMm": 50,
-        "sourceNote": "B2 第二轮功能模型：外廓沿用现有方案估算；内部模块为功能预留，不替代现场复尺。",
-        "notes": "建筑边界、柱位、大板桌和湿吧外廓本轮未修改。"
-      },
-      "hidden": true,
-      "visible": false
+        "variationSeed": 883894408,
+        "elevationMm": 0
+      }
     },
     {
       "id": "OUT-N-KITCHEN-ISLAND",
@@ -13436,73 +11242,66 @@
     {
       "id": "furn-b2-fireplace-east-candidate-20261030",
       "code": "FURN_B2_FIREPLACE_EAST_CANDIDATE_20261030",
-      "name": "柱旁炉意向灰盒｜型式待定",
+      "name": "西墙小型嵌入电壁炉及石框",
       "type": "custom",
       "floorId": "B2",
-      "roomId": "ROOM-B2-005",
+      "roomId": "ROOM-B2-003",
       "position": {
-        "x": 57.5,
-        "y": 82.22222222222223,
-        "rotation": 0,
+        "x": 21.354166666666668,
+        "y": 74.74856666666666,
+        "rotation": 270,
         "flipX": true
       },
       "dimensions": {
-        "width": 60,
-        "depth": 60,
-        "height": 100,
+        "width": 136,
+        "depth": 60.5,
+        "height": 88,
         "unit": "cm"
       },
-      "material": "研究外廓，非产品规格",
-      "note": "按用户设计意图置于预期楼梯侧柱位置西侧；COL-B2-002仅为样板间视频候选参考，本户有无此柱及位置/尺寸须用本户结构图或现场测量确认。600×600×1000mm仅供几何出图。 R05绑定家具重排研究；尺寸保持；电视改西墙避北井门，炉型/热距及骑行实际接口仍待核。 非完整操作/施工通过。",
-      "color": "#b7b29a",
+      "material": "深色石框与电壁炉",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。西侧高墙下，外框尺寸。炉芯、散热另核",
+      "color": "#43392f",
       "render3d": {
-        "assetType": "generic",
-        "detailLevel": "draft",
-        "visibleIn3d": false,
+        "assetType": "fireplace",
+        "variantId": "basement-fire",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
         "selectableIn3d": true,
-        "variantId": "b2UnselectedIntent",
-        "variationSeed": 3921514156
-      },
-      "hidden": true,
-      "visible": false
+        "variationSeed": 2466942434,
+        "elevationMm": 0
+      }
     },
     {
       "id": "furn-b2-sports-camping-storage-candidate-20261030",
       "code": "FURN_B2_SPORTS_CAMPING_STORAGE_CANDIDATE_20261030",
-      "name": "真南界2400深外挂柜｜四独立转出仓研究",
+      "name": "A柱南侧健身器材置物架",
       "type": "custom",
       "floorId": "B2",
       "roomId": "ROOM-B2-SOUTH-INT",
       "position": {
-        "x": 41.666666666666664,
-        "y": 117.94203224872754,
-        "rotation": 0,
+        "x": 40.666666666666664,
+        "y": 112.52634444444443,
+        "rotation": 90,
         "flipX": true
       },
       "dimensions": {
-        "width": 240,
-        "depth": 55,
-        "height": 220,
+        "width": 126,
+        "depth": 40,
+        "height": 84,
         "unit": "cm"
       },
-      "material": "推荐灰褐哑光封闭柜/少量古铜收口；非用户已选",
-      "note": "R3由R06联合建筑基底重排：2400×550×2200本体、原四门板/四大篮/头盔/样件完整保留；退出旧4800外轨与三道换轨导向，采用分仓转出几何概念。新铰链/下支承/防脱联锁及额定载荷未定，不作成品或施工批准。 R4新设计退役：功能已明确分配到北库/墙板/新TV背景；原尺寸留历史，不作现行实体。",
-      "color": "#78736a",
+      "material": "烟熏胡桃木，哑面",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。朝西，场地留空，撤骑行台",
+      "color": "#85634d",
       "render3d": {
-        "assetType": "generic",
-        "detailLevel": "presentation",
-        "visibleIn3d": false,
+        "assetType": "bookshelf",
+        "variantId": "basement-bookshelf",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
         "selectableIn3d": true,
-        "variantId": "b2-west-layout-r2",
-        "variationSeed": 1342380414
-      },
-      "constructionNote": "原4800导轨不断短，仅相对柜体向东350；另两根4800平行导轨和换轨预约。前向700/100为先行换轨步，不允许斜穿篮筐。独立自承支架、导向/防脱/联锁由五金专业设计，不能借栏杆承重、默认吊在未知楼板。南井门900保持；不改洞口。",
-      "sourceObjectIds": [
-        "furn-b2-sports-camping-storage-candidate-20261030",
-        "furn-b2-activity-outdoor-pegboard-001"
-      ],
-      "hidden": true,
-      "retiredByDesignRevision": "B2-NORTH-TV-STORAGE-20261113-R4"
+        "variationSeed": 144700923,
+        "elevationMm": 0
+      }
     },
     {
       "id": "furn-b2-bike-trainer-candidate-20261030",
@@ -13529,272 +11328,205 @@
       "render3d": {
         "assetType": "generic",
         "detailLevel": "draft",
-        "visibleIn3d": true,
+        "visibleIn3d": false,
         "selectableIn3d": true,
         "variantId": "b2-west-layout-r2",
         "variationSeed": 1889861970
       },
-      "constructionNote": "已采纳方案设计；尺寸为待核模型值，非实物现状、现场复尺或接口实施批准。原1500×800骑行U外廓向东250mm研究，不缩自行车或训练台；U/S拆装与操作者/旋转/线缆仍未过。"
+      "constructionNote": "已采纳方案设计；尺寸为待核模型值，非实物现状、现场复尺或接口实施批准。原1500×800骑行U外廓向东250mm研究，不缩自行车或训练台；U/S拆装与操作者/旋转/线缆仍未过。",
+      "hidden": true,
+      "visible": false
     },
     {
       "id": "furn-b2-chair-west-1-candidate-20261030",
       "code": "FURN_B2_CHAIR_WEST_1_CANDIDATE_20261030",
-      "name": "日常餐椅｜北侧东席",
+      "name": "共用无扶手餐椅 1",
       "type": "chair",
       "floorId": "B2",
-      "roomId": "ROOM-B2-003",
+      "roomId": "ROOM-B2-005",
       "position": {
-        "x": 50.25,
-        "y": 87.72222222222223,
-        "rotation": 0,
+        "x": 76.25,
+        "y": 78.0819,
+        "rotation": 270,
         "flipX": true
       },
       "dimensions": {
-        "width": 55,
-        "depth": 40,
-        "height": 85,
+        "width": 46,
+        "depth": 52,
+        "height": 82,
         "unit": "cm"
       },
-      "material": "研究外廓，非产品规格",
-      "note": "保留原参考尺寸；为南柜前正常接近及操作空间，随同轴高低台向西北调整。具体产品及现场位置仍待核。",
-      "color": "#b7b29a",
+      "material": "统一餐椅，胡桃木与米色软包",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。宽460深520座高450，节日供一楼调用",
+      "color": "#85634d",
       "render3d": {
         "assetType": "diningChair",
-        "detailLevel": "draft",
-        "visibleIn3d": false,
+        "variantId": "basement-chair",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
         "selectableIn3d": true,
-        "variantId": "b2SourceChairDesign",
-        "variationSeed": 3313799846,
-        "elevationMm": 127.5
-      },
-      "constructionNote": "已采纳方案设计；尺寸为待核模型值，非实物现状、现场复尺或接口实施批准。保550×400×850研究椅外廓，沿西东方向拉出300；daily4用外排，party6加中排，不缩人体或删除邻椅。",
-      "hidden": true,
-      "visible": false
+        "variationSeed": 944751732,
+        "elevationMm": 0
+      }
     },
     {
       "id": "furn-b2-chair-west-3-candidate-20261030",
       "code": "FURN_B2_CHAIR_WEST_3_CANDIDATE_20261030",
-      "name": "日常餐椅｜北侧西席",
+      "name": "共用无扶手餐椅 2",
       "type": "chair",
       "floorId": "B2",
-      "roomId": "ROOM-B2-003",
+      "roomId": "ROOM-B2-005",
       "position": {
-        "x": 41.916666666666664,
-        "y": 87.72222222222223,
-        "rotation": 0,
+        "x": 76.25,
+        "y": 86.0819,
+        "rotation": 270,
         "flipX": true
       },
       "dimensions": {
-        "width": 55,
-        "depth": 40,
-        "height": 85,
+        "width": 46,
+        "depth": 52,
+        "height": 82,
         "unit": "cm"
       },
-      "material": "研究外廓，非产品规格",
-      "note": "保留原参考尺寸；为南柜前正常接近及操作空间，随同轴高低台向西北调整。具体产品及现场位置仍待核。",
-      "color": "#b7b29a",
+      "material": "统一餐椅，胡桃木与米色软包",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。宽460深520座高450，节日供一楼调用",
+      "color": "#85634d",
       "render3d": {
         "assetType": "diningChair",
-        "detailLevel": "draft",
-        "visibleIn3d": false,
+        "variantId": "basement-chair",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
         "selectableIn3d": true,
-        "variantId": "b2SourceChairDesign",
-        "variationSeed": 1490573768,
-        "elevationMm": 127.5
-      },
-      "constructionNote": "已采纳方案设计；尺寸为待核模型值，非实物现状、现场复尺或接口实施批准。保550×400×850研究椅外廓，沿西东方向拉出300；daily4用外排，party6加中排，不缩人体或删除邻椅。",
-      "hidden": true,
-      "visible": false
+        "variationSeed": 770232320,
+        "elevationMm": 0
+      }
     },
     {
       "id": "furn-b2-chair-east-1-candidate-20261030",
       "code": "FURN_B2_CHAIR_EAST_1_CANDIDATE_20261030",
-      "name": "日常餐椅｜南侧东席",
+      "name": "共用无扶手餐椅 3",
       "type": "chair",
       "floorId": "B2",
-      "roomId": "ROOM-B2-SOUTH-INT",
+      "roomId": "ROOM-B2-005",
       "position": {
-        "x": 50.25,
-        "y": 103.38888888888889,
-        "rotation": 180,
+        "x": 76.25,
+        "y": 94.08189999999999,
+        "rotation": 270,
         "flipX": true
       },
       "dimensions": {
-        "width": 55,
-        "depth": 40,
-        "height": 85,
+        "width": 46,
+        "depth": 52,
+        "height": 82,
         "unit": "cm"
       },
-      "material": "研究外廓，非产品规格",
-      "note": "保留原参考尺寸；为南柜前正常接近及操作空间，随同轴高低台向西北调整。具体产品及现场位置仍待核。",
-      "color": "#b7b29a",
+      "material": "统一餐椅，胡桃木与米色软包",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。宽460深520座高450，节日供一楼调用",
+      "color": "#85634d",
       "render3d": {
         "assetType": "diningChair",
-        "detailLevel": "draft",
-        "visibleIn3d": false,
+        "variantId": "basement-chair",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
         "selectableIn3d": true,
-        "variantId": "b2SourceChairDesign",
-        "variationSeed": 1776660556,
-        "elevationMm": 127.5
-      },
-      "constructionNote": "已采纳方案设计；尺寸为待核模型值，非实物现状、现场复尺或接口实施批准。保550×400×850研究椅外廓，沿西东方向拉出300；daily4用外排，party6加中排，不缩人体或删除邻椅。",
-      "hidden": true,
-      "visible": false
+        "variationSeed": 2896799967,
+        "elevationMm": 0
+      }
     },
     {
       "id": "furn-b2-chair-east-3-candidate-20261030",
       "code": "FURN_B2_CHAIR_EAST_3_CANDIDATE_20261030",
-      "name": "日常餐椅｜南侧西席",
+      "name": "共用无扶手餐椅 4",
       "type": "chair",
+      "floorId": "B2",
+      "roomId": "ROOM-B2-005",
+      "position": {
+        "x": 82.625,
+        "y": 69.52634444444445,
+        "rotation": 0,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 46,
+        "depth": 52,
+        "height": 82,
+        "unit": "cm"
+      },
+      "material": "统一餐椅，胡桃木与米色软包",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。宽460深520座高450，节日供一楼调用。北端椅距原梯投影仅85，坐卡座先挪端椅",
+      "color": "#85634d",
+      "render3d": {
+        "assetType": "diningChair",
+        "variantId": "basement-chair",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 175299145,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b2-castle-independent-case-20261113",
+      "code": "FURN_B2_CASTLE_INDEPENDENT_CASE_20261113",
+      "name": "城堡及斗兽场双层大展柜",
+      "type": "cabinet",
       "floorId": "B2",
       "roomId": "ROOM-B2-SOUTH-INT",
       "position": {
-        "x": 41.916666666666664,
-        "y": 103.38888888888889,
+        "x": 86.91666666666667,
+        "y": 115.47078888888888,
         "rotation": 180,
         "flipX": true
       },
       "dimensions": {
-        "width": 55,
-        "depth": 40,
-        "height": 85,
+        "width": 102,
+        "depth": 73,
+        "height": 210,
         "unit": "cm"
       },
-      "material": "研究外廓，非产品规格",
-      "note": "保留原参考尺寸；为南柜前正常接近及操作空间，随同轴高低台向西北调整。具体产品及现场位置仍待核。",
-      "color": "#b7b29a",
-      "render3d": {
-        "assetType": "diningChair",
-        "detailLevel": "draft",
-        "visibleIn3d": false,
-        "selectableIn3d": true,
-        "variantId": "b2SourceChairDesign",
-        "variationSeed": 443260266,
-        "elevationMm": 127.5
-      },
-      "constructionNote": "已采纳方案设计；尺寸为待核模型值，非实物现状、现场复尺或接口实施批准。保550×400×850研究椅外廓，沿西东方向拉出300；daily4用外排，party6加中排，不缩人体或删除邻椅。",
-      "hidden": true,
-      "visible": false
-    },
-    {
-      "id": "furn-b2-castle-independent-case-20261113",
-      "code": "CASE-B2-R2",
-      "name": "东边缘独立双面防尘展柜｜900×650×1650含下储物",
-      "type": "cabinet",
-      "moduleCategory": "storage",
-      "moduleType": "cabinet",
-      "floorId": "B2",
-      "roomId": "ROOM-B2-005",
-      "dimensions": {
-        "width": 90,
-        "depth": 65,
-        "height": 165,
-        "unit": "cm"
-      },
-      "material": "推荐灰褐哑光封闭柜/少量古铜收口；非用户已选",
-      "note": "R2新独立外柜；下储物、金属框及胡桃木平台、西/南玻璃；西侧650玻璃门以南侧立柱为轴向西开90度。模型尺寸为方案，玻璃重量/铰链/防倾覆待选型。 S07原独立柜不再占中间，物品转连续东展示/南酒柜，旧尺寸留历史。",
-      "constructionNote": "独立落地外柜，无楼梯结构或酒柜承重关系。西面开柜净空和两面观看须与实际四椅及酒柜联核。",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": true,
-        "exhaust": false
-      },
-      "position": {
-        "x": 87.08333333333333,
-        "y": 79.44444444444444,
-        "rotation": 0,
-        "flipX": true
-      },
-      "color": "#78736a",
+      "material": "透明玻璃和胡桃木",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。南墙东端，净格按实物复核",
+      "color": "#43392f",
       "render3d": {
         "assetType": "cabinet",
-        "variantId": "b2-west-layout-r2",
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "darkWalnut",
-        "secondaryMaterial": "smokedGlass",
-        "accentMaterial": "brushedBronze",
-        "visibleIn3d": false,
+        "variantId": "basement-display",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
         "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "styleSource": "manual",
-        "styleLocked": true,
-        "variationSeed": 2379525704,
-        "cabinetMaterialOverrides": {
-          "door": "smokedGlass",
-          "carcass": "darkWalnut",
-          "countertop": "darkWalnut",
-          "glass": "smokedGlass",
-          "hardware": "brushedBronze"
-        },
+        "variationSeed": 517268744,
         "elevationMm": 0
-      },
-      "mepMeta": {
-        "needsSocket": true,
-        "socketCount": 1,
-        "socketHeight": 300,
-        "needsSwitch": true,
-        "switchControl": [
-          "模块照明"
-        ],
-        "needsLighting": true,
-        "lightingType": "decorative",
-        "lightColorTemperature": "3000K",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": false,
-        "needsVentilation": true,
-        "needsSmartControl": false,
-        "relatedCircuit": "常规插座回路",
-        "notes": "R1独立候选：原定位不继承，接口随新位置待重定；未改源MEP图元或新增未选设备。"
-      },
-      "verificationMeta": {
-        "status": "estimated",
-        "source": "manual-input",
-        "toleranceMm": 50,
-        "sourceNote": "B2 第二轮功能模型：外廓沿用现有方案估算；内部模块为功能预留，不替代现场复尺。",
-        "notes": "建筑边界、柱位、大板桌和湿吧外廓本轮未修改。"
-      },
-      "displayContainerId": null,
-      "hidden": true,
-      "retiredByDesignRevision": "B2-SW-LINEAR-LAYOUT-20261113-S07"
+      }
     },
     {
       "id": "furn-b2-lounge-side-r4",
-      "code": "FURN-B2-LOUNGE-SIDE-R4",
-      "name": "新400×450旁几｜旧1050咖啡桌退役",
-      "type": "custom",
-      "moduleCategory": "storage",
+      "code": "FURN_B2_LOUNGE_SIDE_R4",
+      "name": "单椅旁小圆几1",
+      "type": "table",
       "floorId": "B2",
-      "roomId": "ROOM-B2-001",
-      "dimensions": {
-        "width": 40,
-        "depth": 45,
-        "height": 55,
-        "unit": "cm"
-      },
+      "roomId": "ROOM-B2-003",
       "position": {
-        "x": 45,
-        "y": 42.22222222222222,
+        "x": 37.333333333333336,
+        "y": 88.19301111111112,
         "rotation": 0,
         "flipX": true
       },
+      "dimensions": {
+        "width": 30.4,
+        "depth": 30.4,
+        "height": 47,
+        "unit": "cm"
+      },
+      "material": "烟熏胡桃木，哑面",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测",
+      "color": "#85634d",
       "render3d": {
-        "assetType": "generic",
-        "variantId": "b2R4NewDesign",
+        "assetType": "coffeeTable",
+        "variantId": "basement-round",
+        "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "elevationMm": 0,
-        "variationSeed": 156641205
-      },
-      "note": "R4新设计概念，非已选产品；按本包同名逐件几何/状态显示，不套旧柜模板。",
-      "verificationMeta": {
-        "status": "estimated",
-        "source": "manual-input",
-        "sourceNote": "正常取用体量研究；现围护/完成面与固定、含水通风/五金载荷待核。"
+        "variationSeed": 3179203754,
+        "elevationMm": 0
       }
     },
     {
@@ -13820,7 +11552,7 @@
       "render3d": {
         "assetType": "generic",
         "variantId": "b2R4NewDesign",
-        "visibleIn3d": true,
+        "visibleIn3d": false,
         "selectableIn3d": true,
         "elevationMm": 250,
         "variationSeed": 4233685758
@@ -13830,41 +11562,40 @@
         "status": "estimated",
         "source": "manual-input",
         "sourceNote": "正常取用体量研究；现围护/完成面与固定、含水通风/五金载荷待核。"
-      }
+      },
+      "hidden": true,
+      "visible": false
     },
     {
       "id": "furn-b2-nstore-east-rack-r4",
-      "code": "FURN-B2-NSTORE-EAST-RACK-R4",
-      "name": "北库西侧单深整箱架",
+      "code": "FURN_B2_NSTORE_EAST_RACK_R4",
+      "name": "北库西侧大件架",
       "type": "custom",
-      "moduleCategory": "storage",
       "floorId": "B2",
       "roomId": "ROOM-B2-NSTORE-R4",
-      "dimensions": {
-        "width": 152,
-        "depth": 75,
-        "height": 210,
-        "unit": "cm"
-      },
       "position": {
-        "x": 22.37152401076736,
-        "y": 1.5555555555555556,
+        "x": 21.354166666666668,
+        "y": 0.7207888888888887,
         "rotation": 270,
         "flipX": true
       },
+      "dimensions": {
+        "width": 160.5,
+        "depth": 57.5,
+        "height": 210,
+        "unit": "cm"
+      },
+      "material": "烟熏胡桃木，哑面",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。西墙，保留转角",
+      "color": "#85634d",
       "render3d": {
-        "assetType": "generic",
-        "variantId": "b2R4NewDesign",
+        "assetType": "bookshelf",
+        "variantId": "basement-bookshelf",
+        "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "elevationMm": 0,
-        "variationSeed": 3409101684
-      },
-      "note": "R4新设计概念，非已选产品；按本包同名逐件几何/状态显示，不套旧柜模板。",
-      "verificationMeta": {
-        "status": "estimated",
-        "source": "manual-input",
-        "sourceNote": "正常取用体量研究；现围护/完成面与固定、含水通风/五金载荷待核。"
+        "variationSeed": 2977684608,
+        "elevationMm": 0
       }
     },
     {
@@ -13902,65 +11633,72 @@
         "sourceNote": "正常取用体量研究；现围护/完成面与固定、含水通风/五金载荷待核。"
       },
       "hidden": true,
-      "retiredByDesignRevision": "B2-B-DENSE-RACKS-20261113-S02"
-    },
-    {
-      "id": "furn-b2-nstore-north-open-rack-s02",
-      "floorId": "B2",
-      "roomId": "ROOM-B2-NSTORE-R4",
-      "name": "密集版北排开放高架",
-      "type": "custom",
-      "moduleCategory": "storage",
-      "dimensions": {
-        "width": 224.04171187079174,
-        "depth": 50,
-        "height": 210,
-        "unit": "cm"
-      },
-      "position": {
-        "x": 34.83159533871701,
-        "y": -6.216016942139524,
-        "rotation": 0,
-        "flipX": true
-      },
-      "render3d": {
-        "visibleIn3d": false,
-        "assetType": "generic",
-        "variantId": "S02-explicit-open-rack",
-        "elevationMm": 0,
-        "variationSeed": 2339333908
-      },
-      "note": "S02独立概念；必须用同源逐件架体，不套整柜外壳。重物低位，轻物上层；板/支承/载荷与取物未验收。",
-      "hidden": true,
+      "retiredByDesignRevision": "B2-B-DENSE-RACKS-20261113-S02",
       "visible": false
     },
     {
-      "id": "furn-b2-nstore-south-open-rack-s02",
+      "id": "furn-b2-nstore-north-open-rack-s02",
+      "code": "FURN_B2_NSTORE_NORTH_OPEN_RACK_S02",
+      "name": "八只行李箱落地架",
+      "type": "custom",
       "floorId": "B2",
       "roomId": "ROOM-B2-NSTORE-R4",
-      "name": "南35全长高架｜西格先保",
-      "type": "custom",
-      "moduleCategory": "storage",
-      "dimensions": {
-        "width": 224.04171187079174,
-        "depth": 35,
-        "height": 210,
-        "unit": "cm"
-      },
       "position": {
-        "x": 34.83159533871701,
-        "y": 8.5,
+        "x": 37.041666666666664,
+        "y": -5.306988888888889,
         "rotation": 0,
         "flipX": true
       },
-      "render3d": {
-        "visibleIn3d": true,
-        "assetType": "generic",
-        "variantId": "S06-explicit-south35",
-        "elevationMm": 0,
-        "variationSeed": 1009361926
+      "dimensions": {
+        "width": 307,
+        "depth": 55,
+        "height": 183,
+        "unit": "cm"
       },
-      "note": "S06主试案只将南排原长2240.417加深350，三bay/原西格先保；中小箱尺寸研究，正常搬运和抓握未闭，600/650并非用户固定SKU。"
+      "material": "烟熏胡桃木，哑面",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。北墙四格，每格两箱，底部净高900，轮子落地",
+      "color": "#85634d",
+      "render3d": {
+        "assetType": "bookshelf",
+        "variantId": "basement-bookshelf",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 704752631,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b2-nstore-south-open-rack-s02",
+      "code": "FURN_B2_NSTORE_SOUTH_OPEN_RACK_S02",
+      "name": "低频工具柜",
+      "type": "cabinet",
+      "floorId": "B2",
+      "roomId": "ROOM-B2-NSTORE-R4",
+      "position": {
+        "x": 28.5625,
+        "y": 8.137455555555555,
+        "rotation": 180,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 104.5,
+        "depth": 37,
+        "height": 125,
+        "unit": "cm"
+      },
+      "material": "烟熏胡桃木，哑面",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。电视背墙北侧。北移130避主模墙，柜面间距750，需复核实际取箱",
+      "color": "#85634d",
+      "render3d": {
+        "assetType": "cabinet",
+        "variantId": "basement-cabinet",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 717733243,
+        "elevationMm": 0
+      }
     },
     {
       "id": "furn-b2-south-gear-wall-r4",
@@ -14037,37 +11775,35 @@
     },
     {
       "id": "furn-b2-west-glass-run-s07",
+      "code": "FURN_B2_WEST_GLASS_RUN_S07",
+      "name": "旅行小物展柜",
+      "type": "cabinet",
       "floorId": "B2",
-      "roomId": "ROOM-B2-005",
-      "name": "东墙连续玻璃展示柜含71043城堡",
-      "type": "custom",
-      "moduleCategory": "storage",
-      "dimensions": {
-        "width": 415.4782902385479,
-        "depth": 68,
-        "height": 240,
-        "unit": "cm"
-      },
+      "roomId": "ROOM-B2-SOUTH-INT",
       "position": {
-        "x": 88.125,
-        "y": 90.85990501325266,
-        "rotation": 270,
+        "x": 73.95833333333333,
+        "y": 117.47078888888888,
+        "rotation": 180,
         "flipX": true
       },
+      "dimensions": {
+        "width": 209,
+        "depth": 37,
+        "height": 210,
+        "unit": "cm"
+      },
+      "material": "烟色玻璃和胡桃木",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。南墙东侧",
+      "color": "#43392f",
       "render3d": {
-        "assetType": "generic",
-        "variantId": "S07-explicit-parts",
+        "assetType": "cabinet",
+        "variantId": "basement-display",
+        "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "elevationMm": 0,
-        "variationSeed": 1504658649
-      },
-      "verificationMeta": {
-        "status": "estimated",
-        "source": "manual-input",
-        "sourceNote": "最新真人关系候选，非产品/承载/本户柱位或施工批准"
-      },
-      "note": "按本包显式部件显示；玻璃/抽托/把手外廓完整，不套整体柜壳。"
+        "variationSeed": 2689159054,
+        "elevationMm": 0
+      }
     },
     {
       "id": "furn-1f-mobile-tv-001",
@@ -14097,6 +11833,966 @@
         "geometryContractFile": "OPTION_B_CLOSEOUT_geometry.json",
         "variantId": "proceduralDefault",
         "variationSeed": 2679770156
+      }
+    },
+    {
+      "id": "furn-b1-north-west-1214",
+      "code": "FURN_B1_NORTH_WEST_1214",
+      "name": "北井左侧寝具高柜及床头柜",
+      "type": "cabinet",
+      "floorId": "B1",
+      "roomId": "ROOM-B1-002",
+      "position": {
+        "x": 22.958333333333332,
+        "y": -5.306988888888889,
+        "rotation": 0,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 91,
+        "depth": 55,
+        "height": 210,
+        "unit": "cm"
+      },
+      "material": "烟熏胡桃木，哑面",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。贴北墙，靠床半格为抽屉、灯和抽拉床头台。左床头台面宽400伸380，高约500，收起；伸出范围522,580,922,960",
+      "color": "#85634d",
+      "render3d": {
+        "assetType": "cabinet",
+        "variantId": "basement-cabinet",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 1502554430,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b1-north-east-1214",
+      "code": "FURN_B1_NORTH_EAST_1214",
+      "name": "北井右侧衣物高柜及床头柜",
+      "type": "cabinet",
+      "floorId": "B1",
+      "roomId": "ROOM-B1-002",
+      "position": {
+        "x": 48.625,
+        "y": -5.306988888888889,
+        "rotation": 0,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 91,
+        "depth": 55,
+        "height": 210,
+        "unit": "cm"
+      },
+      "material": "烟熏胡桃木，哑面",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。贴北墙，靠床半格为抽屉、灯和抽拉床头台。右床头台面宽400伸380，高约500，收起；伸出范围3147,580,3547,960",
+      "color": "#85634d",
+      "render3d": {
+        "assetType": "cabinet",
+        "variantId": "basement-cabinet",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 2157789557,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b1-folds-1214",
+      "code": "FURN_B1_FOLDS_1214",
+      "name": "柱南叠衣浅柜",
+      "type": "cabinet",
+      "floorId": "B1",
+      "roomId": "ROOM-B1-002",
+      "position": {
+        "x": 20.291666666666668,
+        "y": 17.415233333333333,
+        "rotation": 270,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 64,
+        "depth": 35,
+        "height": 210,
+        "unit": "cm"
+      },
+      "material": "烟熏胡桃木，哑面",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。西墙，南端让衣柜门",
+      "color": "#85634d",
+      "render3d": {
+        "assetType": "cabinet",
+        "variantId": "basement-cabinet",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 2339594064,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b1-short-coats-1214",
+      "code": "FURN_B1_SHORT_COATS_1214",
+      "name": "私人短挂柜",
+      "type": "custom",
+      "floorId": "B1",
+      "roomId": "ROOM-B1-002",
+      "position": {
+        "x": 42.916666666666664,
+        "y": 29.97078888888889,
+        "rotation": 180,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 62,
+        "depth": 64,
+        "height": 220,
+        "unit": "cm"
+      },
+      "material": "烟熏胡桃木，哑面",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。接换季柜右端，无镜面",
+      "color": "#85634d",
+      "render3d": {
+        "assetType": "wardrobe",
+        "variantId": "basement-wardrobe",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 896912018,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b1-desk-1214",
+      "code": "FURN_B1_DESK_1214",
+      "name": "书桌",
+      "type": "custom",
+      "floorId": "B1",
+      "roomId": "ROOM-B1-001",
+      "position": {
+        "x": 59.083333333333336,
+        "y": 18.0819,
+        "rotation": 0,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 150,
+        "depth": 72,
+        "height": 75,
+        "unit": "cm"
+      },
+      "material": "烟熏胡桃木，哑面",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。东侧凹位，坐人朝北，桌前沿朝南",
+      "color": "#85634d",
+      "render3d": {
+        "assetType": "desk",
+        "variantId": "basement-desk",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 3471548381,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b1-desk-books-1214",
+      "code": "FURN_B1_DESK_BOOKS_1214",
+      "name": "书桌上方三层书架",
+      "type": "custom",
+      "floorId": "B1",
+      "roomId": "ROOM-B1-001",
+      "position": {
+        "x": 59.083333333333336,
+        "y": 15.526344444444446,
+        "rotation": 0,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 150,
+        "depth": 26,
+        "height": 83,
+        "unit": "cm"
+      },
+      "material": "烟熏胡桃木，哑面",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。桌上方，仅架高830",
+      "color": "#85634d",
+      "render3d": {
+        "assetType": "bookshelf",
+        "variantId": "basement-bookshelf",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 1254198863,
+        "elevationMm": 1330
+      }
+    },
+    {
+      "id": "furn-b1-desk-chair-1214",
+      "code": "FURN_B1_DESK_CHAIR_1214",
+      "name": "书椅",
+      "type": "chair",
+      "floorId": "B1",
+      "roomId": "ROOM-B1-001",
+      "position": {
+        "x": 59.083333333333336,
+        "y": 25.85967777777778,
+        "rotation": 180,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 58,
+        "depth": 56,
+        "height": 81,
+        "unit": "cm"
+      },
+      "material": "焦糖棕哑光皮革",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测",
+      "color": "#aa704d",
+      "render3d": {
+        "assetType": "diningChair",
+        "variantId": "basement-chair",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 1263755216,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b1-piano-bench-1214",
+      "code": "FURN_B1_PIANO_BENCH_1214",
+      "name": "琴凳",
+      "type": "custom",
+      "floorId": "B1",
+      "roomId": "ROOM-B1-003",
+      "position": {
+        "x": 26.833333333333332,
+        "y": 45.91523333333333,
+        "rotation": 180,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 60,
+        "depth": 35,
+        "height": 49,
+        "unit": "cm"
+      },
+      "material": "焦糖棕哑光皮革",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测",
+      "color": "#aa704d",
+      "render3d": {
+        "assetType": "generic",
+        "variantId": "basement-bench",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 437062542,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b1-music-1214",
+      "code": "FURN_B1_MUSIC_1214",
+      "name": "谱柜",
+      "type": "cabinet",
+      "floorId": "B1",
+      "roomId": "ROOM-B1-002",
+      "position": {
+        "x": 37.083333333333336,
+        "y": 36.91523333333333,
+        "rotation": 0,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 66,
+        "depth": 33,
+        "height": 105,
+        "unit": "cm"
+      },
+      "material": "烟熏胡桃木，哑面",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。钢琴右侧",
+      "color": "#85634d",
+      "render3d": {
+        "assetType": "cabinet",
+        "variantId": "basement-cabinet",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 4088144183,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b1-stock-1214",
+      "code": "FURN_B1_STOCK_1214",
+      "name": "日用品囤货柜",
+      "type": "cabinet",
+      "floorId": "B1",
+      "roomId": "ROOM-B1-004",
+      "position": {
+        "x": 63.625,
+        "y": 71.74856666666666,
+        "rotation": 90,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 104,
+        "depth": 45,
+        "height": 220,
+        "unit": "cm"
+      },
+      "material": "烟熏胡桃木，哑面",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。洗护间门北，柜背让移门。南移420避实梯洞，保留宽1040",
+      "color": "#85634d",
+      "render3d": {
+        "assetType": "cabinet",
+        "variantId": "basement-cabinet",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 818234256,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b1-misc-1214",
+      "code": "FURN_B1_MISC_1214",
+      "name": "回廊杂物柜",
+      "type": "cabinet",
+      "floorId": "B1",
+      "roomId": "ROOM-B1-006",
+      "position": {
+        "x": 64.04166666666667,
+        "y": 92.58189999999999,
+        "rotation": 90,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 83,
+        "depth": 55,
+        "height": 220,
+        "unit": "cm"
+      },
+      "material": "烟熏胡桃木，哑面",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。洗护间门南，接吸尘器柜。北端收130留门。外宽830改用350宽箱，原400双箱不保证",
+      "color": "#85634d",
+      "render3d": {
+        "assetType": "cabinet",
+        "variantId": "basement-cabinet",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 2877262188,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b1-vacuum-1214",
+      "code": "FURN_B1_VACUUM_1214",
+      "name": "吸尘器柜",
+      "type": "cabinet",
+      "floorId": "B1",
+      "roomId": "ROOM-B1-006",
+      "position": {
+        "x": 64.04166666666667,
+        "y": 99.85967777777776,
+        "rotation": 90,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 48,
+        "depth": 55,
+        "height": 220,
+        "unit": "cm"
+      },
+      "material": "烟熏胡桃木，哑面",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。靠B柱西，不占柱",
+      "color": "#85634d",
+      "render3d": {
+        "assetType": "cabinet",
+        "variantId": "basement-cabinet",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 3620914829,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b1-dog-1214",
+      "code": "FURN_B1_DOG_1214",
+      "name": "大犬洗护台",
+      "type": "custom",
+      "floorId": "B1",
+      "roomId": "ROOM-B1-006",
+      "position": {
+        "x": 73.16666666666667,
+        "y": 72.30412222222222,
+        "rotation": 0,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 140,
+        "depth": 92,
+        "height": 47,
+        "unit": "cm"
+      },
+      "material": "防滑暖灰石材",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。靠楼梯南，给排水及检修待核。同台阶南移430，北侧留约135给隔断",
+      "color": "#c6beb1",
+      "render3d": {
+        "assetType": "generic",
+        "variantId": "basement-wash",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 3975349973,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b1-dog-step-1-1214",
+      "code": "FURN_B1_DOG_STEP_1_1214",
+      "name": "洗犬台第2级踏步",
+      "type": "custom",
+      "floorId": "B1",
+      "roomId": "ROOM-B1-006",
+      "position": {
+        "x": 80.16666666666667,
+        "y": 72.30412222222222,
+        "rotation": 270,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 92,
+        "depth": 28,
+        "height": 31,
+        "unit": "cm"
+      },
+      "material": "浅暖灰石材",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。洗护台东端",
+      "color": "#c6beb1",
+      "render3d": {
+        "assetType": "generic",
+        "variantId": "basement-step",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 1936072283,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b1-dog-step-2-1214",
+      "code": "FURN_B1_DOG_STEP_2_1214",
+      "name": "洗犬台第1级踏步",
+      "type": "custom",
+      "floorId": "B1",
+      "roomId": "ROOM-B1-006",
+      "position": {
+        "x": 82.5,
+        "y": 72.30412222222222,
+        "rotation": 270,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 92,
+        "depth": 28,
+        "height": 15.5,
+        "unit": "cm"
+      },
+      "material": "浅暖灰石材",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。洗护台东端",
+      "color": "#c6beb1",
+      "render3d": {
+        "assetType": "generic",
+        "variantId": "basement-step",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 2267334097,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b1-sun-lounge-1214",
+      "code": "FURN_B1_SUN_LOUNGE_1214",
+      "name": "南井单人皮坐榻",
+      "type": "sofa",
+      "floorId": "B1",
+      "roomId": "ROOM-B1-006",
+      "position": {
+        "x": 85.91666666666667,
+        "y": 113.1930111111111,
+        "rotation": 90,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 112,
+        "depth": 118,
+        "height": 93,
+        "unit": "cm"
+      },
+      "material": "焦糖棕哑光皮革",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。东端朝西，看挑空",
+      "color": "#aa704d",
+      "render3d": {
+        "assetType": "sofa",
+        "variantId": "basement-sofa",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 2014202764,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b1-sun-ledge-1214",
+      "code": "FURN_B1_SUN_LEDGE_1214",
+      "name": "南井杯书石台",
+      "type": "cabinet",
+      "floorId": "B1",
+      "roomId": "ROOM-B1-006",
+      "position": {
+        "x": 84.95833333333333,
+        "y": 105.41523333333332,
+        "rotation": 0,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 141,
+        "depth": 28,
+        "height": 52,
+        "unit": "cm"
+      },
+      "material": "浅暖灰石材",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。坐榻北侧，留帘槽",
+      "color": "#c6beb1",
+      "render3d": {
+        "assetType": "cabinet",
+        "variantId": "basement-stone",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 270630146,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b1-sun-ottoman-1214",
+      "code": "FURN_B1_SUN_OTTOMAN_1214",
+      "name": "南井活动脚凳",
+      "type": "custom",
+      "floorId": "B1",
+      "roomId": "ROOM-B1-006",
+      "position": {
+        "x": 76,
+        "y": 106.85967777777776,
+        "rotation": 90,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 50,
+        "depth": 60,
+        "height": 37,
+        "unit": "cm"
+      },
+      "material": "焦糖棕哑光皮革",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。仅南井一只",
+      "color": "#aa704d",
+      "render3d": {
+        "assetType": "generic",
+        "variantId": "basement-bench",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 3078942705,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b2-ladder-1214",
+      "code": "FURN_B2_LADDER_1214",
+      "name": "折梯竖放位",
+      "type": "cabinet",
+      "floorId": "B2",
+      "roomId": "ROOM-B2-NSTORE-R4",
+      "position": {
+        "x": 51.083333333333336,
+        "y": -5.306988888888889,
+        "rotation": 0,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 30,
+        "depth": 55,
+        "height": 190,
+        "unit": "cm"
+      },
+      "material": "烟熏胡桃木，哑面",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。行李架东端",
+      "color": "#85634d",
+      "render3d": {
+        "assetType": "cabinet",
+        "variantId": "basement-cabinet",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 1239496421,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b2-entry-seat-1214",
+      "code": "FURN_B2_ENTRY_SEAT_1214",
+      "name": "玄关换鞋凳",
+      "type": "custom",
+      "floorId": "B2",
+      "roomId": "ROOM-B2-001",
+      "position": {
+        "x": 56.208333333333336,
+        "y": 27.19301111111111,
+        "rotation": 270,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 70,
+        "depth": 31,
+        "height": 44,
+        "unit": "cm"
+      },
+      "material": "焦糖棕哑光皮革",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。贴屏风东面",
+      "color": "#aa704d",
+      "render3d": {
+        "assetType": "generic",
+        "variantId": "basement-bench",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 1857436021,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b2-console-1214",
+      "code": "FURN_B2_CONSOLE_1214",
+      "name": "沙发背后胡桃木长几",
+      "type": "table",
+      "floorId": "B2",
+      "roomId": "ROOM-B2-001",
+      "position": {
+        "x": 33,
+        "y": 57.859677777777776,
+        "rotation": 0,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 280,
+        "depth": 30,
+        "height": 66,
+        "unit": "cm"
+      },
+      "material": "烟熏胡桃木，哑面",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。与沙发留80",
+      "color": "#85634d",
+      "render3d": {
+        "assetType": "slabTable",
+        "variantId": "basement-table",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 531979782,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b2-tv-rug-1214",
+      "code": "FURN_B2_TV_RUG_1214",
+      "name": "观影区地毯",
+      "type": "custom",
+      "floorId": "B2",
+      "roomId": "ROOM-B2-001",
+      "position": {
+        "x": 33.020833333333336,
+        "y": 45.24856666666667,
+        "rotation": 0,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 333.5,
+        "depth": 185,
+        "height": 0.8,
+        "unit": "cm"
+      },
+      "material": "浅沙羊毛",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测",
+      "color": "#c8b8a1",
+      "render3d": {
+        "assetType": "generic",
+        "variantId": "basement-rug",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 597678703,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b2-lounge-rug-1214",
+      "code": "FURN_B2_LOUNGE_RUG_1214",
+      "name": "会客区椭圆地毯",
+      "type": "custom",
+      "floorId": "B2",
+      "roomId": "ROOM-B2-003",
+      "position": {
+        "x": 36.5,
+        "y": 77.91523333333333,
+        "rotation": 0,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 268,
+        "depth": 291,
+        "height": 0.8,
+        "unit": "cm"
+      },
+      "material": "浅驼羊毛",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测",
+      "color": "#c8b8a1",
+      "render3d": {
+        "assetType": "generic",
+        "variantId": "basement-ovalRug",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 865450085,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b2-swivel-1-1214",
+      "code": "FURN_B2_SWIVEL_1_1214",
+      "name": "炉边单人转椅1",
+      "type": "chair",
+      "floorId": "B2",
+      "roomId": "ROOM-B2-003",
+      "position": {
+        "x": 32.333333333333336,
+        "y": 86.97078888888889,
+        "rotation": 210,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 81.2,
+        "depth": 81.2,
+        "height": 78,
+        "unit": "cm"
+      },
+      "material": "暖米色织物",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测",
+      "color": "#e1d7c8",
+      "render3d": {
+        "assetType": "sofa",
+        "variantId": "basement-swivel",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 3559077998,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b2-swivel-2-1214",
+      "code": "FURN_B2_SWIVEL_2_1214",
+      "name": "炉边单人转椅2",
+      "type": "chair",
+      "floorId": "B2",
+      "roomId": "ROOM-B2-003",
+      "position": {
+        "x": 40.25,
+        "y": 68.30412222222222,
+        "rotation": 30,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 81.2,
+        "depth": 81.2,
+        "height": 78,
+        "unit": "cm"
+      },
+      "material": "橄榄绿织物",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测",
+      "color": "#828469",
+      "render3d": {
+        "assetType": "sofa",
+        "variantId": "basement-swivel",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 1423790978,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b2-drink-2-1214",
+      "code": "FURN_B2_DRINK_2_1214",
+      "name": "单椅旁小圆几2",
+      "type": "table",
+      "floorId": "B2",
+      "roomId": "ROOM-B2-001",
+      "position": {
+        "x": 35.083333333333336,
+        "y": 66.74856666666666,
+        "rotation": 0,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 30.4,
+        "depth": 30.4,
+        "height": 47,
+        "unit": "cm"
+      },
+      "material": "烟熏胡桃木，哑面",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测",
+      "color": "#85634d",
+      "render3d": {
+        "assetType": "coffeeTable",
+        "variantId": "basement-round",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 2905573821,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b2-cold-1214",
+      "code": "FURN_B2_COLD_1214",
+      "name": "台下小冰箱",
+      "type": "custom",
+      "floorId": "B2",
+      "roomId": "ROOM-B2-005",
+      "position": {
+        "x": 64.66666666666667,
+        "y": 69.30412222222222,
+        "rotation": 0,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 50,
+        "depth": 60,
+        "height": 88,
+        "unit": "cm"
+      },
+      "material": "钛灰色",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。楼梯南水台，盆向北、冰箱和酒向南。为主模梯界整体南移420。酒柜及柱侧展示合计目标20至30瓶",
+      "color": "#c6beb1",
+      "render3d": {
+        "assetType": "generic",
+        "variantId": "basement-appliance",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 1893077027,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b2-booth-1214",
+      "code": "FURN_B2_BOOTH_1214",
+      "name": "东墙固定卡座",
+      "type": "custom",
+      "floorId": "B2",
+      "roomId": "ROOM-B2-005",
+      "position": {
+        "x": 88.58333333333333,
+        "y": 84.35967777777778,
+        "rotation": 90,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 331,
+        "depth": 58,
+        "height": 90,
+        "unit": "cm"
+      },
+      "material": "橄榄色织物与胡桃木",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。面向壁炉，座高450；桌面可在座面上搭50。北端收180避原梯",
+      "color": "#828469",
+      "render3d": {
+        "assetType": "sofa",
+        "variantId": "basement-booth",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 2778742857,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b2-slab-seat-5-1214",
+      "code": "FURN_B2_SLAB_SEAT_5_1214",
+      "name": "共用无扶手餐椅 5",
+      "type": "chair",
+      "floorId": "B2",
+      "roomId": "ROOM-B2-SOUTH-INT",
+      "position": {
+        "x": 82.625,
+        "y": 102.63745555555555,
+        "rotation": 180,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 46,
+        "depth": 52,
+        "height": 82,
+        "unit": "cm"
+      },
+      "material": "统一餐椅，胡桃木与米色软包",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。宽460深520座高450，节日供一楼调用",
+      "color": "#85634d",
+      "render3d": {
+        "assetType": "diningChair",
+        "variantId": "basement-chair",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 2779360537,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-b2-b-wine-1214",
+      "code": "FURN_B2_B_WINE_1214",
+      "name": "B柱西侧展酒窄格",
+      "type": "cabinet",
+      "floorId": "B2",
+      "roomId": "ROOM-B2-005",
+      "position": {
+        "x": 65.5,
+        "y": 100.1930111111111,
+        "rotation": 90,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 46,
+        "depth": 20,
+        "height": 150,
+        "unit": "cm"
+      },
+      "material": "烟熏胡桃木，哑面",
+      "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。仅柱西侧，不将柱芯计入柜体",
+      "color": "#85634d",
+      "render3d": {
+        "assetType": "cabinet",
+        "variantId": "basement-bookshelf",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 3029774047,
+        "elevationMm": 0
       }
     }
   ],
@@ -36647,7 +35343,7 @@
           "id": "ROOM-B1-003",
           "floorId": "B1",
           "roomNumber": "R-B1-003",
-          "name": "挑空北侧回廊",
+          "name": "走廊 · 挑空北侧",
           "spaceType": "Room",
           "geometryType": "polygon",
           "boundary": [

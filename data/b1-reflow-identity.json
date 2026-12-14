@@ -1,7 +1,7 @@
 {
   "revision": "UNIT02-20261214-FOUR-FLOOR-DIMENSIONS",
-  "modelFileSha256": "e0d3b3ab1c0936ec2c67fd96467232fd389e40249e5013f0410a88d96167bce5",
-  "sourceBundleSha256": "9cdba08d09a104098f17d41d0bfe4e7fe8410abb8f36f5555fdb4ea4cfed7189",
+  "modelFileSha256": "6d94d917a559c9cd3ec44a185df4b91bb98344e79111adabaa324c738820d578",
+  "sourceBundleSha256": "c21b5870a9dc4a8ab5a86a457cb6e250931190f2bbf085e6ff5a9da07e138d11",
   "sourceFileCount": 611,
   "parentModelSha256": "16001f8ad88fc22da3ed7343a0002ce3907f1339f45eddf0009f190b767a1c83",
   "rootDataRevision": "2026-08-03-unified-pbr-material-language-v1",

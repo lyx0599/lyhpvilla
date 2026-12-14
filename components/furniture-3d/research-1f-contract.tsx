@@ -25,7 +25,7 @@ function ContractChair({pose,baseX,baseY,floorY,offset}:{pose:ChairPose;baseX:nu
 }
 
 export function Research1FContract(props:FurnitureFamily3DProps){
- // Default closed state and explicit expanded rearrangement use the current item authored six-chair data.
+ // Use the authored table poses for the active state. Daily and expanded seat counts differ.
  const query=useSearchParams(),party=false,phase=query.get('phase')??'closed';
  const {item,width,depth,height}=props,floorY=-height/2,baseX=item.position.x*120,baseY=item.position.y*90;
  const worldRotation=(item.position.rotation||0)*Math.PI/180;
