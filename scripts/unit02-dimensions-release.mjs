@@ -18,7 +18,7 @@ const archiveHash='170a901cfcc92f446d11b562fa3b5098cdd4d502da3e324986096fd4c1a33
 const modelPath='data/default-workspace.json';
 const plans='public/unit02-dimensions/';
 const levels=['B2','B1','1F','2F','YARD'];
-const protectedModelHash='cadba653199a3d1d4d0d4284f55248a45f5e83e7e8eae1b9837244648969aa88';
+const protectedModelHash='90de7a08869ced462abfbc6bb89e64928e318473275169600f78a8b887fe0d59';
 export const sha=bytes=>createHash('sha256').update(bytes).digest('hex');
 const digest=data=>sha(JSON.stringify(data));
 const stable=value=>JSON.stringify(value,(_k,v)=>v&&typeof v==='object'&&!Array.isArray(v)

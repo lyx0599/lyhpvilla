@@ -3,9 +3,9 @@
   "parentCommit": "875a948faa307145b82dcda399d587c4f19902ff",
   "parentModelSha256": "16001f8ad88fc22da3ed7343a0002ce3907f1339f45eddf0009f190b767a1c83",
   "parentPublicationSha256": "170a901cfcc92f446d11b562fa3b5098cdd4d502da3e324986096fd4c1a33d00",
-  "modelSha256": "b90e7d5a2d5b00c27d44bcdf3d9e2ab32e2721e47e6bb2db4cb9a7b14de87c78",
+  "modelSha256": "761a71bfb91ad05e14cbbae3cc32ab10aca76fbbb01cf664cc8e3296372a49d1",
   "axisPlanXmm": 6000,
-  "sourceSha256": "0a1d3d96f3364e0bb3b4129b4082413ca0bf01e6be8e408a7dbf70ad397ab1b1",
+  "sourceSha256": "4869dc263f390262c2b970a65d6cfee8d615337d958406a69571b828686370e3",
   "sourceFileCount": 611,
   "fingerprintExclusions": [
     "data/b1-reflow-identity.json",
@@ -41,7 +41,7 @@
     {
       "path": "components/model-preview.tsx",
       "beforeSha256": "807fef5034c0cd9bf8888e519fba820cb25cea7f1e5d10240990ec59a23198de",
-      "afterSha256": "09f686fd9575dceeae05807467364f1f148720175b908430bf20dcf071010001"
+      "afterSha256": "51d37752386e8c285d91084194899964065c057c5b4905cb6ae5c47146d5b3b1"
     },
     {
       "path": "components/plan-canvas.tsx",
@@ -66,12 +66,12 @@
     {
       "path": "data/b1-reflow-identity.json",
       "beforeSha256": "2c8e11427b7384cc1d07c96430c9a6caf5baf54c51bd66d6624d6fb63ffb75fd",
-      "afterSha256": "a28df46cdc6cee37744254e258f830dc0232eb13729d9fa6597a5df7c3152e73"
+      "afterSha256": "1e8ab731149efe0da61a8c561a0e92a564258514b5f6ba10b16535c24e7118f8"
     },
     {
       "path": "data/default-workspace.json",
       "beforeSha256": "16001f8ad88fc22da3ed7343a0002ce3907f1339f45eddf0009f190b767a1c83",
-      "afterSha256": "b90e7d5a2d5b00c27d44bcdf3d9e2ab32e2721e47e6bb2db4cb9a7b14de87c78"
+      "afterSha256": "761a71bfb91ad05e14cbbae3cc32ab10aca76fbbb01cf664cc8e3296372a49d1"
     },
     {
       "path": "data/stair-ceiling-apertures.json",
@@ -371,22 +371,22 @@
     {
       "path": "public/unit02-dimensions/1F.svg",
       "beforeSha256": null,
-      "afterSha256": "c1b2c1fc6a5fdbb54db3f90f4d88a68c0617e03691d903c6ea5f99a9e1bf7b27"
+      "afterSha256": "cbd77364d741a1488b5f390cc2c4fa8dff77e652bf10b1165fe503774040df17"
     },
     {
       "path": "public/unit02-dimensions/2F.svg",
       "beforeSha256": null,
-      "afterSha256": "240b750a1c8d6b8e1efbd19f506cba04ae41f83b0e5befcb47306bd526738685"
+      "afterSha256": "1995e825ece59d178f46faa23dd7185a8fe21618c3fbc3b066e4b40c04fe67ce"
     },
     {
       "path": "public/unit02-dimensions/B1.svg",
       "beforeSha256": null,
-      "afterSha256": "bf0b638de2e88a367eaff3839f208cb610a86ae71f0654d1e0e8619113d8ddd2"
+      "afterSha256": "1c7f959f2c4c899bb8f31cc1425a25872771b727ad2a01e60453aa69021f61f9"
     },
     {
       "path": "public/unit02-dimensions/B2.svg",
       "beforeSha256": null,
-      "afterSha256": "73c2062d5c7a0570dfe31acd99c0265fd5819c0c28f17fdc293ad92bbbeea5fd"
+      "afterSha256": "dd08fac950af6faf7d1eba03e147cb8162d62b5a591ba68a0398ab9a6a962c88"
     },
     {
       "path": "public/unit02-dimensions/index.html",
@@ -451,7 +451,7 @@
     {
       "path": "scripts/check-unit02-dimension-data.mjs",
       "beforeSha256": null,
-      "afterSha256": "49843609db705df83656d84e05977db2397d27c638e2281d12f1546183c47266"
+      "afterSha256": "10f368d55d6528e08b2dae1d40d6088dcd1c20eea62970b1cf5c113f97b478be"
     },
     {
       "path": "scripts/generate-unit02-dimensions.mjs",
@@ -476,7 +476,7 @@
     {
       "path": "scripts/unit02-dimensions-release.mjs",
       "beforeSha256": null,
-      "afterSha256": "3df86a87203c67642a037b5d821655c25581bd3da51514464d2b90a41406764f"
+      "afterSha256": "d3da70e88d4451388e3f2b490ede6cc087304583ba29c404d82abf41b019be04"
     },
     {
       "path": "scripts/write-release-manifest.mjs",
@@ -496,19 +496,19 @@
     },
     {
       "file": "1F.svg",
-      "sha256": "c1b2c1fc6a5fdbb54db3f90f4d88a68c0617e03691d903c6ea5f99a9e1bf7b27"
+      "sha256": "cbd77364d741a1488b5f390cc2c4fa8dff77e652bf10b1165fe503774040df17"
     },
     {
       "file": "2F.svg",
-      "sha256": "240b750a1c8d6b8e1efbd19f506cba04ae41f83b0e5befcb47306bd526738685"
+      "sha256": "1995e825ece59d178f46faa23dd7185a8fe21618c3fbc3b066e4b40c04fe67ce"
     },
     {
       "file": "B1.svg",
-      "sha256": "bf0b638de2e88a367eaff3839f208cb610a86ae71f0654d1e0e8619113d8ddd2"
+      "sha256": "1c7f959f2c4c899bb8f31cc1425a25872771b727ad2a01e60453aa69021f61f9"
     },
     {
       "file": "B2.svg",
-      "sha256": "73c2062d5c7a0570dfe31acd99c0265fd5819c0c28f17fdc293ad92bbbeea5fd"
+      "sha256": "dd08fac950af6faf7d1eba03e147cb8162d62b5a591ba68a0398ab9a6a962c88"
     }
   ]
 }

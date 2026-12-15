@@ -56,7 +56,7 @@ assert.equal(courtItems.filter(f=>f.render3d.variantId==='garden-chair').length,
 assert.equal(garden.fences.length,7);
 assert.ok(garden.fences.every(f=>f.material==='hedge'&&f.height===1800&&f.thickness===400));
 assert.deepEqual(garden.outdoors.map(o=>o.polygon),m.houseStructuresByFloor['1F'].outdoors.map(o=>o.polygon));
-assert.deepEqual(garden.outdoors.map(o=>Math.round(o.area/10000)),[1413,6001]);
+assert.deepEqual(garden.outdoors.map(o=>Math.round(o.area/10000)),[1589,6001]);
 assert.equal(Math.round(garden.outdoorSurfaces.find(s=>s.id==='OS-GARDEN-SOUTH-LAWN').area),12822500);
 assert.equal(garden.skylights.length,5);
 for(const f of courtItems){
@@ -67,3 +67,8 @@ for(const f of courtItems){
   if(o.id.includes('NORTH'))assert.ok(x+w<=o.polygon[0].x+4550,f.id);
   for(const well of garden.skylights)assert.ok(Math.abs(x-well.center.x)>=w+well.width/2||Math.abs(y-well.center.y)>=d+well.depth/2,f.id);
 }
+const north=garden.outdoors.find(o=>o.id==='OD-YARD-NORTH-001');
+const northPath=garden.outdoorZones.find(z=>z.outdoorId===north.id&&z.zoneType==='garden');
+assert.equal(Math.round(north.polygon[2].y-north.polygon[0].y),2700);
+assert.equal(Math.round(northPath.polygon[2].y-northPath.polygon[0].y),850);
+assert.equal(Math.round(garden.fences[3].start.y-garden.fences[2].end.y),1000);
