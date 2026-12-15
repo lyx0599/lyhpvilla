@@ -5993,655 +5993,130 @@
     {
       "id": "furn-living-waterbar-001",
       "code": "WB-1F-01",
-      "name": "R15｜2000咖啡干吧｜净190研究",
-      "type": "sideboard",
-      "catalogId": "storage-sideboard",
-      "moduleCategory": "storage",
-      "moduleType": "sideboard",
+      "name": "咖啡水吧",
+      "type": "cabinet",
       "floorId": "1F",
       "roomId": "ROOM-1F-005",
+      "position": {
+        "x": 21.358333333333334,
+        "y": 78.04444444444445,
+        "rotation": 270,
+        "flipX": true
+      },
       "dimensions": {
-        "width": 200,
+        "width": 230,
         "depth": 55,
         "height": 90,
         "unit": "cm"
       },
-      "material": "深胡桃棕哑光金属/暖古铜棕；纯黑无白纹台面；深灰背板；古铜细框烟熏玻璃",
-      "note": "R15/R16已采用设计实体增量；保留旧稳定ID及必要兼容合同ID。组合受影响增量条件通过并经PMO接收，限声明分次使用；非舒适、实机、承重或施工认证。",
-      "constructionNote": "R15非施工级工作几何：咖啡底柜最低硬件距实际地面190mm，不设落地横断脚；不整柜上抬，台高约900、总高约2200。墙锚、承载、实机机器人及五金待深化；操作按声明分次条件，不继承旧R14证书。",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": true,
-        "exhaust": false
-      },
-      "position": {
-        "x": 21.204858333333334,
-        "y": 79.71428888888889,
-        "rotation": 270,
-        "flipX": true
-      },
-      "color": "#d8ddd9",
-      "cabinetDesign": {
-        "template": "sideboard",
-        "title": "R15咖啡2000底柜｜最低硬件至地面190清扫净空",
-        "designThinking": "R15实际新实体，工作比例3950=600弧端+650双门挂衣+200缓冲+500食品拉篮+2000咖啡干吧。普通门及单篮分次操作，未选特殊五金；无固定上下水，非机器人基站。",
-        "recommendedPlacement": "沿W-1F-011；北向公卫墙仍平齐、不动原墙；外凸展示不是独立圆柱。",
-        "layoutNotes": [
-          "高柜门主视全关，普通门内三层单篮分别抽出400",
-          "咖啡正常储物底柜最低硬件至实际地面190净空，非停靠洞/非基站",
-          "右侧不增加额外高柜",
-          "工作尺寸和推定标注保留，不视为实测或SKU批准"
-        ],
-        "zones": [],
-        "cautionNotes": [
-          "主要通道和操作按正常分态，不假称任意同开",
-          "pantry-use明确R2离席后实椅内推200；席位保留，不删椅"
-        ]
-      },
+      "color": "#504d47",
+      "material": "深灰哑面与暖金属",
+      "note": "一楼无岛台方案。平面按设计摆位，高度、型材及五金待定。",
       "render3d": {
         "assetType": "sideboard",
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "warmOak",
-        "secondaryMaterial": "warmWhiteMineral",
-        "accentMaterial": "brushedBronze",
+        "variantId": "salon-bar",
+        "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "variantId": "mirroredReferenceBuffetBase",
         "variationSeed": 3410308795,
-        "styleSource": "manual",
-        "elevationMm": 0,
-        "kitchenVisual": {
-          "cabinetKind": "waterBar",
-          "doorCount": 3,
-          "drawerCount": 2,
-          "countertopThicknessMm": 38,
-          "backsplashHeightMm": 110,
-          "toeKickHeightMm": 90,
-          "overhangMm": 30,
-          "sinkBowls": 0,
-          "appliancePanel": "none",
-          "frontStyle": "shaker",
-          "handleStyle": "knob",
-          "countertopEdge": "eased",
-          "panelGapMm": 3,
-          "endPanelThicknessMm": 22,
-          "showCountertopSeams": true,
-          "showInternalShadowGap": true
-        },
-        "secondaryMaterialResourceId": "showroomLimePlaster",
-        "accentMaterialResourceId": "showroomDarkBronze",
-        "primaryMaterialResourceId": "showroomWarmOakVertical",
-        "cabinetMaterialOverrides": {
-          "carcass": "warmOak",
-          "door": "warmWhiteMineral",
-          "countertop": "travertine",
-          "hardware": "brushedBronze"
-        },
-        "geometryContractId": "R14-native-base",
-        "r14Role": "base",
-        "r15CandidateRevision": "candidate-1f-r15-entities-20261106-r01"
-      },
-      "mepMeta": {
-        "needsSocket": true,
-        "socketCount": 4,
-        "socketHeight": 300,
-        "needsSwitch": false,
-        "switchControl": [],
-        "needsLighting": false,
-        "lightingType": "none",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": false,
-        "needsVentilation": true,
-        "needsSmartControl": false,
-        "relatedCircuit": "客餐厅干吧电器回路",
-        "notes": "1F 明确为干吧：下部封闭储物，中段咖啡机/水箱式净饮机/杯具；补 4 位电源、设备散热、理线与可清洁检修。固定冷热水、固定排水和地面开槽不列为施工必做。"
-      },
-      "constructionMeta": {
-        "customMade": true,
-        "installType": "customCabinet",
-        "reserveSize": "240x55x90cm",
-        "wallDependency": "绑定 W-1F-011，安装前按墙面完成面复尺并复核收口。",
-        "floorDependency": "按完成面标高校核落地尺寸",
-        "ceilingDependency": "",
-        "waterproofRequired": false,
-        "inspectionAccessRequired": true,
-        "purchaseCategory": "定制柜体/硬装",
-        "supplierType": "全屋定制/木作供应商",
-        "notes": "2000mm干吧与吊柜同轴；仅复核电源、设备散热、理线、补水方式和可检修收口，不设置固定给水、固定排水或地面开槽。"
-      },
-      "constructionAnchors": {
-        "points": [
-          {
-            "id": "waterbar-power",
-            "type": "power",
-            "label": "咖啡机台面电源",
-            "positionMm": {
-              "x": -420,
-              "y": 1100,
-              "z": -235
-            },
-            "installationHeightMm": 1100
-          }
-        ],
-        "openingSizeMm": {
-          "width": 360,
-          "depth": 300
-        },
-        "installationHeightMm": 850,
-        "notes": "干吧不设置固定给排水；现存电源点仅原模型参考，需设备与现场核定。"
-      },
-      "hostWallId": "W-1F-011",
-      "clearanceMeta": {
-        "frontMm": 600,
-        "serviceMm": 600
-      },
-      "cabinetHeight": {
-        "kind": "base",
-        "source": "explicit"
-      },
-      "cabinetLightingContract": {
-        "contractId": "drybar-2400",
-        "purposeCapacity": "咖啡杯具及少量常用补给/清洁品；正常底柜与柜下清扫，非大宗囤货/基站",
-        "doorAppearance": "金属门/纯黑无白纹台面/深灰背板/烟熏玻璃目标；本数据修正不证明PBR已同步",
-        "interiorLayoutSource": "pending-approved-reference-and-use-check",
-        "materialHardware": "金属门、纯黑无白纹台面、深灰背板、烟熏玻璃目标；样板/构造待核",
-        "services": {
-          "lightingItemIds": [
-            "L-1F-V1-34"
-          ],
-          "power": "下柜4位、吊柜1位；独立干吧电器回路",
-          "waterSupply": "无固定进水，使用水箱式设备",
-          "drainage": "无固定排水",
-          "inspection": "柜下灯带、设备散热、理线、补水和清洁检修可达"
-        },
-        "constructionClosure": "禁止沿用旧水吧排水字段；设备 SKU、插座、散热和吊柜基层完成面复尺。"
+        "elevationMm": 0
       }
     },
     {
       "id": "furn-living-waterbar-upper-001",
       "code": "WBC-1F-01",
-      "name": "R15｜2000烟灰细框吊柜",
+      "name": "烟色玻璃吊柜",
       "type": "cabinet",
-      "catalogId": "storage-sideboard",
-      "moduleCategory": "storage",
-      "moduleType": "cabinet",
       "floorId": "1F",
       "roomId": "ROOM-1F-005",
-      "dimensions": {
-        "width": 200,
-        "depth": 32,
-        "height": 80,
-        "unit": "cm"
-      },
-      "cabinetHeight": {
-        "kind": "wall",
-        "source": "explicit"
-      },
-      "material": "深胡桃棕哑光金属/暖古铜棕；纯黑无白纹台面；深灰背板；古铜细框烟熏玻璃",
-      "note": "R15/R16已采用设计实体增量；保留旧稳定ID及必要兼容合同ID。组合受影响增量条件通过并经PMO接收，限声明分次使用；非舒适、实机、承重或施工认证。",
-      "constructionNote": "R15非施工级工作几何：咖啡底柜最低硬件距实际地面190mm，不设落地横断脚；不整柜上抬，台高约900、总高约2200。墙锚、承载、实机机器人及五金待深化；操作按声明分次条件，不继承旧R14证书。",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": true,
-        "exhaust": false
-      },
       "position": {
-        "x": 20.246525000000005,
-        "y": 79.71428888888889,
+        "x": 20.566666666666666,
+        "y": 78.04444444444445,
         "rotation": 270,
         "flipX": true
       },
-      "color": "#f0e7d8",
-      "cabinetDesign": {
-        "template": "cabinet",
-        "title": "R15古铜细框烟熏玻璃吊柜｜与2000咖啡段同轴",
-        "designThinking": "R15实际新实体，工作比例3950=600弧端+650双门挂衣+200缓冲+500食品拉篮+2000咖啡干吧。普通门及单篮分次操作，未选特殊五金；无固定上下水，非机器人基站。",
-        "recommendedPlacement": "沿W-1F-011；北向公卫墙仍平齐、不动原墙；外凸展示不是独立圆柱。",
-        "layoutNotes": [
-          "高柜门主视全关，普通门内三层单篮分别抽出400",
-          "咖啡正常储物底柜最低硬件至实际地面190净空，非停靠洞/非基站",
-          "右侧不增加额外高柜",
-          "工作尺寸和推定标注保留，不视为实测或SKU批准"
-        ],
-        "zones": [],
-        "cautionNotes": [
-          "主要通道和操作按正常分态，不假称任意同开",
-          "pantry-use明确R2离席后实椅内推200；席位保留，不删椅"
-        ]
+      "dimensions": {
+        "width": 230,
+        "depth": 36,
+        "height": 90,
+        "unit": "cm"
       },
+      "color": "#494641",
+      "material": "烟色玻璃与古铜",
+      "note": "一楼无岛台方案。平面按设计摆位，高度、型材及五金待定。",
       "render3d": {
         "assetType": "wallCabinet",
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "warmOak",
-        "secondaryMaterial": "warmWhiteMineral",
-        "accentMaterial": "brushedBronze",
+        "variantId": "salon-upper",
+        "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "variantId": "mirroredReferenceBuffetUpper",
         "variationSeed": 3401117001,
-        "styleSource": "manual",
-        "elevationMm": 1400,
-        "cabinetVisual": {
-          "frontStyle": "glass",
-          "handleStyle": "knob",
-          "glassTone": "clear",
-          "gridColumns": 4,
-          "interiorLighting": true
-        },
-        "kitchenVisual": {
-          "cabinetKind": "wall",
-          "doorCount": 3,
-          "drawerCount": 0,
-          "frontStyle": "glass",
-          "handleStyle": "edgePull",
-          "panelGapMm": 3,
-          "endPanelThicknessMm": 22,
-          "showInternalShadowGap": true
-        },
-        "primaryMaterialResourceId": "showroomWarmOakVertical",
-        "accentMaterialResourceId": "showroomDarkBronze",
-        "secondaryMaterialResourceId": "showroomLimePlaster",
-        "cabinetMaterialOverrides": {
-          "carcass": "warmOak",
-          "door": "clearGlass",
-          "hardware": "brushedBronze"
-        },
-        "geometryContractId": "R14-native-upper",
-        "r14Role": "upper",
-        "r15CandidateRevision": "candidate-1f-r15-entities-20261106-r01"
-      },
-      "mepMeta": {
-        "needsSocket": true,
-        "socketCount": 1,
-        "socketHeight": 2200,
-        "needsSwitch": true,
-        "switchControl": [
-          "柜下灯带"
-        ],
-        "needsLighting": true,
-        "lightingType": "cabinetStrip",
-        "lightColorTemperature": "3000K",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": false,
-        "needsVentilation": false,
-        "needsSmartControl": false,
-        "relatedCircuit": "常规插座回路",
-        "notes": "上部少量茶玻展示与封闭茶饮收纳；保留柜下 3000K emissive 灯带、电源和可检修理线。无固定给排水。"
-      },
-      "constructionMeta": {
-        "customMade": true,
-        "installType": "wallMounted",
-        "reserveSize": "240x32x80cm",
-        "wallDependency": "W-1F-011名义内面X9385；真实墙基层、挂件荷载与收口待现场/厂家，不能以几何齐面替代结构批准。",
-        "floorDependency": "",
-        "ceilingDependency": "柜顶与吊顶、灯带电源及检修空间协同",
-        "waterproofRequired": false,
-        "inspectionAccessRequired": true,
-        "purchaseCategory": "定制柜体/硬装",
-        "supplierType": "全屋定制/木作供应商",
-        "notes": "上部茶玻展示与封闭收纳；仅复核吊柜基层、柜下灯带电源、理线和检修，不设置固定给水或排水。"
-      },
-      "constructionAnchors": {
-        "points": [
-          {
-            "id": "waterbar-upper-power",
-            "type": "power",
-            "label": "吊柜灯带电源",
-            "positionMm": {
-              "x": 620,
-              "y": 2200,
-              "z": -145
-            },
-            "installationHeightMm": 2200
-          }
-        ],
-        "installationHeightMm": 1450,
-        "notes": "吊柜电源点与柜体位置同步。"
-      },
-      "hostWallId": "W-1F-011",
-      "clearanceMeta": {
-        "frontMm": 600,
-        "serviceMm": 300
-      },
-      "cabinetInterior": {
-        "schemaVersion": 1,
-        "template": "kitchenWall",
-        "panelThicknessMm": 22,
-        "interiorWidthMm": 2356,
-        "interiorHeightMm": 756,
-        "interiorDepthMm": 298,
-        "openingMode": "swing",
-        "doorCount": 3,
-        "doorStates": {},
-        "modules": [
-          {
-            "id": "drybar-tea-glass-display",
-            "kind": "open",
-            "label": "少量茶玻展示格（估算）",
-            "x": 0,
-            "y": 0,
-            "z": 0,
-            "width": 780,
-            "height": 700,
-            "depth": 260,
-            "adjustable": true
-          },
-          {
-            "id": "drybar-daily-cup-shelf",
-            "kind": "shelf",
-            "label": "常用杯具层板（估算）",
-            "x": 800,
-            "y": 300,
-            "z": 0,
-            "width": 800,
-            "height": 20,
-            "depth": 260,
-            "adjustable": true
-          },
-          {
-            "id": "drybar-tea-closed",
-            "kind": "closed",
-            "label": "茶叶/滤纸封闭收纳（估算）",
-            "x": 1620,
-            "y": 0,
-            "z": 0,
-            "width": 700,
-            "height": 700,
-            "depth": 260,
-            "adjustable": true
-          },
-          {
-            "id": "drybar-strip-service",
-            "kind": "clearance",
-            "label": "柜下灯带电源与理线检修（估算）",
-            "x": 800,
-            "y": 0,
-            "z": 0,
-            "width": 800,
-            "height": 200,
-            "depth": 240,
-            "adjustable": true
-          }
-        ],
-        "notes": [
-          "功能深化 v1：少量茶玻展示、常用杯具、封闭茶饮收纳和柜下灯带检修。",
-          "上部尺寸与玻璃分格仍为 estimated；不新增实时投影灯。"
-        ],
-        "createdFrom": "saved"
-      },
-      "cabinetLightingContract": {
-        "contractId": "drybar-2400",
-        "purposeCapacity": "咖啡豆、茶叶、杯具、咖啡机、水箱式净饮机、清洁和补水；完整干吧造型保留。",
-        "doorAppearance": "浅橡木/暖白矿物/洞石或暖灰石材/古铜；上部少量茶玻展示。",
-        "interiorLayoutSource": "cabinetInterior",
-        "materialHardware": "warmOak + warmWhiteMineral + travertine + brushedBronze + clearGlass。",
-        "services": {
-          "lightingItemIds": [
-            "L-1F-V1-34"
-          ],
-          "power": "下柜4位、吊柜1位；独立干吧电器回路",
-          "waterSupply": "无固定进水，使用水箱式设备",
-          "drainage": "无固定排水",
-          "inspection": "柜下灯带、设备散热、理线、补水和清洁检修可达"
-        },
-        "constructionClosure": "禁止沿用旧水吧排水字段；设备 SKU、插座、散热和吊柜基层完成面复尺。"
+        "elevationMm": 1500
       }
     },
     {
       "id": "furn-living-snack-pullout-001",
       "code": "SC-1F-01",
-      "name": "R15｜600弧/650分门衣/200缓冲/500篮",
+      "name": "直角封闭挂衣柜",
       "type": "cabinet",
-      "catalogId": "storage-snack-cabinet",
-      "moduleCategory": "storage",
-      "moduleType": "tallCabinet",
       "floorId": "1F",
       "roomId": "ROOM-1F-005",
-      "dimensions": {
-        "width": 195,
-        "depth": 90,
-        "height": 220,
-        "unit": "cm"
-      },
-      "material": "深胡桃棕哑光金属/暖古铜棕；纯黑无白纹台面；深灰背板；古铜细框烟熏玻璃",
-      "note": "R15/R16已采用设计实体增量；保留旧稳定ID及必要兼容合同ID。组合受影响增量条件通过并经PMO接收，限声明分次使用；非舒适、实机、承重或施工认证。",
-      "constructionNote": "R15非施工级工作几何：咖啡底柜最低硬件距实际地面190mm，不设落地横断脚；不整柜上抬，台高约900、总高约2200。墙锚、承载、实机机器人及五金待深化；操作按声明分次条件，不继承旧R14证书。",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": true,
-        "exhaust": false
-      },
       "position": {
-        "x": 22.663191666666677,
-        "y": 57.769844444444445,
+        "x": 21.566666666666666,
+        "y": 51.93333333333333,
         "rotation": 270,
         "flipX": true
       },
-      "color": "#d5b58d",
-      "cabinetDesign": {
-        "template": "cabinet",
-        "title": "R15弧端600＋双门挂衣650＋缓冲200＋食品拉篮500高柜",
-        "designThinking": "R15实际新实体，工作比例3950=600弧端+650双门挂衣+200缓冲+500食品拉篮+2000咖啡干吧。普通门及单篮分次操作，未选特殊五金；无固定上下水，非机器人基站。",
-        "recommendedPlacement": "沿W-1F-011；北向公卫墙仍平齐、不动原墙；外凸展示不是独立圆柱。",
-        "layoutNotes": [
-          "高柜门主视全关，普通门内三层单篮分别抽出400",
-          "咖啡正常储物底柜最低硬件至实际地面190净空，非停靠洞/非基站",
-          "右侧不增加额外高柜",
-          "工作尺寸和推定标注保留，不视为实测或SKU批准"
-        ],
-        "zones": [],
-        "cautionNotes": [
-          "主要通道和操作按正常分态，不假称任意同开",
-          "pantry-use明确R2离席后实椅内推200；席位保留，不删椅"
-        ]
+      "dimensions": {
+        "width": 120,
+        "depth": 60,
+        "height": 240,
+        "unit": "cm"
       },
+      "color": "#504d47",
+      "material": "深灰哑面与暖金属",
+      "note": "一楼无岛台方案。平面按设计摆位，高度、型材及五金待定。",
       "render3d": {
-        "assetType": "cabinet",
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "blackTitanium",
-        "secondaryMaterial": "smokedGlass",
-        "accentMaterial": "brushedBronze",
+        "assetType": "wardrobe",
+        "variantId": "salon-coat",
+        "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "variantId": "fullHeightFlat",
         "variationSeed": 1699219631,
-        "styleSource": "manual",
-        "cabinetVisual": {
-          "frontStyle": "slab",
-          "handleStyle": "groove",
-          "doorCount": 2
-        },
-        "accentMaterialResourceId": "showroomDarkBronze",
-        "cabinetMaterialOverrides": {
-          "carcass": "blackTitanium",
-          "door": "blackTitanium",
-          "hardware": "blackTitanium",
-          "glass": "smokedGlass"
-        },
-        "geometryContractId": "R08-R14-native-tall-D005-clear",
-        "elevationMm": 0,
-        "r14Role": "tall",
-        "r15CandidateRevision": "candidate-1f-r15-entities-20261106-r01"
-      },
-      "mepMeta": {
-        "needsSocket": true,
-        "socketCount": 2,
-        "socketHeight": 1100,
-        "needsSwitch": false,
-        "switchControl": [],
-        "needsLighting": false,
-        "lightingType": "none",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": false,
-        "needsVentilation": false,
-        "needsSmartControl": false,
-        "notes": "不再以咖啡设备高柜申请接口；现有电源仅源记录，不新增设备/水路，实际需求待核。"
-      },
-      "constructionMeta": {
-        "customMade": true,
-        "installType": "customCabinet",
-        "reserveSize": "80x55x275cm（源名义外廓，非加工批准）",
-        "wallDependency": "绑定 W-1F-011，安装前按墙面完成面复尺并复核收口。",
-        "floorDependency": "按完成面标高校核落地尺寸",
-        "ceilingDependency": "",
-        "waterproofRequired": false,
-        "inspectionAccessRequired": true,
-        "purchaseCategory": "定制柜体/硬装",
-        "supplierType": "全屋定制/木作供应商",
-        "notes": "保留源名义外廓，不扩大；衣物/包分隔及支撑、清扫、柜门待核，无嵌咖啡机开孔。"
-      },
-      "hostWallId": "W-1F-011",
-      "clearanceMeta": {
-        "frontMm": 900,
-        "serviceMm": 600
-      },
-      "cabinetHeight": {
-        "kind": "tall",
-        "source": "explicit"
-      },
-      "cabinetLightingContract": {
-        "contractId": "drybar-appliance-tall",
-        "purposeCapacity": "当天外套/常用包，与咖啡杯具隔离；内装未定",
-        "doorAppearance": "金属门/烟熏玻璃目标，最终门数与样板待核",
-        "interiorLayoutSource": "pending-user-reference-and-measurement",
-        "materialHardware": "金属/烟熏玻璃为目标，不消费旧暖白嵌咖啡机内装",
-        "services": {
-          "lightingItemIds": [
-            "L-1F-V1-35"
-          ],
-          "power": "源电源仅记录，回家柜实际用电待核",
-          "waterSupply": "无固定进水，默认水箱",
-          "drainage": "无固定排水",
-          "inspection": "衣咖分隔、内装与支撑、清洁/检修待核"
-        },
-        "constructionClosure": "原嵌咖啡设备内装已撤销；禁止旧开孔/散热构造消费，待目标内装核图。"
+        "elevationMm": 0
       }
     },
     {
       "id": "furn-entry-slim-hanging-001",
       "code": "EH-1F-01",
-      "name": "1F入口五斗橱｜800x400研究占位待PMO",
-      "type": "entryCabinet",
-      "catalogId": "storage-entry-cabinet",
-      "moduleCategory": "storage",
-      "moduleType": "entryCabinet",
+      "name": "玄关随手柜",
+      "type": "cabinet",
       "floorId": "1F",
       "roomId": "ROOM-1F-005",
-      "dimensions": {
-        "width": 80,
-        "depth": 40,
-        "height": 100,
-        "unit": "cm"
-      },
-      "material": "入口五斗橱研究；木色/金属色呼应，样板与成品型号待核",
-      "note": "替代原超薄挂衣板的研究占位；组合方向已认可，但800x400x1000/本位置/抽屉400不是认可尺寸。钥匙耳机门禁与托盘；2F既有五斗橱不动。 r02推荐同墙北移300，仅研究；分取物/进出/误留开状态，不按所有包络同时叠加判不可用。",
-      "constructionNote": "方向已认可，具体研究位置尺寸未批；r02分状态证据见phase-evidence；需精确五抽屉渲染绑定，不能用旧slimHangingRail显示。",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": true,
-        "exhaust": false
-      },
       "position": {
-        "x": 63.85,
-        "y": 92.22222222222223,
-        "rotation": 90,
+        "x": 21.566666666666666,
+        "y": 41.55555555555556,
+        "rotation": 270,
         "flipX": true
       },
-      "color": "#bfd7c9",
-      "cabinetDesign": {
-        "template": "entryCabinet",
-        "title": "入口五斗橱方向，800x400x1000研究假设",
-        "designThinking": "钥匙/耳机/门禁等小件，台面随手托盘；不承担外套和鞋物，不迁移2F既有五斗橱。",
-        "recommendedPlacement": "R02原800x400五抽柜4338/8000朝东，使用站5300/7900；旧B点5070/1400为历史研究，不是本候选安装位置。",
-        "layoutNotes": [
-          "五抽屉仅功能数量；深400/宽800/高1000及行程400为研究对照，非SKU或加工尺寸",
-          "原120mm挂板内装与旧无抽屉构造不再适用"
-        ],
-        "zones": [],
-        "cautionNotes": [
-          "不得以旧挂衣板几何消费本对象",
-          "原墙基层、承重、门套及抽屉安全待核"
-        ]
+      "dimensions": {
+        "width": 66.8,
+        "depth": 60,
+        "height": 240,
+        "unit": "cm"
       },
+      "color": "#504d47",
+      "material": "深灰哑面与暖金属",
+      "note": "一楼无岛台方案。平面按设计摆位，高度、型材及五金待定。",
       "render3d": {
         "assetType": "entryCabinet",
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "warmOak",
-        "secondaryMaterial": "warmWhiteMineral",
-        "accentMaterial": "brushedBronze",
+        "variantId": "salon-entry",
+        "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "variantId": "flatPanel",
         "variationSeed": 1363157874,
-        "styleSource": "manual",
-        "cabinetVisual": {
-          "allDoorPanels": false,
-          "drawerCount": 5,
-          "floating": false
-        },
-        "primaryMaterialResourceId": "showroomWarmOakVertical",
-        "accentMaterialResourceId": "showroomDarkBronze",
-        "secondaryMaterialResourceId": "showroomLimePlaster",
-        "cabinetMaterialOverrides": {
-          "carcass": "warmOak",
-          "door": "warmWhiteMineral",
-          "hardware": "brushedBronze"
-        },
-        "geometryContractId": "entry-five-drawer-research"
-      },
-      "mepMeta": {
-        "needsSocket": true,
-        "socketCount": 1,
-        "socketHeight": 300,
-        "needsSwitch": false,
-        "switchControl": [],
-        "needsLighting": false,
-        "lightingType": "none",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": false,
-        "needsVentilation": false,
-        "needsSmartControl": false,
-        "relatedCircuit": "常规插座回路",
-        "notes": "现有电源仅保留源记录，不新增插座；钥匙耳机门禁小件收纳，非旧挂衣板挂钩。"
-      },
-      "constructionMeta": {
-        "customMade": false,
-        "installType": "finishedFurniture",
-        "reserveSize": "80x40x100cm（研究假设，未批准采购）",
-        "wallDependency": "原800x400五抽挂柜整体改挂卧室外W013东面，朝东使用，完整抽屉及储物功能保留；实际锚固深化。玄关衣帽功能由原700衣帽架保留。",
-        "floorDependency": "按完成面标高校核落地尺寸",
-        "ceilingDependency": "",
-        "waterproofRequired": false,
-        "inspectionAccessRequired": false,
-        "purchaseCategory": "定制柜体/硬装",
-        "supplierType": "全屋定制/木作供应商",
-        "notes": "入口五斗橱，非原120mm挂板；尺寸/行程/支撑待核；2F既有五斗橱不动。"
-      },
-      "hostWallId": "W-1F-013"
+        "elevationMm": 0
+      }
     },
     {
       "id": "ph-1f-north-yard-gate",
@@ -6786,422 +6261,109 @@
     {
       "id": "module-1f-table-001",
       "code": "TB-001",
-      "name": "1F唯一主餐桌｜1350收拢/1750展开候选｜日常四把无扶手椅",
+      "name": "伸缩圆桌",
       "type": "table",
-      "catalogId": "living-dining-table",
-      "moduleCategory": "living",
-      "moduleType": "table",
       "floorId": "1F",
       "roomId": "ROOM-1F-005",
+      "position": {
+        "x": 42.5,
+        "y": 62.77777777777778,
+        "rotation": 0,
+        "flipX": true
+      },
       "dimensions": {
         "width": 135,
         "depth": 135,
         "height": 75,
         "unit": "cm"
       },
-      "material": "小圆变大圆桌面与餐椅目标；传动机制/转盘/SKU未定",
-      "note": "日常直径1350，桌心4395/7250，四把无扶手椅。聚餐先移开四椅，收拢移桌至4650/5300，再展开至1750并按原聚餐方案摆六椅。",
-      "constructionNote": "新默认删除旧长桌宿主及其L1/L2合并椅；不得继续调用旧八席动作状态。收拢/展开模型分开，旧N1证据不转称新摆位通过；伸缩机构仅两态尺寸，不渲染虚构内部机械。",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": false,
-        "exhaust": false
-      },
-      "position": {
-        "x": 36.625,
-        "y": 80.55555555555556,
-        "rotation": 0,
-        "flipX": true
-      },
-      "color": "#d6d9d7",
+      "color": "#998777",
+      "material": "暖灰石材，齐平电动转盘示意",
+      "note": "一楼无岛台方案。平面按设计摆位，高度、型材及五金待定。",
       "render3d": {
         "assetType": "diningTable",
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "warmOak",
-        "secondaryMaterial": "beigeFabric",
-        "accentMaterial": "blackTitanium",
+        "variantId": "salon-table",
+        "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "childrenMode": "merged",
-        "variantId": "roundPedestal",
         "variationSeed": 4139729988,
-        "styleSource": "manual",
+        "elevationMm": 0,
         "seatCount": 4,
-        "closedDiameterCm": 135,
-        "expandedSizeCm": "175x175",
-        "expandedSeatCount": 6,
-        "primaryMaterialResourceId": "showroomWarmOakVertical",
-        "secondaryMaterialResourceId": "showroomWovenHeadboard",
-        "accentMaterialResourceId": "showroomDarkBronze",
-        "geometryContractId": "OPTION-B-20261114-CLOSEOUT",
-        "authoredSeatLayoutsMm": {
-          "daily": [
-            {
-              "id": "R1",
-              "kind": "chair",
-              "parent": "round-table",
-              "centerMm": [
-                8362.772228311384,
-                6812.5
-              ],
-              "angleDeg": 330,
-              "dimensionsMm": [
-                495,
-                540
-              ],
-              "heightMm": 820,
-              "polygonMm": [
-                [
-                  8037.246639478807,
-                  6688.673140978201
-                ],
-                [
-                  8465.929214352105,
-                  6441.173140978201
-                ],
-                [
-                  8735.929214352105,
-                  6908.826859021799
-                ],
-                [
-                  8307.246639478806,
-                  7156.326859021797
-                ]
-              ]
-            },
-            {
-              "id": "R2",
-              "kind": "chair",
-              "parent": "round-table",
-              "centerMm": [
-                8362.772228311384,
-                7687.5
-              ],
-              "angleDeg": 30,
-              "dimensionsMm": [
-                495,
-                540
-              ],
-              "heightMm": 820,
-              "polygonMm": [
-                [
-                  8307.246639478806,
-                  7343.673140978201
-                ],
-                [
-                  8735.929214352105,
-                  7591.173140978202
-                ],
-                [
-                  8465.929214352105,
-                  8058.826859021799
-                ],
-                [
-                  8037.246639478807,
-                  7811.326859021799
-                ]
-              ]
-            },
-            {
-              "id": "R4",
-              "kind": "chair",
-              "parent": "round-table",
-              "centerMm": [
-                6847.2277716886165,
-                7687.5
-              ],
-              "angleDeg": 150,
-              "dimensionsMm": [
-                495,
-                540
-              ],
-              "heightMm": 820,
-              "polygonMm": [
-                [
-                  7172.753360521192,
-                  7811.326859021799
-                ],
-                [
-                  6744.070785647896,
-                  8058.826859021799
-                ],
-                [
-                  6474.070785647896,
-                  7591.1731409782005
-                ],
-                [
-                  6902.753360521193,
-                  7343.6731409782005
-                ]
-              ]
-            },
-            {
-              "id": "R5",
-              "kind": "chair",
-              "parent": "round-table",
-              "centerMm": [
-                6847.2277716886165,
-                6812.5
-              ],
-              "angleDeg": 210,
-              "dimensionsMm": [
-                495,
-                540
-              ],
-              "heightMm": 820,
-              "polygonMm": [
-                [
-                  6902.753360521191,
-                  7156.326859021799
-                ],
-                [
-                  6474.070785647896,
-                  6908.8268590217995
-                ],
-                [
-                  6744.070785647895,
-                  6441.173140978201
-                ],
-                [
-                  7172.753360521192,
-                  6688.673140978202
-                ]
-              ]
-            }
+        "festival": {
+          "centerMm": [
+            5100,
+            5900
           ],
-          "expanded": [
+          "diameterMm": 1800,
+          "seats": [
             {
-              "id": "R1",
-              "kind": "chair",
-              "parent": "round-table",
-              "centerMm": [
-                8425,
-                5300
-              ],
-              "angleDeg": 0,
-              "dimensionsMm": [
-                495,
-                540
-              ],
-              "heightMm": 820,
-              "polygonMm": [
-                [
-                  8205,
-                  5030.000000000001
-                ],
-                [
-                  8700,
-                  5030.000000000001
-                ],
-                [
-                  8700,
-                  5570.000000000001
-                ],
-                [
-                  8205,
-                  5569.999999999999
-                ]
-              ]
+              "id": "furn-1f-dining-seat-1",
+              "x": 6285,
+              "y": 5900,
+              "angle": 180
             },
             {
-              "id": "R2",
-              "kind": "chair",
-              "parent": "round-table",
-              "centerMm": [
-                7887.5,
-                6230.977309068271
-              ],
-              "angleDeg": 60,
-              "dimensionsMm": [
-                495,
-                540
-              ],
-              "heightMm": 820,
-              "polygonMm": [
-                [
-                  8011.3268590218,
-                  5905.451720235695
-                ],
-                [
-                  8258.8268590218,
-                  6334.134295108993
-                ],
-                [
-                  7791.1731409782005,
-                  6604.134295108993
-                ],
-                [
-                  7543.673140978201,
-                  6175.451720235695
-                ]
-              ]
+              "id": "furn-1f-dining-seat-2",
+              "x": 6096.9,
+              "y": 6540.7,
+              "angle": 212.727
             },
             {
-              "id": "R3",
-              "kind": "chair",
-              "parent": "round-table",
-              "centerMm": [
-                6812.5,
-                6230.977309068272
-              ],
-              "angleDeg": 120,
-              "dimensionsMm": [
-                495,
-                540
-              ],
-              "heightMm": 820,
-              "polygonMm": [
-                [
-                  7156.326859021799,
-                  6175.451720235696
-                ],
-                [
-                  6908.826859021798,
-                  6604.134295108993
-                ],
-                [
-                  6441.173140978201,
-                  6334.134295108993
-                ],
-                [
-                  6688.673140978201,
-                  5905.451720235696
-                ]
-              ]
+              "id": "furn-1f-dining-seat-3",
+              "x": 5592.3,
+              "y": 6977.9,
+              "angle": 245.455
             },
             {
-              "id": "R4",
-              "kind": "chair",
-              "parent": "round-table",
-              "centerMm": [
-                6275,
-                5300
-              ],
-              "angleDeg": 180,
-              "dimensionsMm": [
-                495,
-                540
-              ],
-              "heightMm": 820,
-              "polygonMm": [
-                [
-                  6495,
-                  5570
-                ],
-                [
-                  6000,
-                  5570
-                ],
-                [
-                  6000,
-                  5029.999999999998
-                ],
-                [
-                  6495.000000000001,
-                  5030
-                ]
-              ]
+              "id": "furn-1f-dining-seat-4",
+              "x": 4931.4,
+              "y": 7072.9,
+              "angle": 278.182
             },
             {
-              "id": "R5",
-              "kind": "chair",
-              "parent": "round-table",
-              "centerMm": [
-                6812.5,
-                4369.022690931729
-              ],
-              "angleDeg": 240,
-              "dimensionsMm": [
-                495,
-                540
-              ],
-              "heightMm": 820,
-              "polygonMm": [
-                [
-                  6688.673140978201,
-                  4694.548279764305
-                ],
-                [
-                  6441.173140978201,
-                  4265.865704891009
-                ],
-                [
-                  6908.826859021799,
-                  3995.865704891009
-                ],
-                [
-                  7156.326859021798,
-                  4424.548279764306
-                ]
-              ]
+              "id": "furn-1f-dining-seat-5",
+              "x": 4324,
+              "y": 6795.6,
+              "angle": 310.909
             },
             {
-              "id": "R6",
-              "kind": "chair",
-              "parent": "round-table",
-              "centerMm": [
-                7887.5,
-                4369.022690931729
-              ],
-              "angleDeg": 300,
-              "dimensionsMm": [
-                495,
-                540
-              ],
-              "heightMm": 820,
-              "polygonMm": [
-                [
-                  7543.673140978201,
-                  4424.548279764305
-                ],
-                [
-                  7791.173140978202,
-                  3995.865704891008
-                ],
-                [
-                  8258.8268590218,
-                  4265.865704891008
-                ],
-                [
-                  8011.3268590217995,
-                  4694.548279764305
-                ]
-              ]
+              "id": "furn-1f-dining-seat-6",
+              "x": 3963,
+              "y": 6233.9,
+              "angle": 343.636
+            },
+            {
+              "id": "furn-b2-chair-west-1-candidate-20261030",
+              "x": 3963,
+              "y": 5566.1,
+              "angle": 16.364
+            },
+            {
+              "id": "furn-b2-chair-west-3-candidate-20261030",
+              "x": 4324,
+              "y": 5004.4,
+              "angle": 49.091
+            },
+            {
+              "id": "furn-b2-chair-east-1-candidate-20261030",
+              "x": 4931.4,
+              "y": 4727.1,
+              "angle": 81.818
+            },
+            {
+              "id": "furn-b2-chair-east-3-candidate-20261030",
+              "x": 5592.3,
+              "y": 4822.1,
+              "angle": 114.545
+            },
+            {
+              "id": "furn-b2-slab-seat-5-1214",
+              "x": 6096.9,
+              "y": 5259.3,
+              "angle": 147.273
             }
           ]
         }
-      },
-      "mepMeta": {
-        "needsSocket": false,
-        "socketCount": 0,
-        "socketHeight": 0,
-        "needsSwitch": false,
-        "switchControl": [],
-        "needsLighting": false,
-        "lightingType": "none",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": false,
-        "needsVentilation": false,
-        "needsSmartControl": false,
-        "notes": "桌椅研究外廓与400mm椅体扫掠分态校核；产品及是否需供电待定。"
-      },
-      "constructionMeta": {
-        "customMade": false,
-        "installType": "finishedFurniture",
-        "reserveSize": "日常直径1350/聚餐1750为设计目标；机制/SKU未定，非施工采购预留定尺",
-        "wallDependency": "",
-        "floorDependency": "按完成面标高校核落地尺寸",
-        "ceilingDependency": "",
-        "waterproofRequired": false,
-        "inspectionAccessRequired": false,
-        "purchaseCategory": "成品家具",
-        "supplierType": "成品家具供应商",
-        "notes": "圆变圆机制和桌椅成品未定；不得继续按旧圆变椭圆、电动转盘或180x180预留施工采购。"
       }
     },
     {
@@ -7335,164 +6497,65 @@
     {
       "id": "furn-1f-living-main-sofa-001",
       "code": "SF-1F-01",
-      "name": "1F方案B｜2400×850真实弧形低背主沙发",
+      "name": "南窗织物单座",
       "type": "sofa",
-      "catalogId": "visual-showcase-sofa",
-      "moduleCategory": "living",
-      "moduleType": "sofa",
       "floorId": "1F",
       "roomId": "ROOM-1F-005",
-      "dimensions": {
-        "width": 240,
-        "depth": 85,
-        "height": 70,
-        "unit": "cm"
-      },
-      "material": "奶油色羊羔绒 + 内收软包底座",
-      "note": "业主采用方案B；本轮为南门开扇和625东侧通道收口，中心5725/6950取代31图5600/7175。整件外接2400×850×700，不以低背/曲线扣占地；渲染必须依配套外形合同，不能仅改名义dimensions。",
-      "constructionNote": "成品沙发深度控制在90cm左右，低靠背但保留人体支撑；现场以电视完成面复核观看距离及沙发西侧通道。",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": true,
-        "exhaust": false
-      },
       "position": {
-        "x": 52.291666666666664,
-        "y": 77.22222222222223,
-        "rotation": 270,
+        "x": 33.166666666666664,
+        "y": 91,
+        "rotation": 287,
         "flipX": true
       },
-      "color": "#d5c7b8",
+      "dimensions": {
+        "width": 84,
+        "depth": 79,
+        "height": 77,
+        "unit": "cm"
+      },
+      "color": "#cfc3af",
+      "material": "亚麻色织物",
+      "note": "一楼无岛台方案。平面按设计摆位，高度、型材及五金待定。",
       "render3d": {
         "assetType": "sofa",
-        "variantId": "lowCurvedSofa",
-        "variationSeed": 2711605882,
-        "stylePreset": "modernNatural",
-        "styleSource": "manual",
-        "detailLevel": "presentation",
-        "primaryMaterial": "beigeFabric",
-        "secondaryMaterial": "beigeFabric",
-        "accentMaterial": "blackTitanium",
+        "variantId": "salon-lounge",
+        "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "primaryMaterialResourceId": "showroomWovenHeadboard",
-        "secondaryMaterialResourceId": "showroomWovenHeadboard",
-        "accentMaterialResourceId": "showroomDarkBronze",
-        "geometryContractId": "OPTION-B-20261114-CLOSEOUT",
-        "geometryContractFile": "OPTION_B_CLOSEOUT_geometry.json"
-      },
-      "mepMeta": {
-        "needsSocket": true,
-        "socketCount": 1,
-        "socketHeight": 300,
-        "needsSwitch": false,
-        "switchControl": [],
-        "needsLighting": false,
-        "lightingType": "none",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": false,
-        "needsVentilation": false,
-        "needsSmartControl": false,
-        "notes": "低矮深坐模块沙发，面向西侧电视壁炉墙；右侧端位保留去餐厅通道。"
-      },
-      "constructionMeta": {
-        "customMade": false,
-        "installType": "finishedFurniture",
-        "reserveSize": "282x112x76cm",
-        "wallDependency": "",
-        "floorDependency": "按完成面标高校核落地尺寸",
-        "ceilingDependency": "",
-        "waterproofRequired": false,
-        "inspectionAccessRequired": false,
-        "purchaseCategory": "成品家具",
-        "supplierType": "成品家具供应商",
-        "notes": "低矮深坐模块沙发，面向西侧电视壁炉墙；右侧端位保留去餐厅通道。"
+        "variationSeed": 2711605882,
+        "elevationMm": 0
       }
     },
     {
       "id": "furn-1f-living-floor-lamp-001",
       "code": "FL-1F-01",
-      "name": "1F 客厅单侧阅读落地灯",
+      "name": "南窗落地灯",
       "type": "custom",
-      "catalogId": "visual-showcase-generic",
-      "moduleCategory": "living",
       "floorId": "1F",
       "roomId": "ROOM-1F-005",
-      "dimensions": {
-        "width": 46,
-        "depth": 46,
-        "height": 158,
-        "unit": "cm"
-      },
-      "material": "织物灯罩 + 黑钛灯杆",
-      "note": "R08门—弧柜接口候选：阅读落地灯移到5300/4600、尺寸460x460x1580不缩，保留原实际灯杆/底座/灯罩；避D005完整72度门扫掠。受影响R1/R6公共段重新构造，其余已核动作保留。",
-      "constructionNote": "沙发北端阅读灯，插座随沙发端位复核。",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": true,
-        "exhaust": false
-      },
       "position": {
-        "x": 25.41666666666667,
-        "y": 96.66666666666667,
+        "x": 50,
+        "y": 95.88888888888889,
         "rotation": 0,
         "flipX": true
       },
-      "color": "#eee3d6",
+      "dimensions": {
+        "width": 25,
+        "depth": 25,
+        "height": 158,
+        "unit": "cm"
+      },
+      "color": "#7a6046",
+      "material": "古铜",
+      "note": "一楼无岛台方案。平面按设计摆位，高度、型材及五金待定。",
       "render3d": {
         "assetType": "generic",
-        "variantId": "floorLamp",
-        "variationSeed": 1471054144,
-        "stylePreset": "modernNatural",
-        "styleSource": "manual",
-        "detailLevel": "presentation",
-        "primaryMaterial": "beigeFabric",
-        "secondaryMaterial": "warmLightEmissive",
-        "accentMaterial": "blackTitanium",
+        "variantId": "salon-lamp",
+        "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "primaryMaterialResourceId": "showroomWovenHeadboard",
-        "accentMaterialResourceId": "showroomDarkBronze",
-        "geometryContractId": "furn-1f-living-floor-lamp-001"
-      },
-      "mepMeta": {
-        "needsSocket": true,
-        "socketCount": 1,
-        "socketHeight": 300,
-        "needsSwitch": true,
-        "switchControl": [
-          "local"
-        ],
-        "needsLighting": true,
-        "lightingType": "decorative",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": false,
-        "needsVentilation": false,
-        "needsSmartControl": false,
-        "notes": "沙发北端阅读灯，插座随沙发端位复核。"
-      },
-      "constructionMeta": {
-        "customMade": false,
-        "installType": "finishedFurniture",
-        "reserveSize": "46x46x158cm",
-        "wallDependency": "",
-        "floorDependency": "按完成面标高校核落地尺寸",
-        "ceilingDependency": "",
-        "waterproofRequired": false,
-        "inspectionAccessRequired": false,
-        "purchaseCategory": "成品家具",
-        "supplierType": "成品家具供应商",
-        "notes": "沙发北端阅读灯，插座随沙发端位复核。"
+        "variationSeed": 1471054144,
+        "elevationMm": 0
       }
     },
     {
@@ -11808,13 +10871,13 @@
     {
       "id": "furn-1f-mobile-tv-001",
       "code": "TV-B-001",
-      "name": "1F独立脚轮TV｜方案B",
+      "name": "脚轮移动电视",
       "type": "custom",
       "floorId": "1F",
       "roomId": "ROOM-1F-005",
       "position": {
-        "x": 63.291666666666664,
-        "y": 79.44444444444444,
+        "x": 63.333333333333336,
+        "y": 78.88888888888889,
         "rotation": 90,
         "flipX": true
       },
@@ -11824,15 +10887,17 @@
         "height": 170,
         "unit": "cm"
       },
-      "note": "独立脚轮整机。脚座沿Y900、X550，屏1450×850×60；两态6400/7150，移动前墙端断电/断信号并收线，观看时线缆仅在东墙与架体之间。产品待选。 原生复核发现东墙踢脚线侵入1.779mm，整机西移5mm至X4405；保持全部尺寸，东通道620mm，600侧推参考每侧10mm。",
+      "color": "#373937",
+      "material": "哑黑金属",
+      "note": "一楼无岛台方案。平面按设计摆位，高度、型材及五金待定。",
       "render3d": {
+        "assetType": "generic",
+        "variantId": "salon-tv",
+        "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "assetType": "custom",
-        "geometryContractId": "OPTION-B-20261114-CLOSEOUT",
-        "geometryContractFile": "OPTION_B_CLOSEOUT_geometry.json",
-        "variantId": "proceduralDefault",
-        "variationSeed": 2679770156
+        "variationSeed": 2679770156,
+        "elevationMm": 0
       }
     },
     {
@@ -12794,6 +11859,330 @@
         "variationSeed": 3029774047,
         "elevationMm": 0
       }
+    },
+    {
+      "id": "furn-1f-microwave",
+      "code": "FURN_1F_MICROWAVE",
+      "name": "微波炉高柜",
+      "type": "cabinet",
+      "floorId": "1F",
+      "roomId": "ROOM-1F-005",
+      "position": {
+        "x": 21.566666666666666,
+        "y": 61.93333333333333,
+        "rotation": 270,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 60,
+        "depth": 60,
+        "height": 240,
+        "unit": "cm"
+      },
+      "color": "#504d47",
+      "material": "深灰哑面与暖金属",
+      "note": "一楼无岛台方案。平面按设计摆位，高度、型材及五金待定。",
+      "render3d": {
+        "assetType": "cabinet",
+        "variantId": "salon-oven",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 2241,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-1f-window-leather",
+      "code": "FURN_1F_WINDOW_LEATHER",
+      "name": "南窗皮革单座",
+      "type": "sofa",
+      "floorId": "1F",
+      "roomId": "ROOM-1F-005",
+      "position": {
+        "x": 46,
+        "y": 90.33333333333333,
+        "rotation": 73,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 84,
+        "depth": 79,
+        "height": 77,
+        "unit": "cm"
+      },
+      "color": "#ad6949",
+      "material": "干邑色皮革",
+      "note": "一楼无岛台方案。平面按设计摆位，高度、型材及五金待定。",
+      "render3d": {
+        "assetType": "sofa",
+        "variantId": "salon-lounge",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 2242,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-1f-window-side",
+      "code": "FURN_1F_WINDOW_SIDE",
+      "name": "南窗圆几",
+      "type": "table",
+      "floorId": "1F",
+      "roomId": "ROOM-1F-005",
+      "position": {
+        "x": 39.583333333333336,
+        "y": 91.33333333333333,
+        "rotation": 0,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 45,
+        "depth": 45,
+        "height": 47.5,
+        "unit": "cm"
+      },
+      "color": "#af9780",
+      "material": "暖灰石材",
+      "note": "一楼无岛台方案。平面按设计摆位，高度、型材及五金待定。",
+      "render3d": {
+        "assetType": "coffeeTable",
+        "variantId": "salon-tea",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 2243,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-1f-window-rug",
+      "code": "FURN_1F_WINDOW_RUG",
+      "name": "南窗地毯",
+      "type": "custom",
+      "floorId": "1F",
+      "roomId": "ROOM-1F-005",
+      "position": {
+        "x": 39.916666666666664,
+        "y": 90.88888888888889,
+        "rotation": 0,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 280,
+        "depth": 130,
+        "height": 0.9,
+        "unit": "cm"
+      },
+      "color": "#c5b59f",
+      "material": "浅驼羊毛",
+      "note": "一楼无岛台方案。平面按设计摆位，高度、型材及五金待定。",
+      "render3d": {
+        "assetType": "generic",
+        "variantId": "salon-rug",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 2244,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-1f-dining-seat-1",
+      "code": "FURN_1F_DINING_SEAT_1",
+      "name": "无扶手餐椅 1",
+      "type": "chair",
+      "floorId": "1F",
+      "roomId": "ROOM-1F-005",
+      "position": {
+        "x": 48.49983616572916,
+        "y": 68.59061894495387,
+        "rotation": 126,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 46,
+        "depth": 53,
+        "height": 82,
+        "unit": "cm"
+      },
+      "color": "#dfd1b9",
+      "material": "米色软包与胡桃木",
+      "note": "一楼无岛台方案。平面按设计摆位，高度、型材及五金待定。",
+      "render3d": {
+        "assetType": "diningChair",
+        "variantId": "salon-chair",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 2245,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-1f-dining-seat-2",
+      "code": "FURN_1F_DINING_SEAT_2",
+      "name": "无扶手餐椅 2",
+      "type": "chair",
+      "floorId": "1F",
+      "roomId": "ROOM-1F-005",
+      "position": {
+        "x": 36.50016383427084,
+        "y": 68.59061894495387,
+        "rotation": 234,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 46,
+        "depth": 53,
+        "height": 82,
+        "unit": "cm"
+      },
+      "color": "#dfd1b9",
+      "material": "米色软包与胡桃木",
+      "note": "一楼无岛台方案。平面按设计摆位，高度、型材及五金待定。",
+      "render3d": {
+        "assetType": "diningChair",
+        "variantId": "salon-chair",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 2246,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-1f-dining-seat-3",
+      "code": "FURN_1F_DINING_SEAT_3",
+      "name": "无扶手餐椅 3",
+      "type": "chair",
+      "floorId": "1F",
+      "roomId": "ROOM-1F-005",
+      "position": {
+        "x": 36.50016383427084,
+        "y": 56.96493661060168,
+        "rotation": 306,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 46,
+        "depth": 53,
+        "height": 82,
+        "unit": "cm"
+      },
+      "color": "#dfd1b9",
+      "material": "米色软包与胡桃木",
+      "note": "一楼无岛台方案。平面按设计摆位，高度、型材及五金待定。",
+      "render3d": {
+        "assetType": "diningChair",
+        "variantId": "salon-chair",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 2247,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-1f-dining-seat-4",
+      "code": "FURN_1F_DINING_SEAT_4",
+      "name": "无扶手餐椅 4",
+      "type": "chair",
+      "floorId": "1F",
+      "roomId": "ROOM-1F-005",
+      "position": {
+        "x": 48.49983616572916,
+        "y": 56.96493661060168,
+        "rotation": 54,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 46,
+        "depth": 53,
+        "height": 82,
+        "unit": "cm"
+      },
+      "color": "#dfd1b9",
+      "material": "米色软包与胡桃木",
+      "note": "一楼无岛台方案。平面按设计摆位，高度、型材及五金待定。",
+      "render3d": {
+        "assetType": "diningChair",
+        "variantId": "salon-chair",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 2248,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-1f-dining-seat-5",
+      "code": "FURN_1F_DINING_SEAT_5",
+      "name": "无扶手餐椅 5",
+      "type": "chair",
+      "floorId": "1F",
+      "roomId": "ROOM-1F-005",
+      "position": {
+        "x": 35.92419007752923,
+        "y": 75.67461124742147,
+        "rotation": 220.909,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 46,
+        "depth": 53,
+        "height": 82,
+        "unit": "cm"
+      },
+      "color": "#dfd1b9",
+      "material": "米色软包与胡桃木",
+      "note": "一楼无岛台方案。平面按设计摆位，高度、型材及五金待定。",
+      "render3d": {
+        "assetType": "diningChair",
+        "variantId": "salon-chair",
+        "detailLevel": "standard",
+        "visibleIn3d": false,
+        "selectableIn3d": true,
+        "variationSeed": 2249,
+        "elevationMm": 0
+      },
+      "hidden": true,
+      "visible": false
+    },
+    {
+      "id": "furn-1f-dining-seat-6",
+      "code": "FURN_1F_DINING_SEAT_6",
+      "name": "无扶手餐椅 6",
+      "type": "chair",
+      "floorId": "1F",
+      "roomId": "ROOM-1F-005",
+      "position": {
+        "x": 32.86508480241055,
+        "y": 69.32816414364524,
+        "rotation": 253.63599999999997,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 46,
+        "depth": 53,
+        "height": 82,
+        "unit": "cm"
+      },
+      "color": "#dfd1b9",
+      "material": "米色软包与胡桃木",
+      "note": "一楼无岛台方案。平面按设计摆位，高度、型材及五金待定。",
+      "render3d": {
+        "assetType": "diningChair",
+        "variantId": "salon-chair",
+        "detailLevel": "standard",
+        "visibleIn3d": false,
+        "selectableIn3d": true,
+        "variationSeed": 2250,
+        "elevationMm": 0
+      },
+      "hidden": true,
+      "visible": false
     }
   ],
   "drawingItems": [
@@ -17317,8 +16706,8 @@
       "category": "light",
       "type": "sideboardStrip",
       "positionMm": {
-        "x": 2144.9429999999993,
-        "y": 6874.285999999998
+        "x": 2630,
+        "y": 7024
       },
       "hostObjectId": null,
       "hostWallId": "W-1F-011",
@@ -17327,7 +16716,7 @@
       "circuitId": null,
       "materialId": null,
       "label": "L-1F-V1-34 · 餐边柜灯带",
-      "notes": "R15独立候选：绑定2000吊柜实际R15-under-upper-warm，完成面高度1389；方案灯带/owner缓存及官方指纹，非现场回路/采购批准。 R26：依官方未手调生成点跟随规则重接当前owner，保原相对设计偏置；仅研究草案，非实体灯带/厂家安装坐标、现场回路或已迁管线。",
+      "notes": "按一楼无岛台方案示意，现场接线与安装位置待核。",
       "source": "generated-from-furniture",
       "status": "todo",
       "quantity": 1,
@@ -17347,8 +16736,8 @@
       "needsSmartControl": true,
       "dimming": false,
       "relatedFurniturePositionMm": {
-        "x": 2006,
-        "y": 6874
+        "x": 2468,
+        "y": 7024.000000000001
       },
       "hostCeilingAreaId": null,
       "directionDeg": null,
@@ -17361,7 +16750,7 @@
         "trimColor": "铝色型材"
       },
       "generatedKey": "lighting-design-v1:1F:CG-1F-1F-005-SIDEBOARD:light:1",
-      "generatedFingerprint": "{\"floorId\":\"1F\",\"roomId\":\"ROOM-1F-005\",\"category\":\"light\",\"type\":\"sideboardStrip\",\"positionMm\":{\"x\":2144.9429999999993,\"y\":6874.285999999998},\"relatedFurnitureId\":\"furn-living-waterbar-upper-001\",\"heightMm\":1389,\"circuitId\":null,\"label\":\"L-1F-V1-34 · 餐边柜灯带\",\"notes\":\"R15独立候选：绑定2000吊柜实际R15-under-upper-warm，完成面高度1389；方案灯带/owner缓存及官方指纹，非现场回路/采购批准。 R26：依官方未手调生成点跟随规则重接当前owner，保原相对设计偏置；仅研究草案，非实体灯带/厂家安装坐标、现场回路或已迁管线。\",\"status\":\"todo\",\"quantity\":1,\"lightColorTemperature\":\"3000K\",\"needsSmartControl\":true,\"switchControl\":[],\"controlledLightIds\":[],\"lightGroupId\":\"CG-1F-1F-005-SIDEBOARD\",\"lightType\":\"sideboardStrip\",\"lightingLayer\":\"cabinetStrip\",\"colorTemperature\":\"3000K\",\"beamAngle\":110,\"mountingType\":\"cabinetIntegrated\",\"relatedSwitchId\":\"SW-1F-V1-29\",\"controlGroupId\":\"CG-1F-1F-005-SIDEBOARD\",\"smartControl\":true,\"dimming\":false,\"relatedRoomId\":\"ROOM-1F-005\",\"hostCeilingAreaId\":null,\"hostWallId\":\"W-1F-011\",\"lightSpec\":{\"powerW\":8,\"luminousFluxLm\":650,\"cri\":95,\"glareRating\":\"门控感应\",\"fixtureFamily\":\"cabinet-strip\",\"trimColor\":\"铝色型材\"},\"polygon\":[],\"ceilingHeightMm\":null,\"relatedLightIds\":[],\"inspectionAccess\":false,\"airVent\":false,\"returnAir\":false,\"maintenanceOpening\":false,\"material\":null,\"pattern\":null,\"directionDeg\":null,\"startPoint\":null,\"seamWidthMm\":null,\"threshold\":null,\"transition\":null,\"wallId\":null,\"heightRange\":null,\"area\":null,\"waterproofHeightMm\":null,\"specialTreatment\":null}",
+      "generatedFingerprint": "{\"floorId\":\"1F\",\"roomId\":\"ROOM-1F-005\",\"category\":\"light\",\"type\":\"sideboardStrip\",\"positionMm\":{\"x\":2630,\"y\":7024},\"relatedFurnitureId\":\"furn-living-waterbar-upper-001\",\"heightMm\":1389,\"circuitId\":null,\"label\":\"L-1F-V1-34 · 餐边柜灯带\",\"notes\":\"R15独立候选：绑定2000吊柜实际R15-under-upper-warm，完成面高度1389；方案灯带/owner缓存及官方指纹，非现场回路/采购批准。 R26：依官方未手调生成点跟随规则重接当前owner，保原相对设计偏置；仅研究草案，非实体灯带/厂家安装坐标、现场回路或已迁管线。\",\"status\":\"todo\",\"quantity\":1,\"lightColorTemperature\":\"3000K\",\"needsSmartControl\":true,\"switchControl\":[],\"controlledLightIds\":[],\"lightGroupId\":\"CG-1F-1F-005-SIDEBOARD\",\"lightType\":\"sideboardStrip\",\"lightingLayer\":\"cabinetStrip\",\"colorTemperature\":\"3000K\",\"beamAngle\":110,\"mountingType\":\"cabinetIntegrated\",\"relatedSwitchId\":\"SW-1F-V1-29\",\"controlGroupId\":\"CG-1F-1F-005-SIDEBOARD\",\"smartControl\":true,\"dimming\":false,\"relatedRoomId\":\"ROOM-1F-005\",\"hostCeilingAreaId\":null,\"hostWallId\":\"W-1F-011\",\"lightSpec\":{\"powerW\":8,\"luminousFluxLm\":650,\"cri\":95,\"glareRating\":\"门控感应\",\"fixtureFamily\":\"cabinet-strip\",\"trimColor\":\"铝色型材\"},\"polygon\":[],\"ceilingHeightMm\":null,\"relatedLightIds\":[],\"inspectionAccess\":false,\"airVent\":false,\"returnAir\":false,\"maintenanceOpening\":false,\"material\":null,\"pattern\":null,\"directionDeg\":null,\"startPoint\":null,\"seamWidthMm\":null,\"threshold\":null,\"transition\":null,\"wallId\":null,\"heightRange\":null,\"area\":null,\"waterproofHeightMm\":null,\"specialTreatment\":null}",
       "confidence": "requirementConfirmed",
       "positioningBasis": "currentFurnitureLayout",
       "serviceScenario": "家具/设备关联需求",
@@ -22966,8 +22355,8 @@
       "category": "light",
       "type": "floorReadingLight",
       "positionMm": {
-        "x": 5500,
-        "y": 6400
+        "x": 6000,
+        "y": 8630
       },
       "hostObjectId": null,
       "hostWallId": null,
@@ -22976,7 +22365,7 @@
       "circuitId": null,
       "materialId": null,
       "label": "L-1F-V1-28 · 客厅沙发阅读灯预留",
-      "notes": "阅读落地灯依附沙发 daily/activity 端位；沙发向电视移动时同步调整，不压主通道，保留家具插座/落地灯二选一的现场确认。 R26固定旧点待协调：本点作为固定待协调旧点保留，当前owner已移位，旧点与缓存完整保留；需求保留，旧位置不代表当前家具的已核安装锚点。当前owner中心5370/7200毫米，须按实际灯具/完成面或柜体出线另定，未迁现场回路。 R06业主纠正西墙电视/相向沙发：更新owner缓存；原方案点位置保留待现场/源图协调，不表示已安装或随错南北布局确认。 R07恢复客餐厅关系，更新owner缓存，原方案点实位保留待源/现场协调。",
+      "notes": "按一楼无岛台方案示意，现场接线与安装位置待核。",
       "source": "generated-from-furniture",
       "status": "todo",
       "quantity": 1,
@@ -22996,8 +22385,8 @@
       "needsSmartControl": true,
       "dimming": true,
       "relatedFurniturePositionMm": {
-        "x": 5593.815085819358,
-        "y": 7355.218909950558
+        "x": 3979.9999999999995,
+        "y": 8190
       },
       "hostCeilingAreaId": null,
       "directionDeg": null,
@@ -23010,7 +22399,7 @@
         "trimColor": "米白亚麻 / 做旧黄铜"
       },
       "generatedKey": "lighting-design-v1:1F:CG-1F-1F-005-READING:light:1",
-      "generatedFingerprint": "{\"floorId\":\"1F\",\"roomId\":\"ROOM-1F-005\",\"category\":\"light\",\"type\":\"floorReadingLight\",\"positionMm\":{\"x\":5500,\"y\":6400},\"relatedFurnitureId\":\"furn-1f-living-main-sofa-001\",\"heightMm\":1450,\"circuitId\":null,\"label\":\"L-1F-V1-28 · 客厅沙发阅读灯预留\",\"notes\":\"阅读落地灯依附沙发 daily/activity 端位；沙发向电视移动时同步调整，不压主通道，保留家具插座/落地灯二选一的现场确认。 R26固定旧点待协调：本点作为固定待协调旧点保留，当前owner已移位，旧点与缓存完整保留；需求保留，旧位置不代表当前家具的已核安装锚点。当前owner中心5370/7200毫米，须按实际灯具/完成面或柜体出线另定，未迁现场回路。 R06业主纠正西墙电视/相向沙发：更新owner缓存；原方案点位置保留待现场/源图协调，不表示已安装或随错南北布局确认。 R07恢复客餐厅关系，更新owner缓存，原方案点实位保留待源/现场协调。\",\"status\":\"todo\",\"quantity\":1,\"lightColorTemperature\":\"2700K\",\"needsSmartControl\":true,\"switchControl\":[],\"controlledLightIds\":[],\"lightGroupId\":\"CG-1F-1F-005-READING\",\"lightType\":\"floorReadingLight\",\"lightingLayer\":\"task\",\"colorTemperature\":\"2700K\",\"beamAngle\":36,\"mountingType\":\"floorMounted\",\"relatedSwitchId\":\"SW-1F-V1-23\",\"controlGroupId\":\"CG-1F-1F-005-READING\",\"smartControl\":true,\"dimming\":true,\"relatedRoomId\":\"ROOM-1F-005\",\"hostCeilingAreaId\":null,\"hostWallId\":null,\"lightSpec\":{\"powerW\":6,\"luminousFluxLm\":420,\"cri\":90,\"glareRating\":\"独立调光\",\"fixtureFamily\":\"bed-reading\",\"trimColor\":\"米白亚麻 / 做旧黄铜\"},\"polygon\":[],\"ceilingHeightMm\":null,\"relatedLightIds\":[],\"inspectionAccess\":false,\"airVent\":false,\"returnAir\":false,\"maintenanceOpening\":false,\"material\":null,\"pattern\":null,\"directionDeg\":null,\"startPoint\":null,\"seamWidthMm\":null,\"threshold\":null,\"transition\":null,\"wallId\":null,\"heightRange\":null,\"area\":null,\"waterproofHeightMm\":null,\"specialTreatment\":null}",
+      "generatedFingerprint": "{\"floorId\":\"1F\",\"roomId\":\"ROOM-1F-005\",\"category\":\"light\",\"type\":\"floorReadingLight\",\"positionMm\":{\"x\":6000,\"y\":8630},\"relatedFurnitureId\":\"furn-1f-living-main-sofa-001\",\"heightMm\":1450,\"circuitId\":null,\"label\":\"L-1F-V1-28 · 客厅沙发阅读灯预留\",\"notes\":\"阅读落地灯依附沙发 daily/activity 端位；沙发向电视移动时同步调整，不压主通道，保留家具插座/落地灯二选一的现场确认。 R26固定旧点待协调：本点作为固定待协调旧点保留，当前owner已移位，旧点与缓存完整保留；需求保留，旧位置不代表当前家具的已核安装锚点。当前owner中心5370/7200毫米，须按实际灯具/完成面或柜体出线另定，未迁现场回路。 R06业主纠正西墙电视/相向沙发：更新owner缓存；原方案点位置保留待现场/源图协调，不表示已安装或随错南北布局确认。 R07恢复客餐厅关系，更新owner缓存，原方案点实位保留待源/现场协调。\",\"status\":\"todo\",\"quantity\":1,\"lightColorTemperature\":\"2700K\",\"needsSmartControl\":true,\"switchControl\":[],\"controlledLightIds\":[],\"lightGroupId\":\"CG-1F-1F-005-READING\",\"lightType\":\"floorReadingLight\",\"lightingLayer\":\"task\",\"colorTemperature\":\"2700K\",\"beamAngle\":36,\"mountingType\":\"floorMounted\",\"relatedSwitchId\":\"SW-1F-V1-23\",\"controlGroupId\":\"CG-1F-1F-005-READING\",\"smartControl\":true,\"dimming\":true,\"relatedRoomId\":\"ROOM-1F-005\",\"hostCeilingAreaId\":null,\"hostWallId\":null,\"lightSpec\":{\"powerW\":6,\"luminousFluxLm\":420,\"cri\":90,\"glareRating\":\"独立调光\",\"fixtureFamily\":\"bed-reading\",\"trimColor\":\"米白亚麻 / 做旧黄铜\"},\"polygon\":[],\"ceilingHeightMm\":null,\"relatedLightIds\":[],\"inspectionAccess\":false,\"airVent\":false,\"returnAir\":false,\"maintenanceOpening\":false,\"material\":null,\"pattern\":null,\"directionDeg\":null,\"startPoint\":null,\"seamWidthMm\":null,\"threshold\":null,\"transition\":null,\"wallId\":null,\"heightRange\":null,\"area\":null,\"waterproofHeightMm\":null,\"specialTreatment\":null}",
       "confidence": "requirementConfirmed",
       "positioningBasis": "furnitureStateContractPending",
       "serviceScenario": "家具/设备关联需求",
@@ -23034,17 +22423,6 @@
         "type": "furniture",
         "sourceFurnitureId": "furn-1f-living-main-sofa-001",
         "positionIsSchemeOnly": true
-      },
-      "stateAttachment": {
-        "mode": "followFurnitureState",
-        "sourceFurnitureId": "furn-1f-living-main-sofa-001",
-        "requiredStates": [
-          "daily",
-          "activity"
-        ],
-        "followMode": "sofaEndPosition",
-        "powerMode": "floorLampOrFurnitureSocket",
-        "currentStateModelGap": "现有数据未提供沙发状态几何，主任务需先消费家具状态迁移"
       }
     },
     {
@@ -24494,8 +23872,8 @@
       "category": "light",
       "type": "roundTablePendant",
       "positionMm": {
-        "x": 4589.999999999999,
-        "y": 6122.000000000001
+        "x": 5100,
+        "y": 5650
       },
       "hostObjectId": null,
       "hostWallId": null,
@@ -24503,8 +23881,8 @@
       "heightMm": 1700,
       "circuitId": null,
       "materialId": null,
-      "label": "L-1F-V1-33 · 餐桌吊灯 / 六人圆桌装饰灯",
-      "notes": "餐桌吊灯必须绑定 module-1f-table-001 的 daily/activity 桌心；daily 为4–6人，activity固定为晚餐/社交并覆盖8–10人。桌心或沙发状态改变时同步复核灯位，不以固定绝对坐标通过验收。 R26：依官方未手调生成点跟随规则重接当前owner，保原相对设计偏置；仅研究草案，非实体灯带/厂家安装坐标、现场回路或已迁管线。 R07恢复客餐厅关系，更新owner缓存，原方案点实位保留待源/现场协调。",
+      "label": "餐桌吊灯 · 固定在日常桌心上方",
+      "notes": "日常与节日均固定 X5100 Y5650。餐桌展开前向南移动250毫米，吊灯不随桌移。灯具待定。",
       "source": "generated-from-furniture",
       "status": "todo",
       "quantity": 1,
@@ -24524,8 +23902,8 @@
       "needsSmartControl": true,
       "dimming": true,
       "relatedFurniturePositionMm": {
-        "x": 4400,
-        "y": 5350
+        "x": 5100,
+        "y": 5650
       },
       "hostCeilingAreaId": null,
       "directionDeg": null,
@@ -24538,7 +23916,7 @@
         "trimColor": "做旧黄铜"
       },
       "generatedKey": "lighting-design-v1:1F:CG-1F-1F-005-DINING:light:1",
-      "generatedFingerprint": "{\"floorId\":\"1F\",\"roomId\":\"ROOM-1F-005\",\"category\":\"light\",\"type\":\"roundTablePendant\",\"positionMm\":{\"x\":4589.999999999999,\"y\":6122.000000000001},\"relatedFurnitureId\":\"module-1f-table-001\",\"heightMm\":1700,\"circuitId\":null,\"label\":\"L-1F-V1-33 · 餐桌吊灯 / 六人圆桌装饰灯\",\"notes\":\"餐桌吊灯必须绑定 module-1f-table-001 的 daily/activity 桌心；daily 为4–6人，activity固定为晚餐/社交并覆盖8–10人。桌心或沙发状态改变时同步复核灯位，不以固定绝对坐标通过验收。 R26：依官方未手调生成点跟随规则重接当前owner，保原相对设计偏置；仅研究草案，非实体灯带/厂家安装坐标、现场回路或已迁管线。 R07恢复客餐厅关系，更新owner缓存，原方案点实位保留待源/现场协调。\",\"status\":\"todo\",\"quantity\":1,\"lightColorTemperature\":\"2700K\",\"needsSmartControl\":true,\"switchControl\":[],\"controlledLightIds\":[],\"lightGroupId\":\"CG-1F-1F-005-DINING\",\"lightType\":\"roundTablePendant\",\"lightingLayer\":\"accent\",\"colorTemperature\":\"2700K\",\"beamAngle\":40,\"mountingType\":\"pendant\",\"relatedSwitchId\":\"SW-1F-V1-28\",\"controlGroupId\":\"CG-1F-1F-005-DINING\",\"smartControl\":true,\"dimming\":true,\"relatedRoomId\":\"ROOM-1F-005\",\"hostCeilingAreaId\":null,\"hostWallId\":null,\"lightSpec\":{\"powerW\":24,\"luminousFluxLm\":1800,\"cri\":95,\"glareRating\":\"柔光罩\",\"fixtureFamily\":\"round-table-pendant\",\"trimColor\":\"做旧黄铜\"},\"polygon\":[],\"ceilingHeightMm\":null,\"relatedLightIds\":[],\"inspectionAccess\":false,\"airVent\":false,\"returnAir\":false,\"maintenanceOpening\":false,\"material\":null,\"pattern\":null,\"directionDeg\":null,\"startPoint\":null,\"seamWidthMm\":null,\"threshold\":null,\"transition\":null,\"wallId\":null,\"heightRange\":null,\"area\":null,\"waterproofHeightMm\":null,\"specialTreatment\":null}",
+      "generatedFingerprint": "{\"floorId\":\"1F\",\"roomId\":\"ROOM-1F-005\",\"category\":\"light\",\"type\":\"roundTablePendant\",\"positionMm\":{\"x\":5100,\"y\":5650},\"relatedFurnitureId\":\"module-1f-table-001\",\"heightMm\":1700,\"circuitId\":null,\"label\":\"L-1F-V1-33 · 餐桌吊灯 / 六人圆桌装饰灯\",\"notes\":\"餐桌吊灯必须绑定 module-1f-table-001 的 daily/activity 桌心；daily 为4–6人，activity固定为晚餐/社交并覆盖8–10人。桌心或沙发状态改变时同步复核灯位，不以固定绝对坐标通过验收。 R26：依官方未手调生成点跟随规则重接当前owner，保原相对设计偏置；仅研究草案，非实体灯带/厂家安装坐标、现场回路或已迁管线。 R07恢复客餐厅关系，更新owner缓存，原方案点实位保留待源/现场协调。\",\"status\":\"todo\",\"quantity\":1,\"lightColorTemperature\":\"2700K\",\"needsSmartControl\":true,\"switchControl\":[],\"controlledLightIds\":[],\"lightGroupId\":\"CG-1F-1F-005-DINING\",\"lightType\":\"roundTablePendant\",\"lightingLayer\":\"accent\",\"colorTemperature\":\"2700K\",\"beamAngle\":40,\"mountingType\":\"pendant\",\"relatedSwitchId\":\"SW-1F-V1-28\",\"controlGroupId\":\"CG-1F-1F-005-DINING\",\"smartControl\":true,\"dimming\":true,\"relatedRoomId\":\"ROOM-1F-005\",\"hostCeilingAreaId\":null,\"hostWallId\":null,\"lightSpec\":{\"powerW\":24,\"luminousFluxLm\":1800,\"cri\":95,\"glareRating\":\"柔光罩\",\"fixtureFamily\":\"round-table-pendant\",\"trimColor\":\"做旧黄铜\"},\"polygon\":[],\"ceilingHeightMm\":null,\"relatedLightIds\":[],\"inspectionAccess\":false,\"airVent\":false,\"returnAir\":false,\"maintenanceOpening\":false,\"material\":null,\"pattern\":null,\"directionDeg\":null,\"startPoint\":null,\"seamWidthMm\":null,\"threshold\":null,\"transition\":null,\"wallId\":null,\"heightRange\":null,\"area\":null,\"waterproofHeightMm\":null,\"specialTreatment\":null}",
       "confidence": "requirementConfirmed",
       "positioningBasis": "furnitureStateContractPending",
       "serviceScenario": "家具/设备关联需求",
@@ -24563,18 +23941,6 @@
         "type": "furniture",
         "sourceFurnitureId": "module-1f-table-001",
         "positionIsSchemeOnly": true
-      },
-      "stateAttachment": {
-        "mode": "followFurnitureState",
-        "sourceFurnitureId": "module-1f-table-001",
-        "requiredStates": [
-          "daily",
-          "activity"
-        ],
-        "dailyUse": "4–6人日常态，餐桌中心同轴",
-        "activityUse": "8–10人晚餐/社交，餐桌向沙发移动后仍以桌心为锚",
-        "sofaClearanceDependency": "activity 状态需同步沙发向电视移动后的净空",
-        "currentStateModelGap": "现有数据未提供可执行双状态几何，主任务需先消费家具状态迁移"
       }
     },
     {
@@ -31325,8 +30691,8 @@
       "category": "light",
       "type": "sideboardStrip",
       "positionMm": {
-        "x": 1885.9430000000011,
-        "y": 5274.286
+        "x": 2800,
+        "y": 4674
       },
       "hostObjectId": null,
       "hostWallId": "W-1F-011",
@@ -31335,7 +30701,7 @@
       "circuitId": null,
       "materialId": null,
       "label": "L-1F-V1-35 · 干吧电器高柜门控灯带",
-      "notes": "R15独立候选：高柜200缓冲区实际R15-buffer-warm；仅方案内部暖光，型号/驱动/检修待深化，非已迁现场机电。 R26：依官方未手调生成点跟随规则重接当前owner，保原相对设计偏置；仅研究草案，非实体灯带/厂家安装坐标、现场回路或已迁管线。",
+      "notes": "按一楼无岛台方案示意，现场接线与安装位置待核。",
       "source": "generated-from-furniture",
       "status": "todo",
       "quantity": 1,
@@ -31355,8 +30721,8 @@
       "needsSmartControl": true,
       "dimming": true,
       "relatedFurniturePositionMm": {
-        "x": 2296,
-        "y": 4899
+        "x": 2588,
+        "y": 4674
       },
       "hostCeilingAreaId": null,
       "directionDeg": null,
@@ -31369,7 +30735,7 @@
         "trimColor": "铝色型材"
       },
       "generatedKey": "lighting-cabinet-contract-v1:1F:CG-1F-1F-005-APPLIANCE-CABINET:light:1",
-      "generatedFingerprint": "{\"floorId\":\"1F\",\"roomId\":\"ROOM-1F-005\",\"category\":\"light\",\"type\":\"sideboardStrip\",\"positionMm\":{\"x\":1885.9430000000011,\"y\":5274.286},\"relatedFurnitureId\":\"furn-living-snack-pullout-001\",\"heightMm\":1500,\"circuitId\":null,\"label\":\"L-1F-V1-35 · 干吧电器高柜门控灯带\",\"notes\":\"R15独立候选：高柜200缓冲区实际R15-buffer-warm；仅方案内部暖光，型号/驱动/检修待深化，非已迁现场机电。 R26：依官方未手调生成点跟随规则重接当前owner，保原相对设计偏置；仅研究草案，非实体灯带/厂家安装坐标、现场回路或已迁管线。\",\"status\":\"todo\",\"quantity\":1,\"lightColorTemperature\":\"3000K\",\"needsSmartControl\":true,\"switchControl\":[],\"controlledLightIds\":[],\"lightGroupId\":\"CG-1F-1F-005-APPLIANCE-CABINET\",\"lightType\":\"cabinetSensorStrip\",\"lightingLayer\":\"cabinetStrip\",\"colorTemperature\":\"3000K\",\"beamAngle\":110,\"mountingType\":\"cabinetIntegrated\",\"relatedSwitchId\":\"SW-1F-V1-30\",\"controlGroupId\":\"CG-1F-1F-005-APPLIANCE-CABINET\",\"smartControl\":true,\"dimming\":true,\"relatedRoomId\":\"ROOM-1F-005\",\"hostCeilingAreaId\":null,\"hostWallId\":\"W-1F-011\",\"lightSpec\":{\"powerW\":8,\"luminousFluxLm\":650,\"cri\":95,\"glareRating\":\"门控感应\",\"fixtureFamily\":\"cabinet-strip\",\"trimColor\":\"铝色型材\"},\"polygon\":[],\"ceilingHeightMm\":null,\"relatedLightIds\":[],\"inspectionAccess\":false,\"airVent\":false,\"returnAir\":false,\"maintenanceOpening\":false,\"material\":null,\"pattern\":null,\"directionDeg\":null,\"startPoint\":null,\"seamWidthMm\":null,\"threshold\":null,\"transition\":null,\"wallId\":null,\"heightRange\":null,\"area\":null,\"waterproofHeightMm\":null,\"specialTreatment\":null}",
+      "generatedFingerprint": "{\"floorId\":\"1F\",\"roomId\":\"ROOM-1F-005\",\"category\":\"light\",\"type\":\"sideboardStrip\",\"positionMm\":{\"x\":2800,\"y\":4674},\"relatedFurnitureId\":\"furn-living-snack-pullout-001\",\"heightMm\":1500,\"circuitId\":null,\"label\":\"L-1F-V1-35 · 干吧电器高柜门控灯带\",\"notes\":\"R15独立候选：高柜200缓冲区实际R15-buffer-warm；仅方案内部暖光，型号/驱动/检修待深化，非已迁现场机电。 R26：依官方未手调生成点跟随规则重接当前owner，保原相对设计偏置；仅研究草案，非实体灯带/厂家安装坐标、现场回路或已迁管线。\",\"status\":\"todo\",\"quantity\":1,\"lightColorTemperature\":\"3000K\",\"needsSmartControl\":true,\"switchControl\":[],\"controlledLightIds\":[],\"lightGroupId\":\"CG-1F-1F-005-APPLIANCE-CABINET\",\"lightType\":\"cabinetSensorStrip\",\"lightingLayer\":\"cabinetStrip\",\"colorTemperature\":\"3000K\",\"beamAngle\":110,\"mountingType\":\"cabinetIntegrated\",\"relatedSwitchId\":\"SW-1F-V1-30\",\"controlGroupId\":\"CG-1F-1F-005-APPLIANCE-CABINET\",\"smartControl\":true,\"dimming\":true,\"relatedRoomId\":\"ROOM-1F-005\",\"hostCeilingAreaId\":null,\"hostWallId\":\"W-1F-011\",\"lightSpec\":{\"powerW\":8,\"luminousFluxLm\":650,\"cri\":95,\"glareRating\":\"门控感应\",\"fixtureFamily\":\"cabinet-strip\",\"trimColor\":\"铝色型材\"},\"polygon\":[],\"ceilingHeightMm\":null,\"relatedLightIds\":[],\"inspectionAccess\":false,\"airVent\":false,\"returnAir\":false,\"maintenanceOpening\":false,\"material\":null,\"pattern\":null,\"directionDeg\":null,\"startPoint\":null,\"seamWidthMm\":null,\"threshold\":null,\"transition\":null,\"wallId\":null,\"heightRange\":null,\"area\":null,\"waterproofHeightMm\":null,\"specialTreatment\":null}",
       "confidence": "requirementConfirmed",
       "positioningBasis": "currentFurnitureLayout",
       "serviceScenario": "柜体集成照明与设备检修",
@@ -31391,11 +30757,6 @@
         "type": "furniture",
         "sourceFurnitureId": "furn-living-snack-pullout-001",
         "positionIsSchemeOnly": true
-      },
-      "stateAttachment": {
-        "mode": "doorOrSelection",
-        "sourceFurnitureId": "furn-living-snack-pullout-001",
-        "renderClosed": false
       }
     },
     {

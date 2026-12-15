@@ -7,7 +7,7 @@ import type { FixedCameraView, FloorId, Furniture, HouseStructure } from "../typ
 export const modelPreviewFloors = ["B2", "B1", "1F", "2F", "YARD"] as const;
 
 export const modelPreviewLabels: Record<FloorId, { title: string; subtitle: string }> = {
-  B2: { title: "B2 实时预览", subtitle: "观影、四人社交与骑行" },
+  B2: { title: "B2 实时预览", subtitle: "观影、壁炉与大板桌卡座" },
   B1: { title: "B1 实时预览", subtitle: "阅读、家政房与洗衣" },
   "1F": { title: "1F 实时预览", subtitle: "客餐厅、厨房与日常生活" },
   "2F": { title: "2F 实时预览", subtitle: "卧室、衣帽间与卫浴" },
@@ -72,4 +72,28 @@ export function buildModelPreviewOverview(floorId: FloorId, structure: HouseStru
   }
   composition.cameraPosition = { x: camera.position.x, y: camera.position.y, z: camera.position.z };
   return compositionToFixedView({ id: `model-preview-${floorId}-overview`, name: "全区总览", floor: floorId, composition });
+}
+
+// Project a seating change onto the same inventory. A borrowed chair keeps its
+// original ID and dimensions and belongs to exactly one floor at any time.
+export function diningFurniture(items: Furniture[], expanded: boolean): Furniture[] {
+  if (!expanded) return items;
+  const table = items.find(item => item.id === 'module-1f-table-001');
+  const plan = table?.render3d?.festival;
+  if (!table || !plan) return items;
+  const poses = new Map(plan.seats.map(seat => [seat.id, seat]));
+  return items.map(item => {
+    if (item === table) {
+      const [x,y] = plan.centerMm;
+      return { ...item, position: {...item.position, x:x/120, y:y/90},
+        dimensions: {...item.dimensions, width:plan.diameterMm/10, depth:plan.diameterMm/10},
+        render3d: {...item.render3d!, seatCount:11} };
+    }
+    const pose = poses.get(item.id);
+    if (!pose) return item;
+    const a = pose.angle * Math.PI / 180;
+    return { ...item, floorId:table.floorId, roomId:table.roomId, hidden:false, visible:true,
+      position: {...item.position, x:(pose.x-20*Math.cos(a))/120, y:(pose.y-20*Math.sin(a))/90, rotation:(pose.angle+270)%360},
+      render3d:{...item.render3d!, visibleIn3d:true} };
+  });
 }

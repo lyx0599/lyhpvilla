@@ -1,4 +1,5 @@
 "use client";
+import {diningFurniture} from "@/lib/model-preview";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { ReactNode } from "react";
@@ -2714,14 +2715,20 @@ export function SpacePlanner({ data, initialViewMode = "2d" }: { data: SpaceData
     };
   }, []);
 
+  const [festivalDining, setFestivalDining] = useState(false);
+  const viewingFestival = festivalDining && (!canMutateWorkspace || editorDisplayMode === "presentation");
+  const displayedFurniture = useMemo(()=>diningFurniture(furniture,viewingFestival),[furniture,viewingFestival]);
+  const diningSwitch = (!canMutateWorkspace || editorDisplayMode === "presentation") && (selectedFloorId==="1F" || selectedFloorId==="B2")
+    ? <button type="button" className="rounded-xl border bg-white px-3 py-2 text-xs" aria-pressed={viewingFestival}
+        onClick={()=>setFestivalDining(on=>!on)}>{viewingFestival?"节日 11 席 · 切回日常":"日常 4 席 · 切换节日"}</button> : null;
   const currentFloor = floors.find((floor) => floor.id === selectedFloorId) ?? floors[0];
   const floorPlanVisualSettings = visualSettingsByFloor[selectedFloorId] ?? getDefaultVisualSettings();
   const floorCleanPatches = cleanPatchesByFloor[selectedFloorId] ?? [];
   const unifiedProjectScene = useMemo(() => buildUnifiedSceneGraph({
     structuresByFloor: houseStructuresByFloor,
-    furniture,
+    furniture: displayedFurniture,
     drawingItems
-  }), [drawingItems, furniture, houseStructuresByFloor]);
+  }), [drawingItems, displayedFurniture, houseStructuresByFloor]);
   const currentFloorScene = useMemo(
     () => resolveUnifiedSceneScope(unifiedProjectScene, [selectedFloorId]),
     [selectedFloorId, unifiedProjectScene]
@@ -5868,6 +5875,7 @@ export function SpacePlanner({ data, initialViewMode = "2d" }: { data: SpaceData
             )}
           </header>
 
+          {diningSwitch}
           <section
             className="relative min-h-0 flex-1 overflow-hidden"
             data-mobile-main-view
@@ -5880,7 +5888,7 @@ export function SpacePlanner({ data, initialViewMode = "2d" }: { data: SpaceData
               legacyWalls={floorLegacyWalls}
               furniture={usesUnifiedCourtyard3D ? unifiedCourtyardModel.furniture : floorFurniture}
               drawingItems={usesUnifiedCourtyard3D ? courtyardScene.drawingItems : floorDrawingItems}
-              constructionExportWorkspace={getCurrentWorkspace("manual")}
+              constructionExportWorkspace={{...getCurrentWorkspace("manual"), furniture:displayedFurniture}}
               dimensionVerificationConflictIds={verificationConflictIds}
               semanticObjects={floorSemanticObjects}
               selectedFurnitureId={activeFurniture?.id ?? selectedFurniture?.id ?? ""}
@@ -6129,6 +6137,7 @@ export function SpacePlanner({ data, initialViewMode = "2d" }: { data: SpaceData
             />
           </div>
         <section className="relative flex min-h-0 flex-1 flex-col overflow-hidden">
+          {diningSwitch}
           <WorkspaceTabs tabs={getDrawingWorkspace(activeDrawingWorkspaceId).tabs} activeTabId={activeDrawingWorkspace.activeTabId} onSelect={selectWorkspaceTab} />
           <PlanCanvas
               floor={currentFloor}
@@ -6137,7 +6146,7 @@ export function SpacePlanner({ data, initialViewMode = "2d" }: { data: SpaceData
               legacyWalls={floorLegacyWalls}
               furniture={usesUnifiedCourtyard3D ? unifiedCourtyardModel.furniture : floorFurniture}
               drawingItems={usesUnifiedCourtyard3D ? courtyardScene.drawingItems : floorDrawingItems}
-              constructionExportWorkspace={getCurrentWorkspace("manual")}
+              constructionExportWorkspace={{...getCurrentWorkspace("manual"), furniture:displayedFurniture}}
               dimensionVerificationConflictIds={verificationConflictIds}
               semanticObjects={floorSemanticObjects}
               selectedFurnitureId={selectedFurniture?.id ?? ""}

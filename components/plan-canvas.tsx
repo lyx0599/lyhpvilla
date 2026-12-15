@@ -6678,7 +6678,7 @@ export function PlanCanvas({
                     className={`absolute grid cursor-grab place-items-center rounded-lg bg-transparent p-0 transition hover:scale-105 ${
                       isSelected ? "z-20 outline outline-2 outline-offset-4 outline-blue-500"
                         : isHovered ? "z-10 outline outline-2 outline-offset-3 outline-emerald-600/70"
-                        : item.render3d?.variantId?.startsWith("basement-")
+                        : (item.render3d?.variantId?.startsWith("basement-") || item.render3d?.variantId?.startsWith("salon-"))
                           ? (/毯/.test(item.name) ? "z-[1]" : item.render3d.elevationMm ? "z-[4]" : "z-[3]") : ""
                     }`}
                     style={{

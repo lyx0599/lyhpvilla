@@ -3,9 +3,9 @@
   "parentCommit": "875a948faa307145b82dcda399d587c4f19902ff",
   "parentModelSha256": "16001f8ad88fc22da3ed7343a0002ce3907f1339f45eddf0009f190b767a1c83",
   "parentPublicationSha256": "170a901cfcc92f446d11b562fa3b5098cdd4d502da3e324986096fd4c1a33d00",
-  "modelSha256": "6d94d917a559c9cd3ec44a185df4b91bb98344e79111adabaa324c738820d578",
+  "modelSha256": "b338a34a21709903b65aa7f303e1854618c88d19ac13567c9bbd3fa0eec4e0f8",
   "axisPlanXmm": 6000,
-  "sourceSha256": "c21b5870a9dc4a8ab5a86a457cb6e250931190f2bbf085e6ff5a9da07e138d11",
+  "sourceSha256": "9addcfbd94f54f3954332a28e9f5b15cc3d58bea6ac45ad43a84397b23fb0221",
   "sourceFileCount": 611,
   "fingerprintExclusions": [
     "data/b1-reflow-identity.json",
@@ -21,7 +21,7 @@
     {
       "path": "components/current-furniture-plan-outline.tsx",
       "beforeSha256": "37b3131e8b4349807a58626757431807e6afd70ca3e99842d1ea2548f356a80e",
-      "afterSha256": "39e61551432051894f3f064ab7c8463e90a10770821041114c4f2e76ed827944"
+      "afterSha256": "506cb1172ed544356b7f4a21dd226607d1a8da3920bd9b09433e7b9b0d256901"
     },
     {
       "path": "components/editor/top-navigation.tsx",
@@ -31,7 +31,7 @@
     {
       "path": "components/floor-3d-view.tsx",
       "beforeSha256": "13e9c2e5e588df561e33307689e0e4ec7109a0dc11ebb560084704de41402068",
-      "afterSha256": "b963a753326c6d71839a453cf93ee06929ae0e5c41dc92b884595a0b9832b895"
+      "afterSha256": "0c8c89ea61beb6d43f17fddfbab0e80f796cc12cd9ad689c68977f86bd3ccd16"
     },
     {
       "path": "components/furniture-3d/research-1f-contract.tsx",
@@ -41,17 +41,17 @@
     {
       "path": "components/model-preview.tsx",
       "beforeSha256": "807fef5034c0cd9bf8888e519fba820cb25cea7f1e5d10240990ec59a23198de",
-      "afterSha256": "7e9f3a0594ce07fd775f0ca324089d60272c5dd9809d9366a299a7bbb59ad21f"
+      "afterSha256": "4748c90e3db0c5e5bac8bc55ea9916b94f504b80adaf10a3f52b903e04ea657d"
     },
     {
       "path": "components/plan-canvas.tsx",
       "beforeSha256": "08a239df0c91614a3fa9c5984292418ca194791b26149dab15e139dbb8e1faaf",
-      "afterSha256": "4c05ff0cf31b51f6af1aa3895f5e3b04ad896488e168cea8f51bf8900a085c99"
+      "afterSha256": "98e64229e4a81cf982a0718f27d1c9ef995957e778b6f89f1eecfd40d2a2c35f"
     },
     {
       "path": "components/space-planner.tsx",
       "beforeSha256": "1adfc78fda00137d430a77ed621a6c16e6f4905bd11f093b975e9df0122eb219",
-      "afterSha256": "10ce96f867ebe1eb5baad104f55e87379f48baf39862861d2245c91fec256d5d"
+      "afterSha256": "48653407b2fb71fc2f8adba52c280d1bba3746e1e334bc7825c1bef568318b76"
     },
     {
       "path": "data/b1-reflow-floor.json",
@@ -61,12 +61,12 @@
     {
       "path": "data/b1-reflow-identity.json",
       "beforeSha256": "2c8e11427b7384cc1d07c96430c9a6caf5baf54c51bd66d6624d6fb63ffb75fd",
-      "afterSha256": "fb604831fc480f5c0eac59c8712dbb954602b2b5d7809fae1b1e963a30a87169"
+      "afterSha256": "a37af89e320705a170b00992ee5eb672f4ee0034fc932e3b778578874ff727c5"
     },
     {
       "path": "data/default-workspace.json",
       "beforeSha256": "16001f8ad88fc22da3ed7343a0002ce3907f1339f45eddf0009f190b767a1c83",
-      "afterSha256": "6d94d917a559c9cd3ec44a185df4b91bb98344e79111adabaa324c738820d578"
+      "afterSha256": "b338a34a21709903b65aa7f303e1854618c88d19ac13567c9bbd3fa0eec4e0f8"
     },
     {
       "path": "data/stair-ceiling-apertures.json",
@@ -87,6 +87,11 @@
       "path": "lib/model-inspection-cameras.ts",
       "beforeSha256": "d164d80453e4dce3615ec391666310a534d744925b2f6c7b27dd87fc885c0dd0",
       "afterSha256": "2d86a31d69f5d74a2e2f47fb933351261da5e4e9c8d8e2bb6fe06db835ac1354"
+    },
+    {
+      "path": "lib/model-preview.ts",
+      "beforeSha256": "b45c04756d679331492e67796354dc97f34509336f5a6cd8bc0214fe80b8f177",
+      "afterSha256": "9ec019ecba9faedc505717b3977a2c8a50798ca2a73a01a65d912476ab206106"
     },
     {
       "path": "public/home-walk/app.js",
@@ -361,22 +366,22 @@
     {
       "path": "public/unit02-dimensions/1F.svg",
       "beforeSha256": null,
-      "afterSha256": "1c11427ddd87523e908a130b0757bcf3f2c293c38c766479752dc5f09d7cdd76"
+      "afterSha256": "3f319bc5a097a22c7757920dde075c2e0fa1f87d8b27bae48f649c24a82ec6ca"
     },
     {
       "path": "public/unit02-dimensions/2F.svg",
       "beforeSha256": null,
-      "afterSha256": "eabf093b131805ec7590b27b62b8d718cd6bdb2e3fbb9abe7f92eeba1ccf4c82"
+      "afterSha256": "80961e3764b7db78780ee7822263148d0a5ef7c94faff316dd0716798fc2e9ae"
     },
     {
       "path": "public/unit02-dimensions/B1.svg",
       "beforeSha256": null,
-      "afterSha256": "e0fc3d09b385ebb24dfe72a32fffbb6bbabece10e6ec1a597085a86225ce4f55"
+      "afterSha256": "91ce69218bf318faccb2edc9f4f8c08b8cc7628db0b45974f91a84c2125c421d"
     },
     {
       "path": "public/unit02-dimensions/B2.svg",
       "beforeSha256": null,
-      "afterSha256": "c327184d48ea7df1d972b7e877668e381c6a83c75b39c20cfe2e4e1539179790"
+      "afterSha256": "8c1bfc9733e3920a1b25be5100768d2f94944cffa3ff397407db4712bfbc0e5a"
     },
     {
       "path": "public/unit02-dimensions/index.html",
@@ -441,7 +446,7 @@
     {
       "path": "scripts/check-unit02-dimension-data.mjs",
       "beforeSha256": null,
-      "afterSha256": "4ec1dace94a3b16a946b5050cd0bfe6a16212f08ca9954509350bcaa210146a3"
+      "afterSha256": "0a974125315df809a1937d0de51963d1bb0087e3055e890bbc732da380fd1d90"
     },
     {
       "path": "scripts/generate-unit02-dimensions.mjs",
@@ -461,7 +466,7 @@
     {
       "path": "scripts/unit02-dimensions-release.mjs",
       "beforeSha256": null,
-      "afterSha256": "a7ac83b27e7fb2582b1b8e5531f2518989bd0c2c958389e5659fb7df6b09e1cf"
+      "afterSha256": "1c5dbce750667f4f3ca2ce8ed4cb1a381743aea44cec4f915051fe772f2fc36a"
     },
     {
       "path": "scripts/write-release-manifest.mjs",
@@ -471,7 +476,7 @@
     {
       "path": "types/space.ts",
       "beforeSha256": "c778d384a1ba1b9f270351b6014f2fee7528619e5f6785ecbea1749d1ab9a3c8",
-      "afterSha256": "4b7d4f0a13ebac92cdb1f3418c7d08f648a9bbc680282eb16938d49082bc47cd"
+      "afterSha256": "b240dfeff90b98222ad4f8265fe62c5b912f348b815d4649636ae341bdbbcd1d"
     }
   ],
   "files": [
@@ -481,19 +486,19 @@
     },
     {
       "file": "1F.svg",
-      "sha256": "1c11427ddd87523e908a130b0757bcf3f2c293c38c766479752dc5f09d7cdd76"
+      "sha256": "3f319bc5a097a22c7757920dde075c2e0fa1f87d8b27bae48f649c24a82ec6ca"
     },
     {
       "file": "2F.svg",
-      "sha256": "eabf093b131805ec7590b27b62b8d718cd6bdb2e3fbb9abe7f92eeba1ccf4c82"
+      "sha256": "80961e3764b7db78780ee7822263148d0a5ef7c94faff316dd0716798fc2e9ae"
     },
     {
       "file": "B1.svg",
-      "sha256": "e0fc3d09b385ebb24dfe72a32fffbb6bbabece10e6ec1a597085a86225ce4f55"
+      "sha256": "91ce69218bf318faccb2edc9f4f8c08b8cc7628db0b45974f91a84c2125c421d"
     },
     {
       "file": "B2.svg",
-      "sha256": "c327184d48ea7df1d972b7e877668e381c6a83c75b39c20cfe2e4e1539179790"
+      "sha256": "8c1bfc9733e3920a1b25be5100768d2f94944cffa3ff397407db4712bfbc0e5a"
     }
   ]
 }

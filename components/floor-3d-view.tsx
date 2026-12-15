@@ -1,7 +1,7 @@
 "use client";
 import {SourcePlanAssembly} from "./unit02-source-plan-assembly";
 import {inverseUnit02Structure} from "@/lib/unit02-camera-frame";
-import canonical02Table from "@/data/unit02-canonical-table-states.json";
+
 import {mirrorUnit02Furniture} from "@/lib/unit02-camera-frame";
 import {OneFD003Fit} from "./onef-d003-fit";
 import joint1FFloor from "@/data/joint-1f-exact-floor.json";
@@ -7467,7 +7467,7 @@ function FineVariantFurniture3DGroup(props: FurnitureAssetGroupProps) {
   const persistedOpenAmount = props.item.cabinetInterior?.doorStates && Object.values(props.item.cabinetInterior.doorStates).some(Boolean) ? 1 : 0;
   const content = (
     <FurnitureFamily3D
-      item={{...mirrorUnit02Furniture(reflowItem),...(reflowItem.id==="module-1f-table-001"?{position:(reflowQuery.get("dining")==="expanded"?canonical02Table.expanded:canonical02Table.closed).position,render3d:reflowQuery.get("dining")==="expanded" ? canonical02Table.expanded.render3d as unknown as Furniture["render3d"] : reflowItem.render3d}:{})}}
+      item={mirrorUnit02Furniture(reflowItem)}
       asset={props.resolvedAsset}
       width={metrics.width}
       depth={metrics.depth}
@@ -9201,12 +9201,12 @@ function B2R7ChairOutline(props:FurnitureAssetGroupProps){
 function B2BoundParts(props:FurnitureAssetGroupProps){const m=useFineAssetMetrics(props);return <SelectableFurnitureGroup props={props} position={m.position} groupY={m.groupY} rotation={m.rotation}><B2WestParts id={props.item.id} height={m.height}/></SelectableFurnitureGroup>;}
 // Use the registered 02 positions directly. Legacy pieces with the same IDs
 // were authored in a different coordinate system and must not supply geometry.
-function BasementFurniture(props: FurnitureAssetGroupProps) {
+function RegisteredFurniture(props: FurnitureAssetGroupProps) {
   const {item,structure}=props;
   const {x,z}=getFurnitureScenePosition(item,structure);
   const {width,depth,height}=item.dimensions;
   const w=width/100,d=depth/100,h=height/100;
-  const kind=item.render3d?.variantId?.slice("basement-".length);
+  const kind=item.render3d?.variantId?.split("-")[1] ?? "";
   const walnut="#73513f", dark="#3e332c", stone="#d5ccbc", linen="#dbcfb9";
   const c=item.color;
   const parts:ReactNode[]=[];
@@ -9220,7 +9220,61 @@ function BasementFurniture(props: FurnitureAssetGroupProps) {
   function legs(y:number){
     for(const a of [-1,1]) for(const b of [-1,1])box(.042,y,.042,a*w*.405,y/2,b*d*.38,walnut);
   }
-  if(kind==="rug"||kind==="step"||kind==="stone"||kind==="tv"){
+  if(kind==="table" && item.floorId==="1F"){
+    // The turntable seam only illustrates the flush insert. Its drive is unspecified.
+    disc(.61,.045,.61,.0225,dark);
+    disc(.435,h-.09,.435,(h-.09)/2+.045,walnut);
+    disc(w-.05,.02,d-.05,h-.052,dark);
+    disc(w,.045,d,h-.0225,c);
+    parts.push(<mesh key="flush-seam" rotation={[-Math.PI/2,0,0]} position={[0,h+.0004,0]}>
+      <ringGeometry args={[.273,.276,96]}/><meshStandardMaterial color="#514337"/>
+    </mesh>);
+  }else if(kind==="lounge"){
+    disc(w*.73,.115,d*.74,.0575,dark);
+    box(w-.03,.245,d-.015,0,.2125,0,c,.113);
+    box(w-.165,.149,d-.16,0,.359,.08,c,.07);
+    box(w-.066,.471,.196,0,h-.2355,-d/2+.098,c,.095);
+    box(w-.19,.332,.184,0,.555,-d/2+.205,c,.085);
+    for(const sign of [-1,1])box(.116,.359,d-.083,sign*(w-.116)/2,.418,-.004,c,.057);
+  }else if(kind==="tea"){
+    disc(w,.04,d,h-.02,c);
+    disc(.244,h-.04,.244,(h-.04)/2,"#8c7861");
+  }else if(kind==="lamp"){
+    disc(.25,.029,.25,.0145,c);
+    disc(.024,h-.12,.024,(h-.12)/2,c);
+    parts.push(<RoundedBoxMesh key="arm" args={[.29,.023,.024]} position={[-.112,h-.133,-.087]} rotation={[0,-.66,0]} color={c} radius={.008}/>);
+    disc(.15,.21,.15,h-.105,"#b78f62",-.225,-.175);
+  }else if(kind==="tv" && item.floorId==="1F"){
+    box(.78,.045,d,0,.073,0,dark,.016);
+    for(const x of [-.32,.32])for(const z of [-.21,.21])disc(.05,.052,.05,.026,dark,x,z);
+    box(.089,1.11,.064,0,.605,-.051,c);
+    box(w,.83,.045,0,h-.415,0,c,.014);
+    box(w-.025,.802,.006,0,h-.415,.024,"#182023");
+  }else if(["entry","coat","oven","bar","upper"].includes(kind)){
+    const brass="#b39772", smoke="#4c4541",base=kind==="upper"?0:.08;
+    const count=kind==="entry"||kind==="oven"?1:kind==="coat"?2:4;
+    const span=w/count;
+    if(base)box(w-.04,base,d-.08,0,base/2,-.025,dark);
+    box(w,h-base,d-.04,0,(base+h)/2,-.02,c);
+    if(kind==="bar")box(w,.026,d,0,h-.013,0,"#a29789");
+    for(let i=0;i<count;i++){
+      const x=span*(i+.5)-w/2;
+      if(kind==="upper"){
+        box(span-.006,h,.03,x,h/2,d/2-.021,dark);
+        box(span-.035,h-.045,.009,x,h/2,d/2-.0045,smoke);
+        box(span-.04,.009,.01,x,.03,d/2-.005,brass);
+      }else if(kind==="oven"||kind==="entry"){
+        const mid=kind==="oven"?1.22:1.19;
+        box(w-.005,mid-.3,.035,0,(mid-.3)/2+base,d/2-.02,c);
+        box(w-.005,h-mid-.26,.035,0,(h+mid+.26)/2,d/2-.02,c);
+        box(w-.02,.47,.037,0,mid+.02,d/2-.02,kind==="oven"?"#252622":walnut);
+        box(w-.09,.014,.02,0,mid+.184,d/2-.01,brass);
+      }else{
+        box(span-.005,h-base-.03,.039,x,(h+base-.03)/2,d/2-.02,c);
+        if(kind==="coat")box(.012,.62,.012,x+(i===0?1:-1)*(span/2-.04),1.125,d/2-.006,brass);
+      }
+    }
+  }else if(kind==="rug"||kind==="step"||kind==="stone"||kind==="tv"){
     box(w,h,d,0,h/2,0,kind==="tv"?"#252829":c,.014);
   }else if(kind==="ovalRug"){
     disc(w,h,d,h/2,c);
@@ -9248,7 +9302,8 @@ function BasementFurniture(props: FurnitureAssetGroupProps) {
     box(w,.08,d,0,seat-.04,0,kind==="chair"?linen:c,.028);
     if(kind==="chair"){
       for(const a of [-1,1])box(.036,h-seat,.04,a*w*.43,(h+seat)/2,-d/2+.025,walnut);
-      box(w,.185,.05,0,h-.0925,-d/2+.025,walnut,.023);
+      box(w,.195,.06,0,h-.0975,-d/2+.03,walnut,.026);
+      box(w-.036,.168,.035,0,h-.1,-d/2+.072,linen,.015);
     }
   }else if(kind==="round"){
     disc(w,.035,d,h-.0175,walnut);
@@ -9312,9 +9367,9 @@ function BasementFurniture(props: FurnitureAssetGroupProps) {
 }
 
 function ResolvedFurnitureAsset(props: ResolvedFurnitureAssetProps) {
-  if(props.item.render3d?.variantId?.startsWith("basement-")){
+  if(props.item.render3d?.variantId?.startsWith("basement-")||props.item.render3d?.variantId?.startsWith("salon-")){
     if(!resolveVisibility(props.item).visible3d)return null;
-    return <BasementFurniture {...props} resolvedAsset={resolve3DAsset(props.item)}/>;
+    return <RegisteredFurniture {...props} resolvedAsset={resolve3DAsset(props.item)}/>;
   }
   if(props.item.id==='furn-b1-laundry-washer-001')return <B1LayoutWasher/>;
   if(props.item.id==='furn-b1-laundry-cleaning-cabinet-001')return <B1LayoutCleaning/>;
@@ -11707,7 +11762,7 @@ function Floor3DScene({
     <PbrQualityProvider quality={pbrQuality} device={pbrDevice} maxTextureSize={staticPreview ? (balancedQuality ? 512 : 1024) : undefined} includeHeightMap={staticPreview ? false : undefined}>
       <ScenePerformanceMonitor mode={presentationMode ? "presentation" : "edit"} interactionActive={cameraInteractionActive} />
       <DesignEvidenceAudit renderedSceneInputs={{houseStructure,furniture,stairSystems,stairLandings,stairOpenings}}/><NativeStairSection cutPlanYMm={(()=>{const sys=stairSystems.find(x=>x.upperFloorId===houseStructure.floorId);if(!sys)return undefined;return houseStructuresByFloor[sys.lowerFloorId]?.stairs.find(x=>x.id===sys.lowerFlightId)?.start.y;})()}/>{houseStructure.floorId==='B1'&&<B1ReflowActor/>}
-      {houseStructure.floorId==='1F'&&<R15Proxies furniture={furniture}/>} 
+      {houseStructure.floorId==='1F'&&!furniture.some(f=>f.render3d?.variantId==='salon-table')&&<R15Proxies furniture={furniture}/>}
       {houseStructure.floorId==='B2'&&!houseStructure.basementPlan&&!hasB2SpaceFurniture('furn-b2-study-handwash-001')&&<B2WestPeople/>}
       {houseStructure.floorId==='B2'&&!houseStructure.basementPlan&&!hasB2SpaceFurniture('furn-b2-study-handwash-001')&&<B2FullDesignLayer/>}
       {houseStructure.floorId==='B2'&&!houseStructure.basementPlan&&<Area6623Roof/>}

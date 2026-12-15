@@ -447,7 +447,12 @@ export type Render3DMeta = {
   /** Optional soft furnishing underlay generated as part of a bed asset. */
   showRug?: boolean;
   /** Number of chairs generated around a procedural dining/slab table. */
-  seatCount?: 2 | 4 | 6 | 8;
+  seatCount?: 2 | 4 | 6 | 8 | 11;
+  festival?: {
+    centerMm: [number, number];
+    diameterMm: number;
+    seats: Array<{id:string; x:number; y:number; angle:number}>;
+  };
   kitchenVisual?: KitchenVisualConfig;
   cabinetVisual?: CabinetVisualConfig;
   bedVisual?: BedVisualConfig;

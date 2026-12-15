@@ -18,7 +18,7 @@ const archiveHash='170a901cfcc92f446d11b562fa3b5098cdd4d502da3e324986096fd4c1a33
 const modelPath='data/default-workspace.json';
 const plans='public/unit02-dimensions/';
 const levels=['B2','B1','1F','2F','YARD'];
-const protectedModelHash='7cc94e129ad45c7035205a7634ea32f4252f442ef1b7ec389dd58be20b183cab';
+const protectedModelHash='52fda740a747aa1632ee4267c4b439ffe65f4b73f934adb28c309b7c2bf432b3';
 export const sha=bytes=>createHash('sha256').update(bytes).digest('hex');
 const digest=data=>sha(JSON.stringify(data));
 const stable=value=>JSON.stringify(value,(_k,v)=>v&&typeof v==='object'&&!Array.isArray(v)
@@ -84,8 +84,8 @@ function validateParent(current,changes){
 }
 function checkModel(m){
   assert.equal(m.defaultWorkspaceRevision,revision);
-  assert.equal(m.furniture.length,141);
-  assert.equal(new Set(m.furniture.map(f=>f.id)).size,141);
+  assert.equal(m.furniture.length,151);
+  assert.equal(new Set(m.furniture.map(f=>f.id)).size,151);
   assert.ok(m.furniture.every(f=>f.position.flipX===true),'Missing 02 furniture reflection');
   assert.equal(immutableModel(m),protectedModelHash,
     'Reviewed inventory, basement, yard, stair or reference data changed');
@@ -98,7 +98,9 @@ function checkModel(m){
   }
   const table=visible.find(f=>f.id==='module-1f-table-001');
   assert.equal(table.render3d.seatCount,4);
-  assert.deepEqual(table.render3d.authoredSeatLayoutsMm.daily.map(c=>c.id),['R1','R2','R4','R5']);
+  assert.deepEqual(table.render3d.festival.centerMm,[5100,5900]);
+  assert.equal(table.render3d.festival.diameterMm,1800);
+  assert.equal(visible.filter(f=>f.render3d.variantId==='salon-chair').length,4);
   assert.equal(visible.filter(f=>f.floorId==='B2'&&f.render3d.variantId==='basement-chair').length,5);
   const mirror=json('data/unit02-mirror.json');
   assert.ok(mirror.enabled && mirror.axisPlanXmm===6000 && mirror.targetFrame==='unit02-world');
