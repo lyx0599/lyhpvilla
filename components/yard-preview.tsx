@@ -14,8 +14,8 @@ const canonicalDataSha = "8790920b120e37b5fdd7515479caf1c28e478bd78823621434b14a
 
 const yardTopFive = [
   { id: "view-yard-all", label: "全院总览", detail: "南北院与 1F 建筑接口" },
-  { id: "view-yard-north", label: "北院厨房 / 储物", detail: "户外厨房、储物与花境" },
-  { id: "view-yard-entry", label: "北院入户", detail: "院门、围栏与通行动线" },
+  { id: "view-yard-north", label: "北院观景", detail: "北窗花带与喷泉预留" },
+  { id: "view-yard-entry", label: "北院入户", detail: "东侧室外入口待核" },
   { id: "view-yard-south-living", label: "南院休闲", detail: "休闲平台、遮阳与植被层次" },
   { id: "view-yard-south", label: "南院洗衣 / 宠物", detail: "洗衣、晾晒、宠物与维护带" }
 ] as const;
@@ -142,7 +142,7 @@ export function YardPreview() {
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-[0.24em] text-[#c7d2bd]">LYHP / YARD PREVIEW</p>
             <h1 className="mt-2 text-3xl font-medium tracking-[-0.03em]">院子实时预览</h1>
-          <p className="mt-2 max-w-2xl text-sm leading-6 text-white/65">当前统一庭院真值：真实南北院边界、铺装、绿化、户外家具、围栏与 1F 建筑关系。此页只读，不改写工作区。</p>
+          <p className="mt-2 max-w-2xl text-sm leading-6 text-white/65">南北院与一楼 · 布置讨论稿，院界与高差待实测。</p>
           <div className="mt-3 inline-flex flex-wrap gap-2 text-[10px] font-bold"><span className="rounded-full bg-emerald-300 px-3 py-1.5 text-emerald-950">CANONICAL · 非旧快照</span><span className="rounded-full border border-white/20 px-3 py-1.5 text-white/60">{canonicalRevision}</span></div>
           <div className="mt-3 flex max-w-3xl flex-wrap gap-1.5 text-[10px] font-black tracking-[0.08em]" data-testid="yard-runtime-status-strip" aria-label="YARD 沟通与施工边界状态"><span className="rounded-full bg-rose-300 px-2.5 py-1 text-rose-950">P0</span><span className="rounded-full bg-white/15 px-2.5 py-1 text-white/85">REFERENCE</span><span className="rounded-full bg-amber-200 px-2.5 py-1 text-amber-950">ESTIMATED</span><span className="rounded-full bg-white/15 px-2.5 py-1 text-white/85">UNKNOWN</span><span className="rounded-full bg-rose-200 px-2.5 py-1 text-rose-950">BLOCKED</span><span className="rounded-full border border-white/30 px-2.5 py-1 text-white/90">NOT FOR CONSTRUCTION</span></div>
           </div>
@@ -216,13 +216,13 @@ export function YardPreview() {
         <div className="order-[4] grid gap-4 md:grid-cols-2 lg:order-4">
           <article className="rounded-3xl border border-[#d4ddd0] bg-[#f7f8f3] p-5">
             <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#71826b]">North yard / 入户</p>
-            <h2 className="mt-2 text-xl font-semibold">北院保持迎宾与户外厨房</h2>
-            <p className="mt-2 text-sm leading-6 text-[#647063]">当前边界、户外厨房平台、工具区防滑石板、喜阴花境、院门和 1F 入户关系均来自统一数据；后续只做复尺、标高与设备深化。</p>
+            <h2 className="mt-2 text-xl font-semibold">北院窗景与东侧设备预留</h2>
+            <p className="mt-2 text-sm leading-6 text-[#647063]">北窗外布置种植带，预留小喷泉与检修通道，设备位置和入口待复尺。</p>
           </article>
           <article className="rounded-3xl border border-[#d4ddd0] bg-[#f7f8f3] p-5">
             <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#71826b]">South yard / 生活</p>
-            <h2 className="mt-2 text-xl font-semibold">南院保持休闲、洗衣与宠物分区</h2>
-            <p className="mt-2 text-sm leading-6 text-[#647063]">当前休闲平台、洗衣平台、晾晒区、直线步道、菜园和宠物洗脚区不合并为单一花园；后续按排水、遮阳和维护顺序深化。</p>
+            <h2 className="mt-2 text-xl font-semibold">南院四人餐桌与草坪</h2>
+            <p className="mt-2 text-sm leading-6 text-[#647063]">东侧布置备餐、炉具停放与洗晒，西侧留草坪。庭院家具、遮阳伞与植物均为试排。</p>
           </article>
         </div>
         <aside className="order-[6] rounded-3xl border border-amber-200 bg-amber-50/80 p-5 text-sm leading-6 text-amber-950 lg:order-5" data-testid="yard-construction-unknowns">

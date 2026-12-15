@@ -3531,6 +3531,14 @@ function OutdoorSurfaceMesh({
   onHover: (id: string) => void;
   onClearHover: (id: string) => void;
 }) {
+  if(surface.id.startsWith("OS-GARDEN-")){
+    const style=outdoorSurfaceStyle(surface);
+    const key=surface.id.split("-").at(-1);
+    const color=({NET:"#c4b9a7",STRIP:"#aaa59e",RESERVE:"#76989a",SERVICE:"#a99f91",TURN:"#d2c9b9",PATH:"#d2c9b9"} as Record<string,string>)[key??""]??style.color;
+    const y=key==="NET"||key==="STRIP"?.031:key==="RESERVE"?.043:.04;
+    return <PolygonSurfaceMesh id={surface.id} points={surface.polygon} structure={structure} y={y} color={color}
+      roughness={.93} onSelect={onSelect} onHover={onHover} onClearHover={onClearHover}/>;
+  }
   const style = outdoorSurfaceStyle(surface);
   const useUnifiedHardscape = !["pebble", "gravel", "grass", "shrub", "soil"].includes(surface.material) && surface.surfaceType !== "planting";
   return (
@@ -3586,6 +3594,16 @@ function FenceMeshSourceFrame({
   const handleSelect = (event: ThreeEvent<MouseEvent>) => { event.stopPropagation(); onSelect(fence.id); };
   const handleHover = (event: ThreeEvent<PointerEvent>) => { event.stopPropagation(); onHover(fence.id); };
   const handleClearHover = (event: ThreeEvent<PointerEvent>) => { event.stopPropagation(); onClearHover(fence.id); };
+  if(fence.material==="hedge"){
+    const h=fence.height*MM_TO_M,n=Math.max(1,Math.ceil(metrics.length/.36));
+    return <group position={[metrics.midpoint.x,.032,metrics.midpoint.z]} rotation={[0,metrics.rotationY,0]}
+      onClick={handleSelect} onPointerOver={handleHover} onPointerOut={handleClearHover}>
+      <RoundedBoxMesh args={[metrics.length,h-.115,thickness-.018]} position={[0,(h-.115)/2,0]} color={selected?"#416998":"#536849"} radius={.07} roughness={1}/>
+      {Array.from({length:n},(_,i)=><mesh key={i} position={[(i+.5-n/2)*metrics.length/n,h-.19,0]} scale={[metrics.length/n*.5,.19-(i%3)*.012,thickness*.5]} castShadow receiveShadow>
+        <icosahedronGeometry args={[1,1]}/><meshStandardMaterial color={i%3===0?"#607854":"#647c59"} roughness={1} flatShading/>
+      </mesh>)}
+    </group>;
+  }
   return (
     <group
       position={[metrics.midpoint.x, 0, metrics.midpoint.z]}
@@ -9220,7 +9238,62 @@ function RegisteredFurniture(props: FurnitureAssetGroupProps) {
   function legs(y:number){
     for(const a of [-1,1]) for(const b of [-1,1])box(.042,y,.042,a*w*.405,y/2,b*d*.38,walnut);
   }
-  if(kind==="table" && item.floorId==="1F"){
+  function foliage(u:number,y:number,v:number,r:number,color:string,height=r){
+    parts.push(<mesh key={parts.length} position={[u,y,v]} scale={[r,height,r]} castShadow receiveShadow>
+      <icosahedronGeometry args={[1,1]}/><meshStandardMaterial color={color} roughness={.91} flatShading/>
+    </mesh>);
+  }
+  if(kind==="pot"||kind==="herbs"||kind==="divider"||kind==="foliage"){
+    const base=kind==="foliage"?0:kind==="divider"?.28:h*.45;
+    if(kind==="pot")disc(w*.65,base,d*.65,base/2,"#9d7760");
+    else if(base)box(w,base,d,0,base/2,0,"#a37c5c",.018);
+    if(kind==="divider")box(w-.01,h,.04,0,h/2,-.097,"#82674c");
+    const n=kind==="divider"?5:kind==="herbs"?3:1;
+    const r=Math.min(w/n,d)*.47;
+    for(let i=0;i<n;i++){
+      const u=(i-(n-1)/2)*w/n;
+      foliage(u,(base+h)/2,0,r,c,(h-base)/2);
+      if(kind==="pot"){
+        for(let j=0;j<9;j++){
+          const a=j*2.4;
+          const x=u+Math.cos(a)*r*.65,z=Math.sin(a)*r*.65;
+          foliage(x,base+(h-base)*(.39+.10*(j%4)),z,r*.39,j%2?"#708153":"#64784e");
+          foliage(x*1.22,base+(h-base)*(.6+.09*(j%4)),z*1.22,.033,item.id.includes("camellia")?"#edafb1":"#444f76");
+        }
+      }
+    }
+  }else if(kind==="water"){
+    disc(w,h,d,h/2,"#b6b2a6");disc(w-.02,.003,d-.02,h,"#89b3bf");
+  }else if(kind==="canopy"){
+    disc(.5,.065,.5,.0325,dark);
+    disc(.045,h,.045,h/2,walnut);
+    parts.push(<mesh key="shade" position={[0,h-.24,0]} castShadow receiveShadow>
+      <coneGeometry args={[w/2,.48,12]}/><meshStandardMaterial color={c} roughness={.87} flatShading/>
+    </mesh>);
+  }else if(kind==="wash"||kind==="prep"||kind==="tools"){
+    const sign=kind==="tools"?1:-1;
+    box(w-.032,h-.065,d-.01,-sign*.016,(h-.04)/2,0,walnut);
+    box(w,.04,d,0,h-.02,0,stone,.01);
+    const edges=kind==="wash"?[0,.8,1.6,2.4]:kind==="prep"?[0,.6,1.2,1.8,2.4]:[0,.5,1];
+    edges.slice(1).forEach((end,i)=>box(.032,h-.08,end-edges[i]-.009,sign*(w/2-.016),h/2,(end+edges[i]-d)/2,c));
+    if(sign<0){
+      const z=kind==="wash"?-.825:-.9,len=kind==="wash"?.53:.48;
+      box(.52,.005,len,-.005,h,z,"#adaea6",.002);
+      box(.46,.006,len-.055,-.005,h+.004,z,"#686f6b",.002);
+      disc(.03,.29,.03,h+.145,"#595854",.308,z);
+      box(.19,.03,.03,.222,h+.275,z,"#595854");
+    }
+  }else if(kind==="rack"){
+    for(const a of [-1,1]){
+      for(const b of [-1,1])box(.025,h,.025,a*.24,h/2,b*.85,dark);
+      box(.024,.024,d,a*.24,h-.012,0,dark);
+      box(w,.025,.045,0,.022,a*.85,dark);
+    }
+    for(let i=-6;i<=6;i++)box(w,.02,.021,0,h-.012,i*.17,stone);
+  }else if(kind==="grill"){
+    legs(h*.55);box(w,h*.45,d,0,h*.775,0,c,.045);
+    box(w+.002,.02,d,0,h*.75,0,"#999992");
+  }else if(kind==="table" && item.floorId==="1F"){
     // The turntable seam only illustrates the flush insert. Its drive is unspecified.
     disc(.61,.045,.61,.0225,dark);
     disc(.435,h-.09,.435,(h-.09)/2+.045,walnut);
@@ -9367,7 +9440,7 @@ function RegisteredFurniture(props: FurnitureAssetGroupProps) {
 }
 
 function ResolvedFurnitureAsset(props: ResolvedFurnitureAssetProps) {
-  if(props.item.render3d?.variantId?.startsWith("basement-")||props.item.render3d?.variantId?.startsWith("salon-")){
+  if(props.item.render3d?.variantId?.startsWith("garden-")||props.item.render3d?.variantId?.startsWith("basement-")||props.item.render3d?.variantId?.startsWith("salon-")){
     if(!resolveVisibility(props.item).visible3d)return null;
     return <RegisteredFurniture {...props} resolvedAsset={resolve3DAsset(props.item)}/>;
   }

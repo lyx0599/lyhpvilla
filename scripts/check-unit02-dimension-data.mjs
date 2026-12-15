@@ -46,3 +46,24 @@ for(const [inventory,n,y,width] of [[everyday,4,5650,135],[party,11,5900,180]]){
   }
 }
 assert.deepEqual(m.drawingItems.find(i=>i.id==='L-1F-V1-33').positionMm,{x:5100,y:5650});
+
+// One registered site with net courts separate from the two indicative facade strips.
+const garden=m.houseStructuresByFloor.YARD;
+const courtItems=everyday.filter(f=>f.floorId==='YARD');
+assert.equal(courtItems.length,27);
+assert.ok(courtItems.every(f=>f.render3d.variantId.startsWith('garden-')));
+assert.equal(courtItems.filter(f=>f.render3d.variantId==='garden-chair').length,4);
+assert.equal(garden.fences.length,7);
+assert.ok(garden.fences.every(f=>f.material==='hedge'&&f.height===1800&&f.thickness===400));
+assert.deepEqual(garden.outdoors.map(o=>o.polygon),m.houseStructuresByFloor['1F'].outdoors.map(o=>o.polygon));
+assert.deepEqual(garden.outdoors.map(o=>Math.round(o.area/10000)),[1413,6001]);
+assert.equal(Math.round(garden.outdoorSurfaces.find(s=>s.id==='OS-GARDEN-SOUTH-LAWN').area),12822500);
+assert.equal(garden.skylights.length,5);
+for(const f of courtItems){
+  const o=garden.outdoors.find(o=>o.id===f.roomId);
+  const x=f.position.x*120,y=f.position.y*90;
+  const w=f.dimensions.width*5,d=f.dimensions.depth*5;
+  assert.ok(x-w>=o.polygon[0].x&&x+w<=o.polygon[2].x&&y-d>=o.polygon[0].y&&y+d<=o.polygon[2].y,f.id);
+  if(o.id.includes('NORTH'))assert.ok(x+w<=o.polygon[0].x+4550,f.id);
+  for(const well of garden.skylights)assert.ok(Math.abs(x-well.center.x)>=w+well.width/2||Math.abs(y-well.center.y)>=d+well.depth/2,f.id);
+}

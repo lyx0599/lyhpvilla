@@ -18,7 +18,7 @@ const archiveHash='170a901cfcc92f446d11b562fa3b5098cdd4d502da3e324986096fd4c1a33
 const modelPath='data/default-workspace.json';
 const plans='public/unit02-dimensions/';
 const levels=['B2','B1','1F','2F','YARD'];
-const protectedModelHash='52fda740a747aa1632ee4267c4b439ffe65f4b73f934adb28c309b7c2bf432b3';
+const protectedModelHash='cadba653199a3d1d4d0d4284f55248a45f5e83e7e8eae1b9837244648969aa88';
 export const sha=bytes=>createHash('sha256').update(bytes).digest('hex');
 const digest=data=>sha(JSON.stringify(data));
 const stable=value=>JSON.stringify(value,(_k,v)=>v&&typeof v==='object'&&!Array.isArray(v)
@@ -84,8 +84,8 @@ function validateParent(current,changes){
 }
 function checkModel(m){
   assert.equal(m.defaultWorkspaceRevision,revision);
-  assert.equal(m.furniture.length,151);
-  assert.equal(new Set(m.furniture.map(f=>f.id)).size,151);
+  assert.equal(m.furniture.length,160);
+  assert.equal(new Set(m.furniture.map(f=>f.id)).size,160);
   assert.ok(m.furniture.every(f=>f.position.flipX===true),'Missing 02 furniture reflection');
   assert.equal(immutableModel(m),protectedModelHash,
     'Reviewed inventory, basement, yard, stair or reference data changed');

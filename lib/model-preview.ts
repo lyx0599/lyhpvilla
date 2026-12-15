@@ -11,7 +11,7 @@ export const modelPreviewLabels: Record<FloorId, { title: string; subtitle: stri
   B1: { title: "B1 实时预览", subtitle: "阅读、家政房与洗衣" },
   "1F": { title: "1F 实时预览", subtitle: "客餐厅、厨房与日常生活" },
   "2F": { title: "2F 实时预览", subtitle: "卧室、衣帽间与卫浴" },
-  YARD: { title: "院子实时预览", subtitle: "南院生活 · 北院烧烤" }
+  YARD: { title: "院子实时预览", subtitle: "南院餐叙 · 北院观景（试排）" }
 };
 
 export function resolveModelPreviewFloor(value: string | null): FloorId {
@@ -34,8 +34,8 @@ export function modelPreviewCameraLabel(view: FixedCameraView) {
   if (view.floor === "YARD") {
     const labels: Record<string, string> = {
       "view-yard-all": "南北院与房屋关系",
-      "view-yard-north": "北院烧烤与操作区",
-      "view-yard-entry": "室内通往北院",
+      "view-yard-north": "北院种植与设备预留",
+      "view-yard-entry": "北院东侧室外绕入",
       "view-yard-south": "南院生活与服务区",
       "view-yard-south-living": "南院休闲区"
     };
