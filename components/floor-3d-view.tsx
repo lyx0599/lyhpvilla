@@ -11302,11 +11302,11 @@ function VillaOverviewLayer({
         if (!structure) return null;
         const elevation = VILLA_FLOOR_ELEVATION_M[floorId] ?? 0;
         const floorFurniture = furniture.filter((item) => item.floorId === floorId);
-        const floorLights = drawingItems.filter((item) => item.floorId === floorId && item.category === "light");
+        const floorLights = drawingItems.filter((item) => item.floorId === floorId && item.category === "light" && !("hidden" in item && item.hidden === true) && !("visible" in item && item.visible === false));
         const floorStairOpenings = stairOpenings.filter((opening) => opening.floorId === floorId);
         return (
           <group key={floorId} position={[0, elevation, 0]}>
-            {structure.outdoors.filter((outdoor) => resolveVisibility(outdoor).visible3d).map((outdoor) => (
+            {structure.outdoors.filter((outdoor) => resolveVisibility(outdoor).visible3d && !(floorId==="1F" && structuresByFloor.YARD?.outdoors.length && outdoor.id.startsWith("OD-1F-"))).map((outdoor) => (
               <group key={outdoor.id}>
                 <OutdoorGroundMesh outdoor={outdoor} structure={structure} onSelect={onSelectStructure} onHover={onHoverObject} onClearHover={onClearHoverObject} />
                 {floorId === "YARD" && <PolygonSurfaceMesh id={outdoor.id} points={outdoor.polygon} structure={structure} y={0.086} color="#65a30d" roughness={0.78} opacity={0.045} onSelect={() => onEnterRoom(floorId, outdoor.id)} onHover={onHoverObject} onClearHover={onClearHoverObject} />}
@@ -11314,6 +11314,10 @@ function VillaOverviewLayer({
             ))}
             {structure.outdoorSurfaces.filter((surface) => resolveVisibility(surface).visible3d).map((surface) => (
               <OutdoorSurfaceMesh key={surface.id} surface={surface} structure={structure} onSelect={onSelectStructure} onHover={onHoverObject} onClearHover={onClearHoverObject} />
+            ))}
+            {floorId === "YARD" && structure.fences.filter(fence => resolveVisibility(fence).visible3d).map(fence => (
+              <FenceMesh key={fence.id} fence={fence} structure={structure} selected={selectedObjectId === fence.id}
+                onSelect={onSelectStructure} onHover={onHoverObject} onClearHover={onClearHoverObject} />
             ))}
             {structure.rooms.filter((room) => resolveVisibility(room).visible3d).map((room, index) => (
               <group key={room.id}>

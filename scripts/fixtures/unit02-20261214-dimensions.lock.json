@@ -5,7 +5,7 @@
   "parentPublicationSha256": "170a901cfcc92f446d11b562fa3b5098cdd4d502da3e324986096fd4c1a33d00",
   "modelSha256": "b90e7d5a2d5b00c27d44bcdf3d9e2ab32e2721e47e6bb2db4cb9a7b14de87c78",
   "axisPlanXmm": 6000,
-  "sourceSha256": "afda2120505f514babf2f54ee3a90fa82327c5143596fb894f6fc4bcc72538d6",
+  "sourceSha256": "0a1d3d96f3364e0bb3b4129b4082413ca0bf01e6be8e408a7dbf70ad397ab1b1",
   "sourceFileCount": 611,
   "fingerprintExclusions": [
     "data/b1-reflow-identity.json",
@@ -31,7 +31,7 @@
     {
       "path": "components/floor-3d-view.tsx",
       "beforeSha256": "13e9c2e5e588df561e33307689e0e4ec7109a0dc11ebb560084704de41402068",
-      "afterSha256": "ceefe69e9f59509b9f8f03561209ab49d2bbdbf659a0f8ee3e3fcbae1617c09c"
+      "afterSha256": "69ab33ea9e06e3c95fb95a5bf8f7022be55b644a72b426422f0aa9f8fa3a662f"
     },
     {
       "path": "components/furniture-3d/research-1f-contract.tsx",
@@ -66,7 +66,7 @@
     {
       "path": "data/b1-reflow-identity.json",
       "beforeSha256": "2c8e11427b7384cc1d07c96430c9a6caf5baf54c51bd66d6624d6fb63ffb75fd",
-      "afterSha256": "9ca2ead06b66909c1a634324ba771482091490df93ad678bc12fe495d6b48726"
+      "afterSha256": "a28df46cdc6cee37744254e258f830dc0232eb13729d9fa6597a5df7c3152e73"
     },
     {
       "path": "data/default-workspace.json",
