@@ -9369,6 +9369,41 @@ function RegisteredFurniture(props: FurnitureAssetGroupProps) {
       <cylinderGeometry args={[1,1,h-.33,32,1,true,1.31,3.66]}/><meshStandardMaterial color={c} side={THREE.DoubleSide}/>
     </mesh>);
     for(let i=-9;i<=9;i++)disc(.113,h-.33,.113,(h+.33)/2,c,(w/2-.057)*Math.sin(i*.2),-(d/2-.057)*Math.cos(i*.2));
+  }else if(item.id==="furn-b2-entry-seat-1214"){
+    // Facing the screen, +X is the wardrobe side. One stone pedestal and a folded bronze support.
+    const bronze="#896545";
+    disc(.144,.342,.144,.171,"#d1bda0",-.254);
+    box(.024,.348,.285,.338,.174,0,bronze);
+    box(.087,.013,.285,.3065,.0065,0,bronze);
+    box(w,.022,d,0,.353,0,bronze);
+    box(.506,.016,.26,.072,.119,0,bronze);
+    box(w-.008,h-.364,d-.008,0,(h+.364)/2,0,c,.036);
+  }else if(item.id==="furn-b2-entry-slim-foyer-cabinet-001"){
+    // The north 600 mm returns behind the closed wardrobe. The niche stays inside the screen.
+    box(w,h,.055,0,h/2,-.0325,"#624532");
+    box(.085,h,.065,-.8375,h/2,.0275,"#674733",.03);
+    box(w-.085,.81,.065,.0425,.405,.0275,c);
+    box(w-.085,h-.98,.065,.0425,(h+.98)/2,.0275,c);
+    box(.625,.17,.065,-.4825,.895,.0275,c);
+    box(.72,.17,.065,.52,.895,.0275,c);
+    box(.33,.17,.013,-.005,.895,.001,"#b8a080");
+    box(.329,.008,.046,-.005,.814,.034,"#967453");
+    box(.052,.82,.01,-.625,1.37,.045,"#ffe3b1");
+    box(.016,.86,.01,-.625,1.37,.055,"#845c39");
+  }else if(item.id==="furn-b2-entry-left-wall-foyer-001"){
+    box(w,h,.025,0,h/2,-.2875,walnut);
+    for(const x of [-.594,.594])box(.022,h,.545,x,h/2,-.002,walnut);
+    for(const y of [.012,.44,1.88,h-.012])box(w,.024,.525,0,y,-.012,walnut);
+    box(.022,h-1.88,.52,0,(1.88+h)/2,-.012,walnut);
+    box(.02,1.42,.52,0,1.16,-.012,walnut);
+    for(const x of [-.296,.296])box(.548,.022,.023,x,1.78,0,"#b49067");
+    box(.562,.02,.51,.296,.81,0,walnut);
+    box(w-.06,.145,.493,0,.106,-.005,"#5c402d");
+    for(const side of [-1,1]){
+      const z=side<0?.286:.256;
+      box(w/2+.01,h-.016,.026,side*(w/4-.005),h/2,z,c);
+      box(.012,.22,.002,side*.535,1.05,z+.013,"#b39160");
+    }
   }else if(kind==="chair"||kind==="bench"){
     const seat=kind==="chair"?.45:h;
     legs(seat-.08);

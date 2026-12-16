@@ -118,10 +118,7 @@ if (!(await fileExists(path.join(OUT_DIR, ".nojekyll")))) {
 }
 
 if (await directoryExists(path.join(OUT_DIR, "renders"))) {
-  const allowedHistoricalCovers = new Set([
-    "four-level-villa-3d-cover.png",
-    "four-level-villa-3d-cover.previous.png"
-  ]);
+  const allowedHistoricalCovers = new Set();
   const renderEntries = await readdir(path.join(OUT_DIR, "renders"));
   const unexpectedRenderEntries = renderEntries.filter((entry) => !allowedHistoricalCovers.has(entry));
   if (unexpectedRenderEntries.length > 0) {

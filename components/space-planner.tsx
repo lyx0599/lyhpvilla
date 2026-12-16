@@ -5829,6 +5829,7 @@ export function SpacePlanner({ data, initialViewMode = "2d" }: { data: SpaceData
             {mobileMoreOpen && (
               <div className="absolute right-3 top-12 z-[100] w-[min(20rem,calc(100vw-1.5rem))] rounded-2xl border border-white/80 bg-white/98 p-2 text-sm font-semibold text-stone-700 shadow-[0_18px_46px_rgba(39,34,28,0.22)] backdrop-blur">
                 <a className="block w-full rounded-xl px-3 py-2.5 text-left hover:bg-stone-50" href={`${WORKSPACE_ASSET_BASE_PATH}/unit02-dimensions/`}>02户四层户型校核</a>
+                <a className="block w-full rounded-xl px-3 py-2.5 text-left hover:bg-stone-50" href={`${WORKSPACE_ASSET_BASE_PATH}/unit02-dimensions/gallery/`}>图与视频</a>
                 <button className="block w-full rounded-xl px-3 py-2.5 text-left hover:bg-stone-50" onClick={resetMobileCurrentView} type="button">重置视角</button>
                 <div className="mt-1 rounded-xl bg-stone-50 p-1">
                   <div className="grid grid-cols-3 gap-1 text-xs">

@@ -2,10 +2,7 @@ import { readdir, rm, stat } from "node:fs/promises";
 import path from "node:path";
 
 const renderDirectory = path.resolve("out", "renders");
-const allowedHistoricalCovers = new Set([
-  "four-level-villa-3d-cover.png",
-  "four-level-villa-3d-cover.previous.png"
-]);
+const allowedHistoricalCovers = new Set();
 
 try {
   if (!(await stat(renderDirectory)).isDirectory()) process.exit(0);

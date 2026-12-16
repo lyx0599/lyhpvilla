@@ -18,7 +18,7 @@ const archiveHash='170a901cfcc92f446d11b562fa3b5098cdd4d502da3e324986096fd4c1a33
 const modelPath='data/default-workspace.json';
 const plans='public/unit02-dimensions/';
 const levels=['B2','B1','1F','2F','YARD'];
-const protectedModelHash='90de7a08869ced462abfbc6bb89e64928e318473275169600f78a8b887fe0d59';
+const protectedModelHash='c1baea4a52dd05163547879bd7311eac2a53d762aaf17e5528289f2143646eea';
 export const sha=bytes=>createHash('sha256').update(bytes).digest('hex');
 const digest=data=>sha(JSON.stringify(data));
 const stable=value=>JSON.stringify(value,(_k,v)=>v&&typeof v==='object'&&!Array.isArray(v)
@@ -53,7 +53,7 @@ function validateParent(current,changes){
     // A removed file is allowed only for retired copies. Rebuild the entire
     // parent digest below, including every removed byte's original hash.
     if (/^public\/(?:home-walk|model-plans|unit02-plans)\//.test(p) ||
-        ['data/unit02-source-model.json','data/unit02-canonical-layout.json'].includes(p)) {
+        ['data/unit02-source-model.json','data/unit02-canonical-layout.json','public/renders/four-level-villa-3d-cover.png','public/renders/four-level-villa-3d-cover.previous.png'].includes(p)) {
       assert.match(old,/^[a-f0-9]{64}$/);
       if(p.endsWith('/index.html')){
         assert.equal(current.get(p),now);

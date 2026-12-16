@@ -373,9 +373,9 @@
         "height": 220,
         "unit": "cm"
       },
-      "material": "烟熏胡桃木，哑面",
+      "material": "浅色洞石、胡桃木侧收口、古铜灯与钥匙浅龛",
       "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。北端接墙，东面挂钥匙，南端绕行。北端退到内墙面Y2020，避让主模北库门至X4190。不能连开储藏门",
-      "color": "#85634d",
+      "color": "#d8c7ae",
       "render3d": {
         "assetType": "entryCabinet",
         "variantId": "basement-screen",
@@ -405,9 +405,9 @@
         "height": 220,
         "unit": "cm"
       },
-      "material": "烟熏胡桃木，哑面",
+      "material": "烟熏胡桃木双移门、古铜嵌入拉手",
       "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。车库门内右手北墙",
-      "color": "#85634d",
+      "color": "#664530",
       "render3d": {
         "assetType": "entryCabinet",
         "variantId": "basement-entryCabinet",
@@ -10055,9 +10055,9 @@
         "height": 44,
         "unit": "cm"
       },
-      "material": "焦糖棕哑光皮革",
+      "material": "暖灰褐哑光皮垫、洞石圆柱、古铜折脚与悬空鞋托",
       "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。贴屏风东面",
-      "color": "#aa704d",
+      "color": "#9b8776",
       "render3d": {
         "assetType": "generic",
         "variantId": "basement-bench",
@@ -10311,9 +10311,9 @@
         "height": 90,
         "unit": "cm"
       },
-      "material": "橄榄色织物与胡桃木",
+      "material": "暖灰褐织物与深胡桃木",
       "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。面向壁炉，座高450；桌面可在座面上搭50。北端收180避原梯",
-      "color": "#828469",
+      "color": "#998573",
       "render3d": {
         "assetType": "sofa",
         "variantId": "basement-booth",
