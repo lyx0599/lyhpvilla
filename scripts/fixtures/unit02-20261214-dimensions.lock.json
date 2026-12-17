@@ -5,8 +5,8 @@
   "parentPublicationSha256": "170a901cfcc92f446d11b562fa3b5098cdd4d502da3e324986096fd4c1a33d00",
   "modelSha256": "141cbcdbbb11a76b7cdb304c59abbc3d54682809d1dc1191dcfb905c09c914d8",
   "axisPlanXmm": 6000,
-  "sourceSha256": "bba99e12e7f64657620253814b24ecbc3415e7add9a44392b7add2f0da38c57b",
-  "sourceFileCount": 688,
+  "sourceSha256": "93a5436e751f5eda9fba138a97c58332e24a6eb386570d51b1d289244f5ab197",
+  "sourceFileCount": 702,
   "fingerprintExclusions": [
     "data/b1-reflow-identity.json",
     "scripts/fixtures/unit02-20261214-dimensions.lock.json",
@@ -66,7 +66,7 @@
     {
       "path": "data/b1-reflow-identity.json",
       "beforeSha256": "2c8e11427b7384cc1d07c96430c9a6caf5baf54c51bd66d6624d6fb63ffb75fd",
-      "afterSha256": "fe36e817a87ec5a619d407544050a7958299883e9c7689aaab3a912b70c137d0"
+      "afterSha256": "7d9505bc283fb9a66637ddc3b79946c7c03c9f7a8474a40f5ccb55894d975607"
     },
     {
       "path": "data/default-workspace.json",
@@ -581,7 +581,7 @@
     {
       "path": "public/unit02-dimensions/gallery/index.html",
       "beforeSha256": null,
-      "afterSha256": "4552b280e4c95e96987ca02c5cdc057bb01e08938c4348b0e5cbaebe1879c000"
+      "afterSha256": "598b0f0a3ee12866a039bec804ded7e3b98541533613f6a95a72edc1bf91bf2d"
     },
     {
       "path": "public/unit02-dimensions/gallery/laundry.webp",
@@ -762,6 +762,76 @@
       "path": "public/unit02-dimensions/gallery/utility.webp",
       "beforeSha256": null,
       "afterSha256": "c3e0aa0573398fc98aad2bef262b3b04f74213690cf27f8c3f8e8da1e019d348"
+    },
+    {
+      "path": "public/unit02-dimensions/gallery/vr/bar.jpg",
+      "beforeSha256": null,
+      "afterSha256": "c22b4bd6ec53b2999621306c28e36476ce6dfeda160fd1b019383453f91774f4"
+    },
+    {
+      "path": "public/unit02-dimensions/gallery/vr/bedroom.jpg",
+      "beforeSha256": null,
+      "afterSha256": "c93c19da3d4336cff8c123ee25160711a86baac202abc348504b4dbbabb167ce"
+    },
+    {
+      "path": "public/unit02-dimensions/gallery/vr/closet.jpg",
+      "beforeSha256": null,
+      "afterSha256": "16f3690cd6dccf94b0d1c64d60153a53ed0d31adf6d42c4f0b814dfc16c9a077"
+    },
+    {
+      "path": "public/unit02-dimensions/gallery/vr/dining.jpg",
+      "beforeSha256": null,
+      "afterSha256": "675267bafaf101d34645f275141665de93f8de2cf9bece29d76602491208301c"
+    },
+    {
+      "path": "public/unit02-dimensions/gallery/vr/dinner.jpg",
+      "beforeSha256": null,
+      "afterSha256": "b2cb552ba5c22b8819c7321754b2dfe2c02892f8e2e799b84fad0f8c30462ba9"
+    },
+    {
+      "path": "public/unit02-dimensions/gallery/vr/hall.jpg",
+      "beforeSha256": null,
+      "afterSha256": "960e1f64908e0f77fc9e76ba8910a2ba28cf9fbe74ac8b44cf400804152e3123"
+    },
+    {
+      "path": "public/unit02-dimensions/gallery/vr/index.html",
+      "beforeSha256": null,
+      "afterSha256": "d49d6f4f872402786a49e7049f76c6c4b74ed5507982e2eda2401be793818bfb"
+    },
+    {
+      "path": "public/unit02-dimensions/gallery/vr/lounge.jpg",
+      "beforeSha256": null,
+      "afterSha256": "2507d594f017c131b4d148d1d574a4a384e8869255d98d23df608ca092a61693"
+    },
+    {
+      "path": "public/unit02-dimensions/gallery/vr/media.jpg",
+      "beforeSha256": null,
+      "afterSha256": "4920094350e9a8947d87ee99a975726469ade8d72e3f3e1408ae1fad01d3dccd"
+    },
+    {
+      "path": "public/unit02-dimensions/gallery/vr/north.jpg",
+      "beforeSha256": null,
+      "afterSha256": "06a05ea8b81970a559f3fed1a1bba2c5229d45c0463f14caeac9b08ad7596553"
+    },
+    {
+      "path": "public/unit02-dimensions/gallery/vr/piano.jpg",
+      "beforeSha256": null,
+      "afterSha256": "2300e55c8243179ea6d84ba6514f17e9b74fa1d3d864322180852f9be72ecb73"
+    },
+    {
+      "path": "public/unit02-dimensions/gallery/vr/south.jpg",
+      "beforeSha256": null,
+      "afterSha256": "98df0c6df0283de51aa87bc758da3e6db73e5ae88ce5d5765c9edbc8adc56c18"
+    },
+    {
+      "path": "public/unit02-dimensions/gallery/vr/suite.jpg",
+      "beforeSha256": null,
+      "afterSha256": "b21a406a282a44c1eb7e7fa630777ca4a57f56331aeb41269984b7669ad6230a"
+    },
+    {
+      "path": "public/unit02-dimensions/gallery/vr/table.jpg",
+      "beforeSha256": null,
+      "afterSha256": "8fb023725117470009bfeb8e10051d54c7cec205439769bdfd069c1b2e38bde2"
     },
     {
       "path": "public/unit02-dimensions/gallery/wall.webp",
