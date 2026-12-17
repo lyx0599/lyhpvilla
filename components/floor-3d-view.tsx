@@ -3534,8 +3534,8 @@ function OutdoorSurfaceMesh({
   if(surface.id.startsWith("OS-GARDEN-")){
     const style=outdoorSurfaceStyle(surface);
     const key=surface.id.split("-").at(-1);
-    const color=({NET:"#c4b9a7",STRIP:"#aaa59e",RESERVE:"#76989a",SERVICE:"#a99f91",TURN:"#d2c9b9",PATH:"#d2c9b9"} as Record<string,string>)[key??""]??style.color;
-    const y=key==="NET"||key==="STRIP"?.031:key==="RESERVE"?.043:.04;
+    const color=({NET:"#c4b9a7",STRIP:"#aaa59e",RESERVE:"#76989a",SERVICE:"#a99f91",EQUIP0:"#647274",EQUIP1:"#647274",DECK:"#ba9471",LANDING:"#c4a07b",PATH:"#e2d4bd"} as Record<string,string>)[key??""]??style.color;
+    const y=key==="NET"||key==="STRIP"?.031:key==="RESERVE"||key==="PATH"?.043:key==="LANDING"||key==="GRASS"||key?.startsWith("PAD")||surface.id.startsWith("OS-GARDEN-SOUTH-STEP-")?.044:.04;
     return <PolygonSurfaceMesh id={surface.id} points={surface.polygon} structure={structure} y={y} color={color}
       roughness={.93} onSelect={onSelect} onHover={onHover} onClearHover={onClearHover}/>;
   }
@@ -9219,6 +9219,46 @@ function B2R7ChairOutline(props:FurnitureAssetGroupProps){
 function B2BoundParts(props:FurnitureAssetGroupProps){const m=useFineAssetMetrics(props);return <SelectableFurnitureGroup props={props} position={m.position} groupY={m.groupY} rotation={m.rotation}><B2WestParts id={props.item.id} height={m.height}/></SelectableFurnitureGroup>;}
 // Use the registered 02 positions directly. Legacy pieces with the same IDs
 // were authored in a different coordinate system and must not supply geometry.
+function ServingTop({diameter,height,color}:{diameter:number;height:number;color:string}) {
+  const group=useRef<THREE.Group>(null);
+  const mode=useSearchParams().get("serve");
+  const invalidate=useThree(state=>state.invalidate);
+  const running=mode==="on";
+  const large=diameter>1.6;
+  const radius=large?.55:.375;
+  const r=diameter/2;
+  const dishCount=large?7:4;
+  const outer=large?.368:.231;
+  const size=large?.13:.112;
+  const glazes=["#718373","#ebe4d9","#736861","#f2ecdf","#964d37","#e8dfcf","#4b6660"];
+  useEffect(()=>{if(running)invalidate();},[running,invalidate]);
+  useFrame((state,delta)=>{
+    if(!running||!group.current)return;
+    group.current.rotation.y-=Math.min(.08,delta)*Math.PI/8;
+    state.invalidate();
+  });
+  return <group position={[0,height,0]}>
+    <mesh position={[0,-.025,0]} castShadow receiveShadow>
+      <cylinderGeometry args={[r,r-.032,.04,112]}/><meshStandardMaterial color={color} roughness={.38}/>
+    </mesh>
+    <mesh position={[0,-.0025,0]}><cylinderGeometry args={[r,r,.005,112,1,true]}/><meshStandardMaterial color={color}/></mesh>
+    <mesh rotation={[-Math.PI/2,0,0]} receiveShadow><ringGeometry args={[radius+.002,r,112]}/><meshStandardMaterial color={color} roughness={.31}/></mesh>
+    <mesh rotation={[-Math.PI/2,0,0]} position={[0,-.001,0]}><ringGeometry args={[radius-.001,radius+.003,112]}/><meshStandardMaterial color="#372d26"/></mesh>
+    <group ref={group} name="flush-serving-disk">
+      <mesh position={[0,-.002,0]} receiveShadow><cylinderGeometry args={[radius,radius,.004,112]}/><meshStandardMaterial color={color} roughness={.31}/></mesh>
+      {mode&&<>
+        <mesh position={[0,.014,0]} scale={[large?.19:.093,1,large?.113:.093]}><cylinderGeometry args={[1,.82,.028,48]}/><meshStandardMaterial color="#f1e7d6"/></mesh>
+        {Array.from({length:dishCount},(_,i)=>{
+          const a=i*2*Math.PI/dishCount;
+          return <mesh key={i} position={[outer*Math.cos(a),.014,outer*Math.sin(a)]} castShadow>
+            <cylinderGeometry args={[size,size*.73,.028,48]}/><meshStandardMaterial color={glazes[i]} roughness={.27}/>
+          </mesh>;
+        })}
+      </>}
+    </group>
+  </group>;
+}
+
 function RegisteredFurniture(props: FurnitureAssetGroupProps) {
   const {item,structure}=props;
   const {x,z}=getFurnitureScenePosition(item,structure);
@@ -9264,44 +9304,70 @@ function RegisteredFurniture(props: FurnitureAssetGroupProps) {
     }
   }else if(kind==="water"){
     disc(w,h,d,h/2,"#b6b2a6");disc(w-.02,.003,d-.02,h,"#89b3bf");
-  }else if(kind==="canopy"){
-    disc(.5,.065,.5,.0325,dark);
-    disc(.045,h,.045,h/2,walnut);
-    parts.push(<mesh key="shade" position={[0,h-.24,0]} castShadow receiveShadow>
-      <coneGeometry args={[w/2,.48,12]}/><meshStandardMaterial color={c} roughness={.87} flatShading/>
-    </mesh>);
-  }else if(kind==="wash"||kind==="prep"||kind==="tools"){
-    const sign=kind==="tools"?1:-1;
-    box(w-.032,h-.065,d-.01,-sign*.016,(h-.04)/2,0,walnut);
-    box(w,.04,d,0,h-.02,0,stone,.01);
-    const edges=kind==="wash"?[0,.8,1.6,2.4]:kind==="prep"?[0,.6,1.2,1.8,2.4]:[0,.5,1];
-    edges.slice(1).forEach((end,i)=>box(.032,h-.08,end-edges[i]-.009,sign*(w/2-.016),h/2,(end+edges[i]-d)/2,c));
-    if(sign<0){
-      const z=kind==="wash"?-.825:-.9,len=kind==="wash"?.53:.48;
-      box(.52,.005,len,-.005,h,z,"#adaea6",.002);
-      box(.46,.006,len-.055,-.005,h+.004,z,"#686f6b",.002);
-      disc(.03,.29,.03,h+.145,"#595854",.308,z);
-      box(.19,.03,.03,.222,h+.275,z,"#595854");
+  }else if(kind==="crop"){
+    const nx=Math.max(1,Math.floor(w/.23)),nz=Math.max(1,Math.floor(d/.23));
+    const r=Math.min(.143,w/nx*.48,d/nz*.48);
+    for(let i=0;i<nx;i++)for(let j=0;j<nz;j++){
+      const u=((i+.5)/nx-.5)*w,v=((j+.5)/nz-.5)*d;
+      foliage(u,h*.48,v,r,c,h*.48);
+      if(item.id.includes("berry"))foliage(u+.038,.18,v+.04,.032,"#c26652");
     }
-  }else if(kind==="rack"){
-    for(const a of [-1,1]){
-      for(const b of [-1,1])box(.025,h,.025,a*.24,h/2,b*.85,dark);
-      box(.024,.024,d,a*.24,h-.012,0,dark);
-      box(w,.025,.045,0,.022,a*.85,dark);
+  }else if(kind==="hydrangea"){
+    foliage(0,h*.43,0,w*.48,c,h*.44);
+    for(let i=0;i<5;i++)foliage(.107*Math.cos(i*2.4),h*.76-.012*i,.10*Math.sin(i*2.4),.095,item.name.includes("白")?"#eee9df":"#9db4d1");
+  }else if(kind==="saucer"){
+    disc(w,.17,d,.085,c);disc(w-.068,.009,d-.068,.172,"#799395");
+    disc(.052,h,.052,h/2,"#94764d",-.209,-.165);
+    box(.195,.038,.053,-.129,h-.045,-.165,"#af9464");
+  }else if(kind==="planter"){
+    box(w,.365,d,0,.1825,0,"#937454",.013);
+    box(w-.042,.018,d-.042,0,.366,0,"#5c4637");
+    for(let i=0;i<3;i++){
+      const z=(i-1)*.315;
+      foliage(0,.50,z,.146,c,.158);
+      for(const x of [-.067,.067])foliage(x,.606,z+.024,.039,item.name.includes("菜")?"#be6841":"#e6c499");
     }
-    for(let i=-6;i<=6;i++)box(w,.02,.021,0,h-.012,i*.17,stone);
-  }else if(kind==="grill"){
-    legs(h*.55);box(w,h*.45,d,0,h*.775,0,c,.045);
-    box(w+.002,.02,d,0,h*.75,0,"#999992");
+  }else if(kind==="island"){
+    // One basin by the house, a washer behind closed doors, and a grill at the garden end.
+    const brass="#ad916d";
+    box(w-.10,.082,d-.12,0,.041,0,dark);
+    box(w-.065,h-.135,d-.014,0,(h+.025)/2,0,c);
+    for(const side of [-1,1])for(let i=0;i<6;i++){
+      const z=(i-2.5)*d/6;
+      box(.03,h-.138,d/6-.005,side*(w/2-.016),(h+.026)/2,z,c);
+      if(side===1)box(.006,.018,.1,w/2-.003,h-.144,z+(i%2===0?.123:-.123),brass);
+    }
+    box(w,.055,d,0,h-.0275,0,stone);
+    box(.651,.003,.508,0,h,-.795,"#a79c8c");
+    box(.598,.004,.455,0,h+.002,-.795,"#625f58");
+    disc(.035,.279,.035,h+.139,brass,-.355,-.795);
+    box(.214,.026,.03,-.261,h+.268,-.795,brass);
+    box(.65,.018,.611,0,h+.009,.8,dark);
+    for(let i=-5;i<=5;i++)box(.012,.01,.573,i*.053,h+.021,.8,"#95877a");
+  }else if(kind==="citrus"){
+    disc(.09,.976,.09,.49,walnut);
+    foliage(0,1.21,0,.46,c,.56);
+    for(let i=0;i<9;i++)foliage(.419*Math.sin(i*2.4),1.12+i%3*.10,.419*Math.cos(i*2.4),.044,"#d79740");
+  }else if(kind==="kennel"){
+    box(w,.085,d,0,.043,0,c);
+    box(.046,h-.07,d,-w/2+.023,h/2,0,c);
+    for(const sign of [-1,1]){
+      box(w,.923,.044,0,.50,sign*(d/2-.022),c);
+      box(.046,.832,.148,w/2-.023,.5,sign*(d/2-.09),c);
+    }
+    box(w,.064,d,0,h-.032,0,"#715848");
+    box(w-.106,.081,d-.128,0,.128,0,"#af9476",.032);
+  }else if(kind==="pedal"){
+    box(w,.04,d,0,.02,0,dark);
+    box(w-.04,.027,.31,0,.053,.135,"#998b79");
+    box(.077,.29,.08,0,.18,-.238,c);
+    box(.077,.036,.153,0,h-.018,-.20,c);
   }else if(kind==="table" && item.floorId==="1F"){
-    // The turntable seam only illustrates the flush insert. Its drive is unspecified.
-    disc(.61,.045,.61,.0225,dark);
-    disc(.435,h-.09,.435,(h-.09)/2+.045,walnut);
-    disc(w-.05,.02,d-.05,h-.052,dark);
-    disc(w,.045,d,h-.0225,c);
-    parts.push(<mesh key="flush-seam" rotation={[-Math.PI/2,0,0]} position={[0,h+.0004,0]}>
-      <ringGeometry args={[.273,.276,96]}/><meshStandardMaterial color="#514337"/>
-    </mesh>);
+    disc(.61,.041,.61,.0205,dark);
+    disc(.53,.01,.53,.046,"#ac8862");
+    disc(.435,h-.11,.435,(h-.11)/2+.051,"#4a352c");
+    disc(w-.12,.02,d-.12,h-.052,dark);
+    parts.push(<ServingTop key="serving" diameter={w} height={h} color={c}/>);
   }else if(kind==="lounge"){
     disc(w*.73,.115,d*.74,.0575,dark);
     box(w-.03,.245,d-.015,0,.2125,0,c,.113);
@@ -9347,6 +9413,31 @@ function RegisteredFurniture(props: FurnitureAssetGroupProps) {
         if(kind==="coat")box(.012,.62,.012,x+(i===0?1:-1)*(span/2-.04),1.125,d/2-.006,brass);
       }
     }
+  }else if(item.id==="furn-b1-room-seasonal-wardrobe-001"||item.id==="furn-b1-short-coats-1214"){
+    // The existing 620 and 2520 mm carcasses share four pairs of doors.
+    const pairs=item.id==="furn-b1-short-coats-1214"?1:3;
+    const leaf=w/(pairs*2);
+    box(w-.004,h-.05,d-.04,0,(h+.05)/2,-.02,c);
+    box(w-.044,.05,d-.092,0,.025,-.01,dark);
+    for(let i=0;i<2*pairs;i++){
+      const x=(i+.5-pairs)*leaf;
+      box(leaf-.004,h-.056,.025,x,(h+.05)/2,d/2-.027,c);
+      const side=i%2===0?1:-1;
+      parts.push(<mesh key={parts.length} position={[x+side*(leaf/2-.005),1.01,d/2-.014]}>
+        <circleGeometry args={[.072,40,side===1?Math.PI/2:-Math.PI/2,Math.PI]}/>
+        <meshStandardMaterial color="#a45632" roughness={.53} side={THREE.DoubleSide}/>
+      </mesh>);
+    }
+  }else if(item.id==="furn-b2-sports-camping-storage-candidate-20261030"){
+    const split=w/2-.385;
+    box(w,h-.038,.021,0,(h-.038)/2,-d/2+.0105,c);
+    box(w,.038,d,0,h-.019,0,stone,.008);
+    box(w-.064,.05,d-.056,0,.025,0,"#745b3c");
+    for(const x of [.01-w/2,split,w/2-.01])box(.02,h-.088,d,x,(h+.012)/2,0,c);
+    box(w,.021,d,0,.061,0,c);
+    const span=split+w/2-.03;
+    for(const y of [.304,.612])box(span,.022,d-.026,split-.01-span/2,y,.013,c);
+    box(span,.175,.024,split-.01-span/2,h-.129,d/2-.012,c);
   }else if(kind==="rug"||kind==="step"||kind==="stone"||kind==="tv"){
     box(w,h,d,0,h/2,0,kind==="tv"?"#252829":c,.014);
   }else if(kind==="ovalRug"){
@@ -9418,6 +9509,14 @@ function RegisteredFurniture(props: FurnitureAssetGroupProps) {
     disc(.043,h-.035,.043,(h-.035)/2,dark);
     disc(w*.68,.018,d*.68,.009,dark);
   }else if(kind==="table"||kind==="desk"){
+    if(item.id==="garden-patio"){
+      // Folded parasol belongs to the table. The drying area remains clear.
+      disc(.047,2.09,.047,1.045,"#96744b");
+      parts.push(<mesh key="folded-shade" position={[0,1.607,0]} castShadow>
+        <cylinderGeometry args={[.052,.167,.914,12]}/><meshStandardMaterial color="#e2d8c6" flatShading/>
+      </mesh>);
+      disc(.246,.04,.246,1.55,"#ae9372");
+    }
     box(w,.055,d,0,h-.0275,0,walnut,.014);
     for(const a of [-1,1])box(.08,h-.055,d*.62,a*w*.34,(h-.055)/2,0,walnut);
   }else if(kind==="laundry"||kind==="appliance"){

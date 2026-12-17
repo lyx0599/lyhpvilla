@@ -19,7 +19,7 @@ broken.drawingItems.push({
   quantity: 1, createdAt: "2026-07-12T00:00:00.000Z", updatedAt: "2026-07-12T00:00:00.000Z"
 });
 broken.drawingPackage.drawingItemIds.push("DI-MISSING");
-broken.furniture.find((item) => item.id === "garden-camellia").roomId = "room-yard";
+broken.furniture.find((item) => item.id === "garden-hydrangea-0").roomId = "room-yard";
 broken.houseStructuresByFloor.B2.walls = broken.houseStructuresByFloor.B2.walls.filter((wall) => wall.id !== referencedB2WallId);
 broken.semanticObjects.find((item) => item.id === "R-B1-LAUNDRY").details.structureRoomId = "ROOM-MISSING";
 const brokenReport = validateWorkspaceReferences(broken);
@@ -42,7 +42,7 @@ assert.ok(rebindReport.warnings.some((issue) => issue.code === "FURNITURE_WALL_R
 assert.ok(rebindReport.warnings.some((issue) => issue.code === "ORPHAN_FURNITURE_OUTDOOR"));
 
 const repaired = repairWorkspaceReferences(broken);
-assert.equal(repaired.workspace.furniture.find((item) => item.id === "garden-camellia").roomId, "OD-YARD-NORTH-001");
+assert.equal(repaired.workspace.furniture.find((item) => item.id === "garden-hydrangea-0").roomId, "OD-YARD-NORTH-001");
 assert.deepEqual(repaired.workspace.houseStructuresByFloor["1F"].walls[0].verificationMeta, verificationSnapshot, "Reference repair must preserve verification metadata.");
 assert.equal(repairWorkspaceReferences(repaired.workspace).repairs.length, 0, "repair must be idempotent");
 

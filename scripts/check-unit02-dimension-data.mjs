@@ -50,14 +50,20 @@ assert.deepEqual(m.drawingItems.find(i=>i.id==='L-1F-V1-33').positionMm,{x:5100,
 // One registered site with net courts separate from the two indicative facade strips.
 const garden=m.houseStructuresByFloor.YARD;
 const courtItems=everyday.filter(f=>f.floorId==='YARD');
-assert.equal(courtItems.length,27);
+assert.equal(courtItems.length,28);
 assert.ok(courtItems.every(f=>f.render3d.variantId.startsWith('garden-')));
 assert.equal(courtItems.filter(f=>f.render3d.variantId==='garden-chair').length,4);
 assert.equal(garden.fences.length,7);
 assert.ok(garden.fences.every(f=>f.material==='hedge'&&f.height===1800&&f.thickness===400));
 assert.deepEqual(garden.outdoors.map(o=>o.polygon),m.houseStructuresByFloor['1F'].outdoors.map(o=>o.polygon));
 assert.deepEqual(garden.outdoors.map(o=>Math.round(o.area/10000)),[1589,6001]);
-assert.equal(Math.round(garden.outdoorSurfaces.find(s=>s.id==='OS-GARDEN-SOUTH-LAWN').area),12822500);
+assert.equal(Math.round(garden.outdoorSurfaces.find(s=>s.id==='OS-GARDEN-SOUTH-LAWN').area),21034000);
+const island=courtItems.filter(f=>f.render3d.variantId==='garden-island');
+assert.equal(island.length,1);
+assert.deepEqual([island[0].dimensions.width,island[0].dimensions.depth],[90,240]);
+assert.deepEqual(courtItems.filter(f=>f.render3d.variantId==='garden-planter').map(f=>[Math.round(f.position.x*120-2159.583),Math.round(f.position.y*90-9686.329)]),[[765,1650],[765,2850],[8125,1650],[8125,2850]]);
+assert.ok(!courtItems.some(f=>['wash','prep','rack','grill','tools','divider','canopy'].includes(f.render3d.variantId.slice(7))));
+assert.equal(garden.outdoorSurfaces.filter(s=>s.id.startsWith('OS-GARDEN-SOUTH-STEP-')).length,4);
 assert.equal(garden.skylights.length,5);
 for(const f of courtItems){
   const o=garden.outdoors.find(o=>o.id===f.roomId);
@@ -72,3 +78,8 @@ const northPath=garden.outdoorZones.find(z=>z.outdoorId===north.id&&z.zoneType==
 assert.equal(Math.round(north.polygon[2].y-north.polygon[0].y),2700);
 assert.equal(Math.round(northPath.polygon[2].y-northPath.polygon[0].y),850);
 assert.equal(Math.round(garden.fences[3].start.y-garden.fences[2].end.y),1000);
+
+const equipment=garden.outdoorSurfaces.filter(x=>x.id.startsWith("OS-GARDEN-NORTH-EQUIP"));
+assert.equal(equipment.length,2);
+assert.equal(Math.round(equipment[1].polygon[0].y-equipment[0].polygon[2].y),500);
+assert.equal(garden.outdoorSurfaces.find(x=>x.id==="OS-GARDEN-NORTH-GRASS").area,1350000);

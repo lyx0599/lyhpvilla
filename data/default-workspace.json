@@ -6071,7 +6071,7 @@
       },
       "color": "#998777",
       "material": "暖灰石材，齐平电动转盘示意",
-      "note": "一楼无岛台方案。平面按设计摆位，高度、型材及五金待定。",
+      "note": "无岛台。齐平电动转菜，日常直径 750、节日 1100 毫米试排。伸缩与驱动方案待选型。",
       "render3d": {
         "assetType": "diningTable",
         "variantId": "salon-table",
@@ -6177,9 +6177,9 @@
         "height": 220,
         "unit": "cm"
       },
-      "material": "烟熏胡桃木，哑面",
+      "material": "暖灰褐细麻纹，干邑棕半月拉手，可调金属架",
       "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。琴背侧，三组840",
-      "color": "#85634d",
+      "color": "#a69484",
       "render3d": {
         "assetType": "wardrobe",
         "variantId": "basement-wardrobe",
@@ -8881,9 +8881,9 @@
         "height": 84,
         "unit": "cm"
       },
-      "material": "烟熏胡桃木，哑面",
+      "material": "开放式运动柜，完整胡桃木背板，浅石台面与古铜底座",
       "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。朝西，场地留空，撤骑行台",
-      "color": "#85634d",
+      "color": "#694d3d",
       "render3d": {
         "assetType": "bookshelf",
         "variantId": "basement-bookshelf",
@@ -9543,9 +9543,9 @@
         "height": 220,
         "unit": "cm"
       },
-      "material": "烟熏胡桃木，哑面",
+      "material": "暖灰褐细麻纹，干邑棕半月拉手，可调金属架",
       "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。接换季柜右端，无镜面",
-      "color": "#85634d",
+      "color": "#a69484",
       "render3d": {
         "assetType": "wardrobe",
         "variantId": "basement-wardrobe",
@@ -10713,31 +10713,31 @@
       "visible": false
     },
     {
-      "id": "garden-camellia",
-      "code": "GARDEN_CAMELLIA",
-      "name": "北院 · 山茶试摆",
+      "id": "garden-crop-lettuce-0",
+      "code": "GARDEN_CROP_LETTUCE_0",
+      "name": "北院 · 奶油生菜",
       "type": "custom",
       "floorId": "YARD",
       "roomId": "OD-YARD-NORTH-001",
       "outdoorId": "OD-YARD-NORTH-001",
       "position": {
-        "x": 25.663191666666666,
-        "y": -17.929566666666666,
+        "x": 23.788191666666666,
+        "y": -13.374011111111113,
         "rotation": 0,
         "flipX": true
       },
       "dimensions": {
-        "width": 88,
-        "depth": 88,
-        "height": 125,
+        "width": 57,
+        "depth": 48,
+        "height": 26,
         "unit": "cm"
       },
-      "color": "#627851",
+      "color": "#849860",
       "material": "庭院试排，材质待选",
-      "note": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+      "note": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。",
       "render3d": {
         "assetType": "yardModule",
-        "variantId": "garden-pot",
+        "variantId": "garden-crop",
         "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
@@ -10746,31 +10746,31 @@
       }
     },
     {
-      "id": "garden-berries",
-      "code": "GARDEN_BERRIES",
-      "name": "北院 · 草莓长盆",
+      "id": "garden-crop-mix-1",
+      "code": "GARDEN_CROP_MIX_1",
+      "name": "北院 · 红绿散叶生菜",
       "type": "custom",
       "floorId": "YARD",
       "roomId": "OD-YARD-NORTH-001",
       "outdoorId": "OD-YARD-NORTH-001",
       "position": {
-        "x": 33.121525,
-        "y": -15.15178888888889,
+        "x": 34.45485833333334,
+        "y": -23.929566666666666,
         "rotation": 0,
         "flipX": true
       },
       "dimensions": {
-        "width": 93,
-        "depth": 42,
-        "height": 46,
+        "width": 133,
+        "depth": 38,
+        "height": 26,
         "unit": "cm"
       },
-      "color": "#77905b",
+      "color": "#72874b",
       "material": "庭院试排，材质待选",
-      "note": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+      "note": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。",
       "render3d": {
         "assetType": "yardModule",
-        "variantId": "garden-herbs",
+        "variantId": "garden-crop",
         "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
@@ -10779,31 +10779,31 @@
       }
     },
     {
-      "id": "garden-greens",
-      "code": "GARDEN_GREENS",
-      "name": "北院 · 蔬菜长盆",
+      "id": "garden-crop-berry-2",
+      "code": "GARDEN_CROP_BERRY_2",
+      "name": "北院 · 草莓",
       "type": "custom",
       "floorId": "YARD",
       "roomId": "OD-YARD-NORTH-001",
       "outdoorId": "OD-YARD-NORTH-001",
       "position": {
-        "x": 50.496525000000005,
-        "y": -15.15178888888889,
+        "x": 27.538191666666666,
+        "y": -13.374011111111113,
         "rotation": 0,
         "flipX": true
       },
       "dimensions": {
-        "width": 78,
-        "depth": 42,
-        "height": 42,
+        "width": 29,
+        "depth": 48,
+        "height": 26,
         "unit": "cm"
       },
-      "color": "#82975a",
+      "color": "#849860",
       "material": "庭院试排，材质待选",
-      "note": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+      "note": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。",
       "render3d": {
         "assetType": "yardModule",
-        "variantId": "garden-herbs",
+        "variantId": "garden-crop",
         "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
@@ -10812,31 +10812,31 @@
       }
     },
     {
-      "id": "garden-leaf-0",
-      "code": "GARDEN_LEAF_0",
-      "name": "北院 · 花带小植株 1",
+      "id": "garden-crop-mix-3",
+      "code": "GARDEN_CROP_MIX_3",
+      "name": "北院 · 轮换叶菜",
       "type": "custom",
       "floorId": "YARD",
       "roomId": "OD-YARD-NORTH-001",
       "outdoorId": "OD-YARD-NORTH-001",
       "position": {
-        "x": 30.163191666666666,
-        "y": -20.229566666666667,
+        "x": 50.57985833333334,
+        "y": -24.207344444444445,
         "rotation": 0,
         "flipX": true
       },
       "dimensions": {
-        "width": 27,
-        "depth": 27,
-        "height": 20.5,
+        "width": 106,
+        "depth": 43,
+        "height": 26,
         "unit": "cm"
       },
-      "color": "#74875e",
+      "color": "#72874b",
       "material": "庭院试排，材质待选",
-      "note": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+      "note": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。",
       "render3d": {
         "assetType": "yardModule",
-        "variantId": "garden-foliage",
+        "variantId": "garden-crop",
         "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
@@ -10845,31 +10845,31 @@
       }
     },
     {
-      "id": "garden-leaf-1",
-      "code": "GARDEN_LEAF_1",
-      "name": "北院 · 花带小植株 2",
+      "id": "garden-crop-cilantro-4",
+      "code": "GARDEN_CROP_CILANTRO_4",
+      "name": "北院 · 香菜",
       "type": "custom",
       "floorId": "YARD",
       "roomId": "OD-YARD-NORTH-001",
       "outdoorId": "OD-YARD-NORTH-001",
       "position": {
-        "x": 32.829858333333334,
-        "y": -20.840677777777778,
+        "x": 47.496525000000005,
+        "y": -16.15178888888889,
         "rotation": 0,
         "flipX": true
       },
       "dimensions": {
-        "width": 27,
-        "depth": 27,
-        "height": 20.5,
+        "width": 32,
+        "depth": 98,
+        "height": 26,
         "unit": "cm"
       },
-      "color": "#74875e",
+      "color": "#849860",
       "material": "庭院试排，材质待选",
-      "note": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+      "note": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。",
       "render3d": {
         "assetType": "yardModule",
-        "variantId": "garden-foliage",
+        "variantId": "garden-crop",
         "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
@@ -10878,31 +10878,31 @@
       }
     },
     {
-      "id": "garden-leaf-2",
-      "code": "GARDEN_LEAF_2",
-      "name": "北院 · 花带小植株 3",
+      "id": "garden-crop-allium-5",
+      "code": "GARDEN_CROP_ALLIUM_5",
+      "name": "北院 · 蒜苗",
       "type": "custom",
       "floorId": "YARD",
       "roomId": "OD-YARD-NORTH-001",
       "outdoorId": "OD-YARD-NORTH-001",
       "position": {
-        "x": 35.32985833333334,
-        "y": -19.896233333333335,
+        "x": 53.66319166666667,
+        "y": -19.15178888888889,
         "rotation": 0,
         "flipX": true
       },
       "dimensions": {
-        "width": 27,
-        "depth": 27,
-        "height": 20.5,
+        "width": 32,
+        "depth": 44,
+        "height": 26,
         "unit": "cm"
       },
-      "color": "#74875e",
+      "color": "#72874b",
       "material": "庭院试排，材质待选",
-      "note": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+      "note": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。",
       "render3d": {
         "assetType": "yardModule",
-        "variantId": "garden-foliage",
+        "variantId": "garden-crop",
         "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
@@ -10911,31 +10911,31 @@
       }
     },
     {
-      "id": "garden-leaf-3",
-      "code": "GARDEN_LEAF_3",
-      "name": "北院 · 花带小植株 4",
+      "id": "garden-crop-onion-6",
+      "code": "GARDEN_CROP_ONION_6",
+      "name": "北院 · 小葱",
       "type": "custom",
       "floorId": "YARD",
       "roomId": "OD-YARD-NORTH-001",
       "outdoorId": "OD-YARD-NORTH-001",
       "position": {
-        "x": 37.91319166666667,
-        "y": -20.374011111111113,
+        "x": 53.66319166666667,
+        "y": -13.596233333333334,
         "rotation": 0,
         "flipX": true
       },
       "dimensions": {
-        "width": 27,
-        "depth": 27,
-        "height": 20.5,
+        "width": 32,
+        "depth": 52,
+        "height": 26,
         "unit": "cm"
       },
-      "color": "#74875e",
+      "color": "#849860",
       "material": "庭院试排，材质待选",
-      "note": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+      "note": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。",
       "render3d": {
         "assetType": "yardModule",
-        "variantId": "garden-foliage",
+        "variantId": "garden-crop",
         "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
@@ -10944,31 +10944,31 @@
       }
     },
     {
-      "id": "garden-leaf-4",
-      "code": "GARDEN_LEAF_4",
-      "name": "北院 · 花带小植株 5",
+      "id": "garden-hydrangea-0",
+      "code": "GARDEN_HYDRANGEA_0",
+      "name": "北院 · 蓝绣球",
       "type": "custom",
       "floorId": "YARD",
       "roomId": "OD-YARD-NORTH-001",
       "outdoorId": "OD-YARD-NORTH-001",
       "position": {
-        "x": 38.746525000000005,
-        "y": -16.596233333333334,
+        "x": 23.413191666666666,
+        "y": -23.818455555555555,
         "rotation": 0,
         "flipX": true
       },
       "dimensions": {
-        "width": 27,
-        "depth": 27,
-        "height": 20.5,
+        "width": 45.2,
+        "depth": 45.2,
+        "height": 68.8,
         "unit": "cm"
       },
-      "color": "#74875e",
+      "color": "#627953",
       "material": "庭院试排，材质待选",
-      "note": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+      "note": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。",
       "render3d": {
         "assetType": "yardModule",
-        "variantId": "garden-foliage",
+        "variantId": "garden-hydrangea",
         "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
@@ -10977,31 +10977,31 @@
       }
     },
     {
-      "id": "garden-leaf-5",
-      "code": "GARDEN_LEAF_5",
-      "name": "北院 · 花带小植株 6",
+      "id": "garden-hydrangea-1",
+      "code": "GARDEN_HYDRANGEA_1",
+      "name": "北院 · 白绣球",
       "type": "custom",
       "floorId": "YARD",
       "roomId": "OD-YARD-NORTH-001",
       "outdoorId": "OD-YARD-NORTH-001",
       "position": {
-        "x": 38.41319166666667,
-        "y": -13.596233333333334,
+        "x": 26.871525000000002,
+        "y": -22.374011111111113,
         "rotation": 0,
         "flipX": true
       },
       "dimensions": {
-        "width": 27,
-        "depth": 27,
-        "height": 20.5,
+        "width": 42.1,
+        "depth": 42.1,
+        "height": 72,
         "unit": "cm"
       },
-      "color": "#74875e",
+      "color": "#647756",
       "material": "庭院试排，材质待选",
-      "note": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+      "note": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。",
       "render3d": {
         "assetType": "yardModule",
-        "variantId": "garden-foliage",
+        "variantId": "garden-hydrangea",
         "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
@@ -11010,31 +11010,31 @@
       }
     },
     {
-      "id": "garden-leaf-6",
-      "code": "GARDEN_LEAF_6",
-      "name": "北院 · 花带小植株 7",
+      "id": "garden-hydrangea-2",
+      "code": "GARDEN_HYDRANGEA_2",
+      "name": "北院 · 蓝绣球",
       "type": "custom",
       "floorId": "YARD",
       "roomId": "OD-YARD-NORTH-001",
       "outdoorId": "OD-YARD-NORTH-001",
       "position": {
-        "x": 46.57985833333334,
-        "y": -20.596233333333334,
+        "x": 24.529858333333333,
+        "y": -18.818455555555555,
         "rotation": 0,
         "flipX": true
       },
       "dimensions": {
-        "width": 27,
-        "depth": 27,
-        "height": 20.5,
+        "width": 45.2,
+        "depth": 45.2,
+        "height": 64.2,
         "unit": "cm"
       },
-      "color": "#74875e",
+      "color": "#718959",
       "material": "庭院试排，材质待选",
-      "note": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+      "note": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。",
       "render3d": {
         "assetType": "yardModule",
-        "variantId": "garden-foliage",
+        "variantId": "garden-hydrangea",
         "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
@@ -11043,31 +11043,31 @@
       }
     },
     {
-      "id": "garden-leaf-7",
-      "code": "GARDEN_LEAF_7",
-      "name": "北院 · 花带小植株 8",
+      "id": "garden-saucer",
+      "code": "GARDEN_SAUCER",
+      "name": "北院 · 竹管与浅石钵 · 暗回水试排",
       "type": "custom",
       "floorId": "YARD",
       "roomId": "OD-YARD-NORTH-001",
       "outdoorId": "OD-YARD-NORTH-001",
       "position": {
-        "x": 48.91319166666667,
-        "y": -20.762900000000002,
+        "x": 43.246525000000005,
+        "y": -16.485122222222223,
         "rotation": 0,
         "flipX": true
       },
       "dimensions": {
-        "width": 27,
-        "depth": 27,
-        "height": 20.5,
+        "width": 58,
+        "depth": 58,
+        "height": 47.4,
         "unit": "cm"
       },
-      "color": "#74875e",
+      "color": "#847669",
       "material": "庭院试排，材质待选",
-      "note": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+      "note": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。",
       "render3d": {
         "assetType": "yardModule",
-        "variantId": "garden-foliage",
+        "variantId": "garden-saucer",
         "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
@@ -11076,28 +11076,28 @@
       }
     },
     {
-      "id": "garden-leaf-8",
-      "code": "GARDEN_LEAF_8",
-      "name": "北院 · 花带小植株 9",
+      "id": "garden-saxifrage",
+      "code": "GARDEN_SAXIFRAGE",
+      "name": "北院 · 虎耳草",
       "type": "custom",
       "floorId": "YARD",
       "roomId": "OD-YARD-NORTH-001",
       "outdoorId": "OD-YARD-NORTH-001",
       "position": {
-        "x": 51.246525000000005,
-        "y": -20.818455555555555,
+        "x": 43.07985833333334,
+        "y": -23.35178888888889,
         "rotation": 0,
         "flipX": true
       },
       "dimensions": {
-        "width": 27,
-        "depth": 27,
-        "height": 20.5,
+        "width": 42.8,
+        "depth": 42,
+        "height": 27.1,
         "unit": "cm"
       },
-      "color": "#74875e",
+      "color": "#768c60",
       "material": "庭院试排，材质待选",
-      "note": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+      "note": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。",
       "render3d": {
         "assetType": "yardModule",
         "variantId": "garden-foliage",
@@ -11109,127 +11109,28 @@
       }
     },
     {
-      "id": "garden-fruit-0",
-      "code": "GARDEN_FRUIT_0",
-      "name": "南院 · 蓝莓盆栽试摆 1",
-      "type": "custom",
-      "floorId": "YARD",
-      "roomId": "OD-YARD-SOUTH-001",
-      "outdoorId": "OD-YARD-SOUTH-001",
-      "position": {
-        "x": 26.213191666666667,
-        "y": 170.51476666666667,
-        "rotation": 0,
-        "flipX": true
-      },
-      "dimensions": {
-        "width": 79,
-        "depth": 79,
-        "height": 108,
-        "unit": "cm"
-      },
-      "color": "#718350",
-      "material": "庭院试排，材质待选",
-      "note": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
-      "render3d": {
-        "assetType": "yardModule",
-        "variantId": "garden-pot",
-        "detailLevel": "standard",
-        "visibleIn3d": true,
-        "selectableIn3d": true,
-        "variationSeed": 3345,
-        "elevationMm": 9
-      }
-    },
-    {
-      "id": "garden-fruit-1",
-      "code": "GARDEN_FRUIT_1",
-      "name": "南院 · 蓝莓盆栽试摆 2",
-      "type": "custom",
-      "floorId": "YARD",
-      "roomId": "OD-YARD-SOUTH-001",
-      "outdoorId": "OD-YARD-SOUTH-001",
-      "position": {
-        "x": 34.746525000000005,
-        "y": 170.51476666666667,
-        "rotation": 0,
-        "flipX": true
-      },
-      "dimensions": {
-        "width": 79,
-        "depth": 79,
-        "height": 108,
-        "unit": "cm"
-      },
-      "color": "#718350",
-      "material": "庭院试排，材质待选",
-      "note": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
-      "render3d": {
-        "assetType": "yardModule",
-        "variantId": "garden-pot",
-        "detailLevel": "standard",
-        "visibleIn3d": true,
-        "selectableIn3d": true,
-        "variationSeed": 3346,
-        "elevationMm": 9
-      }
-    },
-    {
-      "id": "garden-dog",
-      "code": "GARDEN_DOG",
-      "name": "南院 · 宠物饮水碗",
-      "type": "custom",
-      "floorId": "YARD",
-      "roomId": "OD-YARD-SOUTH-001",
-      "outdoorId": "OD-YARD-SOUTH-001",
-      "position": {
-        "x": 25.204858333333334,
-        "y": 110.18143333333333,
-        "rotation": 0,
-        "flipX": true
-      },
-      "dimensions": {
-        "width": 22.8,
-        "depth": 22.8,
-        "height": 9,
-        "unit": "cm"
-      },
-      "color": "#927555",
-      "material": "庭院试排，材质待选",
-      "note": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
-      "render3d": {
-        "assetType": "yardModule",
-        "variantId": "garden-water",
-        "detailLevel": "standard",
-        "visibleIn3d": true,
-        "selectableIn3d": true,
-        "variationSeed": 3347,
-        "elevationMm": 9
-      }
-    },
-    {
       "id": "garden-patio",
       "code": "GARDEN_PATIO",
-      "name": "南院 · 户外餐桌",
+      "name": "南院 · 户外四人桌",
       "type": "table",
       "floorId": "YARD",
       "roomId": "OD-YARD-SOUTH-001",
       "outdoorId": "OD-YARD-SOUTH-001",
       "position": {
-        "x": 54.66319166666667,
-        "y": 161.51476666666667,
+        "x": 41.746525000000005,
+        "y": 133.4592111111111,
         "rotation": 0,
         "flipX": true
       },
       "dimensions": {
         "width": 160,
-        "depth": 80,
+        "depth": 85,
         "height": 75,
         "unit": "cm"
       },
-      "color": "#927555",
+      "color": "#765035",
       "material": "庭院试排，材质待选",
-      "note": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+      "note": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
       "render3d": {
         "assetType": "yardModule",
         "variantId": "garden-table",
@@ -11237,53 +11138,20 @@
         "visibleIn3d": true,
         "selectableIn3d": true,
         "variationSeed": 3348,
-        "elevationMm": 9
-      }
-    },
-    {
-      "id": "garden-umbrella",
-      "code": "GARDEN_UMBRELLA",
-      "name": "南院 · 大遮阳伞 · 桌心试排",
-      "type": "custom",
-      "floorId": "YARD",
-      "roomId": "OD-YARD-SOUTH-001",
-      "outdoorId": "OD-YARD-SOUTH-001",
-      "position": {
-        "x": 54.66319166666667,
-        "y": 161.51476666666667,
-        "rotation": 0,
-        "flipX": true
-      },
-      "dimensions": {
-        "width": 280,
-        "depth": 280,
-        "height": 260,
-        "unit": "cm"
-      },
-      "color": "#e7d9bb",
-      "material": "庭院试排，材质待选",
-      "note": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
-      "render3d": {
-        "assetType": "yardModule",
-        "variantId": "garden-canopy",
-        "detailLevel": "standard",
-        "visibleIn3d": true,
-        "selectableIn3d": true,
-        "variationSeed": 3349,
-        "elevationMm": 9
+        "elevationMm": 10
       }
     },
     {
       "id": "garden-seat-0",
       "code": "GARDEN_SEAT_0",
-      "name": "南院 · 户外餐椅 1",
+      "name": "南院 · 活动椅 1",
       "type": "chair",
       "floorId": "YARD",
       "roomId": "OD-YARD-SOUTH-001",
       "outdoorId": "OD-YARD-SOUTH-001",
       "position": {
-        "x": 51.82985833333334,
-        "y": 153.8481,
+        "x": 38.41319166666667,
+        "y": 125.51476666666666,
         "rotation": 0,
         "flipX": true
       },
@@ -11295,7 +11163,7 @@
       },
       "color": "#dfd1bf",
       "material": "庭院试排，材质待选",
-      "note": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+      "note": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
       "render3d": {
         "assetType": "yardModule",
         "variantId": "garden-chair",
@@ -11303,21 +11171,21 @@
         "visibleIn3d": true,
         "selectableIn3d": true,
         "variationSeed": 3350,
-        "elevationMm": 9
+        "elevationMm": 10
       }
     },
     {
       "id": "garden-seat-1",
       "code": "GARDEN_SEAT_1",
-      "name": "南院 · 户外餐椅 2",
+      "name": "南院 · 活动椅 2",
       "type": "chair",
       "floorId": "YARD",
       "roomId": "OD-YARD-SOUTH-001",
       "outdoorId": "OD-YARD-SOUTH-001",
       "position": {
-        "x": 57.496525000000005,
-        "y": 153.8481,
-        "rotation": 0,
+        "x": 38.41319166666667,
+        "y": 141.40365555555556,
+        "rotation": 180,
         "flipX": true
       },
       "dimensions": {
@@ -11328,7 +11196,7 @@
       },
       "color": "#dfd1bf",
       "material": "庭院试排，材质待选",
-      "note": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+      "note": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
       "render3d": {
         "assetType": "yardModule",
         "variantId": "garden-chair",
@@ -11336,21 +11204,21 @@
         "visibleIn3d": true,
         "selectableIn3d": true,
         "variationSeed": 3351,
-        "elevationMm": 9
+        "elevationMm": 10
       }
     },
     {
       "id": "garden-seat-2",
       "code": "GARDEN_SEAT_2",
-      "name": "南院 · 户外餐椅 3",
+      "name": "南院 · 活动椅 3",
       "type": "chair",
       "floorId": "YARD",
       "roomId": "OD-YARD-SOUTH-001",
       "outdoorId": "OD-YARD-SOUTH-001",
       "position": {
-        "x": 51.82985833333334,
-        "y": 169.18143333333333,
-        "rotation": 180,
+        "x": 45.07985833333334,
+        "y": 125.51476666666666,
+        "rotation": 0,
         "flipX": true
       },
       "dimensions": {
@@ -11361,7 +11229,7 @@
       },
       "color": "#dfd1bf",
       "material": "庭院试排，材质待选",
-      "note": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+      "note": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
       "render3d": {
         "assetType": "yardModule",
         "variantId": "garden-chair",
@@ -11369,20 +11237,20 @@
         "visibleIn3d": true,
         "selectableIn3d": true,
         "variationSeed": 3352,
-        "elevationMm": 9
+        "elevationMm": 10
       }
     },
     {
       "id": "garden-seat-3",
       "code": "GARDEN_SEAT_3",
-      "name": "南院 · 户外餐椅 4",
+      "name": "南院 · 活动椅 4",
       "type": "chair",
       "floorId": "YARD",
       "roomId": "OD-YARD-SOUTH-001",
       "outdoorId": "OD-YARD-SOUTH-001",
       "position": {
-        "x": 57.496525000000005,
-        "y": 169.18143333333333,
+        "x": 45.07985833333334,
+        "y": 141.40365555555556,
         "rotation": 180,
         "flipX": true
       },
@@ -11394,7 +11262,7 @@
       },
       "color": "#dfd1bf",
       "material": "庭院试排，材质待选",
-      "note": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+      "note": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
       "render3d": {
         "assetType": "yardModule",
         "variantId": "garden-chair",
@@ -11402,205 +11270,370 @@
         "visibleIn3d": true,
         "selectableIn3d": true,
         "variationSeed": 3353,
-        "elevationMm": 9
+        "elevationMm": 10
       }
     },
     {
-      "id": "garden-wash",
-      "code": "GARDEN_WASH",
-      "name": "南院 · 洗衣柜及水槽",
+      "id": "garden-island",
+      "code": "GARDEN_ISLAND",
+      "name": "南院 · 单槽岛台 · 中段预留洗衣机，南端炉位",
       "type": "custom",
       "floorId": "YARD",
       "roomId": "OD-YARD-SOUTH-001",
       "outdoorId": "OD-YARD-SOUTH-001",
       "position": {
-        "x": 83.95485833333333,
-        "y": 134.29254444444445,
+        "x": 61.746525000000005,
+        "y": 133.73698888888887,
         "rotation": 0,
         "flipX": true
       },
       "dimensions": {
-        "width": 75,
+        "width": 90,
         "depth": 240,
-        "height": 90,
+        "height": 92,
         "unit": "cm"
       },
-      "color": "#927555",
+      "color": "#95745b",
       "material": "庭院试排，材质待选",
-      "note": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+      "note": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
       "render3d": {
         "assetType": "yardModule",
-        "variantId": "garden-wash",
+        "variantId": "garden-island",
         "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "variationSeed": 3354,
-        "elevationMm": 9
+        "variationSeed": 7750,
+        "elevationMm": 10
       }
     },
     {
-      "id": "garden-prep",
-      "code": "GARDEN_PREP",
-      "name": "南院 · 备餐柜及水槽",
+      "id": "garden-planter-0",
+      "code": "GARDEN_PLANTER_0",
+      "name": "南院 · 菜箱 1",
       "type": "custom",
       "floorId": "YARD",
       "roomId": "OD-YARD-SOUTH-001",
       "outdoorId": "OD-YARD-SOUTH-001",
       "position": {
-        "x": 83.95485833333333,
-        "y": 160.9592111111111,
-        "rotation": 0,
-        "flipX": true
-      },
-      "dimensions": {
-        "width": 75,
-        "depth": 240,
-        "height": 90,
-        "unit": "cm"
-      },
-      "color": "#927555",
-      "material": "庭院试排，材质待选",
-      "note": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
-      "render3d": {
-        "assetType": "yardModule",
-        "variantId": "garden-prep",
-        "detailLevel": "standard",
-        "visibleIn3d": true,
-        "selectableIn3d": true,
-        "variationSeed": 3355,
-        "elevationMm": 9
-      }
-    },
-    {
-      "id": "garden-tools",
-      "code": "GARDEN_TOOLS",
-      "name": "南院 · 工具柜",
-      "type": "custom",
-      "floorId": "YARD",
-      "roomId": "OD-YARD-SOUTH-001",
-      "outdoorId": "OD-YARD-SOUTH-001",
-      "position": {
-        "x": 64.03819166666668,
-        "y": 126.51476666666666,
+        "x": 24.371525000000002,
+        "y": 125.9592111111111,
         "rotation": 0,
         "flipX": true
       },
       "dimensions": {
         "width": 45,
         "depth": 100,
-        "height": 110,
+        "height": 68,
         "unit": "cm"
       },
-      "color": "#927555",
+      "color": "#71895b",
       "material": "庭院试排，材质待选",
-      "note": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+      "note": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
       "render3d": {
         "assetType": "yardModule",
-        "variantId": "garden-tools",
+        "variantId": "garden-planter",
         "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "variationSeed": 3356,
-        "elevationMm": 9
+        "variationSeed": 7751,
+        "elevationMm": 10
       }
     },
     {
-      "id": "garden-grill",
-      "code": "GARDEN_GRILL",
-      "name": "南院 · 炉具停放位 · 仅收纳",
+      "id": "garden-planter-1",
+      "code": "GARDEN_PLANTER_1",
+      "name": "南院 · 菜箱 2",
       "type": "custom",
       "floorId": "YARD",
       "roomId": "OD-YARD-SOUTH-001",
       "outdoorId": "OD-YARD-SOUTH-001",
       "position": {
-        "x": 63.996525000000005,
+        "x": 24.371525000000002,
         "y": 139.29254444444445,
         "rotation": 0,
         "flipX": true
       },
       "dimensions": {
-        "width": 60,
-        "depth": 80,
-        "height": 89,
+        "width": 45,
+        "depth": 100,
+        "height": 68,
         "unit": "cm"
       },
-      "color": "#484b46",
+      "color": "#71895b",
       "material": "庭院试排，材质待选",
-      "note": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+      "note": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
       "render3d": {
         "assetType": "yardModule",
-        "variantId": "garden-grill",
+        "variantId": "garden-planter",
         "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "variationSeed": 3357,
-        "elevationMm": 9
+        "variationSeed": 7752,
+        "elevationMm": 10
       }
     },
     {
-      "id": "garden-rack",
-      "code": "GARDEN_RACK",
-      "name": "南院 · 折叠晾晒架 · 展开示意",
+      "id": "garden-planter-2",
+      "code": "GARDEN_PLANTER_2",
+      "name": "南院 · 花箱 1",
       "type": "custom",
       "floorId": "YARD",
       "roomId": "OD-YARD-SOUTH-001",
       "outdoorId": "OD-YARD-SOUTH-001",
       "position": {
-        "x": 70.41319166666668,
-        "y": 133.8481,
+        "x": 85.70485833333333,
+        "y": 125.9592111111111,
         "rotation": 0,
         "flipX": true
       },
       "dimensions": {
-        "width": 60,
-        "depth": 212,
-        "height": 130,
+        "width": 45,
+        "depth": 100,
+        "height": 68,
         "unit": "cm"
       },
-      "color": "#927555",
+      "color": "#8a995e",
       "material": "庭院试排，材质待选",
-      "note": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+      "note": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
       "render3d": {
         "assetType": "yardModule",
-        "variantId": "garden-rack",
+        "variantId": "garden-planter",
         "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "variationSeed": 3358,
-        "elevationMm": 9
+        "variationSeed": 7753,
+        "elevationMm": 10
       }
     },
     {
-      "id": "garden-divider",
-      "code": "GARDEN_DIVIDER",
-      "name": "南院 · 洗晒区遮挡绿植",
+      "id": "garden-planter-3",
+      "code": "GARDEN_PLANTER_3",
+      "name": "南院 · 花箱 2",
       "type": "custom",
       "floorId": "YARD",
       "roomId": "OD-YARD-SOUTH-001",
       "outdoorId": "OD-YARD-SOUTH-001",
       "position": {
-        "x": 66.41319166666668,
-        "y": 148.04254444444445,
+        "x": 85.70485833333333,
+        "y": 139.29254444444445,
         "rotation": 0,
         "flipX": true
       },
       "dimensions": {
-        "width": 112,
-        "depth": 27.5,
-        "height": 122,
+        "width": 45,
+        "depth": 100,
+        "height": 68,
         "unit": "cm"
       },
-      "color": "#778b58",
+      "color": "#8a995e",
       "material": "庭院试排，材质待选",
-      "note": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+      "note": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
       "render3d": {
         "assetType": "yardModule",
-        "variantId": "garden-divider",
+        "variantId": "garden-planter",
         "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "variationSeed": 3359,
-        "elevationMm": 9
+        "variationSeed": 7754,
+        "elevationMm": 10
+      }
+    },
+    {
+      "id": "garden-kennel",
+      "code": "GARDEN_KENNEL",
+      "name": "南院 · 木屋 · 朝东",
+      "type": "custom",
+      "floorId": "YARD",
+      "roomId": "OD-YARD-SOUTH-001",
+      "outdoorId": "OD-YARD-SOUTH-001",
+      "position": {
+        "x": 27.996525000000002,
+        "y": 171.23698888888887,
+        "rotation": 0,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 120,
+        "depth": 95,
+        "height": 102,
+        "unit": "cm"
+      },
+      "color": "#a07c5c",
+      "material": "庭院试排，材质待选",
+      "note": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
+      "render3d": {
+        "assetType": "yardModule",
+        "variantId": "garden-kennel",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 7755,
+        "elevationMm": 10
+      }
+    },
+    {
+      "id": "garden-dog",
+      "code": "GARDEN_DOG",
+      "name": "南院 · 独立食碗",
+      "type": "custom",
+      "floorId": "YARD",
+      "roomId": "OD-YARD-SOUTH-001",
+      "outdoorId": "OD-YARD-SOUTH-001",
+      "position": {
+        "x": 35.07985833333334,
+        "y": 175.51476666666667,
+        "rotation": 0,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 22.5,
+        "depth": 22.5,
+        "height": 9.4,
+        "unit": "cm"
+      },
+      "color": "#a47952",
+      "material": "庭院试排，材质待选",
+      "note": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
+      "render3d": {
+        "assetType": "yardModule",
+        "variantId": "garden-water",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 3347,
+        "elevationMm": 10
+      }
+    },
+    {
+      "id": "garden-pedal",
+      "code": "GARDEN_PEDAL",
+      "name": "南院 · 脚踏饮水",
+      "type": "custom",
+      "floorId": "YARD",
+      "roomId": "OD-YARD-SOUTH-001",
+      "outdoorId": "OD-YARD-SOUTH-001",
+      "position": {
+        "x": 46.95485833333334,
+        "y": 172.1258777777778,
+        "rotation": 0,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 35,
+        "depth": 65,
+        "height": 35.2,
+        "unit": "cm"
+      },
+      "color": "#9d968b",
+      "material": "庭院试排，材质待选",
+      "note": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
+      "render3d": {
+        "assetType": "yardModule",
+        "variantId": "garden-pedal",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 7757,
+        "elevationMm": 10
+      }
+    },
+    {
+      "id": "garden-fruit-0",
+      "code": "GARDEN_FRUIT_0",
+      "name": "南院 · 果盆 1",
+      "type": "custom",
+      "floorId": "YARD",
+      "roomId": "OD-YARD-SOUTH-001",
+      "outdoorId": "OD-YARD-SOUTH-001",
+      "position": {
+        "x": 79.496525,
+        "y": 173.29254444444445,
+        "rotation": 0,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 67.5,
+        "depth": 67.5,
+        "height": 88,
+        "unit": "cm"
+      },
+      "color": "#657f49",
+      "material": "庭院试排，材质待选",
+      "note": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
+      "render3d": {
+        "assetType": "yardModule",
+        "variantId": "garden-pot",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 3345,
+        "elevationMm": 10
+      }
+    },
+    {
+      "id": "garden-fruit-1",
+      "code": "GARDEN_FRUIT_1",
+      "name": "南院 · 果盆 2",
+      "type": "custom",
+      "floorId": "YARD",
+      "roomId": "OD-YARD-SOUTH-001",
+      "outdoorId": "OD-YARD-SOUTH-001",
+      "position": {
+        "x": 85.746525,
+        "y": 173.07032222222222,
+        "rotation": 0,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 67,
+        "depth": 67,
+        "height": 91,
+        "unit": "cm"
+      },
+      "color": "#748953",
+      "material": "庭院试排，材质待选",
+      "note": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
+      "render3d": {
+        "assetType": "yardModule",
+        "variantId": "garden-pot",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 3346,
+        "elevationMm": 10
+      }
+    },
+    {
+      "id": "garden-citrus",
+      "code": "GARDEN_CITRUS",
+      "name": "南院 · 果岛试植",
+      "type": "custom",
+      "floorId": "YARD",
+      "roomId": "OD-YARD-SOUTH-001",
+      "outdoorId": "OD-YARD-SOUTH-001",
+      "position": {
+        "x": 66.746525,
+        "y": 162.40365555555556,
+        "rotation": 0,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 94,
+        "depth": 94,
+        "height": 177,
+        "unit": "cm"
+      },
+      "color": "#6c864e",
+      "material": "庭院试排，材质待选",
+      "note": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
+      "render3d": {
+        "assetType": "yardModule",
+        "variantId": "garden-citrus",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 7760,
+        "elevationMm": 10
       }
     }
   ],
@@ -36022,7 +36055,7 @@
         {
           "id": "OD-1F-NORTH-001",
           "floorId": "1F",
-          "name": "北院 · 窗外花园与设备预留（试排）",
+          "name": "北院 · 双设备与小草坪（试排）",
           "spaceType": "Outdoor",
           "geometryType": "polygon",
           "outdoorType": "patio",
@@ -36048,13 +36081,13 @@
           "verificationMeta": {
             "status": "estimated",
             "source": "manual-input",
-            "sourceNote": "业主确认北院净深约2700、通道850、花带1450。绿篱计入，贴房带不计。东侧设备与入口待核。"
+            "sourceNote": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。"
           }
         },
         {
           "id": "OD-1F-SOUTH-001",
           "floorId": "1F",
-          "name": "南院 · 草坪与伞下用餐（试排）",
+          "name": "南院 · 四人桌、单槽岛台与花径（试排）",
           "spaceType": "Outdoor",
           "geometryType": "polygon",
           "outdoorType": "patio",
@@ -36080,7 +36113,7 @@
           "verificationMeta": {
             "status": "estimated",
             "source": "manual-input",
-            "sourceNote": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。"
+            "sourceNote": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。"
           }
         }
       ],
@@ -38162,74 +38195,6 @@
         },
         {
           "floorId": "YARD",
-          "id": "OS-GARDEN-NORTH-SERVICE",
-          "name": "原设备区待核 · 仅示范围",
-          "label": "原设备区待核 · 仅示范围",
-          "category": "hardscape",
-          "geometryType": "polygon",
-          "surfaceType": "hardscape",
-          "polygon": [
-            {
-              "x": 6709.5830000000005,
-              "y": -2503.661
-            },
-            {
-              "x": 8045.728000000001,
-              "y": -2503.661
-            },
-            {
-              "x": 8045.728000000001,
-              "y": -103.66100000000006
-            },
-            {
-              "x": 6709.5830000000005,
-              "y": -103.66100000000006
-            }
-          ],
-          "area": 3206747.999999998,
-          "material": "gravel",
-          "notes": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
-          "status": "design-intent",
-          "source": "default-workspace",
-          "editable": true,
-          "removable": true
-        },
-        {
-          "floorId": "YARD",
-          "id": "OS-GARDEN-NORTH-RESERVE",
-          "name": "小喷泉预留 · 未选型",
-          "label": "小喷泉预留 · 未选型",
-          "category": "hardscape",
-          "geometryType": "polygon",
-          "surfaceType": "hardscape",
-          "polygon": [
-            {
-              "x": 4884.5830000000005,
-              "y": -1798.661
-            },
-            {
-              "x": 5434.5830000000005,
-              "y": -1798.661
-            },
-            {
-              "x": 5434.5830000000005,
-              "y": -1248.661
-            },
-            {
-              "x": 4884.5830000000005,
-              "y": -1248.661
-            }
-          ],
-          "area": 302499.99999999907,
-          "material": "slate",
-          "notes": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
-          "status": "design-intent",
-          "source": "default-workspace",
-          "editable": true,
-          "removable": true
-        },
-        {
-          "floorId": "YARD",
           "id": "OS-GARDEN-SOUTH-NET",
           "name": "净院铺地",
           "label": "净院铺地",
@@ -38299,40 +38264,32 @@
         {
           "floorId": "YARD",
           "id": "OS-GARDEN-SOUTH-LAWN",
-          "name": "活动草坪",
-          "label": "活动草坪",
+          "name": "院内草地基层",
+          "label": "院内草地基层",
           "category": "planting",
           "geometryType": "polygon",
           "surfaceType": "planting",
           "polygon": [
             {
-              "x": 2659.583,
-              "y": 10186.329
+              "x": 2559.583,
+              "y": 13436.329
             },
             {
-              "x": 5959.5830000000005,
-              "y": 10186.329
+              "x": 10649.583,
+              "y": 13436.329
             },
             {
-              "x": 5959.5830000000005,
-              "y": 12736.329
+              "x": 10649.583,
+              "y": 16036.329
             },
             {
-              "x": 4809.5830000000005,
-              "y": 12736.329
-            },
-            {
-              "x": 4809.5830000000005,
-              "y": 14786.329
-            },
-            {
-              "x": 2659.583,
-              "y": 14786.329
+              "x": 2559.583,
+              "y": 16036.329
             }
           ],
-          "area": 12822500.000000007,
+          "area": 21034000,
           "material": "grass",
-          "notes": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+          "notes": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
           "status": "design-intent",
           "source": "default-workspace",
           "editable": true,
@@ -38340,33 +38297,101 @@
         },
         {
           "floorId": "YARD",
-          "id": "OS-GARDEN-SOUTH-FRUIT",
-          "name": "果盆花境",
-          "label": "果盆花境",
+          "id": "OS-GARDEN-SOUTH-WEST",
+          "name": "西侧菜箱带",
+          "label": "西侧菜箱带",
           "category": "planting",
           "geometryType": "polygon",
           "surfaceType": "planting",
           "polygon": [
             {
               "x": 2559.583,
-              "y": 14786.329
+              "y": 9686.329
             },
             {
-              "x": 4809.5830000000005,
-              "y": 14786.329
+              "x": 3149.583,
+              "y": 9686.329
             },
             {
-              "x": 4809.5830000000005,
-              "y": 16036.329
+              "x": 3149.583,
+              "y": 13436.329
             },
             {
               "x": 2559.583,
-              "y": 16036.329
+              "y": 13436.329
             }
           ],
-          "area": 2812500,
-          "material": "soil",
-          "notes": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+          "area": 2212500,
+          "material": "grass",
+          "notes": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
+          "status": "design-intent",
+          "source": "default-workspace",
+          "editable": true,
+          "removable": true
+        },
+        {
+          "floorId": "YARD",
+          "id": "OS-GARDEN-SOUTH-EAST",
+          "name": "东侧花箱带",
+          "label": "东侧花箱带",
+          "category": "planting",
+          "geometryType": "polygon",
+          "surfaceType": "planting",
+          "polygon": [
+            {
+              "x": 10059.583,
+              "y": 9686.329
+            },
+            {
+              "x": 10649.583,
+              "y": 9686.329
+            },
+            {
+              "x": 10649.583,
+              "y": 13436.329
+            },
+            {
+              "x": 10059.583,
+              "y": 13436.329
+            }
+          ],
+          "area": 2212500,
+          "material": "grass",
+          "notes": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
+          "status": "design-intent",
+          "source": "default-workspace",
+          "editable": true,
+          "removable": true
+        },
+        {
+          "floorId": "YARD",
+          "id": "OS-GARDEN-SOUTH-DECK",
+          "name": "餐厨与晾晒平台",
+          "label": "餐厨与晾晒平台",
+          "category": "hardscape",
+          "geometryType": "polygon",
+          "surfaceType": "hardscape",
+          "polygon": [
+            {
+              "x": 3149.583,
+              "y": 9686.329
+            },
+            {
+              "x": 10059.583,
+              "y": 9686.329
+            },
+            {
+              "x": 10059.583,
+              "y": 13436.329
+            },
+            {
+              "x": 3149.583,
+              "y": 13436.329
+            }
+          ],
+          "area": 25912500,
+          "material": "wood",
+          "notes": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
           "status": "design-intent",
           "source": "default-workspace",
           "editable": true,
@@ -38375,32 +38400,408 @@
         {
           "floorId": "YARD",
           "id": "OS-GARDEN-SOUTH-PATH",
-          "name": "南门主路 1.2 m",
-          "label": "南门主路 1.2 m",
+          "name": "碎石花径",
+          "label": "碎石花径",
           "category": "hardscape",
           "geometryType": "polygon",
           "surfaceType": "hardscape",
           "polygon": [
             {
-              "x": 6076.5830000000005,
-              "y": 9686.329
+              "x": 2560.508,
+              "y": 13494.395
             },
             {
-              "x": 7276.5830000000005,
-              "y": 9686.329
+              "x": 2575.754,
+              "y": 13707.627
             },
             {
-              "x": 7276.5830000000005,
+              "x": 2627.365,
+              "y": 13933.335
+            },
+            {
+              "x": 2719.215,
+              "y": 14140.334
+            },
+            {
+              "x": 2852.474,
+              "y": 14319.595
+            },
+            {
+              "x": 3019.339,
+              "y": 14459.663
+            },
+            {
+              "x": 3205.095,
+              "y": 14555.519
+            },
+            {
+              "x": 3396.74,
+              "y": 14611.24
+            },
+            {
+              "x": 3587.617,
+              "y": 14635.071
+            },
+            {
+              "x": 3775.923,
+              "y": 14634.589
+            },
+            {
+              "x": 3961.615,
+              "y": 14615.323
+            },
+            {
+              "x": 4144.945,
+              "y": 14581.206
+            },
+            {
+              "x": 4322.734,
+              "y": 14535.99
+            },
+            {
+              "x": 4490.605,
+              "y": 14486.183
+            },
+            {
+              "x": 4650.137,
+              "y": 14436.848
+            },
+            {
+              "x": 4803.956,
+              "y": 14389.887
+            },
+            {
+              "x": 4951.827,
+              "y": 14347.682
+            },
+            {
+              "x": 5093.293,
+              "y": 14312.392
+            },
+            {
+              "x": 5227.825,
+              "y": 14285.815
+            },
+            {
+              "x": 5354.885,
+              "y": 14269.344
+            },
+            {
+              "x": 5474.351,
+              "y": 14263.912
+            },
+            {
+              "x": 5586.909,
+              "y": 14270.101
+            },
+            {
+              "x": 5694.396,
+              "y": 14288.602
+            },
+            {
+              "x": 5799.881,
+              "y": 14320.916
+            },
+            {
+              "x": 5901.356,
+              "y": 14366.827
+            },
+            {
+              "x": 6032.396,
+              "y": 14452.092
+            },
+            {
+              "x": 6139.479,
+              "y": 14548.367
+            },
+            {
+              "x": 6239.121,
+              "y": 14662.6
+            },
+            {
+              "x": 6337.389,
+              "y": 14795.707
+            },
+            {
+              "x": 6439.839,
+              "y": 14945.925
+            },
+            {
+              "x": 6553.553,
+              "y": 15109.515
+            },
+            {
+              "x": 6687.814,
+              "y": 15280.835
+            },
+            {
+              "x": 6853.273,
+              "y": 15451.123
+            },
+            {
+              "x": 7058.757,
+              "y": 15607.018
+            },
+            {
+              "x": 7306.763,
+              "y": 15732.506
+            },
+            {
+              "x": 7593.501,
+              "y": 15815.388
+            },
+            {
+              "x": 7916.12,
+              "y": 15851.117
+            },
+            {
+              "x": 8252.572,
+              "y": 15836.363
+            },
+            {
+              "x": 8567.455,
+              "y": 15767.836
+            },
+            {
+              "x": 8853.114,
+              "y": 15647.94
+            },
+            {
+              "x": 9103.792,
+              "y": 15482.779
+            },
+            {
+              "x": 9316.146,
+              "y": 15281.257
+            },
+            {
+              "x": 9490.383,
+              "y": 15052.522
+            },
+            {
+              "x": 9629.224,
+              "y": 14804.172
+            },
+            {
+              "x": 9736.333,
+              "y": 14541.814
+            },
+            {
+              "x": 9815.221,
+              "y": 14269.624
+            },
+            {
+              "x": 9868.853,
+              "y": 13991.027
+            },
+            {
+              "x": 9899.669,
+              "y": 13709.05
+            },
+            {
+              "x": 9909.321,
+              "y": 13441.179
+            },
+            {
+              "x": 9059.839,
               "y": 13436.329
             },
             {
-              "x": 6076.5830000000005,
+              "x": 9051.851,
+              "y": 13648.17
+            },
+            {
+              "x": 9028.267,
+              "y": 13864.873
+            },
+            {
+              "x": 8988.639,
+              "y": 14071.476
+            },
+            {
+              "x": 8933.207,
+              "y": 14263.446
+            },
+            {
+              "x": 8862.796,
+              "y": 14436.628
+            },
+            {
+              "x": 8778.777,
+              "y": 14587.638
+            },
+            {
+              "x": 8682.654,
+              "y": 14714.523
+            },
+            {
+              "x": 8575.008,
+              "y": 14817.281
+            },
+            {
+              "x": 8453.866,
+              "y": 14897.54
+            },
+            {
+              "x": 8313.745,
+              "y": 14956.584
+            },
+            {
+              "x": 8146.748,
+              "y": 14992.977
+            },
+            {
+              "x": 7943.04,
+              "y": 15001.543
+            },
+            {
+              "x": 7753.659,
+              "y": 14980.612
+            },
+            {
+              "x": 7614.717,
+              "y": 14940.254
+            },
+            {
+              "x": 7508.843,
+              "y": 14885.962
+            },
+            {
+              "x": 7417.747,
+              "y": 14815.617
+            },
+            {
+              "x": 7329.386,
+              "y": 14723.265
+            },
+            {
+              "x": 7238.107,
+              "y": 14605.645
+            },
+            {
+              "x": 7140.041,
+              "y": 14464.035
+            },
+            {
+              "x": 7029.931,
+              "y": 14302.873
+            },
+            {
+              "x": 6900.359,
+              "y": 14128.5
+            },
+            {
+              "x": 6742.381,
+              "y": 13949.193
+            },
+            {
+              "x": 6547.524,
+              "y": 13775.968
+            },
+            {
+              "x": 6317.804,
+              "y": 13625.833
+            },
+            {
+              "x": 6103.899,
+              "y": 13527.144
+            },
+            {
+              "x": 5893.284,
+              "y": 13462.198
+            },
+            {
+              "x": 5684.131,
               "y": 13436.329
+            },
+            {
+              "x": 5479.629,
+              "y": 13436.329
+            },
+            {
+              "x": 5281.755,
+              "y": 13436.329
+            },
+            {
+              "x": 5091.335,
+              "y": 13446.845
+            },
+            {
+              "x": 4908.387,
+              "y": 13482.748
+            },
+            {
+              "x": 4732.533,
+              "y": 13526.458
+            },
+            {
+              "x": 4563.344,
+              "y": 13574.653
+            },
+            {
+              "x": 4400.503,
+              "y": 13624.332
+            },
+            {
+              "x": 4243.955,
+              "y": 13672.757
+            },
+            {
+              "x": 4096.426,
+              "y": 13716.67
+            },
+            {
+              "x": 3961.335,
+              "y": 13751.274
+            },
+            {
+              "x": 3838.565,
+              "y": 13774.277
+            },
+            {
+              "x": 3728.877,
+              "y": 13785.891
+            },
+            {
+              "x": 3636.363,
+              "y": 13786.469
+            },
+            {
+              "x": 3564.9,
+              "y": 13778.04
+            },
+            {
+              "x": 3516.565,
+              "y": 13764.641
+            },
+            {
+              "x": 3488.601,
+              "y": 13750.937
+            },
+            {
+              "x": 3471.886,
+              "y": 13737.505
+            },
+            {
+              "x": 3455.585,
+              "y": 13715.766
+            },
+            {
+              "x": 3435.775,
+              "y": 13670.705
+            },
+            {
+              "x": 3417.546,
+              "y": 13589.793
+            },
+            {
+              "x": 3408.652,
+              "y": 13438.265
             }
           ],
-          "area": 4500000,
-          "material": "tile",
-          "notes": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+          "area": 7569366.521,
+          "material": "gravel",
+          "notes": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
           "status": "design-intent",
           "source": "default-workspace",
           "editable": true,
@@ -38408,33 +38809,899 @@
         },
         {
           "floorId": "YARD",
-          "id": "OS-GARDEN-SOUTH-TURN",
-          "name": "餐区转角",
-          "label": "餐区转角",
+          "id": "OS-GARDEN-SOUTH-LANDING",
+          "name": "圆形停步台",
+          "label": "圆形停步台",
           "category": "hardscape",
           "geometryType": "polygon",
           "surfaceType": "hardscape",
           "polygon": [
             {
-              "x": 4809.5830000000005,
-              "y": 12736.329
+              "x": 4649.583,
+              "y": 14176.329
             },
             {
-              "x": 6076.5830000000005,
-              "y": 12736.329
+              "x": 4636.133,
+              "y": 14312.892
             },
             {
-              "x": 6076.5830000000005,
-              "y": 13436.329
+              "x": 4596.299,
+              "y": 14444.207
             },
             {
-              "x": 4809.5830000000005,
-              "y": 13436.329
+              "x": 4531.612,
+              "y": 14565.228
+            },
+            {
+              "x": 4444.558,
+              "y": 14671.304
+            },
+            {
+              "x": 4338.482,
+              "y": 14758.358
+            },
+            {
+              "x": 4217.461,
+              "y": 14823.045
+            },
+            {
+              "x": 4086.146,
+              "y": 14862.879
+            },
+            {
+              "x": 3949.583,
+              "y": 14876.329
+            },
+            {
+              "x": 3813.02,
+              "y": 14862.879
+            },
+            {
+              "x": 3681.705,
+              "y": 14823.045
+            },
+            {
+              "x": 3560.684,
+              "y": 14758.358
+            },
+            {
+              "x": 3454.608,
+              "y": 14671.304
+            },
+            {
+              "x": 3367.554,
+              "y": 14565.228
+            },
+            {
+              "x": 3302.867,
+              "y": 14444.207
+            },
+            {
+              "x": 3263.033,
+              "y": 14312.892
+            },
+            {
+              "x": 3249.583,
+              "y": 14176.329
+            },
+            {
+              "x": 3263.033,
+              "y": 14039.766
+            },
+            {
+              "x": 3302.867,
+              "y": 13908.451
+            },
+            {
+              "x": 3367.554,
+              "y": 13787.43
+            },
+            {
+              "x": 3454.608,
+              "y": 13681.354
+            },
+            {
+              "x": 3560.684,
+              "y": 13594.3
+            },
+            {
+              "x": 3681.705,
+              "y": 13529.613
+            },
+            {
+              "x": 3813.02,
+              "y": 13489.779
+            },
+            {
+              "x": 3949.583,
+              "y": 13476.329
+            },
+            {
+              "x": 4086.146,
+              "y": 13489.779
+            },
+            {
+              "x": 4217.461,
+              "y": 13529.613
+            },
+            {
+              "x": 4338.482,
+              "y": 13594.3
+            },
+            {
+              "x": 4444.558,
+              "y": 13681.354
+            },
+            {
+              "x": 4531.612,
+              "y": 13787.43
+            },
+            {
+              "x": 4596.299,
+              "y": 13908.451
+            },
+            {
+              "x": 4636.133,
+              "y": 14039.766
             }
           ],
-          "area": 886899.9999999963,
-          "material": "tile",
-          "notes": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+          "area": 1529508.907,
+          "material": "wood",
+          "notes": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
+          "status": "design-intent",
+          "source": "default-workspace",
+          "editable": true,
+          "removable": true
+        },
+        {
+          "floorId": "YARD",
+          "id": "OS-GARDEN-SOUTH-STEP-0",
+          "name": "踏步石 1",
+          "label": "踏步石 1",
+          "category": "hardscape",
+          "geometryType": "polygon",
+          "surfaceType": "hardscape",
+          "polygon": [
+            {
+              "x": 7301.58,
+              "y": 14096.33
+            },
+            {
+              "x": 7297.506,
+              "y": 14137.689
+            },
+            {
+              "x": 7285.442,
+              "y": 14177.459
+            },
+            {
+              "x": 7265.852,
+              "y": 14214.111
+            },
+            {
+              "x": 7239.487,
+              "y": 14246.237
+            },
+            {
+              "x": 7207.361,
+              "y": 14272.602
+            },
+            {
+              "x": 7170.709,
+              "y": 14292.192
+            },
+            {
+              "x": 7130.939,
+              "y": 14304.256
+            },
+            {
+              "x": 7089.58,
+              "y": 14308.33
+            },
+            {
+              "x": 7048.221,
+              "y": 14304.256
+            },
+            {
+              "x": 7008.451,
+              "y": 14292.192
+            },
+            {
+              "x": 6971.799,
+              "y": 14272.602
+            },
+            {
+              "x": 6939.673,
+              "y": 14246.237
+            },
+            {
+              "x": 6913.308,
+              "y": 14214.111
+            },
+            {
+              "x": 6893.718,
+              "y": 14177.459
+            },
+            {
+              "x": 6881.654,
+              "y": 14137.689
+            },
+            {
+              "x": 6877.58,
+              "y": 14096.33
+            },
+            {
+              "x": 6881.654,
+              "y": 14054.971
+            },
+            {
+              "x": 6893.718,
+              "y": 14015.201
+            },
+            {
+              "x": 6913.308,
+              "y": 13978.549
+            },
+            {
+              "x": 6939.673,
+              "y": 13946.423
+            },
+            {
+              "x": 6971.799,
+              "y": 13920.058
+            },
+            {
+              "x": 7008.451,
+              "y": 13900.468
+            },
+            {
+              "x": 7048.221,
+              "y": 13888.404
+            },
+            {
+              "x": 7089.58,
+              "y": 13884.33
+            },
+            {
+              "x": 7130.939,
+              "y": 13888.404
+            },
+            {
+              "x": 7170.709,
+              "y": 13900.468
+            },
+            {
+              "x": 7207.361,
+              "y": 13920.058
+            },
+            {
+              "x": 7239.487,
+              "y": 13946.423
+            },
+            {
+              "x": 7265.852,
+              "y": 13978.549
+            },
+            {
+              "x": 7285.442,
+              "y": 14015.201
+            },
+            {
+              "x": 7297.506,
+              "y": 14054.971
+            }
+          ],
+          "area": 140290.166,
+          "material": "stone",
+          "notes": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
+          "status": "design-intent",
+          "source": "default-workspace",
+          "editable": true,
+          "removable": true
+        },
+        {
+          "floorId": "YARD",
+          "id": "OS-GARDEN-SOUTH-STEP-1",
+          "name": "踏步石 2",
+          "label": "踏步石 2",
+          "category": "hardscape",
+          "geometryType": "polygon",
+          "surfaceType": "hardscape",
+          "polygon": [
+            {
+              "x": 7861.58,
+              "y": 14001.33
+            },
+            {
+              "x": 7857.506,
+              "y": 14042.689
+            },
+            {
+              "x": 7845.442,
+              "y": 14082.459
+            },
+            {
+              "x": 7825.852,
+              "y": 14119.111
+            },
+            {
+              "x": 7799.487,
+              "y": 14151.237
+            },
+            {
+              "x": 7767.361,
+              "y": 14177.602
+            },
+            {
+              "x": 7730.709,
+              "y": 14197.192
+            },
+            {
+              "x": 7690.939,
+              "y": 14209.256
+            },
+            {
+              "x": 7649.58,
+              "y": 14213.33
+            },
+            {
+              "x": 7608.221,
+              "y": 14209.256
+            },
+            {
+              "x": 7568.451,
+              "y": 14197.192
+            },
+            {
+              "x": 7531.799,
+              "y": 14177.602
+            },
+            {
+              "x": 7499.673,
+              "y": 14151.237
+            },
+            {
+              "x": 7473.308,
+              "y": 14119.111
+            },
+            {
+              "x": 7453.718,
+              "y": 14082.459
+            },
+            {
+              "x": 7441.654,
+              "y": 14042.689
+            },
+            {
+              "x": 7437.58,
+              "y": 14001.33
+            },
+            {
+              "x": 7441.654,
+              "y": 13959.971
+            },
+            {
+              "x": 7453.718,
+              "y": 13920.201
+            },
+            {
+              "x": 7473.308,
+              "y": 13883.549
+            },
+            {
+              "x": 7499.673,
+              "y": 13851.423
+            },
+            {
+              "x": 7531.799,
+              "y": 13825.058
+            },
+            {
+              "x": 7568.451,
+              "y": 13805.468
+            },
+            {
+              "x": 7608.221,
+              "y": 13793.404
+            },
+            {
+              "x": 7649.58,
+              "y": 13789.33
+            },
+            {
+              "x": 7690.939,
+              "y": 13793.404
+            },
+            {
+              "x": 7730.709,
+              "y": 13805.468
+            },
+            {
+              "x": 7767.361,
+              "y": 13825.058
+            },
+            {
+              "x": 7799.487,
+              "y": 13851.423
+            },
+            {
+              "x": 7825.852,
+              "y": 13883.549
+            },
+            {
+              "x": 7845.442,
+              "y": 13920.201
+            },
+            {
+              "x": 7857.506,
+              "y": 13959.971
+            }
+          ],
+          "area": 140290.166,
+          "material": "stone",
+          "notes": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
+          "status": "design-intent",
+          "source": "default-workspace",
+          "editable": true,
+          "removable": true
+        },
+        {
+          "floorId": "YARD",
+          "id": "OS-GARDEN-SOUTH-STEP-2",
+          "name": "踏步石 3",
+          "label": "踏步石 3",
+          "category": "hardscape",
+          "geometryType": "polygon",
+          "surfaceType": "hardscape",
+          "polygon": [
+            {
+              "x": 8441.58,
+              "y": 13896.33
+            },
+            {
+              "x": 8437.506,
+              "y": 13937.689
+            },
+            {
+              "x": 8425.442,
+              "y": 13977.459
+            },
+            {
+              "x": 8405.852,
+              "y": 14014.111
+            },
+            {
+              "x": 8379.487,
+              "y": 14046.237
+            },
+            {
+              "x": 8347.361,
+              "y": 14072.602
+            },
+            {
+              "x": 8310.709,
+              "y": 14092.192
+            },
+            {
+              "x": 8270.939,
+              "y": 14104.256
+            },
+            {
+              "x": 8229.58,
+              "y": 14108.33
+            },
+            {
+              "x": 8188.221,
+              "y": 14104.256
+            },
+            {
+              "x": 8148.451,
+              "y": 14092.192
+            },
+            {
+              "x": 8111.799,
+              "y": 14072.602
+            },
+            {
+              "x": 8079.673,
+              "y": 14046.237
+            },
+            {
+              "x": 8053.308,
+              "y": 14014.111
+            },
+            {
+              "x": 8033.718,
+              "y": 13977.459
+            },
+            {
+              "x": 8021.654,
+              "y": 13937.689
+            },
+            {
+              "x": 8017.58,
+              "y": 13896.33
+            },
+            {
+              "x": 8021.654,
+              "y": 13854.971
+            },
+            {
+              "x": 8033.718,
+              "y": 13815.201
+            },
+            {
+              "x": 8053.308,
+              "y": 13778.549
+            },
+            {
+              "x": 8079.673,
+              "y": 13746.423
+            },
+            {
+              "x": 8111.799,
+              "y": 13720.058
+            },
+            {
+              "x": 8148.451,
+              "y": 13700.468
+            },
+            {
+              "x": 8188.221,
+              "y": 13688.404
+            },
+            {
+              "x": 8229.58,
+              "y": 13684.33
+            },
+            {
+              "x": 8270.939,
+              "y": 13688.404
+            },
+            {
+              "x": 8310.709,
+              "y": 13700.468
+            },
+            {
+              "x": 8347.361,
+              "y": 13720.058
+            },
+            {
+              "x": 8379.487,
+              "y": 13746.423
+            },
+            {
+              "x": 8405.852,
+              "y": 13778.549
+            },
+            {
+              "x": 8425.442,
+              "y": 13815.201
+            },
+            {
+              "x": 8437.506,
+              "y": 13854.971
+            }
+          ],
+          "area": 140290.166,
+          "material": "stone",
+          "notes": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
+          "status": "design-intent",
+          "source": "default-workspace",
+          "editable": true,
+          "removable": true
+        },
+        {
+          "floorId": "YARD",
+          "id": "OS-GARDEN-SOUTH-STEP-3",
+          "name": "踏步石 4",
+          "label": "踏步石 4",
+          "category": "hardscape",
+          "geometryType": "polygon",
+          "surfaceType": "hardscape",
+          "polygon": [
+            {
+              "x": 9001.58,
+              "y": 14036.33
+            },
+            {
+              "x": 8997.506,
+              "y": 14077.689
+            },
+            {
+              "x": 8985.442,
+              "y": 14117.459
+            },
+            {
+              "x": 8965.852,
+              "y": 14154.111
+            },
+            {
+              "x": 8939.487,
+              "y": 14186.237
+            },
+            {
+              "x": 8907.361,
+              "y": 14212.602
+            },
+            {
+              "x": 8870.709,
+              "y": 14232.192
+            },
+            {
+              "x": 8830.939,
+              "y": 14244.256
+            },
+            {
+              "x": 8789.58,
+              "y": 14248.33
+            },
+            {
+              "x": 8748.221,
+              "y": 14244.256
+            },
+            {
+              "x": 8708.451,
+              "y": 14232.192
+            },
+            {
+              "x": 8671.799,
+              "y": 14212.602
+            },
+            {
+              "x": 8639.673,
+              "y": 14186.237
+            },
+            {
+              "x": 8613.308,
+              "y": 14154.111
+            },
+            {
+              "x": 8593.718,
+              "y": 14117.459
+            },
+            {
+              "x": 8581.654,
+              "y": 14077.689
+            },
+            {
+              "x": 8577.58,
+              "y": 14036.33
+            },
+            {
+              "x": 8581.654,
+              "y": 13994.971
+            },
+            {
+              "x": 8593.718,
+              "y": 13955.201
+            },
+            {
+              "x": 8613.308,
+              "y": 13918.549
+            },
+            {
+              "x": 8639.673,
+              "y": 13886.423
+            },
+            {
+              "x": 8671.799,
+              "y": 13860.058
+            },
+            {
+              "x": 8708.451,
+              "y": 13840.468
+            },
+            {
+              "x": 8748.221,
+              "y": 13828.404
+            },
+            {
+              "x": 8789.58,
+              "y": 13824.33
+            },
+            {
+              "x": 8830.939,
+              "y": 13828.404
+            },
+            {
+              "x": 8870.709,
+              "y": 13840.468
+            },
+            {
+              "x": 8907.361,
+              "y": 13860.058
+            },
+            {
+              "x": 8939.487,
+              "y": 13886.423
+            },
+            {
+              "x": 8965.852,
+              "y": 13918.549
+            },
+            {
+              "x": 8985.442,
+              "y": 13955.201
+            },
+            {
+              "x": 8997.506,
+              "y": 13994.971
+            }
+          ],
+          "area": 140290.166,
+          "material": "stone",
+          "notes": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
+          "status": "design-intent",
+          "source": "default-workspace",
+          "editable": true,
+          "removable": true
+        },
+        {
+          "floorId": "YARD",
+          "id": "OS-GARDEN-NORTH-GRASS",
+          "name": "小草坪",
+          "label": "小草坪",
+          "category": "planting",
+          "geometryType": "polygon",
+          "surfaceType": "planting",
+          "polygon": [
+            {
+              "x": 3459.583,
+              "y": -1953.661
+            },
+            {
+              "x": 4809.5830000000005,
+              "y": -1953.661
+            },
+            {
+              "x": 4809.5830000000005,
+              "y": -953.6610000000001
+            },
+            {
+              "x": 3459.583,
+              "y": -953.6610000000001
+            }
+          ],
+          "area": 1350000,
+          "material": "grass",
+          "notes": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。",
+          "status": "design-intent",
+          "source": "default-workspace",
+          "editable": true,
+          "removable": true
+        },
+        {
+          "floorId": "YARD",
+          "id": "OS-GARDEN-NORTH-PAD1",
+          "name": "东侧踏石 1",
+          "label": "东侧踏石 1",
+          "category": "hardscape",
+          "geometryType": "polygon",
+          "surfaceType": "hardscape",
+          "polygon": [
+            {
+              "x": 5879.5830000000005,
+              "y": -1908.661
+            },
+            {
+              "x": 6259.5830000000005,
+              "y": -1908.661
+            },
+            {
+              "x": 6259.5830000000005,
+              "y": -1538.661
+            },
+            {
+              "x": 5879.5830000000005,
+              "y": -1538.661
+            }
+          ],
+          "area": 140600,
+          "material": "stone",
+          "notes": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。",
+          "status": "design-intent",
+          "source": "default-workspace",
+          "editable": true,
+          "removable": true
+        },
+        {
+          "floorId": "YARD",
+          "id": "OS-GARDEN-NORTH-PAD2",
+          "name": "东侧踏石 2",
+          "label": "东侧踏石 2",
+          "category": "hardscape",
+          "geometryType": "polygon",
+          "surfaceType": "hardscape",
+          "polygon": [
+            {
+              "x": 5879.5830000000005,
+              "y": -1413.661
+            },
+            {
+              "x": 6259.5830000000005,
+              "y": -1413.661
+            },
+            {
+              "x": 6259.5830000000005,
+              "y": -1043.661
+            },
+            {
+              "x": 5879.5830000000005,
+              "y": -1043.661
+            }
+          ],
+          "area": 140600,
+          "material": "stone",
+          "notes": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。",
+          "status": "design-intent",
+          "source": "default-workspace",
+          "editable": true,
+          "removable": true
+        },
+        {
+          "floorId": "YARD",
+          "id": "OS-GARDEN-NORTH-EQUIP0",
+          "name": "固定设备 1 · 占地示意",
+          "label": "固定设备 1 · 占地示意",
+          "category": "hardscape",
+          "geometryType": "polygon",
+          "surfaceType": "hardscape",
+          "polygon": [
+            {
+              "x": 6719.5830000000005,
+              "y": -2353.661
+            },
+            {
+              "x": 7599.5830000000005,
+              "y": -2353.661
+            },
+            {
+              "x": 7599.5830000000005,
+              "y": -1903.661
+            },
+            {
+              "x": 6719.5830000000005,
+              "y": -1903.661
+            }
+          ],
+          "area": 396000,
+          "material": "slate",
+          "notes": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。",
+          "status": "design-intent",
+          "source": "default-workspace",
+          "editable": true,
+          "removable": true
+        },
+        {
+          "floorId": "YARD",
+          "id": "OS-GARDEN-NORTH-EQUIP1",
+          "name": "固定设备 2 · 占地示意",
+          "label": "固定设备 2 · 占地示意",
+          "category": "hardscape",
+          "geometryType": "polygon",
+          "surfaceType": "hardscape",
+          "polygon": [
+            {
+              "x": 6719.5830000000005,
+              "y": -1403.661
+            },
+            {
+              "x": 7599.5830000000005,
+              "y": -1403.661
+            },
+            {
+              "x": 7599.5830000000005,
+              "y": -953.6610000000001
+            },
+            {
+              "x": 6719.5830000000005,
+              "y": -953.6610000000001
+            }
+          ],
+          "area": 396000,
+          "material": "slate",
+          "notes": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。",
           "status": "design-intent",
           "source": "default-workspace",
           "editable": true,
@@ -38580,7 +39847,7 @@
         {
           "id": "OD-YARD-NORTH-001",
           "floorId": "YARD",
-          "name": "北院 · 窗外花园与设备预留（试排）",
+          "name": "北院 · 双设备与小草坪（试排）",
           "spaceType": "Outdoor",
           "geometryType": "polygon",
           "outdoorType": "frontYard",
@@ -38608,13 +39875,13 @@
           "verificationMeta": {
             "status": "estimated",
             "source": "manual-input",
-            "sourceNote": "业主确认北院净深约2700、通道850、花带1450。绿篱计入，贴房带不计。东侧设备与入口待核。"
+            "sourceNote": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。"
           }
         },
         {
           "id": "OD-YARD-SOUTH-001",
           "floorId": "YARD",
-          "name": "南院 · 草坪与伞下用餐（试排）",
+          "name": "南院 · 四人桌、单槽岛台与花径（试排）",
           "spaceType": "Outdoor",
           "geometryType": "polygon",
           "outdoorType": "backYard",
@@ -38642,7 +39909,7 @@
           "verificationMeta": {
             "status": "estimated",
             "source": "manual-input",
-            "sourceNote": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。"
+            "sourceNote": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。"
           }
         }
       ],
@@ -38660,11 +39927,11 @@
               "y": -953.6610000000001
             },
             {
-              "x": 6709.5830000000005,
+              "x": 8045.5830000000005,
               "y": -953.6610000000001
             },
             {
-              "x": 6709.5830000000005,
+              "x": 8045.5830000000005,
               "y": -103.66100000000006
             },
             {
@@ -38672,14 +39939,14 @@
               "y": -103.66100000000006
             }
           ],
-          "area": 3527500,
+          "area": 4663100,
           "weatherProtection": "open",
           "activityClearanceMm": 850,
-          "notes": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+          "notes": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。",
           "verificationMeta": {
             "status": "estimated",
             "source": "manual-input",
-            "sourceNote": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。"
+            "sourceNote": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。"
           }
         },
         {
@@ -38710,264 +39977,256 @@
           "area": 6017500,
           "weatherProtection": "open",
           "activityClearanceMm": 900,
-          "notes": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+          "notes": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。",
           "verificationMeta": {
             "status": "estimated",
             "source": "manual-input",
-            "sourceNote": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。"
+            "sourceNote": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。"
           }
         },
         {
           "id": "OZ-NORTH-STORAGE-001",
           "floorId": "YARD",
           "outdoorId": "OD-YARD-NORTH-001",
-          "name": "原设备区域待核",
+          "name": "双设备参考区",
           "zoneType": "storage",
           "geometryType": "polygon",
           "polygon": [
             {
               "x": 6709.5830000000005,
-              "y": -2503.661
+              "y": -2403.661
             },
             {
-              "x": 8045.728000000001,
-              "y": -2503.661
+              "x": 7645.728000000001,
+              "y": -2403.661
             },
             {
-              "x": 8045.728000000001,
-              "y": -103.66100000000006
+              "x": 7645.728000000001,
+              "y": -953.6610000000001
             },
             {
               "x": 6709.5830000000005,
-              "y": -103.66100000000006
+              "y": -953.6610000000001
             }
           ],
-          "area": 3206747.999999998,
+          "area": 1357410.2500000007,
           "weatherProtection": "open",
           "activityClearanceMm": 900,
-          "notes": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+          "notes": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。",
           "verificationMeta": {
             "status": "estimated",
             "source": "manual-input",
-            "sourceNote": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。"
+            "sourceNote": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。"
           }
         },
         {
           "id": "OZ-SOUTH-RELAX-001",
           "floorId": "YARD",
           "outdoorId": "OD-YARD-SOUTH-001",
-          "name": "伞下四人桌",
+          "name": "四人餐桌",
           "zoneType": "relax",
           "geometryType": "polygon",
           "polygon": [
             {
-              "x": 4809.5830000000005,
-              "y": 13436.329
+              "x": 3709.583,
+              "y": 10886.329
             },
             {
-              "x": 8579.583,
-              "y": 13436.329
+              "x": 6309.583,
+              "y": 10886.329
             },
             {
-              "x": 8579.583,
-              "y": 16036.329
+              "x": 6309.583,
+              "y": 13136.329
             },
             {
-              "x": 4809.5830000000005,
-              "y": 16036.329
+              "x": 3709.583,
+              "y": 13136.329
             }
           ],
-          "area": 9802000,
+          "area": 5850000,
           "weatherProtection": "open",
           "activityClearanceMm": 900,
-          "notes": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+          "notes": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
           "verificationMeta": {
             "status": "estimated",
             "source": "manual-input",
-            "sourceNote": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。"
+            "sourceNote": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。"
           }
         },
         {
           "id": "OZ-SOUTH-LAUNDRY-001",
           "floorId": "YARD",
           "outdoorId": "OD-YARD-SOUTH-001",
-          "name": "洗衣收纳",
+          "name": "岛台洗衣机取衣侧",
           "zoneType": "laundry",
           "geometryType": "polygon",
           "polygon": [
             {
-              "x": 9699.583,
-              "y": 10886.329
+              "x": 7859.583,
+              "y": 11586.329
             },
             {
-              "x": 10449.583,
-              "y": 10886.329
+              "x": 9359.583,
+              "y": 11586.329
             },
             {
-              "x": 10449.583,
-              "y": 13286.329
+              "x": 9359.583,
+              "y": 12486.329
             },
             {
-              "x": 9699.583,
-              "y": 13286.329
+              "x": 7859.583,
+              "y": 12486.329
             }
           ],
-          "area": 1799999.999999985,
+          "area": 1350000,
           "weatherProtection": "open",
           "activityClearanceMm": 900,
-          "notes": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+          "notes": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
           "verificationMeta": {
             "status": "estimated",
             "source": "manual-input",
-            "sourceNote": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。"
+            "sourceNote": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。"
           }
         },
         {
           "id": "OZ-SOUTH-DRYING-001",
           "floorId": "YARD",
           "outdoorId": "OD-YARD-SOUTH-001",
-          "name": "折叠晾晒",
+          "name": "硬地晾晒 · 平时收架",
           "zoneType": "drying",
           "geometryType": "polygon",
           "polygon": [
             {
-              "x": 8149.5830000000005,
-              "y": 10986.329
+              "x": 8959.583,
+              "y": 10386.329
             },
             {
-              "x": 8749.583,
-              "y": 10986.329
+              "x": 9759.583,
+              "y": 10386.329
             },
             {
-              "x": 8749.583,
-              "y": 13106.329
+              "x": 9759.583,
+              "y": 12786.329
             },
             {
-              "x": 8149.5830000000005,
-              "y": 13106.329
+              "x": 8959.583,
+              "y": 12786.329
             }
           ],
-          "area": 1271999.999999985,
+          "area": 1920000,
           "weatherProtection": "open",
           "activityClearanceMm": 900,
-          "notes": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+          "notes": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
           "verificationMeta": {
             "status": "estimated",
             "source": "manual-input",
-            "sourceNote": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。"
+            "sourceNote": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。"
           }
         },
         {
           "id": "OZ-SOUTH-PET-001",
           "floorId": "YARD",
           "outdoorId": "OD-YARD-SOUTH-001",
-          "name": "活动草坪",
+          "name": "木屋与脚踏饮水",
           "zoneType": "pet",
           "geometryType": "polygon",
           "polygon": [
             {
-              "x": 2659.583,
-              "y": 10186.329
+              "x": 2559.583,
+              "y": 14876.329
             },
             {
-              "x": 5959.5830000000005,
-              "y": 10186.329
+              "x": 5959.583,
+              "y": 14876.329
             },
             {
-              "x": 5959.5830000000005,
-              "y": 12736.329
+              "x": 5959.583,
+              "y": 16036.329
             },
             {
-              "x": 4809.5830000000005,
-              "y": 12736.329
-            },
-            {
-              "x": 4809.5830000000005,
-              "y": 14786.329
-            },
-            {
-              "x": 2659.583,
-              "y": 14786.329
+              "x": 2559.583,
+              "y": 16036.329
             }
           ],
-          "area": 12822500.000000007,
+          "area": 3944000,
           "weatherProtection": "open",
           "activityClearanceMm": 900,
-          "notes": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+          "notes": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
           "verificationMeta": {
             "status": "estimated",
             "source": "manual-input",
-            "sourceNote": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。"
+            "sourceNote": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。"
           }
         },
         {
           "id": "OZ-SOUTH-GARDEN-001",
           "floorId": "YARD",
           "outdoorId": "OD-YARD-SOUTH-001",
-          "name": "盆栽花境",
+          "name": "东侧果盆花境",
           "zoneType": "garden",
           "geometryType": "polygon",
           "polygon": [
             {
-              "x": 2559.583,
-              "y": 14786.329
+              "x": 9139.583,
+              "y": 15166.329
             },
             {
-              "x": 4809.5830000000005,
-              "y": 14786.329
+              "x": 10649.583,
+              "y": 15166.329
             },
             {
-              "x": 4809.5830000000005,
+              "x": 10649.583,
               "y": 16036.329
             },
             {
-              "x": 2559.583,
+              "x": 9139.583,
               "y": 16036.329
             }
           ],
-          "area": 2812500,
+          "area": 1313700,
           "weatherProtection": "open",
           "activityClearanceMm": 900,
-          "notes": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+          "notes": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
           "verificationMeta": {
             "status": "estimated",
             "source": "manual-input",
-            "sourceNote": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。"
+            "sourceNote": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。"
           }
         },
         {
           "id": "OZ-SOUTH-PREP-001",
           "floorId": "YARD",
           "outdoorId": "OD-YARD-SOUTH-001",
-          "name": "南院备餐台",
+          "name": "单槽、切配及烤炉",
           "zoneType": "outdoorKitchen",
           "geometryType": "polygon",
           "polygon": [
             {
-              "x": 9699.583,
-              "y": 13286.329
+              "x": 6959.583,
+              "y": 10836.329
             },
             {
-              "x": 10449.583,
-              "y": 13286.329
+              "x": 7859.583,
+              "y": 10836.329
             },
             {
-              "x": 10449.583,
-              "y": 15686.329
+              "x": 7859.583,
+              "y": 13236.329
             },
             {
-              "x": 9699.583,
-              "y": 15686.329
+              "x": 6959.583,
+              "y": 13236.329
             }
           ],
-          "area": 1800000,
+          "area": 2160000,
           "weatherProtection": "open",
           "activityClearanceMm": 900,
-          "notes": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。",
+          "notes": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。",
           "verificationMeta": {
             "status": "estimated",
             "source": "manual-input",
-            "sourceNote": "业主及庭院设计师 12/15 试排。绿篱计入净院，贴房600仅示意对齐，不计入净地。井、院界、地坪、设备、入口需实测。"
+            "sourceNote": "南院 12 月 17 日收架平面试排，暂以净院西北角对位。天井外框、门槛、设备与室外铺装标高待实测。"
           }
         }
       ]

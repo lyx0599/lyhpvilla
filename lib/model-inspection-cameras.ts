@@ -33,7 +33,7 @@ function buildSourceInspectionCameras(floor:FloorId,structure:HouseStructure,vie
   make('plan','当前整层俯视｜实际模型',getStructureCameraBounds(structure,floor==='2F'||floor==='YARD'));
   if(floor==='YARD')for(const o of structure.outdoors){
     if(o.id.includes('NORTH'))make('north','北院花带与设备预留 · 试排',region(o.polygon));
-    if(o.id.includes('SOUTH'))make('south','南院草坪与伞下四席 · 试排',region(o.polygon),true,[0,.92,-.39]);
+    if(o.id.includes('SOUTH'))make('south','南院花径与四人桌 · 试排',region(o.polygon),true,[0,.92,-.39]);
   }
   if(structure.outdoors.length)make('site','室内与室外分界俯视',getStructureCameraBounds(structure,true));
   const stairRoom=structure.rooms.find(r=>r.name.includes('楼梯'));
