@@ -5110,7 +5110,7 @@ function BayWindowMeshSourceFrame({
   const frameWidth = Math.min(0.032, Math.max(0.022, Math.min(width, depth) * 0.045));
   const sashWidth = Math.min(0.022, Math.max(0.016, Math.min(width, depth) * 0.028));
   const frameToken = structure.floorId === "2F" ? "brushedBronze" : "blackTitanium";
-  const frameColor = structure.floorId === "2F" ? "#ad967e" : "#5f5145";
+  const frameColor = bayWindow.id === "BW-2F-002" ? "#494540" : structure.floorId === "2F" ? "#ad967e" : "#5f5145";
   const frameRoughness = structure.floorId === "2F" ? 0.62 : 0.56;
   const frameMetalness = structure.floorId === "2F" ? 0.18 : 0.36;
   const glassColor = "#cbd5cf";
@@ -5120,13 +5120,26 @@ function BayWindowMeshSourceFrame({
     const glass=(name:string,size:[number,number,number],position:[number,number,number])=><mesh key={name} name={`${bayWindow.id}-${name}`} position={position}><boxGeometry args={size}/><PbrMaterial token="clearGlass" fallbackRole="glassMain" color={glassColor} transmission={.76} opacity={.25} roughness={.11} thicknessMm={12} side={THREE.DoubleSide} surfaceSizeM={[width,height]}/></mesh>;
     return <group name={`${bayWindow.id}-actual-three-pane-bay`} userData={{auditEntityId:bayWindow.id,auditKind:'window',projectionDirection:'exterior',sillHeightMm:bayWindow.sillHeightMm??null}} position={[center.x,sillHeight+height/2,center.z]} rotation={[0,metrics.rotationY,0]}>
       {glass('outer-pane',[width-2*f,height-2*f,.012],[0,0,front-exteriorSign*.006])}
-      {[-1,1].map(side=>glass('side-pane-'+side,[.012,height-2*f,depth-2*f],[side*(width/2-.006),0,0]))}
+      {!(bayWindow.id==='BW-2F-002' && height>1.5) && [-1,1].map(side=>glass('side-pane-'+side,[.012,height-2*f,depth-2*f],[side*(width/2-.006),0,0]))}
       {[-1,1].flatMap(side=>[
         frame('outer-post-'+side,[f,height,f],[side*(width/2-f/2),0,front-exteriorSign*f/2]),
         frame('inner-post-'+side,[f,height,f],[side*(width/2-f/2),0,-front+exteriorSign*f/2]),
         frame('front-cap-'+side,[width,f,f],[0,side*(height/2-f/2),front-exteriorSign*f/2]),
         ...[-1,1].map(edge=>frame('side-cap-'+side+'-'+edge,[f,f,depth],[edge*(width/2-f/2),side*(height/2-f/2),0]))
       ])}
+      {bayWindow.id==='BW-2F-002' && height>1.5 && (()=>{
+        const rail=front-exteriorSign*.13, base=-height/2;
+        const detail=(name:string,size:[number,number,number],position:[number,number,number],color="#58524c")=><mesh key={name} name={bayWindow.id+"-"+name} position={position} castShadow receiveShadow><boxGeometry args={size}/><meshStandardMaterial color={color} roughness={.39} metalness={.27}/></mesh>;
+        return <>
+          {detail('meeting-stile',[.061,height-.024,.064],[.106,0,front-exteriorSign*.033])}
+          {detail('top-rail',[width-.018,.029,.035],[0,base+.836,rail])}
+          {detail('lower-rail',[width-.024,.022,.025],[0,base+.116,rail])}
+          {Array.from({length:19},(_,i)=>detail('picket-'+i,[i % 9 === 0 ? .024 : .013,.71,.017],[(i-9)*(width-.083)/18,base+.473,rail]))}
+          {detail('deep-sill',[width-.005,.021,depth+.213],[0,base-.047,-exteriorSign*.109],"#dbd4ca")}
+          {[-1,1].map(side=>detail('bay-return-'+side,[.030,height,depth-.032],[side*(width/2-.015),0,-exteriorSign*.016],"#e7e2d9"))}
+          {detail('head-reveal',[width,.026,depth],[0,height/2-.013,0],"#e7e2d9")}
+        </>;
+      })()}
       {!bayWindow.integratedBenchId&&frame('retained-window-platform',[width+.05,.022,depth+.04],[0,-height/2-.012,0])}
     </group>;
   }
@@ -9283,7 +9296,156 @@ function RegisteredFurniture(props: FurnitureAssetGroupProps) {
       <icosahedronGeometry args={[1,1]}/><meshStandardMaterial color={color} roughness={.91} flatShading/>
     </mesh>);
   }
-  if(kind==="pot"||kind==="herbs"||kind==="divider"||kind==="foliage"){
+  const brass="#a28359", bronze="#745636";
+  if(kind==="bed"){
+    // Local front points toward the foot of the bed. Both outer edges are in the registered footprint.
+    const south=item.position.rotation===270;
+    const quilt=south?"#7e8586":"#ada494";
+    box(w-.145,.15,d-.195,0,.075,.015,dark,.035);
+    box(w,.218,d-.066,0,.238,.033,c,.049);
+    box(w-.06,.185,d-.126,0,.439,.033,"#e8dfd4",.056);
+    box(w,h,.06,0,h*.5,-d/2+.03,c,.019);
+    box(w-.006,.011,.01,0,h-.016,-d/2+.063,brass);
+    for(const sign of [-1,1]){
+      box(w/2-.006,.445,.113,sign*w/4,.761,-d/2+.109,"#a29688",.051);
+      box(w*.421,.172,.407,sign*w*.224,.621,-d/2+.362,"#f3eee6",.08);
+    }
+    box(w-.006,.131,d-.597,0,.581,.29,"#ece6dc",.06);
+    box(w-.024,.056,.43,0,.667,d/2-.397,quilt,.023);
+    for(let i=0;i<7;i++)box(w-.036,.006,.009,0,.696,d/2-.235-.023*i,"#adaba4");
+  }else if(kind==="pajama"){
+    // Facing north. Negative local x is east, where the rounded end faces the entrance.
+    box(.6,h,d,.5,h/2,0,c,.006);
+    box(.972,.08,d-.091,-.284,.04,-.013,dark);
+    box(.923,h-.065,d-.033,-.254,(h+.065)/2,-.016,c,.006);
+    box(.145,h-.061,d,-.7275,(h+.061)/2,0,c,.057);
+    for(const x of [-.042,-.492]){
+      box(.446,2.035,.028,x,1.0945,.281,"#b8aa9d",.004);
+      box(.446,.481,.028,x,2.3565,.281,"#b8aa9d",.004);
+      box(.009,.267,.007,x+(x < -.2 ? -.19 : .19),.987,.293,bronze);
+    }
+    for(const x of [.684,.844,1.004,1.198,1.358,1.518]){
+      box(.019,.06,.004,.8-x,1.466,-.295,brass);
+    }
+  }else if(kind==="night"){
+    box(w-.01,.276,d-.03,0,.139,0,c);
+    box(w,.025,d,0,.287,0,stone);
+    for(const y of [.075,.205]){
+      box(w-.014,.125,.018,0,y,d/2-.011,"#b2a391");
+      box(.103,.009,.008,0,y,d/2-.004,dark);
+    }
+    box(.051,.13,.014,0,h-.091,-d/2+.008,brass);
+    box(.033,.036,.157,0,h-.091,-d/2+.082,brass);
+    disc(.053,.091,.053,h-.116,"#595149",0,-d/2+.143);
+    disc(.041,.006,.041,h-.164,"#ffdfae",0,-d/2+.143);
+  }else if(kind==="dressing"){
+    const dir=item.position.rotation===90?1:-1;
+    const front=d/2;
+    box(w-.02,h,.021,0,h/2,-front+.011,"#796958");
+    box(w,.06,d-.04,0,.03,-.016,"#73675b");
+    box(w,.052,d,0,h-.026,0,c);
+    for(const edge of [.01,.206]){
+      box(.02,h,d,dir*(w/2-edge),h/2,0,c);
+    }
+    if(dir===1){
+      for(let j=0;j<14;j++)box(.139+.035*(j%2),h-.107,.042,w/2-.108,h/2,-.18+j*.032,"#a39a90",.018);
+    }else box(.178,h-.06,.021,-w/2+.108,h/2,front-.013,c);
+    let from=w/2-.216;
+    const widths=[.54,.42,.54,.541];
+    widths.forEach((size,index)=>{
+      const mid=dir*(from-size/2);
+      for(const k of [-1,1])box(.013,h-.1,d-.04,mid+k*(size-.013)/2,h/2,-.01,"#776858");
+      if(index===1){
+        for(const y of [.098,.698,1.105,1.48,1.88,2.29]){
+          box(size-.016,.019,d-.063,mid,y,-.001,"#775e4c");
+          box(size-.025,.011,.006,mid,y+.011,front-.036,brass);
+        }
+        for(const y of [.251,.536]){
+          box(size-.037,.247,d-.122,mid,y,.003,"#886b5b",.008);
+          box(size-.033,.016,.012,mid,y+.115,front-.055,"#48413e");
+        }
+        for(const y of [.823,1.226,1.613])box(.256,.18,.317,mid,y,.023,"#c6b6a4",.032);
+        for(const s of [-1,1])box(.015,h-.125,.025,mid+s*(size-.015)/2,h/2,front-.014,bronze);
+        parts.push(<mesh key="smoke" position={[mid,h/2,front-.013]}><boxGeometry args={[size-.028,h-.12,.009]}/><meshStandardMaterial color="#665349" transparent opacity={.37} depthWrite={false} roughness={.17}/></mesh>);
+      }else{
+        box(size-.006,h-.12,d-.054,mid,h/2,-.002,c,.006);
+        box(.013,.338,.023,mid+dir*(size/2-.038),1.158,front-.012,bronze);
+      }
+      from-=size;
+    });
+  }else if(kind==="accessory"||kind==="plain"){
+    box(w,h,d-.027,0,h/2,-.0135,c);
+    const n=kind==="plain"?2:1;
+    for(let i=0;i<n;i++){
+      const x=(i-(n-1)/2)*w/n;
+      const y=kind==="plain"?.066:.785;
+      if(n===1){
+        box(w-.004,.708,.024,0,.417,d/2-.014,c);
+        box(w,.022,d,0,.774,0,stone);
+      }
+      box(w/n-.005,h-y-.012,.021,x,(h+y)/2,d/2-.018,c);
+      box(.014,.213,.011,x+w/n*.37,1.117,d/2-.006,bronze);
+    }
+  }else if(kind==="sill"||kind==="drawers"||kind==="hall"||kind==="kettle"){
+    const top=kind==="hall"?.85:kind==="kettle"?.877:h;
+    const plinth=kind==="hall"?.108:.054;
+    if(kind==="hall")for(const x of [-.52,.52])for(const v of [-.128,.128])disc(.022,plinth,.022,plinth/2,brass,x,v);
+    else box(w-.062,plinth,d-.04,0,plinth/2,-.018,dark);
+    box(w,top-.028-plinth,d-.03,0,(top+plinth-.028)/2,-.015,c,.013);
+    box(w,.028,d,0,top-.014,0,stone,.01);
+    const n=kind==="sill"?4:kind==="drawers"?1:2;
+    const rows=kind==="drawers"?5:kind==="hall"?2:1;
+    for(let i=0;i<n;i++)for(let j=0;j<rows;j++){
+      const s=w/n,x=(i-(n-1)/2)*s,r=(top-.034-plinth)/rows;
+      const y=plinth+r*(j+.5);
+      box(s-.005,r-.006,.022,x,y,d/2-.016,c);
+      box(.11,.01,.009,x,y+.32*r,d/2-.005,brass);
+    }
+    if(kind==="hall"){
+      box(.765,.609,.027,0,1.482,-.158,brass);
+      box(.741,.582,.01,0,1.482,-.138,"#cfbfaa");
+      for(let j=0;j<11;j++)box(.058,.094+.124*Math.sin(j*.371)**2,.004,-.307+j*.062,1.399+.041*Math.sin(j*1.5),-.131,j%3===0?"#91724b":"#647265");
+    }
+    if(kind==="kettle"){
+      box(w,h-top,.025,0,(top+h)/2,-d/2+.013,stone);
+      box(w,1.071,.326,0,h-.5355,-d/2+.164,"#51443b");
+      for(const x of [-.224,.224])box(.438,1.06,.015,x,h-.54,.036,"#594f45");
+      box(.88,.012,.022,0,h-1.079,.004,brass);
+      disc(.15,.206,.15,top+.103,"#423d3a",-.176,.007);
+      for(const x of [.116,.242])disc(.086,.073,.086,top+.0365,"#e9ded1",x,.092);
+    }
+  }else if(kind==="seat"){
+    const base=h>.7?.43:.245;
+    box(w-.026,base*.7,d-.024,0,base*.35,0,c,.066);
+    box(w,.15,d-.11,0,base-.075,.055,c,.071);
+    box(w,h-base*.48,.171,0,(h+base*.48)/2,-d/2+.086,c,.076);
+  }else if(kind==="lowtable"){
+    box(w,.038,d,0,h-.019,0,c,.016);
+    for(const a of [-1,1])for(const b of [-1,1])disc(.031,h-.038,.031,(h-.038)/2,brass,a*(w/2-.069),b*(d/2-.055));
+  }else if(kind==="lamp" && item.floorId==="2F"){
+    disc(.185,.024,.185,.012,brass);
+    disc(.019,.39,.019,.201,brass);
+    disc(.21,.144,.21,h-.072,"#e6d9c1");
+  }else if(kind==="pad"){
+    disc(w,h,d,h/2,c);
+  }else if(kind==="screenwall"){
+    box(w,h,d-.006,0,h/2,-.003,c,.009);
+    box(w-.024,h-.024,.005,0,h/2,d/2-.0025,"#191c1d");
+  }else if(item.id==="furn-b2-entry-seat-1214"){
+    disc(.204,.369,.204,.1845,"#d5c7b0",-.223);
+    box(.021,.365,.252,.27,.183,0,bronze);
+    box(.134,.016,.25,.217,.008,0,bronze);
+    box(.45,.011,.246,.012,.136,0,brass);
+    box(w,.073,d,0,h-.0365,0,c,.031);
+  }else if(item.id==="furn-b2-entry-slim-foyer-cabinet-001"){
+    box(w,h,d-.037,0,h/2,-.0185,stone,.018);
+    box(.36,.241,.013,0,1.09,d/2-.031,"#a59279");
+    box(.385,.015,.037,0,.97,d/2-.019,brass);
+    box(.056,.407,.025,-.279,1.581,d/2-.014,brass);
+  }else if(item.id==="furn-b2-console-1214"){
+    box(w,.05,d,0,h-.025,0,stone,.021);
+    for(const x of [-1.09,1.09])box(.06,h-.05,d-.028,x,(h-.05)/2,0,stone);
+  }else if(kind==="pot"||kind==="herbs"||kind==="divider"||kind==="foliage"){
     const base=kind==="foliage"?0:kind==="divider"?.28:h*.45;
     if(kind==="pot")disc(w*.65,base,d*.65,base/2,"#9d7760");
     else if(base)box(w,base,d,0,base/2,0,"#a37c5c",.018);
@@ -9574,7 +9736,7 @@ function RegisteredFurniture(props: FurnitureAssetGroupProps) {
 }
 
 function ResolvedFurnitureAsset(props: ResolvedFurnitureAssetProps) {
-  if(props.item.render3d?.variantId?.startsWith("garden-")||props.item.render3d?.variantId?.startsWith("basement-")||props.item.render3d?.variantId?.startsWith("salon-")){
+  if(props.item.render3d?.variantId?.startsWith("fitted-")||props.item.render3d?.variantId?.startsWith("garden-")||props.item.render3d?.variantId?.startsWith("basement-")||props.item.render3d?.variantId?.startsWith("salon-")){
     if(!resolveVisibility(props.item).visible3d)return null;
     return <RegisteredFurniture {...props} resolvedAsset={resolve3DAsset(props.item)}/>;
   }

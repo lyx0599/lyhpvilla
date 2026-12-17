@@ -42,38 +42,41 @@ p{margin:13px 0 0;font-size:13px;line-height:1.8;color:#545e56}.hidden{display:n
 <div class="row matte" id="seq"><button class="tool" aria-label="上一处" id="prev"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button><span id="number"></span><button class="tool" aria-label="下一处" id="next"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button></div></footer>
 <div id="hint">拖动环顾　·　滚轮缩放　·　双击复位</div>
 <dialog id="rooms"><div class="head"><h2>四层与两院</h2><button class="tool" aria-label="关闭" onclick="this.closest('dialog').close()">✕</button></div>
-<div class="inner"><div id="choices"></div><p>主卧单门、衣帽间敞开入口均按设计平面演示。原尺寸模型保留旧门墙，现场做法待核。庭院、材质与灯光为设计意向。全景在固定站位拍摄，箭头切换站位。</p>
+<div class="inner"><div id="choices"></div><p>主卧单门、衣帽间敞开入口均按设计平面演示。交互模型保留原门墙。主卧按高窗、深窗台和竖杆护栏试做，窗高待实测。庭院、材质与灯光为设计意向。全景在固定站位拍摄，箭头切换站位。</p>
 <p><a id="tourLink" href="../">看 2 分 39 秒一镜到底和分室图册 ↗</a></p></div></dialog>
 <dialog id="save"><div class="head"><h2>保存到设备</h2><button class="tool" aria-label="关闭" onclick="this.closest('dialog').close()">✕</button></div><div class="inner">
 <button class="option" id="current">↓ <div>当前全景照片<small id="filedesc">原始 360° JPG</small></div></button>
 <button class="option" id="all">↓ <div>整套全景照片<small>13 张 4K JPG　·　ZIP 约 12 MB</small></div></button>
 <button class="option" id="viewer">↓ <div>可旋转的离线版<small>含 13 个站位的单个 HTML　·　建议电脑浏览器打开</small></div></button>
-<a class="option" id="video" download="林屿湖畔-四层两院一镜到底.mp4" href="../house.mp4?v=1218tour">↓ <div>一镜到底视频<small>1080p MP4　·　约 85 MB</small></div></a>
+<a class="option" id="video" download="林屿湖畔-四层两院一镜到底.mp4" href="../house.mp4?v=1218bay">↓ <div>一镜到底视频<small>1080p MP4　·　约 85 MB</small></div></a>
 <button class="option" id="copy">↗ <div>分享当前房间<small>复制这个房间的链接</small></div></button>
 <div role="status" id="status"></div>
 <p>手机上旋转看房，请直接在浏览器中打开链接。下载的 JPG 包含整个房间，普通相册可能显示为长图。若只打开了照片或视频，可从浏览器的分享菜单存到本机。部分聊天应用会限制下载，请用系统浏览器打开。</p></div></dialog>
 <script>
-const scenes=[{"name":"主卧","zone":"2F","key":"bedroom","at":[-1.175,2.812,4.11],"pan":177,"tilt":-7,"caption":"床头朝西，南飘窗在左，睡衣柜背在右。"},{"name":"水吧","zone":"2F","key":"bar","at":[-1.892,0.205,4.175],"pan":171,"tilt":-5,"caption":"朝西看，左手是睡衣柜，右手是主卫移门。"},{"name":"共用衣帽间","zone":"2F","key":"closet","at":[0.242,-0.707,4.171],"pan":-90,"tilt":-4,"caption":"两排衣柜等深，靠窗配饰柜做到顶。"},{"name":"过厅","zone":"2F","key":"hall","at":[0.222,-1.387,4.172],"pan":90,"tilt":-8,"caption":"从衣帽间回望咖啡褐边柜和挂画。"},{"name":"客餐厅","zone":"1F","key":"dining","at":[1.499,0.462,1.455],"pan":165,"tilt":-9,"caption":"日常四席，圆桌与南窗双椅相邻。"},{"name":"转盘细节","zone":"1F","key":"dinner","at":[0.386,0.98,1.242],"pan":172,"tilt":-18,"caption":"桌面直径 1.35 米，中间的转盘按 75 厘米试摆。"},{"name":"南窗","zone":"1F","key":"lounge","at":[0.314,2.312,1.384],"pan":127,"tilt":-9,"caption":"回头能看到餐桌，向南从客厅门去院子。"},{"name":"南院","zone":"庭院","key":"south","at":[0.559,7.285,1.49],"pan":106,"tilt":-10,"caption":"从岛台和户外餐桌之间看花径，转身看住宅。"},{"name":"北院","zone":"庭院","key":"north","at":[0.134,-5.257,1.257],"pan":-143,"tilt":-28,"caption":"竹管石钵和小草坪。北院从室外进入。"},{"name":"北井起居室","zone":"B1","key":"suite","at":[-1.57,-2.614,-1.46],"pan":-95,"tilt":-4,"caption":"浅灰茶色柜面与成对阅读灯围合沙发床。"},{"name":"琴区","zone":"B1","key":"piano","at":[-0.506,0.094,-1.42],"pan":-164,"tilt":-8,"caption":"钢琴与胡桃木琴谱柜，旁边是挑空。"},{"name":"长桌卡座","zone":"B2","key":"table","at":[0.83,3.21,-4.29],"pan":-3,"tilt":-5,"caption":"直边胡桃木桌，配暖灰褐卡座和活动椅。"},{"name":"影音区","zone":"B2","key":"media","at":[-1.309,2.793,-4.23],"pan":-93,"tilt":-6,"caption":"从沙发背后看影音墙，转向左侧能看到炉边。"}],bundled=/*EMBED*/null;
-const ROOT='https://lyx0599.github.io/lyhpvilla/unit02-dimensions/gallery/vr/',ver='7315d38f9';
+const scenes=[{"name":"主卧","zone":"2F","key":"bedroom","at":[-0.991,2.451,4.169],"pan":156,"tilt":-6,"caption":"西侧床头，南侧深窗台。窗高与竖杆护栏为试样。"},{"name":"水吧","zone":"2F","key":"bar","at":[-1.892,0.205,4.175],"pan":171,"tilt":-5,"caption":"左侧 1.6 米通顶次净衣柜，前方开放水吧，右侧主卫移门。"},{"name":"共用衣帽间","zone":"2F","key":"closet","at":[0.242,-0.707,4.171],"pan":-90,"tilt":-4,"caption":"两排衣柜等深，靠窗配饰柜做到顶。"},{"name":"过厅","zone":"2F","key":"hall","at":[0.222,-1.387,4.172],"pan":90,"tilt":-8,"caption":"从衣帽间回望咖啡褐边柜和挂画。"},{"name":"客餐厅","zone":"1F","key":"dining","at":[1.499,0.462,1.455],"pan":165,"tilt":-9,"caption":"日常四席，圆桌与南窗双椅相邻。"},{"name":"转盘细节","zone":"1F","key":"dinner","at":[0.386,0.98,1.242],"pan":172,"tilt":-18,"caption":"桌面直径 1.35 米，中间的转盘按 75 厘米试摆。"},{"name":"南窗","zone":"1F","key":"lounge","at":[0.314,2.312,1.384],"pan":127,"tilt":-9,"caption":"回头能看到餐桌，向南从客厅门去院子。"},{"name":"南院","zone":"庭院","key":"south","at":[0.559,7.285,1.49],"pan":106,"tilt":-10,"caption":"从岛台和户外餐桌之间看花径，转身看住宅。"},{"name":"北院","zone":"庭院","key":"north","at":[0.134,-5.257,1.257],"pan":-143,"tilt":-28,"caption":"竹管石钵和小草坪。北院从室外进入。"},{"name":"北井起居室","zone":"B1","key":"suite","at":[-1.57,-2.614,-1.46],"pan":-95,"tilt":-4,"caption":"浅灰茶色柜面与成对阅读灯围合沙发床。"},{"name":"琴区","zone":"B1","key":"piano","at":[-0.506,0.094,-1.42],"pan":-164,"tilt":-8,"caption":"钢琴与胡桃木琴谱柜，旁边是挑空。"},{"name":"长桌卡座","zone":"B2","key":"table","at":[0.83,3.21,-4.29],"pan":-3,"tilt":-5,"caption":"直边胡桃木桌，配暖灰褐卡座和活动椅。"},{"name":"影音区","zone":"B2","key":"media","at":[-1.309,2.793,-4.23],"pan":-93,"tilt":-6,"caption":"从沙发背后看影音墙，转向左侧能看到炉边。"}],bundled=/*EMBED*/null;
+const ROOT='https://lyx0599.github.io/lyhpvilla/unit02-dimensions/gallery/vr/',ver='3c762d31d';
 const $=id=>document.getElementById(id), canvas=$('view'), gl=canvas.getContext('webgl',{alpha:false,antialias:false,depth:false,preserveDrawingBuffer:true});
 const url=i=>bundled?bundled[i]:scenes[i].key+'.jpg?v='+ver;
 let prog,tex,active=-1,selected=-1,sequence=0,yaw=0,pitch=0,zoom=1,ready=false,queued=false,notifyTimer;
 const pi=Math.PI,rad=pi/180,clamp=(n,a,b)=>Math.min(b,Math.max(a,n)),pad=n=>String(n).padStart(2,'0');
-const base=()=>innerWidth/innerHeight<1?1.23:.566;
+// Start at 88° horizontal on tall phones, 104° in landscape.
+// At wide angles ease into a cylindrical projection to keep jambs upright.
+const base=()=>{const q=innerWidth/innerHeight;return Math.tan((44+8*clamp((q-.52)/.98,0,1))*rad)/q};
+function lens(){const ar=innerWidth/innerHeight, half=Math.min(1.31,Math.atan(ar*base()/zoom));const f=clamp((half-.83)/.41,0,1);return [half,Math.min(3.2,Math.tan(half)/(1+f*.17)/ar)]}
 function msg(v,wait=2300){clearTimeout(notifyTimer);$('notice').textContent=v;$('notice').classList.add('show');if(wait)notifyTimer=setTimeout(()=>$('notice').classList.remove('show'),wait)}
 function setup(){
  if(!gl)return;
  prog=gl.createProgram();
  function part(type,source){const o=gl.createShader(type);gl.shaderSource(o,source);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(o));gl.attachShader(prog,o)}
  part(gl.VERTEX_SHADER,'attribute vec2 pt; varying vec2 pos;void main(){pos=pt;gl_Position=vec4(pt,0.,1.);}')
- part(gl.FRAGMENT_SHADER,'precision highp float; varying vec2 pos; uniform sampler2D img; uniform vec4 cam;void main(){vec3 ray=normalize(vec3(1.,pos.x*cam.z,pos.y*cam.w));float x=ray.x*cos(cam.y)-ray.z*sin(cam.y);float z=ray.x*sin(cam.y)+ray.z*cos(cam.y);vec2 uv=vec2(.5+(atan(ray.y,x)+cam.x)/6.28318530718,.5-asin(clamp(z,-1.,1.))/3.14159265359);gl_FragColor=texture2D(img,uv);}')
+ part(gl.FRAGMENT_SHADER,'precision highp float; varying vec2 pos; uniform sampler2D img; uniform vec4 cam;void main(){float t=smoothstep(.83,1.24,cam.z);float h=mix(atan(pos.x*tan(cam.z)),pos.x*cam.z,t);float c=cos(h);vec3 ray=normalize(vec3(c,sin(h),pos.y*cam.w*mix(c,1.,t)));float x=ray.x*cos(cam.y)-ray.z*sin(cam.y);float z=ray.x*sin(cam.y)+ray.z*cos(cam.y);vec2 uv=vec2(.5+(atan(ray.y,x)+cam.x)/6.28318530718,.5-asin(clamp(z,-1.,1.))/3.14159265359);gl_FragColor=texture2D(img,uv);}')
  gl.linkProgram(prog);if(!gl.getProgramParameter(prog,gl.LINK_STATUS))throw new Error(gl.getProgramInfoLog(prog));
  gl.useProgram(prog);const buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
  const a=gl.getAttribLocation(prog,'pt');gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);
  tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.REPEAT);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR)
 }
 function draw(){if(!ready||queued||!gl)return;queued=true;requestAnimationFrame(()=>{queued=false;const q=Math.min(devicePixelRatio||1,2.25,2640/Math.max(innerWidth,innerHeight));let w=Math.round(innerWidth*q),h=Math.round(innerHeight*q);if(w!==canvas.width||h!==canvas.height){canvas.width=w;canvas.height=h;gl.viewport(0,0,w,h)}
- gl.uniform4f(gl.getUniformLocation(prog,'cam'),yaw,pitch,w/h*base()/zoom,base()/zoom);gl.drawArrays(gl.TRIANGLES,0,3)})}
+ gl.uniform4f(gl.getUniformLocation(prog,'cam'),yaw,pitch,...lens());gl.drawArrays(gl.TRIANGLES,0,3)})}
 function home(){yaw=0;pitch=scenes[active<0?0:active].tilt*rad;zoom=1;draw()}
 const buttons=[];
 function load(i,initial=false){
@@ -88,16 +91,16 @@ function load(i,initial=false){
  ready=true;active=i;home();$('error').classList.add('hidden');$('title').textContent=s.name;$('caption').textContent=s.caption;$('pos').textContent=s.zone+'　／　360°';$('number').textContent=pad(i+1)+' / '+scenes.length;
  $('filedesc').textContent=s.name+'　·　4096 × 2048 JPG';buttons.forEach((b,k)=>b.setAttribute('aria-pressed',String(k===i)));
  if(!bundled)try{history.replaceState(null,'','#'+s.key)}catch{}
- if(initial)msg('拖动环顾　·　双指缩放',2900);else $('notice').classList.remove('show');
+ if(initial)msg('双指缩放　·　横屏看全貌',1800);else $('notice').classList.remove('show');
  };
  function fail(){if(key!==sequence)return;$('notice').classList.remove('show');$('error').classList.remove('hidden');$('error').textContent='当前环境未能打开全景，请切换到系统浏览器，或 ';let a=document.createElement('a');a.href=url(i);a.textContent='查看长图';$('error').append(a)}
  photo.onerror=fail;photo.src=url(i)
 }
 const points=new Map();function span(){let a=[...points.values()];return a.length===2?Math.hypot(a[0][0]-a[1][0],a[0][1]-a[1][1]):1}
-function scale(k){zoom=clamp(zoom*k,.72,3.6);draw()}
+function scale(k){zoom=clamp(zoom*k,base()*innerWidth/innerHeight/Math.tan(1.31),4.8);draw();msg(Math.round(2*lens()[0]/rad)+"° 视角",780)}
 function turn(a,b){yaw=(yaw+a+2*pi)%(2*pi);pitch=clamp(pitch+b,-pi*.4999,pi*.4999);draw()}
 canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);points.set(e.pointerId,[e.clientX,e.clientY]);$('notice').classList.remove('show')};
-canvas.onpointermove=e=>{const p=points.get(e.pointerId);if(!p)return;let l=span();points.set(e.pointerId,[e.clientX,e.clientY]);if(points.size===2&&l>1)scale(span()/l);else if(points.size===1){let k=base()*1.7/(innerHeight*zoom);turn((p[0]-e.clientX)*k,(e.clientY-p[1])*k)}};
+canvas.onpointermove=e=>{const p=points.get(e.pointerId);if(!p)return;let l=span();points.set(e.pointerId,[e.clientX,e.clientY]);if(points.size===2&&l>1)scale(span()/l);else if(points.size===1){let k=2*lens()[0]/innerWidth;turn((p[0]-e.clientX)*k,(e.clientY-p[1])*k)}};
 canvas.onlostpointercapture=canvas.onpointerup=canvas.onpointercancel=e=>points.delete(e.pointerId);
 canvas.addEventListener('wheel',e=>{e.preventDefault();scale(Math.exp(-e.deltaY*.0013))},{passive:false});canvas.ondblclick=home;
 onresize=draw;canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();ready=false});canvas.addEventListener('webglcontextrestored',()=>{setup();load(selected)});
@@ -110,7 +113,7 @@ for(const z of ['2F','1F','庭院','B1','B2']){
 }
 $('menuOpen').onclick=()=>$('rooms').showModal();$('saveOpen').onclick=()=>$('save').showModal();
 document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d&&e.clientY<d.getBoundingClientRect().top)d.close()}))
-if(bundled){$('viewer').classList.add('hidden');$('video').href=ROOT+'../house.mp4?v=1218tour';$('tourLink').href=ROOT+'../'}
+if(bundled){$('viewer').classList.add('hidden');$('video').href=ROOT+'../house.mp4?v=1218bay';$('tourLink').href=ROOT+'../'}
 function download(f,n){const a=document.createElement('a');a.href=typeof f==='string'?f:URL.createObjectURL(f);a.download=n;document.body.append(a);a.click();a.remove();if(typeof f!=='string')setTimeout(()=>URL.revokeObjectURL(a.href),90000)}
 const fname=i=>pad(i+1)+'-'+scenes[i].zone+'-'+scenes[i].name+'.jpg';
 $('current').onclick=()=>{const i=Math.max(0,active);report('正在准备照片…');fetch(url(i)).then(r=>{if(!r.ok)throw Error('image');return r.blob()}).then(blob=>{download(blob,fname(i));report('已请求保存 '+fname(i)+'。');const a=document.createElement('a');a.href=url(i);a.target='_blank';a.textContent='也可以打开原图后长按保存';a.style.textDecoration='underline';$('status').append(a)}).catch(()=>report('下载未完成，请检查网络后重试。'))};

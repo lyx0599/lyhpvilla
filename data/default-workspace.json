@@ -357,7 +357,7 @@
     {
       "id": "furn-b2-entry-slim-foyer-cabinet-001",
       "code": "FURN_B2_ENTRY_SLIM_FOYER_CABINET_001",
-      "name": "玄关换鞋屏风",
+      "name": "玄关洞石屏风与浅龛",
       "type": "custom",
       "floorId": "B2",
       "roomId": "ROOM-B2-001",
@@ -373,7 +373,7 @@
         "height": 220,
         "unit": "cm"
       },
-      "material": "浅色洞石、胡桃木侧收口、古铜灯与钥匙浅龛",
+      "material": "浅洞石与古铜壁灯",
       "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。北端接墙，东面挂钥匙，南端绕行。北端退到内墙面Y2020，避让主模北库门至X4190。不能连开储藏门",
       "color": "#d8c7ae",
       "render3d": {
@@ -637,999 +637,65 @@
     {
       "id": "module-2f-cloak-left",
       "code": "WD-2F-L",
-      "name": "衣帽间东侧可调金属架＋深色玻璃平开门确认候选 R01",
-      "type": "wardrobe",
-      "catalogId": "storage-wardrobe",
-      "moduleCategory": "storage",
-      "moduleType": "wardrobe",
+      "name": "衣帽间 · 东排等深衣柜",
+      "type": "custom",
       "floorId": "2F",
       "roomId": "ROOM-2F-002",
-      "dimensions": {
-        "width": 224,
-        "depth": 60,
-        "height": 247,
-        "unit": "cm"
-      },
-      "material": "可调深色金属架 + 深色可透视玻璃 + 精致细边框平开门 + 3000K柜内感应灯",
-      "note": "LYHP-2F-CLO-001-R01确认候选：完成面工作基线2078×2480mm；两侧柜深600mm；候选柜长2240mm；中央完成面通道878mm。飘窗/台座保留，外凸深度、台高、侧垛、窗扇扫掠与帘轨待实测，不套用主卧550mm。内部为可调金属架、可调层板和挂杆；外部为深色可透视玻璃、精致细边框平开门。东侧L1包/浅抽、L2长挂、L3双短挂、L4叠放；西侧R4叠放、R3/R2双短挂、R1长挂。本人60–80件挂衣仍待容量复核，不写成容量通过。",
-      "constructionNote": "确认候选仅写入衣帽间，不代表施工放行。沿两侧墙布置，平开门按单侧/分区开启；飘窗台座端部和入口帘束收口必须按现场复尺复核。保留穿衣镜、包/浅抽与小物收纳；去除固定桌位。",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": true,
-        "exhaust": false
-      },
       "position": {
-        "x": 61.270110892790115,
-        "y": 20.22222222222222,
+        "x": 61.358333333333334,
+        "y": 30.35,
         "rotation": 90,
         "flipX": true
       },
-      "color": "#5e554d",
+      "dimensions": {
+        "width": 225.7,
+        "depth": 60,
+        "height": 261.5,
+        "unit": "cm"
+      },
+      "material": "衣帽间 · 东排等深衣柜",
+      "note": "门面从过厅向窗为540、420烟玻、540、541毫米。末端216毫米收口。右端收更衣帘。",
+      "color": "#b0a092",
       "render3d": {
-        "assetType": "walkInCloset",
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "smokedGlass",
-        "secondaryMaterial": "adjustableMetal",
-        "accentMaterial": "darkBronze",
+        "assetType": "wardrobe",
+        "variantId": "fitted-dressing",
+        "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "variantId": "adjustableMetal-smokedGlass-swingDoors-r01",
         "variationSeed": 549471985,
-        "styleSource": "manual",
-        "cabinetVisual": {
-          "frontStyle": "slimGlassFrame",
-          "handleStyle": "slimEdgePull",
-          "glassTone": "gray-tea-half-reflective",
-          "allDoorPanels": true,
-          "displayContents": true,
-          "interiorLighting": true,
-          "bays": [
-            {
-              "widthRatio": 1,
-              "frontType": "glass",
-              "interiorLighting": true
-            },
-            {
-              "widthRatio": 1,
-              "frontType": "glass",
-              "interiorLighting": true
-            },
-            {
-              "widthRatio": 1,
-              "frontType": "glass",
-              "interiorLighting": true
-            },
-            {
-              "widthRatio": 1,
-              "frontType": "glass",
-              "interiorLighting": true
-            }
-          ],
-          "openingMode": "swing",
-          "doorCount": 4,
-          "accessPlanId": "module-2f-cloak-left-four-native-r02",
-          "panelThicknessMm": 18,
-          "leafCount": 4
-        },
-        "cabinetMaterialOverrides": {
-          "carcass": "adjustableMetal",
-          "door": "smokedGlass",
-          "glass": "smokedGlass",
-          "hardware": "darkBronze",
-          "shelf": "adjustableMetal"
-        },
-        "primaryMaterialResourceId": "showroomDarkBronze",
-        "accentMaterialResourceId": "showroomDarkBronze",
-        "styleLocked": true,
-        "accessPlanId": "module-2f-cloak-left-swing-glass-r01"
-      },
-      "mepMeta": {
-        "needsSocket": true,
-        "socketCount": 1,
-        "socketHeight": 300,
-        "needsSwitch": true,
-        "switchControl": [
-          "柜内灯带门控/感应"
-        ],
-        "needsLighting": true,
-        "lightingType": "cabinetStrip",
-        "lightColorTemperature": "3000K",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": false,
-        "needsVentilation": false,
-        "needsSmartControl": true,
-        "relatedCircuit": "常规插座回路",
-        "notes": "已确认金属架、可透视玻璃细框平开方向；门数、分格、五金与现场尺寸仍为候选。柜内灯带电源、驱动、门控感应与检修位随定制柜深化，电源点与柜体定位同步复核。"
-      },
-      "constructionMeta": {
-        "customMade": true,
-        "installType": "customCabinet",
-        "reserveSize": "195x60x275cm (estimated)",
-        "wallDependency": "W-2F-004",
-        "floorDependency": "按完成面标高校核落地尺寸与踢脚收口",
-        "ceilingDependency": "柜体到顶与吊顶、灯带电源及检修空间协同",
-        "waterproofRequired": false,
-        "inspectionAccessRequired": true,
-        "purchaseCategory": "定制柜体/硬装",
-        "supplierType": "全屋定制/木作供应商",
-        "notes": "衣帽间挂衣优先候选；已确认金属架、可透视玻璃细框平开方向；门数、分格、五金与现场尺寸仍为候选。下单前须核对墙体完成面、窗扇、入口通道与现场尺寸。"
-      },
-      "constructionAnchors": {
-        "points": [
-          {
-            "id": "module-2f-cloak-left-service-power",
-            "type": "power",
-            "label": "柜体检修插座",
-            "positionMm": {
-              "x": -877,
-              "y": 300,
-              "z": -264
-            },
-            "installationHeightMm": 300
-          },
-          {
-            "id": "module-2f-cloak-left-lighting-power",
-            "type": "power",
-            "label": "柜内灯带电源",
-            "positionMm": {
-              "x": 877,
-              "y": 2280,
-              "z": -252
-            },
-            "installationHeightMm": 2280
-          }
-        ],
-        "installationHeightMm": 0,
-        "notes": "柜体电源点随定制柜移动和旋转同步。"
-      },
-      "cabinetHeight": {
-        "kind": "tall",
-        "source": "explicit"
-      },
-      "visual": "沿用已认可的可调金属架、浅烟茶可透视玻璃、精致细边框及暖光方向；每侧3扇独立平开门，不再沿用两扇/双轨旧文案。",
-      "notes": "标准600mm进深；浅烟茶玻璃、减框分格和暖木内胆，避免深黑玻璃造成压抑。",
-      "hostWallId": "W-2F-004",
-      "cabinetInterior": {
-        "schemaVersion": 1,
-        "template": "wardrobe",
-        "panelThicknessMm": 18,
-        "interiorWidthMm": 2204,
-        "interiorHeightMm": 2434,
-        "interiorDepthMm": 510,
-        "openingMode": "swing",
-        "doorCount": 4,
-        "doorStates": {
-          "0": 0,
-          "1": 0,
-          "2": 0,
-          "3": 0
-        },
-        "modules": [
-          {
-            "id": "module-2f-cloak-left-top-seasonal",
-            "kind": "shelf",
-            "label": "顶部换季/被品层",
-            "x": 0,
-            "y": 2132,
-            "z": 0,
-            "width": 2204,
-            "height": 20,
-            "depth": 510,
-            "adjustable": false,
-            "fixed": true,
-            "materialPart": "carcass",
-            "notes": "功能高度显式分配，不沿用R03等比压短挂；原ID/用途/顺序保持。短挂930/长挂1750仍为研究衣物包络。"
-          },
-          {
-            "id": "module-2f-cloak-left-short-lower",
-            "kind": "hanging",
-            "label": "下层裤装/短件挂位（主力双层）",
-            "x": 0,
-            "y": 52,
-            "z": 0,
-            "width": 722.6666666666666,
-            "height": 930,
-            "depth": 510,
-            "adjustable": true,
-            "materialPart": "hardware",
-            "notes": "功能高度显式分配，不沿用R03等比压短挂；原ID/用途/顺序保持。短挂930/长挂1750仍为研究衣物包络。"
-          },
-          {
-            "id": "module-2f-cloak-left-short-upper",
-            "kind": "hanging",
-            "label": "上层短衣挂位（主力双层）",
-            "x": 0,
-            "y": 1052,
-            "z": 0,
-            "width": 722.6666666666666,
-            "height": 930,
-            "depth": 510,
-            "adjustable": true,
-            "materialPart": "hardware",
-            "notes": "功能高度显式分配，不沿用R03等比压短挂；原ID/用途/顺序保持。短挂930/长挂1750仍为研究衣物包络。"
-          },
-          {
-            "id": "module-2f-cloak-left-short-top-shelf",
-            "kind": "shelf",
-            "label": "短挂上方周转层板",
-            "x": 0,
-            "y": 2132,
-            "z": 0,
-            "width": 722.6666666666666,
-            "height": 20,
-            "depth": 510,
-            "adjustable": true,
-            "fixed": false,
-            "materialPart": "carcass",
-            "notes": "功能高度显式分配，不沿用R03等比压短挂；原ID/用途/顺序保持。短挂930/长挂1750仍为研究衣物包络。",
-            "physicalPartRef": "module-2f-cloak-left-top-seasonal"
-          },
-          {
-            "id": "module-2f-cloak-left-long",
-            "kind": "hanging",
-            "label": "少量长衣/礼服与裤装挂区",
-            "x": 740.6666666666666,
-            "y": 232,
-            "z": 0,
-            "width": 722.6666666666666,
-            "height": 1750,
-            "depth": 510,
-            "adjustable": true,
-            "materialPart": "hardware",
-            "notes": "功能高度显式分配，不沿用R03等比压短挂；原ID/用途/顺序保持。短挂930/长挂1750仍为研究衣物包络。"
-          },
-          {
-            "id": "module-2f-cloak-left-bay-divider-short-long",
-            "kind": "divider",
-            "label": "短挂与长挂承重竖板",
-            "x": 722.6666666666666,
-            "y": 0,
-            "z": 0,
-            "width": 18,
-            "height": 2434,
-            "depth": 510,
-            "adjustable": true,
-            "materialPart": "carcass",
-            "notes": "功能高度显式分配，不沿用R03等比压短挂；原ID/用途/顺序保持。短挂930/长挂1750仍为研究衣物包络。"
-          },
-          {
-            "id": "module-2f-cloak-left-bay-divider-long-small",
-            "kind": "divider",
-            "label": "长挂与小件承重竖板",
-            "x": 1463.3333333333333,
-            "y": 0,
-            "z": 0,
-            "width": 18,
-            "height": 2434,
-            "depth": 510,
-            "adjustable": true,
-            "materialPart": "carcass",
-            "notes": "功能高度显式分配，不沿用R03等比压短挂；原ID/用途/顺序保持。短挂930/长挂1750仍为研究衣物包络。"
-          },
-          {
-            "id": "module-2f-cloak-left-drawers",
-            "kind": "drawer",
-            "label": "必要小件抽屉",
-            "x": 1517.6666666666665,
-            "y": 14,
-            "z": 0,
-            "width": 650,
-            "height": 360,
-            "depth": 510,
-            "adjustable": true,
-            "fixed": false,
-            "materialPart": "hardware",
-            "notes": "功能高度显式分配，不沿用R03等比压短挂；原ID/用途/顺序保持。短挂930/长挂1750仍为研究衣物包络。"
-          },
-          {
-            "id": "module-2f-cloak-left-bags-shelf-1",
-            "kind": "shelf",
-            "label": "包袋格层板 1",
-            "x": 1481.3333333333333,
-            "y": 410,
-            "z": 0,
-            "width": 722.6666666666666,
-            "height": 20,
-            "depth": 510,
-            "adjustable": true,
-            "materialPart": "glass",
-            "notes": "功能高度显式分配，不沿用R03等比压短挂；原ID/用途/顺序保持。短挂930/长挂1750仍为研究衣物包络。"
-          },
-          {
-            "id": "module-2f-cloak-left-bags-shelf-2",
-            "kind": "shelf",
-            "label": "包袋格层板 2",
-            "x": 1481.3333333333333,
-            "y": 760,
-            "z": 0,
-            "width": 722.6666666666666,
-            "height": 20,
-            "depth": 510,
-            "adjustable": true,
-            "materialPart": "glass",
-            "notes": "功能高度显式分配，不沿用R03等比压短挂；原ID/用途/顺序保持。短挂930/长挂1750仍为研究衣物包络。"
-          },
-          {
-            "id": "module-2f-cloak-left-bags-shelf-3",
-            "kind": "shelf",
-            "label": "包袋格层板 3",
-            "x": 1481.3333333333333,
-            "y": 1110,
-            "z": 0,
-            "width": 722.6666666666666,
-            "height": 20,
-            "depth": 510,
-            "adjustable": true,
-            "materialPart": "glass",
-            "notes": "功能高度显式分配，不沿用R03等比压短挂；原ID/用途/顺序保持。短挂930/长挂1750仍为研究衣物包络。"
-          },
-          {
-            "id": "module-2f-cloak-left-bags-shelf-4",
-            "kind": "shelf",
-            "label": "包袋格层板 4",
-            "x": 1481.3333333333333,
-            "y": 1460,
-            "z": 0,
-            "width": 722.6666666666666,
-            "height": 20,
-            "depth": 510,
-            "adjustable": true,
-            "materialPart": "glass",
-            "notes": "功能高度显式分配，不沿用R03等比压短挂；原ID/用途/顺序保持。短挂930/长挂1750仍为研究衣物包络。"
-          }
-        ],
-        "notes": [
-          "R02实体候选：外2240x600x2470、内2204x510x2434及12原模块ID/功能尺寸不变；只底抽屉上抬14以避当前模型走面。",
-          "四门540研究宽/2420高、门中心上移7；门底研究留32，0/1/2左铰3右铰，650抽屉需2+3双开90后拉350。",
-          "前框含两端及正立面572/1128两中柱；12x18研究截面待型材/受力深化，抽屉中缝1676不得加固定梃。"
-        ],
-        "createdFrom": "saved",
-        "frontAccessByModule": {
-          "module-2f-cloak-left-top-seasonal": {
-            "leafIndices": [
-              0,
-              1,
-              2,
-              3
-            ],
-            "requirement": "facade-coverage-only-not-full-garment-reach-certification"
-          },
-          "module-2f-cloak-left-short-lower": {
-            "leafIndices": [
-              0,
-              1
-            ],
-            "requirement": "facade-coverage-only-not-full-garment-reach-certification"
-          },
-          "module-2f-cloak-left-short-upper": {
-            "leafIndices": [
-              0,
-              1
-            ],
-            "requirement": "facade-coverage-only-not-full-garment-reach-certification"
-          },
-          "module-2f-cloak-left-short-top-shelf": {
-            "leafIndices": [
-              0,
-              1
-            ],
-            "requirement": "facade-coverage-only-not-full-garment-reach-certification"
-          },
-          "module-2f-cloak-left-long": {
-            "leafIndices": [
-              1,
-              2
-            ],
-            "requirement": "facade-coverage-only-not-full-garment-reach-certification"
-          },
-          "module-2f-cloak-left-bay-divider-short-long": {
-            "leafIndices": [
-              1
-            ],
-            "requirement": "facade-coverage-only-not-full-garment-reach-certification"
-          },
-          "module-2f-cloak-left-bay-divider-long-small": {
-            "leafIndices": [
-              2
-            ],
-            "requirement": "facade-coverage-only-not-full-garment-reach-certification"
-          },
-          "module-2f-cloak-left-drawers": {
-            "leafIndices": [
-              2,
-              3
-            ],
-            "requirement": "leaves2and3both90-before650drawer"
-          },
-          "module-2f-cloak-left-bags-shelf-1": {
-            "leafIndices": [
-              2,
-              3
-            ],
-            "requirement": "facade-coverage-only-not-full-garment-reach-certification"
-          },
-          "module-2f-cloak-left-bags-shelf-2": {
-            "leafIndices": [
-              2,
-              3
-            ],
-            "requirement": "facade-coverage-only-not-full-garment-reach-certification"
-          },
-          "module-2f-cloak-left-bags-shelf-3": {
-            "leafIndices": [
-              2,
-              3
-            ],
-            "requirement": "facade-coverage-only-not-full-garment-reach-certification"
-          },
-          "module-2f-cloak-left-bags-shelf-4": {
-            "leafIndices": [
-              2,
-              3
-            ],
-            "requirement": "facade-coverage-only-not-full-garment-reach-certification"
-          }
-        }
-      },
-      "cabinetDesign": {
-        "template": "cabinet",
-        "title": "短挂优先的金属架＋玻璃细框平开方向衣柜",
-        "designThinking": "以双层短挂承接日常上衣和裤装悬挂，保留少量长衣、抽屉与整宽包袋层板；不把叠放区当主功能。",
-        "recommendedPlacement": "沿现有两侧墙南段布置，北侧保留窗前1800×700mm升降桌；外廓和通道均为候选，待现场复尺。",
-        "layoutNotes": [
-          "两侧同款灰茶低透半反射玻璃＋深古铜细框＋胡桃木内饰；关灯偏镜/开灯微透仅近似表达。",
-          "原12模块及三分区不缩；门面四分缝与内部三分区分开关联，抽屉区双门开启。",
-          "房间、柜体位置/尺寸、保留飘窗850/240不变；非厂家/SKU/承重/舒适或施工通过。"
-        ],
-        "zones": [
-          {
-            "id": "short-hang",
-            "label": "双层短挂",
-            "role": "上层短衣 + 下层裤装/短件",
-            "widthPercent": 48,
-            "heightPercent": 83,
-            "detail": "中心高约968/2008mm；渲染杆长约810mm+810mm，上层按900mm上衣+约30mm余量。"
-          },
-          {
-            "id": "long-hang",
-            "label": "少量长衣",
-            "role": "礼服/长外套",
-            "widthPercent": 34,
-            "heightPercent": 83,
-            "detail": "中心高约1782mm；渲染杆长约572mm，长衣衣长待样本复核。"
-          },
-          {
-            "id": "small-items",
-            "label": "抽屉与包袋",
-            "role": "小件/包袋",
-            "widthPercent": 18,
-            "heightPercent": 58,
-            "detail": "267mm整宽包袋层板与必要抽屉。"
-          }
-        ],
-        "cautionNotes": [
-          "独立R02实体候选，非已发布主模型。",
-          "540门宽、16缝、90铰链/前框及玻璃光学为研究，待实测及厂家深化，不用旧3门脚本否决四门。",
-          "不把R01 10.54或本轮代理净距当舒适/工程认证；单侧/分区用，不任意同时开两侧。"
-        ]
-      },
-      "verificationMeta": {
-        "status": "estimated",
-        "source": "manual-input",
-        "sourceNote": "2026-11-06最新同材质八门方向的独立实体候选；柜体2240x600x2470、原模块不缩，原位置/飘窗850保持。待本轮增量验收，不作现场或施工确认。",
-        "toleranceMm": 100
-      },
-      "clearanceMeta": {
-        "frontMm": 1180,
-        "serviceMm": 300,
-        "doorSwingMm": 540,
-        "status": "estimated",
-        "notes": "闭门名义1180；单侧90剩679研究值，双侧相向全开约178不供通行。独立候选非舒适/施工通过。"
+        "elevationMm": 0
       }
     },
     {
       "id": "module-2f-cloak-right",
       "code": "WD-2F-R",
-      "name": "衣帽间西侧可调金属架＋深色玻璃平开门确认候选 R01",
-      "type": "wardrobe",
-      "catalogId": "storage-wardrobe",
-      "moduleCategory": "storage",
-      "moduleType": "wardrobe",
+      "name": "衣帽间 · 西排等深衣柜",
+      "type": "custom",
       "floorId": "2F",
       "roomId": "ROOM-2F-002",
-      "dimensions": {
-        "width": 224,
-        "depth": 60,
-        "height": 247,
-        "unit": "cm"
-      },
-      "material": "可调深色金属架 + 深色可透视玻璃 + 精致细边框平开门 + 3000K柜内感应灯",
-      "note": "LYHP-2F-CLO-001-R01确认候选：完成面工作基线2078×2480mm；两侧柜深600mm；候选柜长2240mm；中央完成面通道878mm。飘窗/台座保留，外凸深度、台高、侧垛、窗扇扫掠与帘轨待实测，不套用主卧550mm。内部为可调金属架、可调层板和挂杆；外部为深色可透视玻璃、精致细边框平开门。东侧L1包/浅抽、L2长挂、L3双短挂、L4叠放；西侧R4叠放、R3/R2双短挂、R1长挂。本人60–80件挂衣仍待容量复核，不写成容量通过。",
-      "constructionNote": "确认候选仅写入衣帽间，不代表施工放行。沿两侧墙布置，平开门按单侧/分区开启；飘窗台座端部和入口帘束收口必须按现场复尺复核。保留穿衣镜、包/浅抽与小物收纳；去除固定桌位。",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": true,
-        "exhaust": false
-      },
       "position": {
-        "x": 43.01524526515219,
-        "y": 20.22222222222222,
+        "x": 42.925,
+        "y": 30.35,
         "rotation": 270,
         "flipX": true
       },
-      "color": "#62584e",
+      "dimensions": {
+        "width": 225.7,
+        "depth": 60,
+        "height": 261.5,
+        "unit": "cm"
+      },
+      "material": "衣帽间 · 西排等深衣柜",
+      "note": "门面从过厅向窗为540、420烟玻、540、541毫米。末端216毫米收口。第三扇实门内侧预留全身镜。",
+      "color": "#b0a092",
       "render3d": {
-        "assetType": "walkInCloset",
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "smokedGlass",
-        "secondaryMaterial": "adjustableMetal",
-        "accentMaterial": "darkBronze",
+        "assetType": "wardrobe",
+        "variantId": "fitted-dressing",
+        "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "variantId": "adjustableMetal-smokedGlass-swingDoors-r01",
         "variationSeed": 2768185234,
-        "styleSource": "manual",
-        "cabinetVisual": {
-          "frontStyle": "slimGlassFrame",
-          "handleStyle": "slimEdgePull",
-          "glassTone": "gray-tea-half-reflective",
-          "allDoorPanels": true,
-          "displayContents": true,
-          "interiorLighting": true,
-          "bays": [
-            {
-              "widthRatio": 1,
-              "frontType": "glass",
-              "interiorLighting": true
-            },
-            {
-              "widthRatio": 1,
-              "frontType": "glass",
-              "interiorLighting": true
-            },
-            {
-              "widthRatio": 1,
-              "frontType": "glass",
-              "interiorLighting": true
-            },
-            {
-              "widthRatio": 1,
-              "frontType": "glass",
-              "interiorLighting": true
-            }
-          ],
-          "openingMode": "swing",
-          "doorCount": 4,
-          "accessPlanId": "module-2f-cloak-right-four-native-r02",
-          "panelThicknessMm": 18,
-          "leafCount": 4
-        },
-        "cabinetMaterialOverrides": {
-          "carcass": "adjustableMetal",
-          "door": "smokedGlass",
-          "glass": "smokedGlass",
-          "hardware": "darkBronze",
-          "shelf": "adjustableMetal"
-        },
-        "primaryMaterialResourceId": "showroomDarkBronze",
-        "accentMaterialResourceId": "showroomDarkBronze",
-        "styleLocked": true,
-        "accessPlanId": "module-2f-cloak-right-swing-glass-r01"
-      },
-      "mepMeta": {
-        "needsSocket": true,
-        "socketCount": 1,
-        "socketHeight": 300,
-        "needsSwitch": true,
-        "switchControl": [
-          "柜内灯带门控/感应"
-        ],
-        "needsLighting": true,
-        "lightingType": "cabinetStrip",
-        "lightColorTemperature": "3000K",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": false,
-        "needsVentilation": false,
-        "needsSmartControl": true,
-        "relatedCircuit": "常规插座回路",
-        "notes": "已确认金属架、可透视玻璃细框平开方向；门数、分格、五金与现场尺寸仍为候选。柜内灯带电源、驱动、门控感应与检修位随定制柜深化，电源点与柜体定位同步复核。"
-      },
-      "constructionMeta": {
-        "customMade": true,
-        "installType": "customCabinet",
-        "reserveSize": "195x60x275cm (estimated)",
-        "wallDependency": "W-2F-005",
-        "floorDependency": "按完成面标高校核落地尺寸与踢脚收口",
-        "ceilingDependency": "柜体到顶与吊顶、灯带电源及检修空间协同",
-        "waterproofRequired": false,
-        "inspectionAccessRequired": true,
-        "purchaseCategory": "定制柜体/硬装",
-        "supplierType": "全屋定制/木作供应商",
-        "notes": "衣帽间挂衣优先候选；已确认金属架、可透视玻璃细框平开方向；门数、分格、五金与现场尺寸仍为候选。下单前须核对墙体完成面、窗扇、入口通道与现场尺寸。"
-      },
-      "constructionAnchors": {
-        "points": [
-          {
-            "id": "module-2f-cloak-right-service-power",
-            "type": "power",
-            "label": "柜体检修插座",
-            "positionMm": {
-              "x": -877,
-              "y": 300,
-              "z": -264
-            },
-            "installationHeightMm": 300
-          },
-          {
-            "id": "module-2f-cloak-right-lighting-power",
-            "type": "power",
-            "label": "柜内灯带电源",
-            "positionMm": {
-              "x": 877,
-              "y": 2280,
-              "z": -252
-            },
-            "installationHeightMm": 2280
-          }
-        ],
-        "installationHeightMm": 0,
-        "notes": "柜体电源点随定制柜移动和旋转同步。"
-      },
-      "hostWallId": "W-2F-005",
-      "cabinetHeight": {
-        "kind": "tall",
-        "source": "explicit"
-      },
-      "visual": "沿用已认可的可调金属架、浅烟茶可透视玻璃、精致细边框及暖光方向；每侧3扇独立平开门，不再沿用两扇/双轨旧文案。",
-      "notes": "标准600mm进深；浅烟茶玻璃、减框分格和暖木内胆，避免深黑玻璃造成压抑。",
-      "cabinetInterior": {
-        "schemaVersion": 1,
-        "template": "wardrobe",
-        "panelThicknessMm": 18,
-        "interiorWidthMm": 2204,
-        "interiorHeightMm": 2434,
-        "interiorDepthMm": 510,
-        "openingMode": "swing",
-        "doorCount": 4,
-        "doorStates": {
-          "0": 0,
-          "1": 0,
-          "2": 0,
-          "3": 0
-        },
-        "modules": [
-          {
-            "id": "module-2f-cloak-right-top-seasonal",
-            "kind": "shelf",
-            "label": "顶部换季/被品层",
-            "x": 0,
-            "y": 2132,
-            "z": 0,
-            "width": 2204,
-            "height": 20,
-            "depth": 510,
-            "adjustable": false,
-            "fixed": true,
-            "materialPart": "carcass",
-            "notes": "功能高度显式分配，不沿用R03等比压短挂；原ID/用途/顺序保持。短挂930/长挂1750仍为研究衣物包络。"
-          },
-          {
-            "id": "module-2f-cloak-right-long",
-            "kind": "hanging",
-            "label": "长衣/大衣挂区",
-            "x": 0,
-            "y": 232,
-            "z": 0,
-            "width": 722.6666666666666,
-            "height": 1750,
-            "depth": 510,
-            "adjustable": true,
-            "materialPart": "hardware",
-            "notes": "功能高度显式分配，不沿用R03等比压短挂；原ID/用途/顺序保持。短挂930/长挂1750仍为研究衣物包络。"
-          },
-          {
-            "id": "module-2f-cloak-right-rewear-lower",
-            "kind": "hanging",
-            "label": "入口再穿裤装/短件挂位（靠门端）",
-            "x": 740.6666666666666,
-            "y": 52,
-            "z": 0,
-            "width": 722.6666666666666,
-            "height": 930,
-            "depth": 510,
-            "adjustable": true,
-            "materialPart": "hardware",
-            "notes": "功能高度显式分配，不沿用R03等比压短挂；原ID/用途/顺序保持。短挂930/长挂1750仍为研究衣物包络。"
-          },
-          {
-            "id": "module-2f-cloak-right-short-upper",
-            "kind": "hanging",
-            "label": "日常短衣上挂位",
-            "x": 740.6666666666666,
-            "y": 1052,
-            "z": 0,
-            "width": 722.6666666666666,
-            "height": 930,
-            "depth": 510,
-            "adjustable": true,
-            "materialPart": "hardware",
-            "notes": "功能高度显式分配，不沿用R03等比压短挂；原ID/用途/顺序保持。短挂930/长挂1750仍为研究衣物包络。"
-          },
-          {
-            "id": "module-2f-cloak-right-short-top-shelf",
-            "kind": "shelf",
-            "label": "短挂上方周转层板",
-            "x": 740.6666666666666,
-            "y": 2132,
-            "z": 0,
-            "width": 722.6666666666666,
-            "height": 20,
-            "depth": 510,
-            "adjustable": true,
-            "fixed": false,
-            "materialPart": "carcass",
-            "notes": "功能高度显式分配，不沿用R03等比压短挂；原ID/用途/顺序保持。短挂930/长挂1750仍为研究衣物包络。",
-            "physicalPartRef": "module-2f-cloak-right-top-seasonal"
-          },
-          {
-            "id": "module-2f-cloak-right-bay-divider-long-short",
-            "kind": "divider",
-            "label": "长挂与短挂承重竖板",
-            "x": 722.6666666666666,
-            "y": 0,
-            "z": 0,
-            "width": 18,
-            "height": 2434,
-            "depth": 510,
-            "adjustable": true,
-            "materialPart": "carcass",
-            "notes": "功能高度显式分配，不沿用R03等比压短挂；原ID/用途/顺序保持。短挂930/长挂1750仍为研究衣物包络。"
-          },
-          {
-            "id": "module-2f-cloak-right-bay-divider-short-small",
-            "kind": "divider",
-            "label": "短挂与小件承重竖板",
-            "x": 1463.3333333333333,
-            "y": 0,
-            "z": 0,
-            "width": 18,
-            "height": 2434,
-            "depth": 510,
-            "adjustable": true,
-            "materialPart": "carcass",
-            "notes": "功能高度显式分配，不沿用R03等比压短挂；原ID/用途/顺序保持。短挂930/长挂1750仍为研究衣物包络。"
-          },
-          {
-            "id": "module-2f-cloak-right-drawers",
-            "kind": "drawer",
-            "label": "必要小件抽屉",
-            "x": 1517.6666666666665,
-            "y": 14,
-            "z": 0,
-            "width": 650,
-            "height": 360,
-            "depth": 510,
-            "adjustable": true,
-            "fixed": false,
-            "materialPart": "hardware",
-            "notes": "功能高度显式分配，不沿用R03等比压短挂；原ID/用途/顺序保持。短挂930/长挂1750仍为研究衣物包络。"
-          },
-          {
-            "id": "module-2f-cloak-right-bags-shelf-1",
-            "kind": "shelf",
-            "label": "包袋格层板 1",
-            "x": 1481.3333333333333,
-            "y": 410,
-            "z": 0,
-            "width": 722.6666666666666,
-            "height": 20,
-            "depth": 510,
-            "adjustable": true,
-            "materialPart": "glass",
-            "notes": "功能高度显式分配，不沿用R03等比压短挂；原ID/用途/顺序保持。短挂930/长挂1750仍为研究衣物包络。"
-          },
-          {
-            "id": "module-2f-cloak-right-bags-shelf-2",
-            "kind": "shelf",
-            "label": "包袋格层板 2",
-            "x": 1481.3333333333333,
-            "y": 760,
-            "z": 0,
-            "width": 722.6666666666666,
-            "height": 20,
-            "depth": 510,
-            "adjustable": true,
-            "materialPart": "glass",
-            "notes": "功能高度显式分配，不沿用R03等比压短挂；原ID/用途/顺序保持。短挂930/长挂1750仍为研究衣物包络。"
-          },
-          {
-            "id": "module-2f-cloak-right-bags-shelf-3",
-            "kind": "shelf",
-            "label": "包袋格层板 3",
-            "x": 1481.3333333333333,
-            "y": 1110,
-            "z": 0,
-            "width": 722.6666666666666,
-            "height": 20,
-            "depth": 510,
-            "adjustable": true,
-            "materialPart": "glass",
-            "notes": "功能高度显式分配，不沿用R03等比压短挂；原ID/用途/顺序保持。短挂930/长挂1750仍为研究衣物包络。"
-          },
-          {
-            "id": "module-2f-cloak-right-bags-shelf-4",
-            "kind": "shelf",
-            "label": "包袋格层板 4",
-            "x": 1481.3333333333333,
-            "y": 1460,
-            "z": 0,
-            "width": 722.6666666666666,
-            "height": 20,
-            "depth": 510,
-            "adjustable": true,
-            "materialPart": "glass",
-            "notes": "功能高度显式分配，不沿用R03等比压短挂；原ID/用途/顺序保持。短挂930/长挂1750仍为研究衣物包络。"
-          }
-        ],
-        "notes": [
-          "R02实体候选：外2240x600x2470、内2204x510x2434及12原模块ID/功能尺寸不变；只底抽屉上抬14以避当前模型走面。",
-          "四门540研究宽/2420高、门中心上移7；门底研究留32，0/1/2左铰3右铰，650抽屉需2+3双开90后拉350。",
-          "前框含两端及正立面572/1128两中柱；12x18研究截面待型材/受力深化，抽屉中缝1676不得加固定梃。"
-        ],
-        "createdFrom": "saved",
-        "frontAccessByModule": {
-          "module-2f-cloak-right-top-seasonal": {
-            "leafIndices": [
-              0,
-              1,
-              2,
-              3
-            ],
-            "requirement": "facade-coverage-only-not-full-garment-reach-certification"
-          },
-          "module-2f-cloak-right-long": {
-            "leafIndices": [
-              0,
-              1
-            ],
-            "requirement": "facade-coverage-only-not-full-garment-reach-certification"
-          },
-          "module-2f-cloak-right-rewear-lower": {
-            "leafIndices": [
-              1,
-              2
-            ],
-            "requirement": "facade-coverage-only-not-full-garment-reach-certification"
-          },
-          "module-2f-cloak-right-short-upper": {
-            "leafIndices": [
-              1,
-              2
-            ],
-            "requirement": "facade-coverage-only-not-full-garment-reach-certification"
-          },
-          "module-2f-cloak-right-short-top-shelf": {
-            "leafIndices": [
-              1,
-              2
-            ],
-            "requirement": "facade-coverage-only-not-full-garment-reach-certification"
-          },
-          "module-2f-cloak-right-bay-divider-long-short": {
-            "leafIndices": [
-              1
-            ],
-            "requirement": "facade-coverage-only-not-full-garment-reach-certification"
-          },
-          "module-2f-cloak-right-bay-divider-short-small": {
-            "leafIndices": [
-              2
-            ],
-            "requirement": "facade-coverage-only-not-full-garment-reach-certification"
-          },
-          "module-2f-cloak-right-drawers": {
-            "leafIndices": [
-              2,
-              3
-            ],
-            "requirement": "leaves2and3both90-before650drawer"
-          },
-          "module-2f-cloak-right-bags-shelf-1": {
-            "leafIndices": [
-              2,
-              3
-            ],
-            "requirement": "facade-coverage-only-not-full-garment-reach-certification"
-          },
-          "module-2f-cloak-right-bags-shelf-2": {
-            "leafIndices": [
-              2,
-              3
-            ],
-            "requirement": "facade-coverage-only-not-full-garment-reach-certification"
-          },
-          "module-2f-cloak-right-bags-shelf-3": {
-            "leafIndices": [
-              2,
-              3
-            ],
-            "requirement": "facade-coverage-only-not-full-garment-reach-certification"
-          },
-          "module-2f-cloak-right-bags-shelf-4": {
-            "leafIndices": [
-              2,
-              3
-            ],
-            "requirement": "facade-coverage-only-not-full-garment-reach-certification"
-          }
-        }
-      },
-      "cabinetDesign": {
-        "template": "cabinet",
-        "title": "长短挂结合的金属架＋玻璃细框平开方向衣柜",
-        "designThinking": "以长衣与短衣悬挂为主，入口端设置少量再穿衣物挂位，保留必要抽屉和整宽包袋层板。",
-        "recommendedPlacement": "沿现有两侧墙南段布置，北侧保留窗前1800×700mm升降桌；外廓和通道均为候选，待现场复尺。",
-        "layoutNotes": [
-          "两侧同款灰茶低透半反射玻璃＋深古铜细框＋胡桃木内饰；关灯偏镜/开灯微透仅近似表达。",
-          "原12模块及三分区不缩；门面四分缝与内部三分区分开关联，抽屉区双门开启。",
-          "房间、柜体位置/尺寸、保留飘窗850/240不变；非厂家/SKU/承重/舒适或施工通过。"
-        ],
-        "zones": [
-          {
-            "id": "long-hang",
-            "label": "长衣挂",
-            "role": "长衣/大衣",
-            "widthPercent": 48,
-            "heightPercent": 83,
-            "detail": "中心高约1782mm；渲染杆长约792mm，长衣衣长待样本复核。"
-          },
-          {
-            "id": "short-hang",
-            "label": "短挂与再穿位",
-            "role": "上层短衣 + 下层裤装/再穿",
-            "widthPercent": 34,
-            "heightPercent": 83,
-            "detail": "中心高约968/2008mm；渲染杆长约572mm+572mm。"
-          },
-          {
-            "id": "small-items",
-            "label": "抽屉与包袋",
-            "role": "小件/包袋",
-            "widthPercent": 18,
-            "heightPercent": 58,
-            "detail": "267mm整宽包袋层板与必要抽屉。"
-          }
-        ],
-        "cautionNotes": [
-          "独立R02实体候选，非已发布主模型。",
-          "540门宽、16缝、90铰链/前框及玻璃光学为研究，待实测及厂家深化，不用旧3门脚本否决四门。",
-          "不把R01 10.54或本轮代理净距当舒适/工程认证；单侧/分区用，不任意同时开两侧。"
-        ]
-      },
-      "verificationMeta": {
-        "status": "estimated",
-        "source": "manual-input",
-        "sourceNote": "2026-11-06最新同材质八门方向的独立实体候选；柜体2240x600x2470、原模块不缩，原位置/飘窗850保持。待本轮增量验收，不作现场或施工确认。",
-        "toleranceMm": 100
-      },
-      "clearanceMeta": {
-        "frontMm": 1180,
-        "serviceMm": 300,
-        "doorSwingMm": 540,
-        "status": "estimated",
-        "notes": "闭门名义1180；单侧90剩679研究值，双侧相向全开约178不供通行。独立候选非舒适/施工通过。"
+        "elevationMm": 0
       }
     },
     {
@@ -2678,1142 +1744,130 @@
     {
       "id": "furn-2f-bedroom1-bed-001",
       "code": "BD-2F-01",
-      "name": "客房11500mm双人床 · C2候选定位",
-      "type": "bed",
-      "catalogId": "bedroom-bed",
-      "moduleCategory": "bedroom",
-      "moduleType": "bed",
+      "name": "爸妈房 · 东墙一米五床",
+      "type": "custom",
       "floorId": "2F",
       "roomId": "ROOM-2F-004",
-      "dimensions": {
-        "width": 150,
-        "depth": 200,
-        "height": 55,
-        "unit": "cm"
-      },
-      "material": "浅暖木床架 + 米灰软包床头 + 窄床头置物带",
-      "note": "C2确认图定位：独立床头窄台/薄靠背整体 x=1060..1190mm，完整2000mm模型床芯 x=1190..3190mm，床头朝东、南侧长边沿南墙；原2050mm床架与收口仍须现场复尺。",
-      "constructionNote": "模型床芯包络2000×1500mm；另以独立床头窄置物带表达墙→80–100mm窄台→约30mm薄软包背板→床芯的连续构造。原2050mm床架与现场踢脚/收口仍须复尺，不能视为无条件容纳。",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": false,
-        "exhaust": false
-      },
       "position": {
-        "x": 81.66666666666667,
-        "y": 91.14444444444445,
+        "x": 82.29166666666667,
+        "y": 85.06666666666666,
         "rotation": 90,
         "flipX": true
       },
-      "color": "#c8a887",
+      "dimensions": {
+        "width": 154,
+        "depth": 206,
+        "height": 104,
+        "unit": "cm"
+      },
+      "material": "爸妈房 · 东墙一米五床",
+      "note": "图纸试排，位置与产品尺寸待复核。",
+      "color": "#a19888",
       "render3d": {
         "assetType": "bed",
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "beigeFabric",
-        "secondaryMaterial": "warmOak",
-        "accentMaterial": "beigeFabric",
+        "variantId": "fitted-bed",
+        "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "childrenMode": "merged",
-        "variantId": "timberFrame",
         "variationSeed": 3039913377,
-        "styleSource": "manual",
-        "bedVisual": {
-          "headboardStyle": "standard",
-          "chargingNiche": false
-        },
-        "secondaryMaterialResourceId": "showroomWarmOakVertical"
-      },
-      "mepMeta": {
-        "needsSocket": true,
-        "socketCount": 4,
-        "socketHeight": 650,
-        "needsSwitch": true,
-        "switchControl": [
-          "床头阅读灯",
-          "卧室主灯双控"
-        ],
-        "needsLighting": true,
-        "lightingType": "task",
-        "lightColorTemperature": "3000K",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": false,
-        "needsVentilation": false,
-        "needsSmartControl": false,
-        "relatedCircuit": "卧室床头回路",
-        "notes": "床头一体置物深 180mm、高约 640mm，预留五孔/USB-C、阅读灯双控和可检修灯带电源。"
-      },
-      "constructionMeta": {
-        "customMade": false,
-        "installType": "finishedFurniture",
-        "reserveSize": "150x200x95cm",
-        "wallDependency": "",
-        "floorDependency": "按完成面标高校核落地尺寸",
-        "ceilingDependency": "",
-        "waterproofRequired": false,
-        "inspectionAccessRequired": false,
-        "purchaseCategory": "成品家具",
-        "supplierType": "成品家具供应商",
-        "notes": "床头一体置物深 180mm、高约 640mm，预留五孔/USB-C、阅读灯双控和可检修灯带电源。"
-      },
-      "verificationMeta": {
-        "status": "estimated",
-        "source": "visual-estimate",
-        "sourceNote": "LYHP-2F-PAR-001-R01 · 父母房A_封窗阳台_休闲态_C2材质同步修正版_待PMO复核_20261012.png",
-        "toleranceMm": 80
+        "elevationMm": 0
       }
     },
     {
       "id": "furn-2f-bedroom1-wardrobe-001",
       "code": "WD-2F-01",
-      "name": "客房1东墙窄柜 · C2候选",
-      "type": "wardrobe",
-      "catalogId": "storage-wardrobe",
-      "moduleCategory": "storage",
-      "moduleType": "wardrobe",
+      "name": "爸妈房 · 北墙移门衣柜",
+      "type": "custom",
       "floorId": "2F",
       "roomId": "ROOM-2F-004",
-      "dimensions": {
-        "width": 85,
-        "depth": 58,
-        "height": 240,
-        "unit": "cm"
-      },
-      "material": "暖灰米色双门柜体 + 浅暖木收口 + 低对比五金",
-      "note": "C2确认图：东墙窄柜外廓约580×850mm，柜体宽度沿墙向，双门正面朝西；内部可调金属件，不沿用旧1200mm移门假设。",
-      "constructionNote": "按东墙完成面复尺；双门不透明平板/木框门，内部可调层板与挂杆，现场深化踢脚、门洞边收口与开启净距。",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": false,
-        "exhaust": false
-      },
       "position": {
-        "x": 88.58333333333333,
-        "y": 76.92222222222222,
-        "rotation": 90,
+        "x": 85.25,
+        "y": 67.54444444444445,
+        "rotation": 0,
         "flipX": true
       },
-      "color": "#c8a887",
+      "dimensions": {
+        "width": 135,
+        "depth": 60,
+        "height": 260,
+        "unit": "cm"
+      },
+      "material": "爸妈房 · 北墙移门衣柜",
+      "note": "图纸试排，位置与产品尺寸待复核。",
+      "color": "#b7ad9d",
       "render3d": {
         "assetType": "wardrobe",
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "warmOak",
-        "secondaryMaterial": "oatTaupeLacquer",
-        "accentMaterial": "brushedBronze",
+        "variantId": "fitted-plain",
+        "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "variantId": "hingedPanels",
         "variationSeed": 67814486,
-        "styleSource": "manual",
-        "primaryMaterialResourceId": "showroomWarmOakVertical",
-        "secondaryMaterialResourceId": "showroomOatTaupeLacquer",
-        "styleLocked": true,
-        "cabinetVisual": {
-          "frontStyle": "framed",
-          "handleStyle": "edgePull",
-          "allDoorPanels": true,
-          "displayContents": false,
-          "interiorLighting": true,
-          "doorCount": 2,
-          "bays": [
-            {
-              "widthRatio": 0.5,
-              "frontType": "solid"
-            },
-            {
-              "widthRatio": 0.5,
-              "frontType": "solid"
-            }
-          ]
-        },
-        "cabinetMaterialOverrides": {
-          "carcass": "warmOak",
-          "door": "oatTaupeLacquer",
-          "hardware": "brushedBronze"
-        }
-      },
-      "mepMeta": {
-        "needsSocket": true,
-        "socketCount": 1,
-        "socketHeight": 300,
-        "needsSwitch": true,
-        "switchControl": [
-          "柜内灯带门控/感应"
-        ],
-        "needsLighting": true,
-        "lightingType": "cabinetStrip",
-        "lightColorTemperature": "3000K",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": false,
-        "needsVentilation": false,
-        "needsSmartControl": true,
-        "notes": "确认开门方向、床侧通道、柜内挂衣区和顶部换季收纳。 父母房柜内灯带服务低位常用区；电源与轻力五金、抽屉检修一并复核。 父母房柜内灯带服务低位常用区；电源与轻力五金、抽屉检修一并复核。 父母房柜内灯带服务低位常用区；电源与轻力五金、抽屉检修一并复核。",
-        "relatedCircuit": "柜体照明/常规插座回路"
-      },
-      "constructionMeta": {
-        "customMade": true,
-        "installType": "customCabinet",
-        "reserveSize": "85x58x240cm candidate",
-        "wallDependency": "靠 W-2F-012 左端布置，安装前按墙面完成面复尺并复核房门洞口。",
-        "floorDependency": "按完成面标高校核落地尺寸",
-        "ceilingDependency": "柜体到顶时与吊顶、灯带电源和检修空间协同",
-        "waterproofRequired": false,
-        "inspectionAccessRequired": true,
-        "purchaseCategory": "定制柜体/硬装",
-        "supplierType": "全屋定制/木作供应商",
-        "notes": "父母房西墙窄柜：双门不透明门板 + 可调金属内部，现场复尺后定制深化。"
-      },
-      "constructionAnchors": {
-        "points": [
-          {
-            "id": "furn-2f-bedroom1-wardrobe-001-lighting-power",
-            "type": "power",
-            "label": "柜内灯带电源",
-            "positionMm": {
-              "x": 816,
-              "y": 2280,
-              "z": -252
-            },
-            "installationHeightMm": 2280
-          }
-        ],
-        "installationHeightMm": 0,
-        "notes": "柜体电源点随定制柜移动和旋转同步。"
-      },
-      "hostWallId": "W-2F-010",
-      "cabinetHeight": {
-        "kind": "fullHeight",
-        "topClosureMm": 50,
-        "source": "storyHeight"
-      },
-      "doorType": "sliding",
-      "clearanceMeta": {
-        "frontMm": 900,
-        "status": "passage-priority"
-      },
-      "notes": "550mm柜深、移门，避免开门与床侧冲突；柜前约500mm，为小房间的紧凑可用值。",
-      "cabinetInterior": {
-        "schemaVersion": 1,
-        "template": "wardrobe",
-        "panelThicknessMm": 18,
-        "interiorWidthMm": 812,
-        "interiorHeightMm": 2364,
-        "interiorDepthMm": 544,
-        "openingMode": "hinged",
-        "doorCount": 2,
-        "doorStates": {},
-        "modules": [
-          {
-            "id": "furn-2f-bedroom1-wardrobe-001-top",
-            "kind": "shelf",
-            "label": "顶部换季区",
-            "x": 0,
-            "y": 2344,
-            "z": 0,
-            "width": 1164,
-            "height": 20,
-            "depth": 532,
-            "adjustable": false,
-            "fixed": true
-          },
-          {
-            "id": "furn-2f-bedroom1-wardrobe-001-short-hanging",
-            "kind": "hanging",
-            "label": "低位常用短挂衣",
-            "x": 0,
-            "y": 720,
-            "z": 0,
-            "width": 420,
-            "height": 1540,
-            "depth": 532,
-            "adjustable": true,
-            "materialPart": "hardware",
-            "notes": "降低高位取物频率，挂杆高度按老人身高复尺。"
-          },
-          {
-            "id": "furn-2f-bedroom1-wardrobe-001-drawers",
-            "kind": "drawer",
-            "label": "轻力开启小件抽屉",
-            "x": 420,
-            "y": 0,
-            "z": 0,
-            "width": 372,
-            "height": 360,
-            "depth": 532,
-            "adjustable": true,
-            "materialPart": "hardware"
-          },
-          {
-            "id": "furn-2f-bedroom1-wardrobe-001-folded-1",
-            "kind": "shelf",
-            "label": "常用叠放 1",
-            "x": 420,
-            "y": 410,
-            "z": 0,
-            "width": 372,
-            "height": 20,
-            "depth": 532,
-            "adjustable": true
-          },
-          {
-            "id": "furn-2f-bedroom1-wardrobe-001-folded-2",
-            "kind": "shelf",
-            "label": "常用叠放 2",
-            "x": 420,
-            "y": 800,
-            "z": 0,
-            "width": 372,
-            "height": 20,
-            "depth": 532,
-            "adjustable": true
-          },
-          {
-            "id": "furn-2f-bedroom1-wardrobe-001-folded-3",
-            "kind": "shelf",
-            "label": "常用叠放 3",
-            "x": 420,
-            "y": 1190,
-            "z": 0,
-            "width": 372,
-            "height": 20,
-            "depth": 532,
-            "adjustable": true
-          },
-          {
-            "id": "furn-2f-bedroom1-wardrobe-001-shoe",
-            "kind": "shoe",
-            "label": "低位鞋包/备用区",
-            "x": 792,
-            "y": 0,
-            "z": 0,
-            "width": 372,
-            "height": 420,
-            "depth": 532,
-            "adjustable": true,
-            "materialPart": "carcass"
-          }
-        ],
-        "notes": [
-          "双门不透明门板；内部可调金属件，现场按成品五金深化。"
-        ],
-        "createdFrom": "saved"
-      },
-      "cabinetDesign": {
-        "template": "cabinet",
-        "title": "父母房通道优先衣柜",
-        "designThinking": "把高频物品放到低位，减少高位伸取；抽屉采用轻力开启，保留短挂衣而不追求满墙容量。",
-        "recommendedPlacement": "沿现有墙位布置，不侵入床侧和门洞通道。",
-        "layoutNotes": [
-          "编辑态保持简模；柜门打开或对象进入柜体设计态时才显示内部模块。",
-          "材质仅引用 modern-warm-natural canonical PBR，不新增同义材质。"
-        ],
-        "zones": [
-          {
-            "id": "low-use",
-            "label": "低位常用",
-            "role": "叠放/抽屉",
-            "widthPercent": 68,
-            "heightPercent": 48,
-            "detail": "常用衣物、内衣和包袋"
-          },
-          {
-            "id": "short-hang",
-            "label": "短挂衣",
-            "role": "轻衣物",
-            "widthPercent": 36,
-            "heightPercent": 65,
-            "detail": "短挂杆可调"
-          }
-        ],
-        "cautionNotes": [
-          "老人通行舒适优先；如现场净宽不足，先牺牲柜内容量，不外扩柜体。"
-        ]
-      },
-      "verificationMeta": {
-        "status": "estimated",
-        "source": "visual-estimate",
-        "sourceNote": "LYHP-2F-PAR-001-R01 · 父母房A_封窗阳台_休闲态_C2材质同步修正版_待PMO复核_20261012.png",
-        "toleranceMm": 100
-      }
-    },
-    {
-      "id": "furn-2f-bedroom2-bed-001",
-      "code": "BD-2F-02",
-      "name": "客房21200mm成长床 · v4西侧",
-      "type": "bed",
-      "catalogId": "bedroom-bed",
-      "moduleCategory": "bedroom",
-      "moduleType": "bed",
-      "floorId": "2F",
-      "roomId": "ROOM-2F-005",
-      "dimensions": {
-        "width": 120,
-        "depth": 200,
-        "height": 52,
-        "unit": "cm"
-      },
-      "material": "浅暖木圆角单床 + 米灰软包床头",
-      "note": "FIX1既有单床仅作模型上下文；儿童房A不预设新购床型号/尺寸或固定学习位。保留活动空间、未来学习及门—阳台通道目标；本轮不移动或删除此床。",
-      "constructionNote": "复核抽拉方向、右墙踢脚线和阳台入口；床侧预留五孔、USB-C与夜灯。",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": false,
-        "exhaust": false
-      },
-      "position": {
-        "x": 50.68195804457685,
-        "y": 88.52571111111111,
-        "rotation": 180,
-        "flipX": true
-      },
-      "color": "#c8a887",
-      "render3d": {
-        "assetType": "bed",
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "beigeFabric",
-        "secondaryMaterial": "warmOak",
-        "accentMaterial": "beigeFabric",
-        "visibleIn3d": true,
-        "selectableIn3d": true,
-        "childrenMode": "merged",
-        "variantId": "childBed",
-        "variationSeed": 997052744,
-        "styleSource": "manual",
-        "bedVisual": {
-          "headboardStyle": "low",
-          "shelfHeightMm": 640
-        },
-        "secondaryMaterialResourceId": "showroomWarmOakVertical"
-      },
-      "mepMeta": {
-        "needsSocket": true,
-        "socketCount": 4,
-        "socketHeight": 650,
-        "needsSwitch": true,
-        "switchControl": [
-          "床头阅读灯",
-          "卧室主灯双控"
-        ],
-        "needsLighting": true,
-        "lightingType": "task",
-        "lightColorTemperature": "3000K",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": false,
-        "needsVentilation": false,
-        "needsSmartControl": false,
-        "relatedCircuit": "卧室床头回路",
-        "notes": "床头一体置物深 180mm、高约 640mm，预留五孔/USB-C、阅读灯双控和可检修灯带电源。"
-      },
-      "constructionMeta": {
-        "customMade": false,
-        "installType": "finishedFurniture",
-        "reserveSize": "120x200x78cm",
-        "wallDependency": "",
-        "floorDependency": "按完成面标高校核落地尺寸",
-        "ceilingDependency": "",
-        "waterproofRequired": false,
-        "inspectionAccessRequired": false,
-        "purchaseCategory": "成品家具",
-        "supplierType": "成品家具供应商",
-        "notes": "v4为单床表达，不配置副床；现场复核东墙踢脚、床头朝南关系与阳台入口。"
-      },
-      "verificationMeta": {
-        "status": "estimated",
-        "source": "visual-estimate",
-        "sourceNote": "LYHP-2F-KID-001-R01 · 儿童房写实候选-完成面路线-v4.png",
-        "toleranceMm": 80
+        "elevationMm": 0
       }
     },
     {
       "id": "furn-2f-master-bedroom-bed-001",
       "code": "BD-2F-MB01",
-      "name": "主卧 东墙床头 1800mm 双人床",
-      "type": "bed",
-      "catalogId": "bedroom-bed",
-      "moduleCategory": "bedroom",
-      "moduleType": "bed",
+      "name": "主卧 · 西墙软包床头与 1800 × 2000 床垫",
+      "type": "custom",
       "floorId": "2F",
       "roomId": "ROOM-2F-006",
-      "dimensions": {
-        "width": 180,
-        "depth": 200,
-        "height": 95,
-        "unit": "cm"
-      },
-      "material": "木质床架 + 软包床头",
-      "note": "床头移至东侧 W-2F-016，床身向西展开；西墙北段布置大衣柜，床尾南段保留约950mm主通道。 20261114 PMO准唯一最小组三件整体北移100mm：避W020实际墙芯及18mm踢脚饰条，84/90候选仍真撞；尺寸/X/床柜6mm隙全保。新精确位置为修碰注册候选，非业主实测点。历史R2/R3净距/六点档保留，不自动重签为本版，受影响视点与隐私另做原线限定复核。",
-      "constructionNote": "床头靠东墙定位，左右各预留插座、USB-C、双控和阅读灯；不得新增侧窗，复核床头墙完成面。",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": false,
-        "exhaust": false
-      },
       "position": {
-        "x": 35.09862485975843,
-        "y": 84.88888888888889,
-        "rotation": 90,
-        "flipX": true
-      },
-      "color": "#c8a887",
-      "render3d": {
-        "assetType": "bed",
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "beigeFabric",
-        "secondaryMaterial": "warmOak",
-        "accentMaterial": "beigeFabric",
-        "visibleIn3d": true,
-        "selectableIn3d": true,
-        "childrenMode": "merged",
-        "variantId": "lowUpholstered",
-        "variationSeed": 3936249321,
-        "styleSource": "manual",
-        "secondaryMaterialResourceId": "showroomWarmOakVertical"
-      },
-      "mepMeta": {
-        "needsSocket": true,
-        "socketCount": 4,
-        "socketHeight": 650,
-        "needsSwitch": true,
-        "switchControl": [
-          "床头阅读灯",
-          "卧室主灯双控"
-        ],
-        "needsLighting": true,
-        "lightingType": "task",
-        "lightColorTemperature": "3000K",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": false,
-        "needsVentilation": false,
-        "needsSmartControl": false,
-        "relatedCircuit": "卧室床头回路",
-        "notes": "床头两侧预留插座、双控和夜灯；复核床边衣柜与床侧通道的净宽。"
-      },
-      "constructionMeta": {
-        "customMade": false,
-        "installType": "finishedFurniture",
-        "reserveSize": "180x200x95cm",
-        "wallDependency": "绑定 W-2F-011，安装前按墙面完成面复尺并复核床头插座和门洞。",
-        "floorDependency": "按完成面标高校核落地尺寸",
-        "ceilingDependency": "",
-        "waterproofRequired": false,
-        "inspectionAccessRequired": false,
-        "purchaseCategory": "成品家具",
-        "supplierType": "成品家具供应商",
-        "notes": "床头两侧预留插座、双控和夜灯；复核床边衣柜与床侧通道的净宽。"
-      },
-      "hostWallId": "W-2F-016"
-    },
-    {
-      "id": "furn-2f-master-bedroom-large-wardrobe-001",
-      "code": "WD-2F-MB01",
-      "name": "主卧床尾3000×350mm上吊移门薄柜",
-      "type": "wardrobe",
-      "catalogId": "storage-wardrobe",
-      "moduleCategory": "storage",
-      "moduleType": "wardrobe",
-      "floorId": "2F",
-      "roomId": "ROOM-2F-006",
-      "hidden": false,
-      "visible": true,
-      "dimensions": {
-        "width": 300,
-        "depth": 35,
-        "height": 275,
-        "unit": "cm"
-      },
-      "material": "深烟熏胡桃木圆角框 + 四扇浅燕麦织物感上吊移门 + 深古铜细缝",
-      "note": "350mm薄柜功能深化：仅用于叠放、床品、包袋和换季收纳，不伪装为标准横向挂衣柜；外廓保持estimated。",
-      "constructionNote": "3000×350×2750mm通顶薄柜；四扇上吊双轨移门，预留检修与防摆器，不设凸出地轨。按当前模型床尾净距约603mm，现场需按床架完成尺寸复核。",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": false,
-        "exhaust": false
-      },
-      "position": {
-        "x": 20.63402401821793,
-        "y": 82.65555555555555,
+        "x": 28.1,
+        "y": 81.67777777777778,
         "rotation": 270,
         "flipX": true
       },
-      "color": "#d8c2a4",
-      "wardrobeDesign": {
-        "columns": 4,
-        "rows": 4,
-        "cells": [
-          {
-            "id": "cell-0-0",
-            "column": 0,
-            "row": 0,
-            "kind": "open"
-          },
-          {
-            "id": "cell-1-0",
-            "column": 1,
-            "row": 0,
-            "kind": "open"
-          },
-          {
-            "id": "cell-2-0",
-            "column": 2,
-            "row": 0,
-            "kind": "open"
-          },
-          {
-            "id": "cell-3-0",
-            "column": 3,
-            "row": 0,
-            "kind": "open"
-          },
-          {
-            "id": "cell-0-1",
-            "column": 0,
-            "row": 1,
-            "kind": "folded"
-          },
-          {
-            "id": "cell-1-1",
-            "column": 1,
-            "row": 1,
-            "kind": "folded"
-          },
-          {
-            "id": "cell-2-1",
-            "column": 2,
-            "row": 1,
-            "kind": "folded"
-          },
-          {
-            "id": "cell-3-1",
-            "column": 3,
-            "row": 1,
-            "kind": "folded"
-          },
-          {
-            "id": "cell-0-2",
-            "column": 0,
-            "row": 2,
-            "kind": "drawer"
-          },
-          {
-            "id": "cell-1-2",
-            "column": 1,
-            "row": 2,
-            "kind": "drawer"
-          },
-          {
-            "id": "cell-2-2",
-            "column": 2,
-            "row": 2,
-            "kind": "drawer"
-          },
-          {
-            "id": "cell-3-2",
-            "column": 3,
-            "row": 2,
-            "kind": "drawer"
-          },
-          {
-            "id": "cell-0-3",
-            "column": 0,
-            "row": 3,
-            "kind": "folded"
-          },
-          {
-            "id": "cell-1-3",
-            "column": 1,
-            "row": 3,
-            "kind": "folded"
-          },
-          {
-            "id": "cell-2-3",
-            "column": 2,
-            "row": 3,
-            "kind": "folded"
-          },
-          {
-            "id": "cell-3-3",
-            "column": 3,
-            "row": 3,
-            "kind": "folded"
-          }
-        ],
-        "modules": [
-          {
-            "id": "shallow-seasonal",
-            "kind": "open",
-            "label": "顶部床品与换季区",
-            "column": 0,
-            "columnSpan": 4,
-            "x": 0,
-            "y": 0,
-            "width": 100,
-            "height": 20
-          },
-          {
-            "id": "shallow-folded-left",
-            "kind": "folded",
-            "label": "双人叠衣区A",
-            "column": 0,
-            "columnSpan": 2,
-            "shelfCount": 5,
-            "x": 0,
-            "y": 20,
-            "width": 50,
-            "height": 52
-          },
-          {
-            "id": "shallow-folded-right",
-            "kind": "folded",
-            "label": "双人叠衣区B",
-            "column": 2,
-            "columnSpan": 2,
-            "shelfCount": 5,
-            "x": 50,
-            "y": 20,
-            "width": 50,
-            "height": 52
-          },
-          {
-            "id": "shallow-drawers",
-            "kind": "drawer",
-            "label": "内衣与零碎浅抽",
-            "column": 0,
-            "columnSpan": 2,
-            "drawerRows": 3,
-            "drawerColumns": 2,
-            "x": 0,
-            "y": 72,
-            "width": 50,
-            "height": 28
-          },
-          {
-            "id": "shallow-bags",
-            "kind": "folded",
-            "label": "包袋与床品区",
-            "column": 2,
-            "columnSpan": 2,
-            "shelfCount": 3,
-            "x": 50,
-            "y": 72,
-            "width": 50,
-            "height": 28
-          }
-        ],
-        "columnWidths": [
-          25,
-          25,
-          25,
-          25
-        ],
-        "notes": "350mm浅柜方案：不设标准横挂衣杆；上吊移门后净深按约270–290mm深化，用于叠衣、浅抽、包袋和床品。"
+      "dimensions": {
+        "width": 186,
+        "depth": 214,
+        "height": 109,
+        "unit": "cm"
       },
+      "material": "主卧 · 西墙软包床头与 1800 × 2000 床垫",
+      "note": "外包含 60 毫米床头。北侧配套缩短的次净衣柜。",
+      "color": "#b0a092",
       "render3d": {
-        "assetType": "wardrobe",
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "darkWalnut",
-        "secondaryMaterial": "oatTaupeLacquer",
-        "accentMaterial": "blackTitanium",
+        "assetType": "bed",
+        "variantId": "fitted-bed",
+        "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "variantId": "shallowTopHungSlidingTextile",
-        "variationSeed": 3851280848,
-        "styleSource": "manual",
-        "cabinetVisual": {
-          "frontStyle": "slab",
-          "handleStyle": "groove",
-          "openingMode": "sliding",
-          "allDoorPanels": true,
-          "layout": "panels",
-          "displayContents": false,
-          "interiorLighting": false,
-          "doorCount": 4,
-          "cornerRadiusMm": 80,
-          "topGapMm": 15,
-          "sideGapMm": 12,
-          "plinthSetbackMm": 70,
-          "sideScribeMm": 25,
-          "bays": [
-            {
-              "widthRatio": 0.25,
-              "frontType": "solid"
-            },
-            {
-              "widthRatio": 0.25,
-              "frontType": "solid"
-            },
-            {
-              "widthRatio": 0.25,
-              "frontType": "solid"
-            },
-            {
-              "widthRatio": 0.25,
-              "frontType": "solid"
-            }
-          ]
-        },
-        "secondaryMaterialResourceId": "showroomOatTaupeLacquer",
-        "accentMaterialResourceId": "showroomDarkBronze",
-        "styleLocked": true,
-        "cabinetMaterialOverrides": {
-          "carcass": "darkWalnut",
-          "door": "oatTaupeLacquer",
-          "glass": "smokedGlass",
-          "hardware": "blackTitanium"
-        }
-      },
-      "mepMeta": {
-        "needsSocket": true,
-        "socketCount": 1,
-        "socketHeight": 300,
-        "needsSwitch": true,
-        "switchControl": [
-          "柜内灯带门控/感应"
-        ],
-        "needsLighting": true,
-        "lightingType": "cabinetStrip",
-        "lightColorTemperature": "3000K",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": false,
-        "needsVentilation": false,
-        "needsSmartControl": true,
-        "relatedCircuit": "常规插座回路",
-        "notes": "薄柜不设柜内灯带；移门上吊轨需与吊顶基层和检修条件协同。 350mm薄柜已有柜内灯带意图；只照亮叠放/浅抽/包袋，不把薄柜改成挂衣柜。 350mm薄柜已有柜内灯带意图；只照亮叠放/浅抽/包袋，不把薄柜改成挂衣柜。 350mm薄柜已有柜内灯带意图；只照亮叠放/浅抽/包袋，不把薄柜改成挂衣柜。"
-      },
-      "constructionMeta": {
-        "customMade": true,
-        "installType": "customCabinet",
-        "reserveSize": "300x35x275cm (estimated)",
-        "wallDependency": "绑定 W-2F-011，安装前按墙面完成面复尺并复核收口。",
-        "floorDependency": "按完成面标高校核落地尺寸",
-        "ceilingDependency": "柜体到顶时与吊顶、灯带电源和检修空间协同",
-        "waterproofRequired": false,
-        "inspectionAccessRequired": true,
-        "purchaseCategory": "定制柜体/硬装",
-        "supplierType": "全屋定制/木作供应商",
-        "notes": "350mm薄柜功能深化：仅用于叠放、床品、包袋和换季收纳，不伪装为标准横向挂衣柜；外廓保持estimated。 350mm薄柜已有柜内灯带意图；只照亮叠放/浅抽/包袋，不把薄柜改成挂衣柜。 350mm薄柜已有柜内灯带意图；只照亮叠放/浅抽/包袋，不把薄柜改成挂衣柜。 350mm薄柜已有柜内灯带意图；只照亮叠放/浅抽/包袋，不把薄柜改成挂衣柜。"
-      },
-      "constructionAnchors": {
-        "points": [
-          {
-            "id": "furn-2f-master-bedroom-large-wardrobe-001-service-power",
-            "type": "power",
-            "label": "柜体检修插座",
-            "positionMm": {
-              "x": -884,
-              "y": 300,
-              "z": -264
-            },
-            "installationHeightMm": 300
-          },
-          {
-            "id": "furn-2f-master-bedroom-large-wardrobe-001-lighting-power",
-            "type": "power",
-            "label": "柜内灯带电源",
-            "positionMm": {
-              "x": 884,
-              "y": 2280,
-              "z": -252
-            },
-            "installationHeightMm": 2280
-          }
-        ],
-        "installationHeightMm": 0,
-        "notes": "柜体电源点随定制柜移动和旋转同步。"
-      },
-      "hostWallId": "W-2F-011",
-      "cabinetHeight": {
-        "kind": "fullHeight",
-        "topClosureMm": 50,
-        "source": "storyHeight"
-      },
-      "notes": "薄柜承担补充收纳，不标注为标准挂衣柜；床尾净距由约353mm增加至约603mm。",
-      "cabinetInterior": {
-        "schemaVersion": 1,
-        "template": "wardrobe",
-        "panelThicknessMm": 18,
-        "interiorWidthMm": 2964,
-        "interiorHeightMm": 2714,
-        "interiorDepthMm": 332,
-        "openingMode": "sliding",
-        "doorCount": 4,
-        "doorStates": {},
-        "modules": [
-          {
-            "id": "furn-2f-master-bedroom-large-wardrobe-001-top",
-            "kind": "shelf",
-            "label": "床品与换季区",
-            "x": 0,
-            "y": 2694,
-            "z": 0,
-            "width": 2964,
-            "height": 20,
-            "depth": 332,
-            "adjustable": false,
-            "fixed": true
-          },
-          {
-            "id": "furn-2f-master-bedroom-large-wardrobe-001-folded-a-1",
-            "kind": "shelf",
-            "label": "叠衣区 A1",
-            "x": 0,
-            "y": 520,
-            "z": 0,
-            "width": 740,
-            "height": 20,
-            "depth": 332,
-            "adjustable": true
-          },
-          {
-            "id": "furn-2f-master-bedroom-large-wardrobe-001-folded-a-2",
-            "kind": "shelf",
-            "label": "叠衣区 A2",
-            "x": 0,
-            "y": 900,
-            "z": 0,
-            "width": 740,
-            "height": 20,
-            "depth": 332,
-            "adjustable": true
-          },
-          {
-            "id": "furn-2f-master-bedroom-large-wardrobe-001-folded-a-3",
-            "kind": "shelf",
-            "label": "叠衣区 A3",
-            "x": 0,
-            "y": 1280,
-            "z": 0,
-            "width": 740,
-            "height": 20,
-            "depth": 332,
-            "adjustable": true
-          },
-          {
-            "id": "furn-2f-master-bedroom-large-wardrobe-001-folded-b-1",
-            "kind": "shelf",
-            "label": "床品区 B1",
-            "x": 760,
-            "y": 520,
-            "z": 0,
-            "width": 740,
-            "height": 20,
-            "depth": 332,
-            "adjustable": true
-          },
-          {
-            "id": "furn-2f-master-bedroom-large-wardrobe-001-folded-b-2",
-            "kind": "shelf",
-            "label": "床品区 B2",
-            "x": 760,
-            "y": 900,
-            "z": 0,
-            "width": 740,
-            "height": 20,
-            "depth": 332,
-            "adjustable": true
-          },
-          {
-            "id": "furn-2f-master-bedroom-large-wardrobe-001-folded-b-3",
-            "kind": "shelf",
-            "label": "床品区 B3",
-            "x": 760,
-            "y": 1280,
-            "z": 0,
-            "width": 740,
-            "height": 20,
-            "depth": 332,
-            "adjustable": true
-          },
-          {
-            "id": "furn-2f-master-bedroom-large-wardrobe-001-drawers",
-            "kind": "drawer",
-            "label": "内衣与零碎浅抽",
-            "x": 1520,
-            "y": 0,
-            "z": 0,
-            "width": 680,
-            "height": 360,
-            "depth": 332,
-            "adjustable": true,
-            "materialPart": "hardware",
-            "notes": "抽屉净深按轨道系统复核。"
-          },
-          {
-            "id": "furn-2f-master-bedroom-large-wardrobe-001-bags",
-            "kind": "open",
-            "label": "包袋与换季周转格",
-            "x": 2200,
-            "y": 0,
-            "z": 0,
-            "width": 764,
-            "height": 720,
-            "depth": 332,
-            "adjustable": true,
-            "materialPart": "carcass"
-          }
-        ],
-        "notes": [
-          "有效净深按约270–290mm复核；不设置横向挂衣杆。",
-          "薄柜功能是叠放/浅抽/包袋/床品，日常挂衣回到衣帽间。"
-        ],
-        "createdFrom": "saved"
-      },
-      "cabinetDesign": {
-        "template": "cabinet",
-        "title": "主卧350mm薄柜收纳",
-        "designThinking": "用叠放和浅抽解决床品、包袋、换季与零碎，不把薄柜伪装成挂衣柜；日常挂衣由衣帽间承担。",
-        "recommendedPlacement": "床尾现有柜位保持不变，移门和床尾净距现场复核。",
-        "layoutNotes": [
-          "编辑态保持简模；柜门打开或对象进入柜体设计态时才显示内部模块。",
-          "材质仅引用 modern-warm-natural canonical PBR，不新增同义材质。"
-        ],
-        "zones": [
-          {
-            "id": "folded",
-            "label": "叠放/床品",
-            "role": "层板",
-            "widthPercent": 51,
-            "heightPercent": 56,
-            "detail": "两组可调叠放"
-          },
-          {
-            "id": "drawers",
-            "label": "浅抽",
-            "role": "小件",
-            "widthPercent": 23,
-            "heightPercent": 16,
-            "detail": "内衣和零碎"
-          },
-          {
-            "id": "bags",
-            "label": "包袋/换季",
-            "role": "开放周转格",
-            "widthPercent": 26,
-            "heightPercent": 26,
-            "detail": "不设挂衣杆"
-          }
-        ],
-        "cautionNotes": [
-          "必须按实际移门轨道净深、床架完成尺寸和包袋高度复尺。"
-        ]
-      },
-      "verificationMeta": {
-        "status": "estimated",
-        "source": "manual-input",
-        "sourceNote": "本轮为柜体功能候选深化；建筑边界、柜体外廓和完成面尺寸仍须现场复尺，未改变任何墙体或结构对象。",
-        "toleranceMm": 100
+        "variationSeed": 3936249321,
+        "elevationMm": 0
       }
     },
     {
       "id": "furn-2f-master-bedroom-chest-001",
       "code": "DR-2F-MB01",
-      "name": "主卧入口轴线正对五斗橱",
-      "type": "sideboard",
-      "catalogId": "storage-sideboard",
-      "moduleCategory": "storage",
-      "moduleType": "sideboard",
+      "name": "主卫旁 · 水吧与烟玻吊柜",
+      "type": "custom",
       "floorId": "2F",
       "roomId": "ROOM-2F-006",
-      "dimensions": {
-        "width": 80,
-        "depth": 35,
-        "height": 90,
-        "unit": "cm"
-      },
-      "material": "木色五斗橱 + 金属拉手",
-      "note": "位于主卧西墙北段；从东侧主卧双开门进入时正对五斗橱，床位于南侧，床尾不正对五斗橱。",
-      "constructionNote": "800×350×900mm浅五斗橱，靠主卫门设置，保留门套收口及墙面开关距离。",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": false,
-        "exhaust": false
-      },
       "position": {
-        "x": 20.813190684884603,
-        "y": 60.064611111111105,
+        "x": 21.683333333333334,
+        "y": 52.233333333333334,
         "rotation": 270,
         "flipX": true
       },
-      "color": "#d7c6a8",
+      "dimensions": {
+        "width": 90,
+        "depth": 60,
+        "height": 260,
+        "unit": "cm"
+      },
+      "material": "主卫旁 · 水吧与烟玻吊柜",
+      "note": "朝东。保留主卫原移门，给排水及插座待核。",
+      "color": "#b0a092",
       "render3d": {
         "assetType": "sideboard",
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "warmWhiteCeramic",
-        "secondaryMaterial": "warmOak",
-        "accentMaterial": "brushedBronze",
+        "variantId": "fitted-kettle",
+        "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "childrenMode": "merged",
-        "variantId": "woodWarmWhite",
         "variationSeed": 688123047,
-        "styleSource": "manual",
-        "secondaryMaterialResourceId": "showroomWarmOakVertical"
-      },
-      "mepMeta": {
-        "needsSocket": true,
-        "socketCount": 3,
-        "socketHeight": 300,
-        "needsSwitch": false,
-        "switchControl": [],
-        "needsLighting": false,
-        "lightingType": "none",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": false,
-        "needsVentilation": false,
-        "needsSmartControl": false,
-        "relatedCircuit": "常规插座回路",
-        "notes": "以 D-2F-008 南侧门框完成面为定位基准，现场复核门套厚度和柜体开合。"
-      },
-      "constructionMeta": {
-        "customMade": true,
-        "installType": "customCabinet",
-        "reserveSize": "80x35x90cm",
-        "wallDependency": "绑定 W-2F-011，安装前按墙面完成面复尺并复核收口。",
-        "floorDependency": "按完成面标高校核落地尺寸",
-        "ceilingDependency": "",
-        "waterproofRequired": false,
-        "inspectionAccessRequired": false,
-        "purchaseCategory": "定制柜体/硬装",
-        "supplierType": "全屋定制/木作供应商",
-        "notes": "以 D-2F-008 南侧门框完成面为定位基准，现场复核门套厚度和柜体开合。"
-      },
-      "hostWallId": "W-2F-011",
-      "cabinetHeight": {
-        "kind": "halfHeight",
-        "source": "inferred"
-      },
-      "notes": "入口端景与随手收纳；和南段床尾衣柜分属两条平行视线。"
+        "elevationMm": 0
+      }
     },
     {
       "id": "furn-2f-master-bay-bench-001",
@@ -3895,475 +1949,6 @@
       },
       "hostWallId": "W-2F-020",
       "notes": "已从卧室内部向南移动550mm，锚定主卧唯一飘窗BW-2F-002。"
-    },
-    {
-      "id": "module-2f-wardrobe-002",
-      "code": "WD-002",
-      "name": "客房2固定衣柜候选｜按需求和校正底图深化；现外廓仅占位",
-      "type": "wardrobe",
-      "catalogId": "storage-wardrobe",
-      "moduleCategory": "storage",
-      "moduleType": "wardrobe",
-      "floorId": "2F",
-      "roomId": "ROOM-2F-005",
-      "dimensions": {
-        "width": 120,
-        "depth": 55,
-        "height": 240,
-        "unit": "cm"
-      },
-      "material": "浅灰绿木框门 + 暖白柜体 + 浅暖木收口",
-      "note": "v4确认图：东墙浅灰绿木框门成长衣柜，承担衣物/书包/玩具收纳；移除学习桌，保持活动面连续。",
-      "constructionNote": "按墙面完成面复尺；使用上承重或可靠下轨移门五金，门板分格、轨道检修和防跳装置由柜体厂家深化。",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": false,
-        "exhaust": false
-      },
-      "position": {
-        "x": 64.1368,
-        "y": 88.88888888888889,
-        "rotation": 90,
-        "flipX": true
-      },
-      "color": "#c8a887",
-      "wardrobeDesign": {
-        "columns": 3,
-        "rows": 4,
-        "cells": [
-          {
-            "id": "cell-0-0",
-            "column": 0,
-            "row": 0,
-            "kind": "hanging-long"
-          },
-          {
-            "id": "cell-1-0",
-            "column": 1,
-            "row": 0,
-            "kind": "open"
-          },
-          {
-            "id": "cell-2-0",
-            "column": 2,
-            "row": 0,
-            "kind": "folded"
-          },
-          {
-            "id": "cell-0-1",
-            "column": 0,
-            "row": 1,
-            "kind": "hanging-long"
-          },
-          {
-            "id": "cell-1-1",
-            "column": 1,
-            "row": 1,
-            "kind": "open"
-          },
-          {
-            "id": "cell-2-1",
-            "column": 2,
-            "row": 1,
-            "kind": "folded"
-          },
-          {
-            "id": "cell-0-2",
-            "column": 0,
-            "row": 2,
-            "kind": "hanging-short"
-          },
-          {
-            "id": "cell-1-2",
-            "column": 1,
-            "row": 2,
-            "kind": "open"
-          },
-          {
-            "id": "cell-2-2",
-            "column": 2,
-            "row": 2,
-            "kind": "folded"
-          },
-          {
-            "id": "cell-0-3",
-            "column": 0,
-            "row": 3,
-            "kind": "hanging-short"
-          },
-          {
-            "id": "cell-1-3",
-            "column": 1,
-            "row": 3,
-            "kind": "drawer"
-          },
-          {
-            "id": "cell-2-3",
-            "column": 2,
-            "row": 3,
-            "kind": "folded"
-          }
-        ],
-        "modules": [
-          {
-            "id": "recommended-seasonal",
-            "kind": "open",
-            "label": "顶部换季区",
-            "column": 0,
-            "columnSpan": 3,
-            "x": 0,
-            "y": 0,
-            "width": 100,
-            "height": 18
-          },
-          {
-            "id": "recommended-long",
-            "kind": "hanging-long",
-            "label": "长衣区",
-            "column": 0,
-            "columnSpan": 1,
-            "x": 0,
-            "y": 18,
-            "width": 34,
-            "height": 82
-          },
-          {
-            "id": "recommended-short",
-            "kind": "hanging-short",
-            "label": "短衣区",
-            "column": 1,
-            "columnSpan": 1,
-            "x": 34,
-            "y": 18,
-            "width": 34,
-            "height": 59
-          },
-          {
-            "id": "recommended-drawer",
-            "kind": "drawer",
-            "label": "抽屉区",
-            "column": 1,
-            "columnSpan": 1,
-            "drawerRows": 3,
-            "drawerColumns": 1,
-            "drawerRowHeights": [
-              33.33,
-              33.33,
-              33.33
-            ],
-            "x": 34,
-            "y": 77,
-            "width": 34,
-            "height": 23
-          },
-          {
-            "id": "recommended-folded",
-            "kind": "folded",
-            "label": "叠放区",
-            "column": 2,
-            "columnSpan": 1,
-            "shelfCount": 4,
-            "shelfLayerHeights": [
-              20,
-              20,
-              20,
-              20,
-              20
-            ],
-            "x": 68,
-            "y": 18,
-            "width": 32,
-            "height": 68
-          },
-          {
-            "id": "recommended-shoe",
-            "kind": "shoe",
-            "label": "鞋包区",
-            "column": 2,
-            "columnSpan": 1,
-            "x": 68,
-            "y": 86,
-            "width": 32,
-            "height": 14
-          }
-        ],
-        "columnWidths": [
-          34,
-          34,
-          32
-        ],
-        "notes": "已按当前柜体尺寸生成推荐方案：顶部换季区、长衣区、短衣区、抽屉区、叠放区和鞋包区。可继续微调各模块位置和尺寸。"
-      },
-      "render3d": {
-        "assetType": "wardrobe",
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "warmOak",
-        "secondaryMaterial": "sageGreenLacquer",
-        "accentMaterial": "brushedBronze",
-        "visibleIn3d": true,
-        "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "variantId": "framedPanels",
-        "variationSeed": 1180050680,
-        "styleSource": "manual",
-        "primaryMaterialResourceId": "showroomWarmOakVertical",
-        "secondaryMaterialResourceId": "showroomOatTaupeLacquer",
-        "styleLocked": true,
-        "cabinetVisual": {
-          "frontStyle": "framed",
-          "handleStyle": "edgePull",
-          "allDoorPanels": true,
-          "displayContents": false,
-          "interiorLighting": true,
-          "doorCount": 2,
-          "bays": [
-            {
-              "widthRatio": 0.5,
-              "frontType": "solid"
-            },
-            {
-              "widthRatio": 0.5,
-              "frontType": "solid"
-            }
-          ]
-        },
-        "cabinetMaterialOverrides": {
-          "carcass": "warmWhiteCeramic",
-          "door": "sageGreenLacquer",
-          "hardware": "brushedBronze"
-        }
-      },
-      "mepMeta": {
-        "needsSocket": true,
-        "socketCount": 1,
-        "socketHeight": 300,
-        "needsSwitch": true,
-        "switchControl": [
-          "柜内灯带门控/感应"
-        ],
-        "needsLighting": true,
-        "lightingType": "cabinetStrip",
-        "lightColorTemperature": "3000K",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": false,
-        "needsVentilation": false,
-        "needsSmartControl": true,
-        "notes": "确认开门方向、床侧通道和内部功能分区。 儿童房柜内灯带服务成长分区；挂杆和层板可调，驱动留可检修位。 儿童房柜内灯带服务成长分区；挂杆和层板可调，驱动留可检修位。 儿童房柜内灯带服务成长分区；挂杆和层板可调，驱动留可检修位。",
-        "relatedCircuit": "柜体照明/常规插座回路"
-      },
-      "constructionMeta": {
-        "customMade": true,
-        "installType": "customCabinet",
-        "reserveSize": "120x55x240cm (estimated)",
-        "wallDependency": "绑定 W-2F-013，安装前按墙面完成面复尺并复核收口。",
-        "floorDependency": "按完成面标高校核落地尺寸",
-        "ceilingDependency": "柜体到顶时与吊顶、灯带电源和检修空间协同",
-        "waterproofRequired": false,
-        "inspectionAccessRequired": true,
-        "purchaseCategory": "定制柜体/硬装",
-        "supplierType": "全屋定制/木作供应商",
-        "notes": "浅灰绿木框门、内部可调挂杆/层板，现场按儿童身高与五金深化。"
-      },
-      "constructionAnchors": {
-        "points": [
-          {
-            "id": "module-2f-wardrobe-002-lighting-power",
-            "type": "power",
-            "label": "柜内灯带电源",
-            "positionMm": {
-              "x": 476,
-              "y": 2280,
-              "z": -252
-            },
-            "installationHeightMm": 2280
-          }
-        ],
-        "installationHeightMm": 0,
-        "notes": "柜体电源点随定制柜移动和旋转同步。"
-      },
-      "hostWallId": "W-2F-015",
-      "clearanceMeta": {
-        "frontMm": 500,
-        "sideMm": 100,
-        "serviceMm": 300
-      },
-      "cabinetHeight": {
-        "kind": "fullHeight",
-        "topClosureMm": 50,
-        "source": "storyHeight"
-      },
-      "doorType": "sliding",
-      "notes": "用户已选固定衣柜、其余灵活安排；不沿用“与固定书桌连续功能带”或旧895mm作为本轮通过结论。现位置/1200mm外廓及内构未改，实际需求、柜宽和通道随统一底图核。",
-      "cabinetInterior": {
-        "schemaVersion": 1,
-        "template": "wardrobe",
-        "panelThicknessMm": 18,
-        "interiorWidthMm": 1164,
-        "interiorHeightMm": 2364,
-        "interiorDepthMm": 532,
-        "openingMode": "sliding",
-        "doorCount": 2,
-        "doorStates": {},
-        "modules": [
-          {
-            "id": "module-2f-wardrobe-002-top",
-            "kind": "shelf",
-            "label": "顶部换季区",
-            "x": 0,
-            "y": 2344,
-            "z": 0,
-            "width": 1164,
-            "height": 20,
-            "depth": 532,
-            "adjustable": false,
-            "fixed": true
-          },
-          {
-            "id": "module-2f-wardrobe-002-variable-hang",
-            "kind": "hanging",
-            "label": "可变挂杆区",
-            "x": 0,
-            "y": 760,
-            "z": 0,
-            "width": 388,
-            "height": 1500,
-            "depth": 532,
-            "adjustable": true,
-            "materialPart": "hardware",
-            "notes": "挂杆预留两档高度，随身高调整。"
-          },
-          {
-            "id": "module-2f-wardrobe-002-bags-toys",
-            "kind": "open",
-            "label": "书包/玩具成长格",
-            "x": 388,
-            "y": 420,
-            "z": 0,
-            "width": 388,
-            "height": 940,
-            "depth": 532,
-            "adjustable": true,
-            "materialPart": "carcass",
-            "notes": "开放格高度可随成长重新分配。"
-          },
-          {
-            "id": "module-2f-wardrobe-002-drawer",
-            "kind": "drawer",
-            "label": "衣物小件抽屉",
-            "x": 388,
-            "y": 0,
-            "z": 0,
-            "width": 388,
-            "height": 360,
-            "depth": 532,
-            "adjustable": true,
-            "materialPart": "hardware"
-          },
-          {
-            "id": "module-2f-wardrobe-002-folded-1",
-            "kind": "shelf",
-            "label": "可调叠放 1",
-            "x": 388,
-            "y": 1450,
-            "z": 0,
-            "width": 388,
-            "height": 20,
-            "depth": 532,
-            "adjustable": true
-          },
-          {
-            "id": "module-2f-wardrobe-002-folded-2",
-            "kind": "shelf",
-            "label": "可调叠放 2",
-            "x": 388,
-            "y": 1820,
-            "z": 0,
-            "width": 388,
-            "height": 20,
-            "depth": 532,
-            "adjustable": true
-          },
-          {
-            "id": "module-2f-wardrobe-002-folded-right",
-            "kind": "shelf",
-            "label": "衣物叠放与备用层板",
-            "x": 776,
-            "y": 520,
-            "z": 0,
-            "width": 388,
-            "height": 20,
-            "depth": 532,
-            "adjustable": true
-          },
-          {
-            "id": "module-2f-wardrobe-002-shoe",
-            "kind": "shoe",
-            "label": "低位鞋/玩具周转区",
-            "x": 776,
-            "y": 0,
-            "z": 0,
-            "width": 388,
-            "height": 420,
-            "depth": 532,
-            "adjustable": true
-          }
-        ],
-        "notes": [
-          "层板和挂杆均以可调五金深化，书包/玩具/衣物分区随成长切换。",
-          "柜体外廓不扩大，房门—阳台通道保持优先。"
-        ],
-        "createdFrom": "saved"
-      },
-      "cabinetDesign": {
-        "template": "cabinet",
-        "title": "儿童成长衣柜",
-        "designThinking": "让可变五金承担成长，不靠扩大柜体；低位开放格承接书包和玩具，挂杆与层板可逐年上移。",
-        "recommendedPlacement": "沿现有西墙布置，避开房门—阳台连续通道。",
-        "layoutNotes": [
-          "编辑态保持简模；柜门打开或对象进入柜体设计态时才显示内部模块。",
-          "材质仅引用 modern-warm-natural canonical PBR，不新增同义材质。"
-        ],
-        "zones": [
-          {
-            "id": "growth-hang",
-            "label": "成长挂衣",
-            "role": "可变挂杆",
-            "widthPercent": 34,
-            "heightPercent": 66,
-            "detail": "两档挂杆高度"
-          },
-          {
-            "id": "school-toy",
-            "label": "书包玩具",
-            "role": "低位开放格",
-            "widthPercent": 34,
-            "heightPercent": 42,
-            "detail": "孩子可达"
-          },
-          {
-            "id": "folded",
-            "label": "衣物叠放",
-            "role": "可调层板",
-            "widthPercent": 32,
-            "heightPercent": 70,
-            "detail": "层板可重排"
-          }
-        ],
-        "cautionNotes": [
-          "确认儿童身高、常用收纳盒尺寸和移门防跳装置；不以占用通道换容量。"
-        ]
-      },
-      "verificationMeta": {
-        "status": "estimated",
-        "source": "visual-estimate",
-        "sourceNote": "LYHP-2F-KID-001-R01 · 儿童房写实候选-完成面路线-v4.png",
-        "toleranceMm": 100
-      }
     },
     {
       "id": "module-1f-bed-002",
@@ -6527,219 +4112,65 @@
     {
       "id": "furn-2f-master-nightstand-north-001",
       "code": "NS-2F-M-01",
-      "name": "主卧东墙床头北侧窄床头柜",
-      "type": "nightstand",
-      "catalogId": "bedroom-nightstand",
-      "moduleCategory": "bedroom",
-      "moduleType": "nightstand",
+      "name": "西墙 · 北侧床头双抽与阅读灯",
+      "type": "custom",
       "floorId": "2F",
       "roomId": "ROOM-2F-006",
-      "dimensions": {
-        "width": 40,
-        "depth": 35,
-        "height": 50,
-        "unit": "cm"
-      },
-      "material": "悬浮暖木床头柜 + 暖白抽屉",
-      "note": "400mm窄床头柜嵌入床头与墙端之间，满足双人各自置物和充电。 20261114 PMO准唯一最小组三件整体北移100mm：避W020实际墙芯及18mm踢脚饰条，84/90候选仍真撞；尺寸/X/床柜6mm隙全保。新精确位置为修碰注册候选，非业主实测点。历史R2/R3净距/六点档保留，不自动重签为本版，受影响视点与隐私另做原线限定复核。",
-      "constructionNote": "贴床头墙设置，保留床侧通道，集成五孔、USB-C 与阅读灯控制。",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": true,
-        "exhaust": false
-      },
       "position": {
-        "x": 42.015291526425095,
-        "y": 72.5,
-        "rotation": 90,
+        "x": 21.1,
+        "y": 68.23333333333333,
+        "rotation": 270,
         "flipX": true
       },
-      "color": "#cfc4b5",
+      "dimensions": {
+        "width": 46,
+        "depth": 45.6,
+        "height": 103,
+        "unit": "cm"
+      },
+      "material": "西墙 · 北侧床头双抽与阅读灯",
+      "note": "图纸试排，位置与产品尺寸待复核。",
+      "color": "#b0a092",
       "render3d": {
         "assetType": "nightstand",
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "warmOak",
-        "secondaryMaterial": "warmWhiteCeramic",
-        "accentMaterial": "brushedBronze",
+        "variantId": "fitted-night",
+        "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "variantId": "floating",
         "variationSeed": 661874081,
-        "styleSource": "manual",
-        "elevationMm": 0,
-        "modelAssetId": "polyhavenSideTable01",
-        "assetUrl": "/assets/external/polyhaven/models/side_table_01/2k/side_table_01.gltf",
-        "primaryMaterialResourceId": "showroomWarmOakVertical"
-      },
-      "mepMeta": {
-        "needsSocket": true,
-        "socketCount": 2,
-        "socketHeight": 650,
-        "needsSwitch": true,
-        "switchControl": [
-          "床头阅读灯",
-          "卧室主灯双控"
-        ],
-        "needsLighting": false,
-        "lightingType": "none",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": true,
-        "needsVentilation": false,
-        "needsSmartControl": false,
-        "relatedCircuit": "卧室床头回路",
-        "notes": "贴床头墙设置，保留床侧通道，集成五孔、USB-C 与阅读灯控制。"
-      },
-      "constructionMeta": {
-        "customMade": true,
-        "installType": "wallMounted",
-        "reserveSize": "40x35x50cm",
-        "wallDependency": "绑定 W-2F-011，安装前按墙面完成面复尺并复核收口。",
-        "floorDependency": "按完成面标高校核落地尺寸",
-        "ceilingDependency": "",
-        "waterproofRequired": false,
-        "inspectionAccessRequired": false,
-        "purchaseCategory": "定制柜体/硬装",
-        "supplierType": "全屋定制/木作供应商",
-        "notes": "贴床头墙设置，保留床侧通道，集成五孔、USB-C 与阅读灯控制。"
-      },
-      "hostWallId": "W-2F-016",
-      "verificationMeta": {
-        "status": "estimated",
-        "source": "manual-input",
-        "sourceNote": "用户自然语言设计意图",
-        "toleranceMm": 50
-      },
-      "constructionAnchors": {
-        "points": [
-          {
-            "id": "furn-2f-master-nightstand-north-001-power",
-            "type": "power",
-            "label": "床头五孔 + USB-C",
-            "positionMm": {
-              "x": 0,
-              "y": 650,
-              "z": -160
-            },
-            "installationHeightMm": 650
-          }
-        ],
-        "installationHeightMm": 480,
-        "notes": "床头电源随床头柜定位，不被柜体背板遮挡。"
+        "elevationMm": 190
       }
     },
     {
       "id": "furn-2f-master-nightstand-south-001",
       "code": "NS-2F-M-02",
-      "name": "主卧东墙床头南侧窄床头柜",
-      "type": "nightstand",
-      "catalogId": "bedroom-nightstand",
-      "moduleCategory": "bedroom",
-      "moduleType": "nightstand",
+      "name": "西墙 · 南侧床头双抽与阅读灯",
+      "type": "custom",
       "floorId": "2F",
       "roomId": "ROOM-2F-006",
-      "dimensions": {
-        "width": 40,
-        "depth": 35,
-        "height": 50,
-        "unit": "cm"
-      },
-      "material": "悬浮暖木床头柜 + 暖白抽屉",
-      "note": "400mm窄床头柜嵌入床头与墙端之间，满足双人各自置物和充电。 20261114 PMO准唯一最小组三件整体北移100mm：避W020实际墙芯及18mm踢脚饰条，84/90候选仍真撞；尺寸/X/床柜6mm隙全保。新精确位置为修碰注册候选，非业主实测点。历史R2/R3净距/六点档保留，不自动重签为本版，受影响视点与隐私另做原线限定复核。",
-      "constructionNote": "贴床头墙设置，保留床侧通道，集成五孔、USB-C 与阅读灯控制。",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": true,
-        "exhaust": false
-      },
       "position": {
-        "x": 42.015291526425095,
-        "y": 97.27777777777777,
-        "rotation": 90,
+        "x": 21.1,
+        "y": 95.12222222222222,
+        "rotation": 270,
         "flipX": true
       },
-      "color": "#cfc4b5",
+      "dimensions": {
+        "width": 46,
+        "depth": 45.6,
+        "height": 103,
+        "unit": "cm"
+      },
+      "material": "西墙 · 南侧床头双抽与阅读灯",
+      "note": "图纸试排，位置与产品尺寸待复核。",
+      "color": "#b0a092",
       "render3d": {
         "assetType": "nightstand",
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "warmOak",
-        "secondaryMaterial": "warmWhiteCeramic",
-        "accentMaterial": "brushedBronze",
+        "variantId": "fitted-night",
+        "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "variantId": "floating",
         "variationSeed": 3927316731,
-        "styleSource": "manual",
-        "elevationMm": 0,
-        "modelAssetId": "polyhavenSideTable01",
-        "assetUrl": "/assets/external/polyhaven/models/side_table_01/2k/side_table_01.gltf",
-        "primaryMaterialResourceId": "showroomWarmOakVertical"
-      },
-      "mepMeta": {
-        "needsSocket": true,
-        "socketCount": 2,
-        "socketHeight": 650,
-        "needsSwitch": true,
-        "switchControl": [
-          "床头阅读灯",
-          "卧室主灯双控"
-        ],
-        "needsLighting": false,
-        "lightingType": "none",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": true,
-        "needsVentilation": false,
-        "needsSmartControl": false,
-        "relatedCircuit": "卧室床头回路",
-        "notes": "贴床头墙设置，保留床侧通道，集成五孔、USB-C 与阅读灯控制。"
-      },
-      "constructionMeta": {
-        "customMade": true,
-        "installType": "wallMounted",
-        "reserveSize": "40x35x50cm",
-        "wallDependency": "绑定 W-2F-011，安装前按墙面完成面复尺并复核收口。",
-        "floorDependency": "按完成面标高校核落地尺寸",
-        "ceilingDependency": "",
-        "waterproofRequired": false,
-        "inspectionAccessRequired": false,
-        "purchaseCategory": "定制柜体/硬装",
-        "supplierType": "全屋定制/木作供应商",
-        "notes": "贴床头墙设置，保留床侧通道，集成五孔、USB-C 与阅读灯控制。"
-      },
-      "hostWallId": "W-2F-016",
-      "verificationMeta": {
-        "status": "estimated",
-        "source": "manual-input",
-        "sourceNote": "用户自然语言设计意图",
-        "toleranceMm": 50
-      },
-      "constructionAnchors": {
-        "points": [
-          {
-            "id": "furn-2f-master-nightstand-south-001-power",
-            "type": "power",
-            "label": "床头五孔 + USB-C",
-            "positionMm": {
-              "x": 0,
-              "y": 650,
-              "z": -160
-            },
-            "installationHeightMm": 650
-          }
-        ],
-        "installationHeightMm": 480,
-        "notes": "床头电源随床头柜定位，不被柜体背板遮挡。"
+        "elevationMm": 190
       }
     },
     {
@@ -8444,343 +5875,68 @@
     {
       "id": "furn-2f-parent-balcony-lounge-chair-001",
       "code": "CH-2F-PB-01",
-      "name": "父母房封窗阳台休闲椅",
-      "type": "chair",
-      "moduleCategory": "outdoor",
-      "moduleType": "chair",
+      "name": "阳台 · 东侧活动椅",
+      "type": "custom",
       "floorId": "2F",
       "roomId": "OD-2F-BALCONY-01",
-      "dimensions": {
-        "width": 68,
-        "depth": 72,
-        "height": 82,
-        "unit": "cm"
-      },
-      "material": "暖灰米色织物 + 浅暖木扶手",
-      "note": "C2确认图：封窗阳台东侧休闲椅，面向室内与侧桌，保持约1100mm净深内的轻量落点。",
-      "constructionNote": "C2确认图：封窗阳台东侧休闲椅，面向室内与侧桌，保持约1100mm净深内的轻量落点。",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": false,
-        "exhaust": false
-      },
       "position": {
-        "x": 86.66666666666667,
-        "y": 116.66666666666667,
-        "rotation": 90,
+        "x": 86.44166666666666,
+        "y": 109.34444444444445,
+        "rotation": 58,
         "flipX": true
       },
-      "color": "#cfc4b5",
+      "dimensions": {
+        "width": 62,
+        "depth": 67,
+        "height": 77,
+        "unit": "cm"
+      },
+      "material": "阳台 · 东侧活动椅",
+      "note": "图纸试排，位置与产品尺寸待复核。",
+      "color": "#a48a70",
       "render3d": {
         "assetType": "chair",
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "beigeFabric",
-        "secondaryMaterial": "warmOak",
-        "accentMaterial": "brushedBronze",
+        "variantId": "fitted-seat",
+        "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "variantId": "armchair",
         "variationSeed": 220261012,
-        "styleSource": "manual",
-        "modelAssetId": "polyhavenModernArmChair01",
-        "assetUrl": "/assets/external/polyhaven/models/modern_arm_chair_01/2k/modern_arm_chair_01.gltf"
+        "elevationMm": 0
       },
-      "mepMeta": {
-        "needsSocket": false,
-        "socketCount": 0,
-        "socketHeight": 0,
-        "needsSwitch": false,
-        "switchControl": [],
-        "needsLighting": false,
-        "lightingType": "none",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": false,
-        "needsVentilation": false,
-        "needsSmartControl": false,
-        "relatedCircuit": "常规插座回路",
-        "notes": "C2确认图：封窗阳台西侧休闲椅，面向室内与侧桌，保持约1100mm净深内的轻量落点。"
-      },
-      "constructionMeta": {
-        "customMade": false,
-        "installType": "finishedFurniture",
-        "reserveSize": "68x72x82cm",
-        "wallDependency": "",
-        "floorDependency": "按完成面标高校核落地尺寸",
-        "ceilingDependency": "",
-        "waterproofRequired": false,
-        "inspectionAccessRequired": false,
-        "purchaseCategory": "成品家具",
-        "supplierType": "成品家具供应商",
-        "notes": "C2确认图：封窗阳台西侧休闲椅，面向室内与侧桌，保持约1100mm净深内的轻量落点。"
-      },
-      "verificationMeta": {
-        "status": "estimated",
-        "source": "visual-estimate",
-        "sourceNote": "LYHP-2F-PAR-001-R01 · 父母房A_封窗阳台_休闲态_C2材质同步修正版_待PMO复核_20261012.png",
-        "toleranceMm": 80
-      },
-      "outdoorId": "OD-2F-BALCONY-01",
-      "outdoorZoneId": "OD-2F-BALCONY-01"
+      "outdoorId": "OD-2F-BALCONY-01"
     },
     {
       "id": "furn-2f-parent-balcony-side-table-001",
       "code": "TB-2F-PB-01",
-      "name": "父母房封窗阳台窄边几",
-      "type": "table",
-      "moduleCategory": "outdoor",
-      "moduleType": "sideTable",
-      "floorId": "2F",
-      "roomId": "OD-2F-BALCONY-01",
-      "dimensions": {
-        "width": 45,
-        "depth": 45,
-        "height": 52,
-        "unit": "cm"
-      },
-      "material": "浅暖木台面 + 深色细金属脚",
-      "note": "C2确认图：边几右移至 x=1980..2430mm，与休闲椅 x=1260..1940mm 留出约40mm间隙，不侵占阳台连续通道。",
-      "constructionNote": "C2确认图：休闲椅旁窄边几，作为阅读/茶水落点，不侵占阳台连续通道。",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": false,
-        "exhaust": false
-      },
-      "position": {
-        "x": 81.41666666666667,
-        "y": 116.66666666666667,
-        "rotation": 0,
-        "flipX": true
-      },
-      "color": "#cfc4b5",
-      "render3d": {
-        "assetType": "sideTable",
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "warmOak",
-        "secondaryMaterial": "blackTitanium",
-        "accentMaterial": "brushedBronze",
-        "visibleIn3d": true,
-        "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "variantId": "compact",
-        "variationSeed": 220261013,
-        "styleSource": "manual",
-        "modelAssetId": "polyhavenSideTable01",
-        "assetUrl": "/assets/external/polyhaven/models/side_table_01/2k/side_table_01.gltf"
-      },
-      "mepMeta": {
-        "needsSocket": false,
-        "socketCount": 0,
-        "socketHeight": 0,
-        "needsSwitch": false,
-        "switchControl": [],
-        "needsLighting": false,
-        "lightingType": "none",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": false,
-        "needsVentilation": false,
-        "needsSmartControl": false,
-        "relatedCircuit": "常规插座回路",
-        "notes": "C2确认图：休闲椅旁窄边几，作为阅读/茶水落点，不侵占阳台连续通道。"
-      },
-      "constructionMeta": {
-        "customMade": false,
-        "installType": "finishedFurniture",
-        "reserveSize": "45x45x52cm",
-        "wallDependency": "",
-        "floorDependency": "按完成面标高校核落地尺寸",
-        "ceilingDependency": "",
-        "waterproofRequired": false,
-        "inspectionAccessRequired": false,
-        "purchaseCategory": "成品家具",
-        "supplierType": "成品家具供应商",
-        "notes": "C2确认图：休闲椅旁窄边几，作为阅读/茶水落点，不侵占阳台连续通道。"
-      },
-      "verificationMeta": {
-        "status": "estimated",
-        "source": "visual-estimate",
-        "sourceNote": "LYHP-2F-PAR-001-R01 · 父母房A_封窗阳台_休闲态_C2材质同步修正版_待PMO复核_20261012.png",
-        "toleranceMm": 80
-      },
-      "outdoorId": "OD-2F-BALCONY-01",
-      "outdoorZoneId": "OD-2F-BALCONY-01"
-    },
-    {
-      "id": "furn-2f-parent-balcony-drying-rack-001",
-      "code": "DR-2F-PB-01",
-      "name": "父母房封窗阳台电晾衣架（收起态）",
+      "name": "阳台 · 小圆几",
       "type": "custom",
-      "moduleCategory": "utility",
-      "moduleType": "dryingRack",
       "floorId": "2F",
       "roomId": "OD-2F-BALCONY-01",
-      "dimensions": {
-        "width": 120,
-        "depth": 35,
-        "height": 8,
-        "unit": "cm"
-      },
-      "material": "哑光浅灰金属收起杆体",
-      "note": "C2确认图：电晾衣架按收起态表达，收起宽约1200mm，位于阳台西侧上方，包络 x=2500..3700mm；不作为常态晾晒占地。",
-      "constructionNote": "C2确认图：电晾衣架按收起态表达，位于阳台西侧上方；不作为常态晾晒占地。",
-      "serviceRequirements": {
-        "water": false,
-        "drainage": false,
-        "power": false,
-        "exhaust": false
-      },
       "position": {
-        "x": 74.16666666666667,
-        "y": 113.88888888888889,
+        "x": 82.06666666666666,
+        "y": 112.78888888888889,
         "rotation": 0,
         "flipX": true
       },
-      "color": "#cfc4b5",
-      "render3d": {
-        "assetType": "dryingRack",
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "metal-frame",
-        "secondaryMaterial": "fabric",
-        "accentMaterial": "blackTitanium",
-        "visibleIn3d": true,
-        "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "variantId": "ceilingFolded",
-        "variationSeed": 220261014,
-        "styleSource": "manual"
-      },
-      "mepMeta": {
-        "needsSocket": false,
-        "socketCount": 0,
-        "socketHeight": 0,
-        "needsSwitch": false,
-        "switchControl": [],
-        "needsLighting": false,
-        "lightingType": "none",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": false,
-        "needsVentilation": false,
-        "needsSmartControl": false,
-        "relatedCircuit": "常规插座回路",
-        "notes": "C2确认图：电晾衣架按收起态表达，位于阳台东侧上方；不作为常态晾晒占地。"
-      },
-      "constructionMeta": {
-        "customMade": false,
-        "installType": "finishedFurniture",
-        "reserveSize": "120x35x8cm folded",
-        "wallDependency": "",
-        "floorDependency": "按完成面标高校核落地尺寸",
-        "ceilingDependency": "",
-        "waterproofRequired": false,
-        "inspectionAccessRequired": false,
-        "purchaseCategory": "成品家具",
-        "supplierType": "成品家具供应商",
-        "notes": "C2确认图：电晾衣架按收起态表达，位于阳台东侧上方；不作为常态晾晒占地。"
-      },
-      "verificationMeta": {
-        "status": "estimated",
-        "source": "visual-estimate",
-        "sourceNote": "LYHP-2F-PAR-001-R01 · 父母房A_封窗阳台_休闲态_C2材质同步修正版_待PMO复核_20261012.png",
-        "toleranceMm": 80
-      },
-      "outdoorId": "OD-2F-BALCONY-01",
-      "outdoorZoneId": "OD-2F-BALCONY-01"
-    },
-    {
-      "id": "furn-2f-bedroom1-headboard-shelf-001",
-      "code": "NS-2F-P-01",
-      "name": "客房1床头连续窄置物带（C2构造表达）",
-      "type": "nightstand",
-      "catalogId": "bedroom-nightstand",
-      "moduleCategory": "bedroom",
-      "moduleType": "nightstand",
-      "floorId": "2F",
-      "roomId": "ROOM-2F-004",
       "dimensions": {
-        "width": 13,
-        "depth": 150,
-        "height": 64,
+        "width": 40,
+        "depth": 40,
+        "height": 44,
         "unit": "cm"
       },
-      "material": "浅暖木窄台 + 约30mm米灰薄软包背板",
-      "note": "C2构造表达：床头独立窄置物带/薄靠背整体包络 x=1060..1190mm，深度80–100mm窄台加约30mm软包背板；不与床芯藏墙重叠。",
-      "position": {
-        "x": 90.45833333333333,
-        "y": 91.14444444444445,
-        "rotation": 0,
-        "flipX": true
-      },
-      "color": "#cfc4b5",
+      "material": "阳台 · 小圆几",
+      "note": "图纸试排，位置与产品尺寸待复核。",
+      "color": "#a18971",
       "render3d": {
-        "assetType": "nightstand",
-        "detailLevel": "presentation",
-        "stylePreset": "modernNatural",
-        "primaryMaterial": "warmOak",
-        "secondaryMaterial": "beigeFabric",
-        "accentMaterial": "brushedBronze",
+        "assetType": "coffeeTable",
+        "variantId": "fitted-round",
+        "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
-        "childrenMode": "grouped",
-        "variantId": "floating",
-        "variationSeed": 220261015,
-        "styleSource": "manual",
-        "modelAssetId": "polyhavenSideTable01",
-        "assetUrl": "/assets/external/polyhaven/models/side_table_01/2k/side_table_01.gltf"
+        "variationSeed": 220261013,
+        "elevationMm": 0
       },
-      "mepMeta": {
-        "needsSocket": true,
-        "socketCount": 2,
-        "socketHeight": 650,
-        "needsSwitch": true,
-        "switchControl": [
-          "床头阅读灯",
-          "卧室主灯双控"
-        ],
-        "needsLighting": false,
-        "lightingType": "none",
-        "needsWaterSupply": false,
-        "waterSupplyType": "none",
-        "needsDrainage": false,
-        "drainageType": "none",
-        "needsNetwork": true,
-        "needsVentilation": false,
-        "needsSmartControl": false,
-        "relatedCircuit": "床头回路",
-        "notes": "电源跟随床头窄置物带定位。"
-      },
-      "constructionMeta": {
-        "customMade": true,
-        "installType": "wallMounted",
-        "reserveSize": "13x150x64cm",
-        "wallDependency": "贴西墙/床头完成面复尺",
-        "floorDependency": "按完成面标高校核落地尺寸",
-        "ceilingDependency": "",
-        "waterproofRequired": false,
-        "inspectionAccessRequired": false,
-        "purchaseCategory": "定制木作/软包",
-        "supplierType": "全屋定制/软包供应商",
-        "notes": "与2000mm模型床芯作为连续床头构造表达。"
-      },
-      "verificationMeta": {
-        "status": "estimated",
-        "source": "visual-estimate",
-        "sourceNote": "LYHP-2F-PAR-001-R01 · 父母房A_封窗阳台_休闲态_C2材质同步修正版_待PMO复核_20261012.png",
-        "toleranceMm": 80
-      }
+      "outdoorId": "OD-2F-BALCONY-01"
     },
     {
       "id": "furn-2f-child-balcony-reading-rug-001",
@@ -9399,39 +6555,39 @@
     {
       "id": "furn-1f-mobile-tv-001",
       "code": "TV-B-001",
-      "name": "脚轮移动电视",
+      "name": "客餐厅 · 贴墙电视",
       "type": "custom",
       "floorId": "1F",
       "roomId": "ROOM-1F-005",
       "position": {
-        "x": 63.333333333333336,
+        "x": 65.08333333333333,
         "y": 78.88888888888889,
         "rotation": 90,
         "flipX": true
       },
       "dimensions": {
         "width": 145,
-        "depth": 55,
-        "height": 170,
+        "depth": 7.2,
+        "height": 83,
         "unit": "cm"
       },
-      "color": "#373937",
-      "material": "哑黑金属",
-      "note": "一楼无岛台方案。平面按设计摆位，高度、型材及五金待定。",
+      "material": "客餐厅 · 贴墙电视",
+      "note": "主屏尺寸及安装高度暂估，保留原交付石纹墙。",
+      "color": "#282624",
       "render3d": {
         "assetType": "generic",
-        "variantId": "salon-tv",
+        "variantId": "fitted-screenwall",
         "detailLevel": "standard",
         "visibleIn3d": true,
         "selectableIn3d": true,
         "variationSeed": 2679770156,
-        "elevationMm": 0
+        "elevationMm": 706
       }
     },
     {
       "id": "furn-b1-north-west-1214",
       "code": "FURN_B1_NORTH_WEST_1214",
-      "name": "北井左侧寝具高柜及床头柜",
+      "name": "北井左侧灰茶玻璃高柜",
       "type": "cabinet",
       "floorId": "B1",
       "roomId": "ROOM-B1-002",
@@ -9447,9 +6603,9 @@
         "height": 210,
         "unit": "cm"
       },
-      "material": "烟熏胡桃木，哑面",
+      "material": "灰茶色哑光背漆玻璃",
       "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。贴北墙，靠床半格为抽屉、灯和抽拉床头台。左床头台面宽400伸380，高约500，收起；伸出范围522,580,922,960",
-      "color": "#85634d",
+      "color": "#b3a99f",
       "render3d": {
         "assetType": "cabinet",
         "variantId": "basement-cabinet",
@@ -9463,7 +6619,7 @@
     {
       "id": "furn-b1-north-east-1214",
       "code": "FURN_B1_NORTH_EAST_1214",
-      "name": "北井右侧衣物高柜及床头柜",
+      "name": "北井右侧灰茶玻璃高柜",
       "type": "cabinet",
       "floorId": "B1",
       "roomId": "ROOM-B1-002",
@@ -9479,9 +6635,9 @@
         "height": 210,
         "unit": "cm"
       },
-      "material": "烟熏胡桃木，哑面",
+      "material": "灰茶色哑光背漆玻璃",
       "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。贴北墙，靠床半格为抽屉、灯和抽拉床头台。右床头台面宽400伸380，高约500，收起；伸出范围3147,580,3547,960",
-      "color": "#85634d",
+      "color": "#b3a99f",
       "render3d": {
         "assetType": "cabinet",
         "variantId": "basement-cabinet",
@@ -9687,7 +6843,7 @@
     {
       "id": "furn-b1-music-1214",
       "code": "FURN_B1_MUSIC_1214",
-      "name": "谱柜",
+      "name": "琴谱柜与橄榄绿台面",
       "type": "cabinet",
       "floorId": "B1",
       "roomId": "ROOM-B1-002",
@@ -9703,9 +6859,9 @@
         "height": 105,
         "unit": "cm"
       },
-      "material": "烟熏胡桃木，哑面",
+      "material": "胡桃木与橄榄绿石材",
       "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。钢琴右侧",
-      "color": "#85634d",
+      "color": "#684834",
       "render3d": {
         "assetType": "cabinet",
         "variantId": "basement-cabinet",
@@ -10039,7 +7195,7 @@
     {
       "id": "furn-b2-entry-seat-1214",
       "code": "FURN_B2_ENTRY_SEAT_1214",
-      "name": "玄关换鞋凳",
+      "name": "玄关洞石与古铜换鞋凳",
       "type": "custom",
       "floorId": "B2",
       "roomId": "ROOM-B2-001",
@@ -10055,9 +7211,9 @@
         "height": 44,
         "unit": "cm"
       },
-      "material": "暖灰褐哑光皮垫、洞石圆柱、古铜折脚与悬空鞋托",
+      "material": "洞石圆柱、弯折古铜脚、暖灰褐皮面",
       "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。贴屏风东面",
-      "color": "#9b8776",
+      "color": "#a68b77",
       "render3d": {
         "assetType": "generic",
         "variantId": "basement-bench",
@@ -10071,7 +7227,7 @@
     {
       "id": "furn-b2-console-1214",
       "code": "FURN_B2_CONSOLE_1214",
-      "name": "沙发背后胡桃木长几",
+      "name": "沙发后浅石长几",
       "type": "table",
       "floorId": "B2",
       "roomId": "ROOM-B2-001",
@@ -10087,9 +7243,9 @@
         "height": 66,
         "unit": "cm"
       },
-      "material": "烟熏胡桃木，哑面",
+      "material": "浅色石材与古铜",
       "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。与沙发留80",
-      "color": "#85634d",
+      "color": "#d0bda7",
       "render3d": {
         "assetType": "slabTable",
         "variantId": "basement-table",
@@ -10295,7 +7451,7 @@
     {
       "id": "furn-b2-booth-1214",
       "code": "FURN_B2_BOOTH_1214",
-      "name": "东墙固定卡座",
+      "name": "东墙暖灰褐卡座",
       "type": "custom",
       "floorId": "B2",
       "roomId": "ROOM-B2-005",
@@ -10311,9 +7467,9 @@
         "height": 90,
         "unit": "cm"
       },
-      "material": "暖灰褐织物与深胡桃木",
+      "material": "暖灰褐织物与烟草褐背墙",
       "note": "本版家具布局，尺寸与高度供模型占位，避让微调待实测。面向壁炉，座高450；桌面可在座面上搭50。北端收180避原梯",
-      "color": "#998573",
+      "color": "#927e70",
       "render3d": {
         "assetType": "sofa",
         "variantId": "basement-booth",
@@ -11634,6 +8790,488 @@
         "selectableIn3d": true,
         "variationSeed": 7760,
         "elevationMm": 10
+      }
+    },
+    {
+      "id": "furn-2f-master-pajama",
+      "code": "FURN-2F-MASTER-PAJAMA",
+      "name": "主卧 · 通顶次净衣柜 B",
+      "type": "custom",
+      "floorId": "2F",
+      "roomId": "ROOM-2F-006",
+      "position": {
+        "x": 25.85,
+        "y": 60.51111111111111,
+        "rotation": 180,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 160,
+        "depth": 59,
+        "height": 262.8,
+        "unit": "cm"
+      },
+      "material": "主卧 · 通顶次净衣柜 B",
+      "note": "北面开门，保留 600 转角。南面隐藏挂钩，东端圆角。五金及通行净空待核。",
+      "color": "#d9d1c6",
+      "render3d": {
+        "assetType": "wardrobe",
+        "variantId": "fitted-pajama",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 117249849,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-2f-accessory-west",
+      "code": "FURN-2F-ACCESSORY-WEST",
+      "name": "北窗西侧通顶配饰柜",
+      "type": "custom",
+      "floorId": "2F",
+      "roomId": "ROOM-2F-002",
+      "position": {
+        "x": 44.09166666666667,
+        "y": 15.733333333333333,
+        "rotation": 270,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 36.8,
+        "depth": 32,
+        "height": 261.5,
+        "unit": "cm"
+      },
+      "material": "北窗西侧通顶配饰柜",
+      "note": "窗边浅格上下分门。右端靠客卫墙角，深度按实测微调。",
+      "color": "#b0a092",
+      "render3d": {
+        "assetType": "cabinet",
+        "variantId": "fitted-accessory",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 20531817,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-2f-accessory-east",
+      "code": "FURN-2F-ACCESSORY-EAST",
+      "name": "北窗东侧通顶配饰柜",
+      "type": "custom",
+      "floorId": "2F",
+      "roomId": "ROOM-2F-002",
+      "position": {
+        "x": 60.19166666666667,
+        "y": 15.733333333333333,
+        "rotation": 90,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 36.8,
+        "depth": 32,
+        "height": 261.5,
+        "unit": "cm"
+      },
+      "material": "北窗东侧通顶配饰柜",
+      "note": "窗边浅格上下分门。右端靠客卫墙角，深度按实测微调。",
+      "color": "#b0a092",
+      "render3d": {
+        "assetType": "cabinet",
+        "variantId": "fitted-accessory",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 240830157,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-2f-north-lowcase",
+      "code": "FURN-2F-NORTH-LOWCASE",
+      "name": "北窗低柜 · 左抽右柜",
+      "type": "custom",
+      "floorId": "2F",
+      "roomId": "ROOM-2F-002",
+      "position": {
+        "x": 52.141666666666666,
+        "y": 10.372222222222222,
+        "rotation": 0,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 160.4,
+        "depth": 59.1,
+        "height": 78,
+        "unit": "cm"
+      },
+      "material": "北窗低柜 · 左抽右柜",
+      "note": "图纸试排，位置与产品尺寸待复核。",
+      "color": "#b0a092",
+      "render3d": {
+        "assetType": "cabinet",
+        "variantId": "fitted-sill",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 126868095,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-2f-hall-console",
+      "code": "FURN-2F-HALL-CONSOLE",
+      "name": "过厅 · 咖啡褐皮面边柜和挂画",
+      "type": "custom",
+      "floorId": "2F",
+      "roomId": "ROOM-2F-007",
+      "position": {
+        "x": 51.958333333333336,
+        "y": 58.91111111111111,
+        "rotation": 180,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 119,
+        "depth": 35,
+        "height": 179,
+        "unit": "cm"
+      },
+      "material": "过厅 · 咖啡褐皮面边柜和挂画",
+      "note": "图纸试排，位置与产品尺寸待复核。",
+      "color": "#916e54",
+      "render3d": {
+        "assetType": "sideboard",
+        "variantId": "fitted-hall",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 96145232,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-2f-parents-night-0",
+      "code": "FURN-2F-PARENTS-NIGHT-0",
+      "name": "爸妈房 · 床头边几",
+      "type": "custom",
+      "floorId": "2F",
+      "roomId": "ROOM-2F-004",
+      "position": {
+        "x": 89.56666666666666,
+        "y": 74.78888888888889,
+        "rotation": 90,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 28.8,
+        "depth": 30,
+        "height": 95.5,
+        "unit": "cm"
+      },
+      "material": "爸妈房 · 床头边几",
+      "note": "图纸试排，位置与产品尺寸待复核。",
+      "color": "#b7a692",
+      "render3d": {
+        "assetType": "nightstand",
+        "variantId": "fitted-night",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 74089164,
+        "elevationMm": 180
+      }
+    },
+    {
+      "id": "furn-2f-parents-night-1",
+      "code": "FURN-2F-PARENTS-NIGHT-1",
+      "name": "爸妈房 · 床头边几",
+      "type": "custom",
+      "floorId": "2F",
+      "roomId": "ROOM-2F-004",
+      "position": {
+        "x": 89.56666666666666,
+        "y": 95.34444444444445,
+        "rotation": 90,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 28.8,
+        "depth": 30,
+        "height": 95.5,
+        "unit": "cm"
+      },
+      "material": "爸妈房 · 床头边几",
+      "note": "图纸试排，位置与产品尺寸待复核。",
+      "color": "#b7a692",
+      "render3d": {
+        "assetType": "nightstand",
+        "variantId": "fitted-night",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 267623632,
+        "elevationMm": 180
+      }
+    },
+    {
+      "id": "furn-2f-parent-balcony-drawers",
+      "code": "FURN-2F-PARENT-BALCONY-DRAWERS",
+      "name": "爸妈房阳台 · 日用五斗柜",
+      "type": "custom",
+      "floorId": "2F",
+      "roomId": "OD-2F-BALCONY-01",
+      "position": {
+        "x": 71.3,
+        "y": 106.21111111111111,
+        "rotation": 270,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 62,
+        "depth": 34,
+        "height": 84,
+        "unit": "cm"
+      },
+      "material": "爸妈房阳台 · 日用五斗柜",
+      "note": "图纸试排，位置与产品尺寸待复核。",
+      "color": "#b0a092",
+      "render3d": {
+        "assetType": "sideboard",
+        "variantId": "fitted-drawers",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 189699712,
+        "elevationMm": 0
+      },
+      "outdoorId": "OD-2F-BALCONY-01"
+    },
+    {
+      "id": "furn-2f-parent-balcony-chair-b",
+      "code": "FURN-2F-PARENT-BALCONY-CHAIR-B",
+      "name": "阳台 · 西侧活动椅",
+      "type": "custom",
+      "floorId": "2F",
+      "roomId": "OD-2F-BALCONY-01",
+      "position": {
+        "x": 77.23333333333333,
+        "y": 112.45555555555555,
+        "rotation": 106,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 62,
+        "depth": 67,
+        "height": 77,
+        "unit": "cm"
+      },
+      "material": "阳台 · 西侧活动椅",
+      "note": "图纸试排，位置与产品尺寸待复核。",
+      "color": "#aa9077",
+      "render3d": {
+        "assetType": "chair",
+        "variantId": "fitted-seat",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 86816223,
+        "elevationMm": 0
+      },
+      "outdoorId": "OD-2F-BALCONY-01"
+    },
+    {
+      "id": "furn-2f-den-seat-0",
+      "code": "FURN-2F-DEN-SEAT-0",
+      "name": "小客厅 · 移动低座 1",
+      "type": "custom",
+      "floorId": "2F",
+      "roomId": "ROOM-2F-005",
+      "position": {
+        "x": 49.38333333333333,
+        "y": 82.46666666666667,
+        "rotation": 270,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 72,
+        "depth": 82,
+        "height": 65,
+        "unit": "cm"
+      },
+      "material": "小客厅 · 移动低座 1",
+      "note": "图纸试排，位置与产品尺寸待复核。",
+      "color": "#bbac9c",
+      "render3d": {
+        "assetType": "sofa",
+        "variantId": "fitted-seat",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 213524175,
+        "elevationMm": 12
+      }
+    },
+    {
+      "id": "furn-2f-den-seat-1",
+      "code": "FURN-2F-DEN-SEAT-1",
+      "name": "小客厅 · 移动低座 2",
+      "type": "custom",
+      "floorId": "2F",
+      "roomId": "ROOM-2F-005",
+      "position": {
+        "x": 49.38333333333333,
+        "y": 90.46666666666667,
+        "rotation": 270,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 72,
+        "depth": 82,
+        "height": 65,
+        "unit": "cm"
+      },
+      "material": "小客厅 · 移动低座 2",
+      "note": "图纸试排，位置与产品尺寸待复核。",
+      "color": "#bbac9c",
+      "render3d": {
+        "assetType": "sofa",
+        "variantId": "fitted-seat",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 40709893,
+        "elevationMm": 12
+      }
+    },
+    {
+      "id": "furn-2f-den-table",
+      "code": "FURN-2F-DEN-TABLE",
+      "name": "小客厅 · 四腿矮台",
+      "type": "custom",
+      "floorId": "2F",
+      "roomId": "ROOM-2F-005",
+      "position": {
+        "x": 56.483333333333334,
+        "y": 79.63333333333334,
+        "rotation": 270,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 95,
+        "depth": 56,
+        "height": 34,
+        "unit": "cm"
+      },
+      "material": "小客厅 · 四腿矮台",
+      "note": "图纸试排，位置与产品尺寸待复核。",
+      "color": "#806b57",
+      "render3d": {
+        "assetType": "coffeeTable",
+        "variantId": "fitted-lowtable",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 231703638,
+        "elevationMm": 12
+      }
+    },
+    {
+      "id": "furn-2f-den-rug",
+      "code": "FURN-2F-DEN-RUG",
+      "name": "小客厅 · 地毯",
+      "type": "custom",
+      "floorId": "2F",
+      "roomId": "ROOM-2F-005",
+      "position": {
+        "x": 52.55,
+        "y": 80.46666666666667,
+        "rotation": 270,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 270,
+        "depth": 160,
+        "height": 1.2,
+        "unit": "cm"
+      },
+      "material": "小客厅 · 地毯",
+      "note": "图纸试排，位置与产品尺寸待复核。",
+      "color": "#c8bda9",
+      "render3d": {
+        "assetType": "generic",
+        "variantId": "fitted-rug",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 661203,
+        "elevationMm": 0
+      }
+    },
+    {
+      "id": "furn-2f-den-pad",
+      "code": "FURN-2F-DEN-PAD",
+      "name": "小客厅 · 活动坐垫",
+      "type": "custom",
+      "floorId": "2F",
+      "roomId": "ROOM-2F-005",
+      "position": {
+        "x": 55.65,
+        "y": 69.66666666666667,
+        "rotation": 0,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 68,
+        "depth": 68,
+        "height": 7.5,
+        "unit": "cm"
+      },
+      "material": "小客厅 · 活动坐垫",
+      "note": "图纸试排，位置与产品尺寸待复核。",
+      "color": "#97715a",
+      "render3d": {
+        "assetType": "generic",
+        "variantId": "fitted-pad",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 251911468,
+        "elevationMm": 12
+      }
+    },
+    {
+      "id": "furn-2f-den-lamp",
+      "code": "FURN-2F-DEN-LAMP",
+      "name": "小客厅 · 移动灯",
+      "type": "custom",
+      "floorId": "2F",
+      "roomId": "ROOM-2F-005",
+      "position": {
+        "x": 55.49166666666667,
+        "y": 96.8,
+        "rotation": 0,
+        "flipX": true
+      },
+      "dimensions": {
+        "width": 21,
+        "depth": 21,
+        "height": 53.1,
+        "unit": "cm"
+      },
+      "material": "小客厅 · 移动灯",
+      "note": "图纸试排，位置与产品尺寸待复核。",
+      "color": "#ad8661",
+      "render3d": {
+        "assetType": "generic",
+        "variantId": "fitted-lamp",
+        "detailLevel": "standard",
+        "visibleIn3d": true,
+        "selectableIn3d": true,
+        "variationSeed": 179199001,
+        "elevationMm": 0
       }
     }
   ],
@@ -18062,7 +15700,7 @@
       },
       "hostObjectId": null,
       "hostWallId": null,
-      "relatedFurnitureId": "furn-2f-bedroom2-bed-001",
+      "relatedFurnitureId": null,
       "heightMm": 1150,
       "circuitId": null,
       "materialId": null,
@@ -18086,10 +15724,6 @@
       "smartControl": true,
       "needsSmartControl": true,
       "dimming": true,
-      "relatedFurniturePositionMm": {
-        "x": 5793,
-        "y": 8139
-      },
       "hostCeilingAreaId": null,
       "directionDeg": null,
       "lightSpec": {
@@ -18101,7 +15735,7 @@
         "trimColor": "米白亚麻 / 做旧黄铜"
       },
       "generatedKey": "lighting-design-v1:2F:CG-2F-2F-005-BEDSIDE:light:1",
-      "generatedFingerprint": "{\"floorId\":\"2F\",\"roomId\":\"ROOM-2F-005\",\"category\":\"light\",\"type\":\"bedsideReadingLight\",\"positionMm\":{\"x\":6413.453,\"y\":8459.314},\"relatedFurnitureId\":\"furn-2f-bedroom2-bed-001\",\"heightMm\":1150,\"circuitId\":null,\"label\":\"L-2F-V1-21 · 卧室2左床头氛围灯 / 阅读灯\",\"notes\":\"左右独立控制并纳入睡前场景；最终位置随床宽、床头柜及软包完成面复核。\",\"status\":\"todo\",\"quantity\":1,\"lightColorTemperature\":\"2700K\",\"needsSmartControl\":true,\"switchControl\":[],\"controlledLightIds\":[],\"lightGroupId\":\"CG-2F-2F-005-BEDSIDE\",\"lightType\":\"bedsideReadingLight\",\"lightingLayer\":\"decorative\",\"colorTemperature\":\"2700K\",\"beamAngle\":36,\"mountingType\":\"wallMounted\",\"relatedSwitchId\":\"SW-2F-V1-20\",\"controlGroupId\":\"CG-2F-2F-005-BEDSIDE\",\"smartControl\":true,\"dimming\":true,\"relatedRoomId\":\"ROOM-2F-005\",\"hostCeilingAreaId\":null,\"hostWallId\":null,\"lightSpec\":{\"powerW\":6,\"luminousFluxLm\":420,\"cri\":90,\"glareRating\":\"独立调光\",\"fixtureFamily\":\"bed-reading\",\"trimColor\":\"米白亚麻 / 做旧黄铜\"},\"polygon\":[],\"ceilingHeightMm\":null,\"relatedLightIds\":[],\"inspectionAccess\":false,\"airVent\":false,\"returnAir\":false,\"maintenanceOpening\":false,\"material\":null,\"pattern\":null,\"directionDeg\":null,\"startPoint\":null,\"seamWidthMm\":null,\"threshold\":null,\"transition\":null,\"wallId\":null,\"heightRange\":null,\"area\":null,\"waterproofHeightMm\":null,\"specialTreatment\":null}",
+      "generatedFingerprint": "{\"floorId\":\"2F\",\"roomId\":\"ROOM-2F-005\",\"category\":\"light\",\"type\":\"bedsideReadingLight\",\"positionMm\":{\"x\":6413.453,\"y\":8459.314},\"relatedFurnitureId\":null,\"heightMm\":1150,\"circuitId\":null,\"label\":\"L-2F-V1-21 · 卧室2左床头氛围灯 / 阅读灯\",\"notes\":\"左右独立控制并纳入睡前场景；最终位置随床宽、床头柜及软包完成面复核。\",\"status\":\"todo\",\"quantity\":1,\"lightColorTemperature\":\"2700K\",\"needsSmartControl\":true,\"switchControl\":[],\"controlledLightIds\":[],\"lightGroupId\":\"CG-2F-2F-005-BEDSIDE\",\"lightType\":\"bedsideReadingLight\",\"lightingLayer\":\"decorative\",\"colorTemperature\":\"2700K\",\"beamAngle\":36,\"mountingType\":\"wallMounted\",\"relatedSwitchId\":\"SW-2F-V1-20\",\"controlGroupId\":\"CG-2F-2F-005-BEDSIDE\",\"smartControl\":true,\"dimming\":true,\"relatedRoomId\":\"ROOM-2F-005\",\"hostCeilingAreaId\":null,\"hostWallId\":null,\"lightSpec\":{\"powerW\":6,\"luminousFluxLm\":420,\"cri\":90,\"glareRating\":\"独立调光\",\"fixtureFamily\":\"bed-reading\",\"trimColor\":\"米白亚麻 / 做旧黄铜\"},\"polygon\":[],\"ceilingHeightMm\":null,\"relatedLightIds\":[],\"inspectionAccess\":false,\"airVent\":false,\"returnAir\":false,\"maintenanceOpening\":false,\"material\":null,\"pattern\":null,\"directionDeg\":null,\"startPoint\":null,\"seamWidthMm\":null,\"threshold\":null,\"transition\":null,\"wallId\":null,\"heightRange\":null,\"area\":null,\"waterproofHeightMm\":null,\"specialTreatment\":null}",
       "confidence": "requirementConfirmed",
       "positioningBasis": "currentFurnitureLayout",
       "serviceScenario": "家具/设备关联需求",
@@ -18130,7 +15764,7 @@
       },
       "hostObjectId": null,
       "hostWallId": null,
-      "relatedFurnitureId": "furn-2f-bedroom2-bed-001",
+      "relatedFurnitureId": null,
       "heightMm": 1150,
       "circuitId": null,
       "materialId": null,
@@ -18154,10 +15788,6 @@
       "smartControl": true,
       "needsSmartControl": true,
       "dimming": true,
-      "relatedFurniturePositionMm": {
-        "x": 5793,
-        "y": 8139
-      },
       "hostCeilingAreaId": null,
       "directionDeg": null,
       "lightSpec": {
@@ -18169,7 +15799,7 @@
         "trimColor": "米白亚麻 / 做旧黄铜"
       },
       "generatedKey": "lighting-design-v1:2F:CG-2F-2F-005-BEDSIDE:light:2",
-      "generatedFingerprint": "{\"floorId\":\"2F\",\"roomId\":\"ROOM-2F-005\",\"category\":\"light\",\"type\":\"bedsideReadingLight\",\"positionMm\":{\"x\":5173.453,\"y\":8459.314},\"relatedFurnitureId\":\"furn-2f-bedroom2-bed-001\",\"heightMm\":1150,\"circuitId\":null,\"label\":\"L-2F-V1-22 · 卧室2右床头氛围灯 / 阅读灯\",\"notes\":\"左右独立控制并纳入睡前场景；最终位置随床宽、床头柜及软包完成面复核。\",\"status\":\"todo\",\"quantity\":1,\"lightColorTemperature\":\"2700K\",\"needsSmartControl\":true,\"switchControl\":[],\"controlledLightIds\":[],\"lightGroupId\":\"CG-2F-2F-005-BEDSIDE\",\"lightType\":\"bedsideReadingLight\",\"lightingLayer\":\"decorative\",\"colorTemperature\":\"2700K\",\"beamAngle\":36,\"mountingType\":\"wallMounted\",\"relatedSwitchId\":\"SW-2F-V1-20\",\"controlGroupId\":\"CG-2F-2F-005-BEDSIDE\",\"smartControl\":true,\"dimming\":true,\"relatedRoomId\":\"ROOM-2F-005\",\"hostCeilingAreaId\":null,\"hostWallId\":null,\"lightSpec\":{\"powerW\":6,\"luminousFluxLm\":420,\"cri\":90,\"glareRating\":\"独立调光\",\"fixtureFamily\":\"bed-reading\",\"trimColor\":\"米白亚麻 / 做旧黄铜\"},\"polygon\":[],\"ceilingHeightMm\":null,\"relatedLightIds\":[],\"inspectionAccess\":false,\"airVent\":false,\"returnAir\":false,\"maintenanceOpening\":false,\"material\":null,\"pattern\":null,\"directionDeg\":null,\"startPoint\":null,\"seamWidthMm\":null,\"threshold\":null,\"transition\":null,\"wallId\":null,\"heightRange\":null,\"area\":null,\"waterproofHeightMm\":null,\"specialTreatment\":null}",
+      "generatedFingerprint": "{\"floorId\":\"2F\",\"roomId\":\"ROOM-2F-005\",\"category\":\"light\",\"type\":\"bedsideReadingLight\",\"positionMm\":{\"x\":5173.453,\"y\":8459.314},\"relatedFurnitureId\":null,\"heightMm\":1150,\"circuitId\":null,\"label\":\"L-2F-V1-22 · 卧室2右床头氛围灯 / 阅读灯\",\"notes\":\"左右独立控制并纳入睡前场景；最终位置随床宽、床头柜及软包完成面复核。\",\"status\":\"todo\",\"quantity\":1,\"lightColorTemperature\":\"2700K\",\"needsSmartControl\":true,\"switchControl\":[],\"controlledLightIds\":[],\"lightGroupId\":\"CG-2F-2F-005-BEDSIDE\",\"lightType\":\"bedsideReadingLight\",\"lightingLayer\":\"decorative\",\"colorTemperature\":\"2700K\",\"beamAngle\":36,\"mountingType\":\"wallMounted\",\"relatedSwitchId\":\"SW-2F-V1-20\",\"controlGroupId\":\"CG-2F-2F-005-BEDSIDE\",\"smartControl\":true,\"dimming\":true,\"relatedRoomId\":\"ROOM-2F-005\",\"hostCeilingAreaId\":null,\"hostWallId\":null,\"lightSpec\":{\"powerW\":6,\"luminousFluxLm\":420,\"cri\":90,\"glareRating\":\"独立调光\",\"fixtureFamily\":\"bed-reading\",\"trimColor\":\"米白亚麻 / 做旧黄铜\"},\"polygon\":[],\"ceilingHeightMm\":null,\"relatedLightIds\":[],\"inspectionAccess\":false,\"airVent\":false,\"returnAir\":false,\"maintenanceOpening\":false,\"material\":null,\"pattern\":null,\"directionDeg\":null,\"startPoint\":null,\"seamWidthMm\":null,\"threshold\":null,\"transition\":null,\"wallId\":null,\"heightRange\":null,\"area\":null,\"waterproofHeightMm\":null,\"specialTreatment\":null}",
       "confidence": "requirementConfirmed",
       "positioningBasis": "currentFurnitureLayout",
       "serviceScenario": "家具/设备关联需求",
@@ -22461,7 +20091,7 @@
       },
       "hostObjectId": null,
       "hostWallId": null,
-      "relatedFurnitureId": "furn-2f-bedroom2-bed-001",
+      "relatedFurnitureId": null,
       "heightMm": 300,
       "circuitId": null,
       "materialId": null,
@@ -22485,10 +20115,6 @@
       "smartControl": true,
       "needsSmartControl": true,
       "dimming": true,
-      "relatedFurniturePositionMm": {
-        "x": 5793,
-        "y": 8139
-      },
       "hostCeilingAreaId": null,
       "directionDeg": null,
       "lightSpec": {
@@ -22500,7 +20126,7 @@
         "trimColor": "哑白"
       },
       "generatedKey": "lighting-design-v1:2F:CG-2F-2F-005-NIGHT:light:1",
-      "generatedFingerprint": "{\"floorId\":\"2F\",\"roomId\":\"ROOM-2F-005\",\"category\":\"light\",\"type\":\"lowLevelNightLight\",\"positionMm\":{\"x\":5793.453,\"y\":8899.314},\"relatedFurnitureId\":\"furn-2f-bedroom2-bed-001\",\"heightMm\":300,\"circuitId\":null,\"label\":\"L-2F-V1-25 · 卧室2低位起夜灯\",\"notes\":\"起夜模式只开低位暖光，不联动卧室基础灯。\",\"status\":\"todo\",\"quantity\":1,\"lightColorTemperature\":\"2700K\",\"needsSmartControl\":true,\"switchControl\":[],\"controlledLightIds\":[],\"lightGroupId\":\"CG-2F-2F-005-NIGHT\",\"lightType\":\"lowLevelNightLight\",\"lightingLayer\":\"decorative\",\"colorTemperature\":\"2700K\",\"beamAngle\":90,\"mountingType\":\"wallMounted\",\"relatedSwitchId\":\"SW-2F-V1-23\",\"controlGroupId\":\"CG-2F-2F-005-NIGHT\",\"smartControl\":true,\"dimming\":true,\"relatedRoomId\":\"ROOM-2F-005\",\"hostCeilingAreaId\":null,\"hostWallId\":null,\"lightSpec\":{\"powerW\":2,\"luminousFluxLm\":120,\"cri\":90,\"glareRating\":\"遮光向下\",\"fixtureFamily\":\"night-light\",\"trimColor\":\"哑白\"},\"polygon\":[],\"ceilingHeightMm\":null,\"relatedLightIds\":[],\"inspectionAccess\":false,\"airVent\":false,\"returnAir\":false,\"maintenanceOpening\":false,\"material\":null,\"pattern\":null,\"directionDeg\":null,\"startPoint\":null,\"seamWidthMm\":null,\"threshold\":null,\"transition\":null,\"wallId\":null,\"heightRange\":null,\"area\":null,\"waterproofHeightMm\":null,\"specialTreatment\":null}",
+      "generatedFingerprint": "{\"floorId\":\"2F\",\"roomId\":\"ROOM-2F-005\",\"category\":\"light\",\"type\":\"lowLevelNightLight\",\"positionMm\":{\"x\":5793.453,\"y\":8899.314},\"relatedFurnitureId\":null,\"heightMm\":300,\"circuitId\":null,\"label\":\"L-2F-V1-25 · 卧室2低位起夜灯\",\"notes\":\"起夜模式只开低位暖光，不联动卧室基础灯。\",\"status\":\"todo\",\"quantity\":1,\"lightColorTemperature\":\"2700K\",\"needsSmartControl\":true,\"switchControl\":[],\"controlledLightIds\":[],\"lightGroupId\":\"CG-2F-2F-005-NIGHT\",\"lightType\":\"lowLevelNightLight\",\"lightingLayer\":\"decorative\",\"colorTemperature\":\"2700K\",\"beamAngle\":90,\"mountingType\":\"wallMounted\",\"relatedSwitchId\":\"SW-2F-V1-23\",\"controlGroupId\":\"CG-2F-2F-005-NIGHT\",\"smartControl\":true,\"dimming\":true,\"relatedRoomId\":\"ROOM-2F-005\",\"hostCeilingAreaId\":null,\"hostWallId\":null,\"lightSpec\":{\"powerW\":2,\"luminousFluxLm\":120,\"cri\":90,\"glareRating\":\"遮光向下\",\"fixtureFamily\":\"night-light\",\"trimColor\":\"哑白\"},\"polygon\":[],\"ceilingHeightMm\":null,\"relatedLightIds\":[],\"inspectionAccess\":false,\"airVent\":false,\"returnAir\":false,\"maintenanceOpening\":false,\"material\":null,\"pattern\":null,\"directionDeg\":null,\"startPoint\":null,\"seamWidthMm\":null,\"threshold\":null,\"transition\":null,\"wallId\":null,\"heightRange\":null,\"area\":null,\"waterproofHeightMm\":null,\"specialTreatment\":null}",
       "confidence": "requirementConfirmed",
       "positioningBasis": "currentFurnitureLayout",
       "serviceScenario": "家具/设备关联需求",
@@ -23632,7 +21258,7 @@
       },
       "hostObjectId": null,
       "hostWallId": "W-2F-013",
-      "relatedFurnitureId": "module-2f-wardrobe-002",
+      "relatedFurnitureId": null,
       "heightMm": 2100,
       "circuitId": null,
       "materialId": null,
@@ -23656,10 +21282,6 @@
       "smartControl": true,
       "needsSmartControl": true,
       "dimming": false,
-      "relatedFurniturePositionMm": {
-        "x": 7696,
-        "y": 8000
-      },
       "hostCeilingAreaId": null,
       "directionDeg": null,
       "lightSpec": {
@@ -23671,7 +21293,7 @@
         "trimColor": "铝色型材"
       },
       "generatedKey": "lighting-design-v1:2F:CG-2F-2F-005-WARDROBE:light:1",
-      "generatedFingerprint": "{\"floorId\":\"2F\",\"roomId\":\"ROOM-2F-005\",\"category\":\"light\",\"type\":\"wardrobeSensorStrip\",\"positionMm\":{\"x\":7696.416,\"y\":8000},\"relatedFurnitureId\":\"module-2f-wardrobe-002\",\"heightMm\":2100,\"circuitId\":null,\"label\":\"L-2F-V1-23 · 卧室2衣柜灯带\",\"notes\":\"门控或人体感应；驱动电源留可检修位置，灯槽与柜体厂家同步深化。\",\"status\":\"todo\",\"quantity\":1,\"lightColorTemperature\":\"3000K\",\"needsSmartControl\":true,\"switchControl\":[],\"controlledLightIds\":[],\"lightGroupId\":\"CG-2F-2F-005-WARDROBE\",\"lightType\":\"wardrobeSensorStrip\",\"lightingLayer\":\"cabinetStrip\",\"colorTemperature\":\"3000K\",\"beamAngle\":110,\"mountingType\":\"cabinetIntegrated\",\"relatedSwitchId\":\"SW-2F-V1-21\",\"controlGroupId\":\"CG-2F-2F-005-WARDROBE\",\"smartControl\":true,\"dimming\":false,\"relatedRoomId\":\"ROOM-2F-005\",\"hostCeilingAreaId\":null,\"hostWallId\":\"W-2F-013\",\"lightSpec\":{\"powerW\":8,\"luminousFluxLm\":650,\"cri\":95,\"glareRating\":\"门控感应\",\"fixtureFamily\":\"cabinet-strip\",\"trimColor\":\"铝色型材\"},\"polygon\":[],\"ceilingHeightMm\":null,\"relatedLightIds\":[],\"inspectionAccess\":false,\"airVent\":false,\"returnAir\":false,\"maintenanceOpening\":false,\"material\":null,\"pattern\":null,\"directionDeg\":null,\"startPoint\":null,\"seamWidthMm\":null,\"threshold\":null,\"transition\":null,\"wallId\":null,\"heightRange\":null,\"area\":null,\"waterproofHeightMm\":null,\"specialTreatment\":null}",
+      "generatedFingerprint": "{\"floorId\":\"2F\",\"roomId\":\"ROOM-2F-005\",\"category\":\"light\",\"type\":\"wardrobeSensorStrip\",\"positionMm\":{\"x\":7696.416,\"y\":8000},\"relatedFurnitureId\":null,\"heightMm\":2100,\"circuitId\":null,\"label\":\"L-2F-V1-23 · 卧室2衣柜灯带\",\"notes\":\"门控或人体感应；驱动电源留可检修位置，灯槽与柜体厂家同步深化。\",\"status\":\"todo\",\"quantity\":1,\"lightColorTemperature\":\"3000K\",\"needsSmartControl\":true,\"switchControl\":[],\"controlledLightIds\":[],\"lightGroupId\":\"CG-2F-2F-005-WARDROBE\",\"lightType\":\"wardrobeSensorStrip\",\"lightingLayer\":\"cabinetStrip\",\"colorTemperature\":\"3000K\",\"beamAngle\":110,\"mountingType\":\"cabinetIntegrated\",\"relatedSwitchId\":\"SW-2F-V1-21\",\"controlGroupId\":\"CG-2F-2F-005-WARDROBE\",\"smartControl\":true,\"dimming\":false,\"relatedRoomId\":\"ROOM-2F-005\",\"hostCeilingAreaId\":null,\"hostWallId\":\"W-2F-013\",\"lightSpec\":{\"powerW\":8,\"luminousFluxLm\":650,\"cri\":95,\"glareRating\":\"门控感应\",\"fixtureFamily\":\"cabinet-strip\",\"trimColor\":\"铝色型材\"},\"polygon\":[],\"ceilingHeightMm\":null,\"relatedLightIds\":[],\"inspectionAccess\":false,\"airVent\":false,\"returnAir\":false,\"maintenanceOpening\":false,\"material\":null,\"pattern\":null,\"directionDeg\":null,\"startPoint\":null,\"seamWidthMm\":null,\"threshold\":null,\"transition\":null,\"wallId\":null,\"heightRange\":null,\"area\":null,\"waterproofHeightMm\":null,\"specialTreatment\":null}",
       "confidence": "requirementConfirmed",
       "positioningBasis": "currentFurnitureLayout",
       "serviceScenario": "家具/设备关联需求",
@@ -26623,7 +24245,7 @@
       },
       "hostObjectId": null,
       "hostWallId": null,
-      "relatedFurnitureId": "furn-2f-master-bedroom-large-wardrobe-001",
+      "relatedFurnitureId": null,
       "heightMm": 2100,
       "circuitId": null,
       "materialId": null,
@@ -26666,11 +24288,7 @@
         "existingCircuit",
         "cabinetShopDrawing"
       ],
-      "positionRule": null,
-      "relatedFurniturePositionMm": {
-        "x": 2805,
-        "y": 6500
-      }
+      "positionRule": null
     },
     {
       "id": "SW-2F-SHOWROOM-CORRIDOR-NIGHT-01",
@@ -36081,7 +33699,7 @@
           "verificationMeta": {
             "status": "estimated",
             "source": "manual-input",
-            "sourceNote": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。"
+            "sourceNote": "北院双设备各按1000×600试排，相距500。南机占检修道约300，机前约余550毫米，待实测。"
           }
         },
         {
@@ -37816,14 +35434,14 @@
           "positionOnWall": 0.5241636434032718,
           "width": 2000,
           "depth": 550,
-          "height": 900,
+          "height": 1800,
           "verificationMeta": {
             "status": "estimated",
             "source": "manual-input",
             "toleranceMm": 80,
-            "sourceNote": "低窗台关系参考样板；450为明确设计推定，窗台/玻璃/坐榻复尺待定，非原开发商已确认窗台标高。 R04仅坐标/宿主注册，尺寸操作及历史来源保留，存在性未获新增证实。 核尺02·2F｜按新图配准取整，沿原宿主定位。仅更新横向位置与宽度，历史尺寸以本次为准，非实测。"
+            "sourceNote": "主卧高窗及竖杆护栏按交付形态试做。平面约宽2000，深550、台高450及窗高1800均为估计，待本户复尺。"
           },
-          "notes": "坐榻嵌入外凸深度，不占用卧室室内净宽。 G02/R11接口：450窗台高为样板关系设计推定，非视频实测；玻璃高900保留，显示基面35与家具一致。三面玻璃内侧开放，不用整块玻璃盒替代飘窗。",
+          "notes": "原窗位、外凸深度和窗台标高保留。窗框、竖杆、窗高均为外观试样，未作现场及施工确认。",
           "sillHeightMm": 450,
           "renderBaseElevationMm": 35,
           "projectionDirection": "exterior",
@@ -39649,25 +37267,25 @@
           "surfaceType": "hardscape",
           "polygon": [
             {
-              "x": 6719.5830000000005,
+              "x": 6609.5830000000005,
               "y": -2353.661
             },
             {
-              "x": 7599.5830000000005,
+              "x": 7609.5830000000005,
               "y": -2353.661
             },
             {
-              "x": 7599.5830000000005,
-              "y": -1903.661
+              "x": 7609.5830000000005,
+              "y": -1753.661
             },
             {
-              "x": 6719.5830000000005,
-              "y": -1903.661
+              "x": 6609.5830000000005,
+              "y": -1753.661
             }
           ],
-          "area": 396000,
+          "area": 600000,
           "material": "slate",
-          "notes": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。",
+          "notes": "北院双设备各按1000×600试排，相距500。南机占检修道约300，机前约余550毫米，待实测。",
           "status": "design-intent",
           "source": "default-workspace",
           "editable": true,
@@ -39683,25 +37301,25 @@
           "surfaceType": "hardscape",
           "polygon": [
             {
-              "x": 6719.5830000000005,
-              "y": -1403.661
+              "x": 6609.5830000000005,
+              "y": -1253.661
             },
             {
-              "x": 7599.5830000000005,
-              "y": -1403.661
+              "x": 7609.5830000000005,
+              "y": -1253.661
             },
             {
-              "x": 7599.5830000000005,
-              "y": -953.6610000000001
+              "x": 7609.5830000000005,
+              "y": -653.6610000000001
             },
             {
-              "x": 6719.5830000000005,
-              "y": -953.6610000000001
+              "x": 6609.5830000000005,
+              "y": -653.6610000000001
             }
           ],
-          "area": 396000,
+          "area": 600000,
           "material": "slate",
-          "notes": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。",
+          "notes": "北院双设备各按1000×600试排，相距500。南机占检修道约300，机前约余550毫米，待实测。",
           "status": "design-intent",
           "source": "default-workspace",
           "editable": true,
@@ -39875,7 +37493,7 @@
           "verificationMeta": {
             "status": "estimated",
             "source": "manual-input",
-            "sourceNote": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。"
+            "sourceNote": "北院双设备各按1000×600试排，相距500。南机占检修道约300，机前约余550毫米，待实测。"
           }
         },
         {
@@ -39942,11 +37560,11 @@
           "area": 4663100,
           "weatherProtection": "open",
           "activityClearanceMm": 850,
-          "notes": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。",
+          "notes": "北院双设备各按1000×600试排，相距500。南机占检修道约300，机前约余550毫米，待实测。",
           "verificationMeta": {
             "status": "estimated",
             "source": "manual-input",
-            "sourceNote": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。"
+            "sourceNote": "北院双设备各按1000×600试排，相距500。南机占检修道约300，机前约余550毫米，待实测。"
           }
         },
         {
@@ -39977,11 +37595,11 @@
           "area": 6017500,
           "weatherProtection": "open",
           "activityClearanceMm": 900,
-          "notes": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。",
+          "notes": "北院双设备各按1000×600试排，相距500。南机占检修道约300，机前约余550毫米，待实测。",
           "verificationMeta": {
             "status": "estimated",
             "source": "manual-input",
-            "sourceNote": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。"
+            "sourceNote": "北院双设备各按1000×600试排，相距500。南机占检修道约300，机前约余550毫米，待实测。"
           }
         },
         {
@@ -39993,7 +37611,7 @@
           "geometryType": "polygon",
           "polygon": [
             {
-              "x": 6709.5830000000005,
+              "x": 6609.5830000000005,
               "y": -2403.661
             },
             {
@@ -40002,21 +37620,21 @@
             },
             {
               "x": 7645.728000000001,
-              "y": -953.6610000000001
+              "y": -653.6610000000001
             },
             {
-              "x": 6709.5830000000005,
-              "y": -953.6610000000001
+              "x": 6609.5830000000005,
+              "y": -653.6610000000001
             }
           ],
-          "area": 1357410.2500000007,
+          "area": 1813253.7500000007,
           "weatherProtection": "open",
           "activityClearanceMm": 900,
-          "notes": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。",
+          "notes": "北院双设备各按1000×600试排，相距500。南机占检修道约300，机前约余550毫米，待实测。",
           "verificationMeta": {
             "status": "estimated",
             "source": "manual-input",
-            "sourceNote": "北院双设备及小草坪试排，色块仅示现有设备参考占地。机身尺寸、检修散热、井框与入口待复核。"
+            "sourceNote": "北院双设备各按1000×600试排，相距500。南机占检修道约300，机前约余550毫米，待实测。"
           }
         },
         {

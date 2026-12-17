@@ -83,3 +83,23 @@ const equipment=garden.outdoorSurfaces.filter(x=>x.id.startsWith("OS-GARDEN-NORT
 assert.equal(equipment.length,2);
 assert.equal(Math.round(equipment[1].polygon[0].y-equipment[0].polygon[2].y),500);
 assert.equal(garden.outdoorSurfaces.find(x=>x.id==="OS-GARDEN-NORTH-GRASS").area,1350000);
+
+const current = id => m.furniture.find(f=>f.id===id);
+const fit = (id,x,y,w,d,r) => {
+ const item=current(id);
+ assert.ok(item && Math.abs(item.position.x*120-x)<.02 && Math.abs(item.position.y*90-y)<.02,id);
+ assert.deepEqual([item.dimensions.width,item.dimensions.depth,item.position.rotation],[w,d,r]);
+};
+fit('furn-2f-master-bedroom-bed-001',3372,7351,186,214,270);
+fit('furn-2f-master-pajama',3102,5446,160,59,180);
+fit('module-2f-cloak-left',7363,2731.5,225.7,60,90);
+fit('module-2f-cloak-right',5151,2731.5,225.7,60,270);
+fit('furn-2f-accessory-east',7223,1416,36.8,32,90);
+fit('furn-2f-accessory-west',5291,1416,36.8,32,270);
+assert.ok(!current('furn-2f-bedroom2-bed-001')&&!current('furn-2f-master-bedroom-large-wardrobe-001'));
+assert.equal(m.furniture.filter(f=>f.render3d.variantId==='fitted-seat'&&f.roomId==='ROOM-2F-005').length,2);
+assert.equal(m.houseStructuresByFloor['2F'].doors.find(d=>d.id==='D-2F-008').visual.leafCount,2);
+const masterBay=m.houseStructuresByFloor['2F'].bayWindows.find(o=>o.id==='BW-2F-002');
+assert.deepEqual([masterBay.width,masterBay.depth,masterBay.height,masterBay.sillHeightMm,masterBay.verificationMeta.status],[2000,550,1800,450,'estimated']);
+assert.ok(equipment.every(e=>e.area===600000));
+assert.equal(Math.round(north.polygon[2].y-equipment[1].polygon[2].y),550);

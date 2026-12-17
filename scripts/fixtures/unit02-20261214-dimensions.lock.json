@@ -3,10 +3,10 @@
   "parentCommit": "875a948faa307145b82dcda399d587c4f19902ff",
   "parentModelSha256": "16001f8ad88fc22da3ed7343a0002ce3907f1339f45eddf0009f190b767a1c83",
   "parentPublicationSha256": "170a901cfcc92f446d11b562fa3b5098cdd4d502da3e324986096fd4c1a33d00",
-  "modelSha256": "141cbcdbbb11a76b7cdb304c59abbc3d54682809d1dc1191dcfb905c09c914d8",
+  "modelSha256": "cf20e9764d885bca97ee12443963ea1c35431946c8dacb3ff97a4a6d9d25bd15",
   "axisPlanXmm": 6000,
-  "sourceSha256": "93a5436e751f5eda9fba138a97c58332e24a6eb386570d51b1d289244f5ab197",
-  "sourceFileCount": 702,
+  "sourceSha256": "4e9a43148138796d65ea8b532288271905f2b41c98aedad899f8ef3cf444942b",
+  "sourceFileCount": 703,
   "fingerprintExclusions": [
     "data/b1-reflow-identity.json",
     "scripts/fixtures/unit02-20261214-dimensions.lock.json",
@@ -31,7 +31,7 @@
     {
       "path": "components/floor-3d-view.tsx",
       "beforeSha256": "13e9c2e5e588df561e33307689e0e4ec7109a0dc11ebb560084704de41402068",
-      "afterSha256": "82f9e919956078e4c51835b3b31bfca41062bb82ed17212a2eba6343c12a2a17"
+      "afterSha256": "ddde0607c76fb61e8679349ea9f7b7aa2d6085ebd79aa61112d0288e25291271"
     },
     {
       "path": "components/furniture-3d/research-1f-contract.tsx",
@@ -66,12 +66,12 @@
     {
       "path": "data/b1-reflow-identity.json",
       "beforeSha256": "2c8e11427b7384cc1d07c96430c9a6caf5baf54c51bd66d6624d6fb63ffb75fd",
-      "afterSha256": "7d9505bc283fb9a66637ddc3b79946c7c03c9f7a8474a40f5ccb55894d975607"
+      "afterSha256": "24e5cf181ab960f0a8e575451df3fe86d06467943d12e897250717d885054121"
     },
     {
       "path": "data/default-workspace.json",
       "beforeSha256": "16001f8ad88fc22da3ed7343a0002ce3907f1339f45eddf0009f190b767a1c83",
-      "afterSha256": "141cbcdbbb11a76b7cdb304c59abbc3d54682809d1dc1191dcfb905c09c914d8"
+      "afterSha256": "cf20e9764d885bca97ee12443963ea1c35431946c8dacb3ff97a4a6d9d25bd15"
     },
     {
       "path": "data/stair-ceiling-apertures.json",
@@ -381,22 +381,22 @@
     {
       "path": "public/unit02-dimensions/1F.svg",
       "beforeSha256": null,
-      "afterSha256": "8932d1be7538feac67850ad7b5ca30fd24acabbaed88959d225b1207a76c8823"
+      "afterSha256": "f9a31e7a11bf5b2ddeb0f1e17dce20a07febc30d659d755884bd9e8210ce2f8b"
     },
     {
       "path": "public/unit02-dimensions/2F.svg",
       "beforeSha256": null,
-      "afterSha256": "63326ad939cbaa905aa5ca3bebe88384c0fc5a0ee61b7f25d97ce94a6adc0437"
+      "afterSha256": "5b4522fe0b9efe0154923075eada4d1e7854663043a76fd66d58a0419dc8eefb"
     },
     {
       "path": "public/unit02-dimensions/B1.svg",
       "beforeSha256": null,
-      "afterSha256": "78e9911d00e79603d7889fe7cda2d0d63432f3d4d8ce0d7add930f236ed7e557"
+      "afterSha256": "953dc5e89351b2cd82043ea444262f9a5fc2c96c2f725d006448a6ece1d6004c"
     },
     {
       "path": "public/unit02-dimensions/B2.svg",
       "beforeSha256": null,
-      "afterSha256": "1eccc1e9ad2b8212a021092d0421f8445caf8c01553d9f7a6388eb4cea9e8db9"
+      "afterSha256": "24794da5fce1a0dd123546b38d97d598960d0630ba4e2876ed334aea6d763bcc"
     },
     {
       "path": "public/unit02-dimensions/gallery/arrival.webp",
@@ -451,12 +451,12 @@
     {
       "path": "public/unit02-dimensions/gallery/clay-daily.webp",
       "beforeSha256": null,
-      "afterSha256": "36dd98479c68a7bb9d60d19434958bb70f3a841f5b6709f79f3bc550856e6063"
+      "afterSha256": "cfb86e2757efe3401dd1e1e5b9919b34c4dda57814fb19c1079f1a488e2e77e9"
     },
     {
       "path": "public/unit02-dimensions/gallery/clay-party.webp",
       "beforeSha256": null,
-      "afterSha256": "6d993b7ef8b2fe67e39d6a1c195de448c938f56238f09cc7c6ce81a3488fdce4"
+      "afterSha256": "e194a772664ce0272fbd76819d1af5993572433f6d04196cbdc9873cf7ea4eea"
     },
     {
       "path": "public/unit02-dimensions/gallery/cleaning.webp",
@@ -486,12 +486,12 @@
     {
       "path": "public/unit02-dimensions/gallery/colour-daily.webp",
       "beforeSha256": null,
-      "afterSha256": "862572b404878b32cc29f59cfc9d38f2d64109e95f0b7227ab7dbd37494f131f"
+      "afterSha256": "18eda02b8c50b03d5b4b1b30cdda81d3be199033dadea28932bf094ece044249"
     },
     {
       "path": "public/unit02-dimensions/gallery/colour-party.webp",
       "beforeSha256": null,
-      "afterSha256": "614a7201d4361ff87dc9884b62decf099f07235fe11ff5f0b664601f6f28493a"
+      "afterSha256": "3ea2a62fdf03b961170a9bee6209e5bb3c1e215a77f032e3d57620e103b68b16"
     },
     {
       "path": "public/unit02-dimensions/gallery/court.webp",
@@ -502,6 +502,11 @@
       "path": "public/unit02-dimensions/gallery/cover.webp",
       "beforeSha256": null,
       "afterSha256": "fccba14ecd6458a19a5f8905cbb5392f2ed31adb070e8698b6630a596bf1f6de"
+    },
+    {
+      "path": "public/unit02-dimensions/gallery/door-study.webp",
+      "beforeSha256": null,
+      "afterSha256": "fd30cea1a02c7b28dfbc71e0af9743527f7f04c77c042c991565de34270d3913"
     },
     {
       "path": "public/unit02-dimensions/gallery/drawer.webp",
@@ -576,12 +581,12 @@
     {
       "path": "public/unit02-dimensions/gallery/house.mp4",
       "beforeSha256": null,
-      "afterSha256": "db6d3efb246f6bc69398646f7b6fcd0ff220c7821b5b66257a69ed3f726117a1"
+      "afterSha256": "f12f0176fb26231c486ccf41d127b01ffaa16639b71344043471a017859e8241"
     },
     {
       "path": "public/unit02-dimensions/gallery/index.html",
       "beforeSha256": null,
-      "afterSha256": "598b0f0a3ee12866a039bec804ded7e3b98541533613f6a95a72edc1bf91bf2d"
+      "afterSha256": "b0f24b874782bec2eab9a6b9dd6102092e5eaa024027e1d920d0819ad565f8f1"
     },
     {
       "path": "public/unit02-dimensions/gallery/laundry.webp",
@@ -606,7 +611,7 @@
     {
       "path": "public/unit02-dimensions/gallery/masterview.webp",
       "beforeSha256": null,
-      "afterSha256": "782390ee3ee318b76aa5d72c475039cc5abe31206fdbf942c9dcf582ad644241"
+      "afterSha256": "7b84f9530356a9df0ecb8b3d86bc67f87d291f11737a7d287ead65819f236903"
     },
     {
       "path": "public/unit02-dimensions/gallery/media.webp",
@@ -651,22 +656,22 @@
     {
       "path": "public/unit02-dimensions/gallery/one-clay-daily.webp",
       "beforeSha256": null,
-      "afterSha256": "3077fa74980830f89133ddf3327ed739b64446804a1470fcc37989860c3ddbf2"
+      "afterSha256": "2f298d0529b2583812010f9ebf272da60c9d53e1051899c29764f79b34b2b6eb"
     },
     {
       "path": "public/unit02-dimensions/gallery/one-clay-party.webp",
       "beforeSha256": null,
-      "afterSha256": "5893722da7762fc0ed322f8b8fd650756abf44537d4a4c866746a130a13f595a"
+      "afterSha256": "5f978e7060e0e0bc1dca2d618bb12aa7eecde06c9a0244ee1e3137e33aa4f9cd"
     },
     {
       "path": "public/unit02-dimensions/gallery/one-colour-daily.webp",
       "beforeSha256": null,
-      "afterSha256": "74f237be32dcfd67971d37c71fe2f668f71506780eaeefcc6194515334848348"
+      "afterSha256": "3a815d97309938a42dcd6f693a44028f8aa1567abcce5edfa68bc29230a06d6c"
     },
     {
       "path": "public/unit02-dimensions/gallery/one-colour-party.webp",
       "beforeSha256": null,
-      "afterSha256": "64e9c656667dbd24db18422aa3afc92c657b3bd9d8c242d8f5169ffa71a081fd"
+      "afterSha256": "5e711c2dc4c9513ff5389465fe3f3062dc304e0eba8e302e7b1999530e2dfa51"
     },
     {
       "path": "public/unit02-dimensions/gallery/opened.webp",
@@ -766,12 +771,12 @@
     {
       "path": "public/unit02-dimensions/gallery/vr/bar.jpg",
       "beforeSha256": null,
-      "afterSha256": "c22b4bd6ec53b2999621306c28e36476ce6dfeda160fd1b019383453f91774f4"
+      "afterSha256": "d3ad5b50873c87902fa7cb137472387c2feb1a120508ac13fcdbb75878577306"
     },
     {
       "path": "public/unit02-dimensions/gallery/vr/bedroom.jpg",
       "beforeSha256": null,
-      "afterSha256": "c93c19da3d4336cff8c123ee25160711a86baac202abc348504b4dbbabb167ce"
+      "afterSha256": "1bdbe2eb3d7c4fb78a389b78560be5df726c2a2b07a77a1d01505aee3f3e3717"
     },
     {
       "path": "public/unit02-dimensions/gallery/vr/closet.jpg",
@@ -796,7 +801,7 @@
     {
       "path": "public/unit02-dimensions/gallery/vr/index.html",
       "beforeSha256": null,
-      "afterSha256": "d49d6f4f872402786a49e7049f76c6c4b74ed5507982e2eda2401be793818bfb"
+      "afterSha256": "33a3d879b1c2b734a0f66f4d7da5876c92f0720d757e2368df3190972c21d9c2"
     },
     {
       "path": "public/unit02-dimensions/gallery/vr/lounge.jpg",
@@ -851,12 +856,12 @@
     {
       "path": "public/unit02-dimensions/gallery/wardrobeback.webp",
       "beforeSha256": null,
-      "afterSha256": "59a7ff950982d3ac546d3519aa72ddfda887cb8e97e322b7eff34215ece84b56"
+      "afterSha256": "c5ac6e16b97de79b0dcf79a072b178f7e4ca5feb37ed83aeef76ee6defc71eaa"
     },
     {
       "path": "public/unit02-dimensions/gallery/waterbar.webp",
       "beforeSha256": null,
-      "afterSha256": "d65384e99b9ced6146f8b2ede29354e5d434ce9f450f73183441fdca90f3f81e"
+      "afterSha256": "942a113afc263779f96fb147e90fee1febb91d82f9aab6559ad565b2c9c2dab1"
     },
     {
       "path": "public/unit02-dimensions/gallery/wellview.webp",
@@ -926,7 +931,7 @@
     {
       "path": "scripts/check-unit02-dimension-data.mjs",
       "beforeSha256": null,
-      "afterSha256": "177d9fc0e4a9d7b1ac9e8bb10aaae8ece7766fab4032182e8e27675795d7866b"
+      "afterSha256": "a63c1ea1ec90277f81a5724d939eb6871cb79248c83156386a5c633fe51d352e"
     },
     {
       "path": "scripts/generate-unit02-dimensions.mjs",
@@ -956,7 +961,7 @@
     {
       "path": "scripts/unit02-dimensions-release.mjs",
       "beforeSha256": null,
-      "afterSha256": "af1e2010ef6200ca4a4511dcedb4194cf6fbb5eba19f831ec4ee735b50c18a7b"
+      "afterSha256": "8b90d786381721b7b2a0851bf1ac56465e3916673efa05efcd579560b1c0e11b"
     },
     {
       "path": "scripts/write-release-manifest.mjs",
@@ -976,19 +981,19 @@
     },
     {
       "file": "1F.svg",
-      "sha256": "8932d1be7538feac67850ad7b5ca30fd24acabbaed88959d225b1207a76c8823"
+      "sha256": "f9a31e7a11bf5b2ddeb0f1e17dce20a07febc30d659d755884bd9e8210ce2f8b"
     },
     {
       "file": "2F.svg",
-      "sha256": "63326ad939cbaa905aa5ca3bebe88384c0fc5a0ee61b7f25d97ce94a6adc0437"
+      "sha256": "5b4522fe0b9efe0154923075eada4d1e7854663043a76fd66d58a0419dc8eefb"
     },
     {
       "file": "B1.svg",
-      "sha256": "78e9911d00e79603d7889fe7cda2d0d63432f3d4d8ce0d7add930f236ed7e557"
+      "sha256": "953dc5e89351b2cd82043ea444262f9a5fc2c96c2f725d006448a6ece1d6004c"
     },
     {
       "file": "B2.svg",
-      "sha256": "1eccc1e9ad2b8212a021092d0421f8445caf8c01553d9f7a6388eb4cea9e8db9"
+      "sha256": "24794da5fce1a0dd123546b38d97d598960d0630ba4e2876ed334aea6d763bcc"
     }
   ]
 }
