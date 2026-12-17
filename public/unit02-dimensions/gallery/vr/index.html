@@ -30,79 +30,255 @@ p{margin:13px 0 0;font-size:13px;line-height:1.8;color:#545e56}.hidden{display:n
 @media(max-width:620px){dialog{margin:auto 0 0;max-height:85dvh;width:100%;max-width:100%;border-radius:24px 24px 0 0}.inner{padding-left:18px;padding-right:18px}.mini{font-size:10px;letter-spacing:.09em}header .brand{font-size:16px}.pill{gap:6px}#saveOpen span{display:none}#saveOpen{width:44px;padding:0}#caption{max-width:100%}#pos{font-size:11px}#label{padding-right:14px}}
 @media(max-height:540px){header{top:9px}footer{bottom:12px;gap:5px;flex-wrap:nowrap}#label{width:auto}aside{flex-direction:row;top:45%}#caption,#hint,.mini{display:none}h1{font-size:25px;margin:0}#notice{top:65%}}
 @media(hover:hover){button:hover,a:hover{filter:brightness(1.13)}}
+#shade{background:linear-gradient(#16150e78,transparent 23%,transparent 62%,#151610cc)}
+#markers{position:absolute;inset:0;pointer-events:none}
+.point{position:absolute;transform:translate(-50%,-18px);padding:3px 8px 7px;min-width:44px;pointer-events:auto;filter:drop-shadow(0 2px 5px #15161055);text-align:center;white-space:nowrap}
+.point::before{content:'';display:block;background:#fffefa;width:11px;height:11px;margin:8px auto 14px;border-radius:50%;box-shadow:0 0 0 6px #f9f9ea54,0 0 0 7px #ffffffed,0 1px 4px 8px #1717111f}
+.point span{display:block;background:#253029ad;padding:4px 11px;border-radius:18px;font:500 12px/1.6 system-ui;backdrop-filter:blur(12px)}
+#near{display:flex;align-items:center;gap:8px;max-width:100%;overflow-x:auto;scrollbar-width:none;padding:3px 0;scroll-snap-type:x proximity}
+#near::-webkit-scrollbar{display:none}
+#nearby{display:flex;align-items:center;gap:14px;position:absolute;bottom:calc(env(safe-area-inset-bottom) + 18px);left:var(--pad);right:var(--pad);pointer-events:auto;width:max-content;max-width:calc(100% - var(--pad)*2)}
+#nearby>span{font-size:13px;white-space:nowrap;letter-spacing:1px}
+.chip{padding:0 15px;min-height:44px;flex:none;white-space:nowrap;border-radius:24px;font-size:14px;scroll-snap-align:start}
+.chip:after{content:'↗';margin-left:7px;color:#e9e4d6;font-size:13px}
+.chip:hover,.point:hover span{background:#28463a}
+#sceneTools{position:absolute;display:flex;gap:7px;top:calc(env(safe-area-inset-top) + 77px);left:var(--pad);max-width:94vw;flex-wrap:wrap}
+.small{font-size:13px;min-height:38px;display:inline-flex;align-items:center;justify-content:center;border-radius:22px;padding:0 13px;white-space:nowrap}
+#hd{font-size:12px;letter-spacing:.4px;color:#fff}
+#photos{display:grid;gap:16px}
+#photos img{width:100%;max-height:67dvh;object-fit:contain;display:block;border-radius:7px;background:#eee9dd}
+#design{max-width:min(94vw,1160px);width:min(94vw,1160px)}
+#notice{top:62%}
+#caption{max-width:min(520px,64vw)}
+footer{bottom:calc(76px + env(safe-area-inset-bottom));align-items:center}
+#seq{display:none}
+#hint{bottom:30px;right:var(--pad);left:auto;max-width:280px;text-align:right;transform:none;font-size:12px;letter-spacing:.5px;top:auto}
+header{align-items:center}
+header .brand{font-size:19px}
+#saveOpen{width:44px;padding:0}#saveOpen span{display:none}
+.quiet header,.quiet #sceneTools,.quiet #markers,.quiet aside,.quiet #hint,.quiet footer,.quiet #nearby,.quiet #shade{display:none}
+#back{font-size:14px}
+.error{z-index:5;line-height:2.2}.error .pill{margin-top:12px}
+@media(min-width:960px){#nearby{max-width:72vw}#hint{max-width:22vw}#design .head{padding:20px 26px}}
+@media(max-width:960px){#hint{display:none}#caption{max-width:86vw}#nearby>span{display:none}#nearby{bottom:calc(11px + env(safe-area-inset-bottom))}footer{bottom:calc(71px + env(safe-area-inset-bottom));display:block}#label{width:100%}h1{font-size:28px;margin:2px 0 3px}#pos{font-size:11px}.chip{padding:0 13px;font-size:13px}}
+@media(max-width:620px){#design{max-width:100%;width:100%}header .brand{font-size:17px}#sceneTools{gap:5px;top:calc(env(safe-area-inset-top) + 70px)}.small{padding:0 11px;min-height:37px;font-size:12px}#menuOpen{padding:0 12px}.pill#saveOpen{width:43px}#caption{font-size:12px}#pos{font-size:11px}.point span{font-size:12px}.point{padding-left:0;padding-right:0}}
+@media(max-height:540px){:root{--pad:16px}#pos,#caption,.mini{display:none}#sceneTools{top:11px;left:160px}#nearby{bottom:calc(env(safe-area-inset-bottom) + 8px);right:var(--pad);left:auto;max-width:70vw}footer{bottom:calc(env(safe-area-inset-bottom) + 16px);max-width:26vw}aside{top:53%;flex-direction:column}#label h1{font-size:20px}.point span{font-size:11px}#back{font-size:12px}}
+@media(max-width:710px) and (max-height:540px){#sceneTools{top:58px;left:var(--pad)}}
+@media(max-width:359px){header .mini{display:none}.small{font-size:11px;padding:0 8px}#back{font-size:11px}#caption{max-width:95vw}}
+#photos .sample{color:#5a5045;font-size:13px;line-height:1.65;margin:7px 2px 19px}
 </style></head>
 <body>
 <canvas id="view" tabindex="0" aria-label="全景视窗，拖动或按方向键环顾"></canvas><div id="shade"></div>
-<header><div><div class="brand">林屿湖畔</div><div class="mini">02 户　／　全景设计预演</div></div>
-<div class="row"><button class="pill matte" id="menuOpen" aria-label="选择房间"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>房间</button>
-<button class="pill bright" id="saveOpen" aria-label="下载"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg><span>下载</span></button></div></header>
+<div id="markers"></div><header><div><div class="brand">林屿湖畔</div><div class="mini">02 户　／　全景设计预演</div></div>
+<div class="row"><button id="intent" class="pill matte hidden">参考图</button><button class="pill matte" id="menuOpen"  aria-label="选择房间"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>房间</button>
+<button class="pill bright" id="saveOpen" aria-label="下载"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg><span>下载</span></button></div></header><nav id="sceneTools" aria-label="视角和画质">
+<button class="small matte hidden" id="back">‹ 返回</button><button class="small matte hidden" id="move"></button>
+<button class="small matte" id="hd" aria-label="画质">自动</button></nav>
+<nav id="nearby" aria-label="相邻区域"><span>附近</span><div id="near"></div></nav>
+<dialog id="design"><div class="head"><h2 id="designTitle">设计参考</h2><button class="tool" aria-label="关闭" onclick="this.closest('dialog').close()">✕</button></div><div class="inner"><div id="photos"></div><p>项目设计意向及局部试排。可点图放大，空间方向和窗位以本户平面为准。</p></div></dialog>
 <aside class="matte"><button class="tool" id="plus" aria-label="放大"><svg viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></button><button class="tool" id="minus" aria-label="缩小"><svg viewBox="0 0 24 24"><path d="M4 12h16"/></svg></button><button class="tool" id="reset" aria-label="回到初始角度"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/><circle cx="12" cy="12" r="2"/></svg></button></aside>
 <div class="matte" id="notice" role="status"></div><div id="error" class="error hidden"></div>
 <footer><div id="label"><div id="pos"></div><h1 id="title"></h1><div id="caption"></div></div>
 <div class="row matte" id="seq"><button class="tool" aria-label="上一处" id="prev"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button><span id="number"></span><button class="tool" aria-label="下一处" id="next"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button></div></footer>
 <div id="hint">拖动环顾　·　滚轮缩放　·　双击复位</div>
 <dialog id="rooms"><div class="head"><h2>四层与两院</h2><button class="tool" aria-label="关闭" onclick="this.closest('dialog').close()">✕</button></div>
-<div class="inner"><div id="choices"></div><p>主卧单门、衣帽间敞开入口均按设计平面演示。交互模型保留原门墙。主卧按高窗、深窗台和竖杆护栏试做，窗高待实测。庭院、材质与灯光为设计意向。全景在固定站位拍摄，箭头切换站位。</p>
+<div class="inner"><div id="choices"></div><p>全景展示近期设计，尺寸模型和主片仍保留部分原摆位。主卧单门、衣帽间敞开入口按设计平面演示。交互模型保留原门墙。主卧按高窗、深窗台和竖杆护栏试做，窗高待实测。庭院、材质与灯光为设计意向。轻点标记或下方地点即可换位。切到北院为跨区跳转，北窗没有门。轻点画面隐藏操作栏，再点恢复。</p>
 <p><a id="tourLink" href="../">看 2 分 39 秒一镜到底和分室图册 ↗</a></p></div></dialog>
 <dialog id="save"><div class="head"><h2>保存到设备</h2><button class="tool" aria-label="关闭" onclick="this.closest('dialog').close()">✕</button></div><div class="inner">
 <button class="option" id="current">↓ <div>当前全景照片<small id="filedesc">原始 360° JPG</small></div></button>
-<button class="option" id="all">↓ <div>整套全景照片<small>13 张 4K JPG　·　ZIP 约 12 MB</small></div></button>
-<button class="option" id="viewer">↓ <div>可旋转的离线版<small>含 13 个站位的单个 HTML　·　建议电脑浏览器打开</small></div></button>
+<button class="option" id="all">↓ <div>整套全景照片<small>37 张原图　·　ZIP 约 45 MB</small></div></button>
+<button class="option" id="viewer">↓ <div>可旋转的离线版<small>37 处便携预览　·　约 2.3 MB　·　建议电脑浏览器打开</small></div></button>
 <a class="option" id="video" download="林屿湖畔-四层两院一镜到底.mp4" href="../house.mp4?v=1218bay">↓ <div>一镜到底视频<small>1080p MP4　·　约 85 MB</small></div></a>
 <button class="option" id="copy">↗ <div>分享当前房间<small>复制这个房间的链接</small></div></button>
 <div role="status" id="status"></div>
 <p>手机上旋转看房，请直接在浏览器中打开链接。下载的 JPG 包含整个房间，普通相册可能显示为长图。若只打开了照片或视频，可从浏览器的分享菜单存到本机。部分聊天应用会限制下载，请用系统浏览器打开。</p></div></dialog>
 <script>
-const scenes=[{"name":"主卧","zone":"2F","key":"bedroom","at":[-0.991,2.451,4.169],"pan":156,"tilt":-6,"caption":"西侧床头，南侧深窗台。窗高与竖杆护栏为试样。"},{"name":"水吧","zone":"2F","key":"bar","at":[-1.892,0.205,4.175],"pan":171,"tilt":-5,"caption":"左侧 1.6 米通顶次净衣柜，前方开放水吧，右侧主卫移门。"},{"name":"共用衣帽间","zone":"2F","key":"closet","at":[0.242,-0.707,4.171],"pan":-90,"tilt":-4,"caption":"两排衣柜等深，靠窗配饰柜做到顶。"},{"name":"过厅","zone":"2F","key":"hall","at":[0.222,-1.387,4.172],"pan":90,"tilt":-8,"caption":"从衣帽间回望咖啡褐边柜和挂画。"},{"name":"客餐厅","zone":"1F","key":"dining","at":[1.499,0.462,1.455],"pan":165,"tilt":-9,"caption":"日常四席，圆桌与南窗双椅相邻。"},{"name":"转盘细节","zone":"1F","key":"dinner","at":[0.386,0.98,1.242],"pan":172,"tilt":-18,"caption":"桌面直径 1.35 米，中间的转盘按 75 厘米试摆。"},{"name":"南窗","zone":"1F","key":"lounge","at":[0.314,2.312,1.384],"pan":127,"tilt":-9,"caption":"回头能看到餐桌，向南从客厅门去院子。"},{"name":"南院","zone":"庭院","key":"south","at":[0.559,7.285,1.49],"pan":106,"tilt":-10,"caption":"从岛台和户外餐桌之间看花径，转身看住宅。"},{"name":"北院","zone":"庭院","key":"north","at":[0.134,-5.257,1.257],"pan":-143,"tilt":-28,"caption":"竹管石钵和小草坪。北院从室外进入。"},{"name":"北井起居室","zone":"B1","key":"suite","at":[-1.57,-2.614,-1.46],"pan":-95,"tilt":-4,"caption":"浅灰茶色柜面与成对阅读灯围合沙发床。"},{"name":"琴区","zone":"B1","key":"piano","at":[-0.506,0.094,-1.42],"pan":-164,"tilt":-8,"caption":"钢琴与胡桃木琴谱柜，旁边是挑空。"},{"name":"长桌卡座","zone":"B2","key":"table","at":[0.83,3.21,-4.29],"pan":-3,"tilt":-5,"caption":"直边胡桃木桌，配暖灰褐卡座和活动椅。"},{"name":"影音区","zone":"B2","key":"media","at":[-1.309,2.793,-4.23],"pan":-93,"tilt":-6,"caption":"从沙发背后看影音墙，转向左侧能看到炉边。"}],bundled=/*EMBED*/null;
-const ROOT='https://lyx0599.github.io/lyhpvilla/unit02-dimensions/gallery/vr/',ver='3c762d31d';
-const $=id=>document.getElementById(id), canvas=$('view'), gl=canvas.getContext('webgl',{alpha:false,antialias:false,depth:false,preserveDrawingBuffer:true});
+const scenes=[{"name":"主卧","zone":"2F","key":"bedroom","at":[-0.991,2.451,4.169],"pan":156,"tilt":-6,"caption":"西侧床头，南侧深窗台。窗高与竖杆护栏为试样。","ports":[["corner",-89.27,-26.93,"退到柜端",true],["bar",-110.21,-11.78,"水吧",true],["landing",-91.39,-7.02,"过厅",false]],"retreat":"corner","refs":["master","pull","wardrobe","night"],"res":"6144 × 3072"},{"zone":"2F","name":"主卧远景","key":"corner","at":[-0.979,1.506,4.175],"pan":140,"tilt":-6,"caption":"从柜端和床尾之间，斜看西墙床头与南窗。","ports":[["bedroom",90.73,-26.93,"回到床尾",true],["bar",-120.93,-15.21,"水吧",true]],"closer":"bedroom","refs":["wardrobe","master","pull"],"res":"6144 × 3072"},{"name":"水吧","zone":"2F","key":"bar","at":[-1.892,0.205,4.175],"pan":171,"tilt":-5,"caption":"左侧 1.6 米通顶次净衣柜，前方开放水吧，右侧主卫移门。","ports":[["bedroom",64.05,-18.67,"主卧",true],["corner",56.73,-9.79,"主卧远景",true],["ensuite",-146.1,-16.56,"主卫",true],["landing",2.28,-13.17,"出主卧",true],["hall",-1.67,-7.58,"过厅",false]],"refs":["bar","wardrobe"],"res":"6144 × 3072"},{"zone":"2F","name":"主卫","key":"ensuite","at":[-2.68,-1.139,4.225],"pan":-113,"tilt":-10,"caption":"从门内看双盆与浴缸。洁具和墙面为占位。","ports":[["bar",84.29,-21.35,"水吧",true]],"refs":[],"res":"4096 × 2048"},{"name":"共用衣帽间","zone":"2F","key":"closet","at":[0.242,-0.707,4.171],"pan":-90,"tilt":-4,"caption":"两排衣柜等深，靠窗配饰柜做到顶。","ports":[["landing",49.55,-14.84,"二楼梯厅",true],["hall",-91.68,-31,"转身看过厅",false],["north",-91.36,-6.02,"切到北院",false]],"refs":["opened","closed","equal","lowcase"],"res":"6144 × 3072"},{"name":"过厅","zone":"2F","key":"hall","at":[0.222,-1.387,4.172],"pan":90,"tilt":-8,"caption":"从衣帽间回望咖啡褐边柜和挂画。","ports":[["closet",88.32,-31,"转回衣帽间",false],["landing",81.15,-7.44,"到梯厅",true],["bar",111.25,-4.86,"主卧入口",false]],"refs":["hallcase"],"res":"4096 × 2048"},{"zone":"2F","name":"二楼梯厅","key":"landing","at":[1.704,0.182,4.22],"pan":174,"tilt":-6,"caption":"主卧和共用衣帽间分别从过厅进入。","ports":[["bar",178.07,-7.87,"主卧入口",true],["bedroom",178.33,-5.87,"主卧",false],["closet",-150.0,-9.66,"共用衣帽间",true],["hall",159.61,-4.22,"过厅边柜",true],["parents",40.36,-10.68,"爸妈房",true],["den",103.26,-17.53,"小客厅",true],["guestbath",-49.83,-9.69,"二楼客卫",true],["dining",8.9,-22.13,"下楼 · 1F",true]],"refs":["hallcase"],"res":"4096 × 2048"},{"zone":"2F","name":"爸妈房","key":"parents","at":[2.658,2.107,4.183],"pan":32,"tilt":-5,"caption":"床头朝东，南侧连接封窗阳台。","ports":[["landing",-91.17,-11.83,"二楼梯厅",true],["sunroom",81.74,-5.22,"去阳台",true]],"refs":["parentsday","parents","parentsrobe","chest"],"res":"4096 × 2048"},{"zone":"2F","name":"爸妈房阳台","key":"sunroom","at":[2.994,4.91,4.115],"pan":38,"tilt":-14,"caption":"保留墙垛与护栏。西侧 1.2 米日杂柜为试排。","ports":[["parents",-84.74,-9.19,"回卧室",true]],"refs":["chest"],"res":"4096 × 2048"},{"zone":"2F","name":"小客厅","key":"den","at":[1.688,1.824,4.158],"pan":122,"tilt":-10,"caption":"两张活动低座，南侧是休息垫。","ports":[["landing",-109.57,-16.0,"二楼梯厅",true],["desk",101.9,-14.56,"窗边回看",true]],"retreat":"desk","refs":["relax","drawer","bedside"],"res":"4096 × 2048"},{"zone":"2F","name":"小客厅书桌","key":"desk","at":[1.307,3.632,4.158],"pan":-115,"tilt":-10,"caption":"从窗侧回看正常桌高的多用台和窄柜。","ports":[["den",-78.1,-14.56,"回门边",true]],"closer":"den","refs":["drawer","relax","bedside"],"res":"4096 × 2048"},{"zone":"2F","name":"二楼客卫","key":"guestbath","at":[2.727,-1.368,4.218],"pan":-104,"tilt":-9,"caption":"卫浴按现有尺寸模型展示，五金待定。","ports":[["landing",96.91,-23.27,"二楼梯厅",true]],"refs":[],"res":"4096 × 2048"},{"zone":"1F","name":"东入户","key":"entry","at":[1.505,-2.218,1.46],"pan":112,"tilt":-5,"caption":"转过厨房侧墙才看到客餐厅。","ports":[["salon",116.24,-17.49,"去客餐厅",true],["dining",101.93,-22.72,"客餐厅",false],["north",-114.28,-8.19,"室外 · 北院",false]],"refs":["sill","hall"],"res":"4096 × 2048"},{"zone":"1F","name":"客餐厅远景","key":"salon","at":[1.456,-0.718,1.502],"pan":138,"tilt":-6,"caption":"从玄关转角看日常四席和南窗。","ports":[["entry",-107.53,-25.56,"回玄关",true],["kitchen",-170.85,-9.85,"厨房",true],["powder",-175.04,-7.34,"卫生间",true],["dining",87.91,-22.12,"餐桌旁",true]],"closer":"dining","refs":["hall","seats"],"res":"6144 × 3072"},{"name":"客餐厅","zone":"1F","key":"dining","at":[1.499,0.462,1.455],"pan":165,"tilt":-9,"caption":"日常四席，圆桌与南窗双椅相邻。","ports":[["landing",-37.67,7.06,"上楼 · 2F",true],["salon",-92.09,-22.12,"退到厅角",true],["dinner",163.33,-13.41,"看转盘",true],["lounge",118.11,-12.65,"去南窗",true],["elder",27.87,-14.95,"长辈房",true],["entry",-106.53,-11.31,"东入户",false],["piano",3.28,-31,"下楼 · B1",true]],"closer":"dinner","retreat":"salon","refs":["supper","feast","wall"],"res":"6144 × 3072"},{"name":"转盘细节","zone":"1F","key":"dinner","at":[0.386,0.98,1.242],"pan":172,"tilt":-18,"caption":"桌面直径 1.35 米，中间的转盘按 75 厘米试摆。","ports":[["dining",-24.14,-6.61,"退回厅里",true],["lounge",108.06,-7.28,"看南窗",true]],"retreat":"dining","refs":["stone","supper","feast"],"res":"6144 × 3072"},{"name":"南窗","zone":"1F","key":"lounge","at":[0.314,2.312,1.384],"pan":127,"tilt":-9,"caption":"回头能看到餐桌，向南从客厅门去院子。","ports":[["dining",-64.04,-11.04,"回餐区",true],["dinner",-139.28,-18.94,"转盘细节",true],["gardenway",80.95,-9.34,"到院门",true]],"retreat":"gardenway","refs":["seats","wall"],"res":"6144 × 3072"},{"zone":"1F","name":"南院门","key":"gardenway","at":[0.687,3.753,1.436],"pan":90,"tilt":-7,"caption":"从唯一南门望向院内。","ports":[["lounge",-169.77,-21.59,"南窗休息区",true],["south",91.51,-15.09,"进南院",true]],"closer":"lounge","refs":["garden","grill"],"res":"4096 × 2048"},{"zone":"1F","name":"厨房","key":"kitchen","at":[-0.809,-1.717,1.471],"pan":-93,"tilt":-10,"caption":"看向北窗与水槽，两侧工作台按模型预演。","ports":[["salon",89.66,-31,"客餐厅",true]],"refs":[],"res":"4096 × 2048"},{"zone":"1F","name":"一楼卫生间","key":"powder","at":[-2.759,-1.801,1.452],"pan":-126,"tilt":-12,"caption":"西侧台盆与窗下区域，洁具样式待定。","ports":[["salon",85.06,-29.54,"回厅",true]],"refs":[],"res":"4096 × 2048"},{"zone":"1F","name":"长辈房","key":"elder","at":[3.039,2.091,1.411],"pan":59,"tilt":-9,"caption":"保留双人床，按现有模型展示。","ports":[["dining",-107.54,-22.52,"客餐厅",true]],"refs":["guest"],"res":"4096 × 2048"},{"name":"南院","zone":"庭院","key":"south","at":[0.559,7.285,1.49],"pan":40,"tilt":-10,"caption":"C 版横向岛台，台面 2.5 × 1 米，洗衣机朝北。","ports":[["gardenway",-88.03,-8.24,"回室内",true],["deck",83.11,-12.63,"花径回望",true]],"retreat":"deck","refs":["gardenlook","worktop","grill","bayplan","garden","southnight","laundry","drying"],"res":"4096 × 2048"},{"zone":"庭院","name":"花径回望","key":"deck","at":[0.816,9.412,1.636],"pan":-95,"tilt":-8,"caption":"沿花径回望户外用餐区和住宅。","ports":[["south",-96.89,-12.63,"回到平台",true]],"closer":"south","refs":["gardenlook","garden","worktop","grill","southnight"],"res":"4096 × 2048"},{"name":"北院","zone":"庭院","key":"north","at":[0.134,-5.257,1.257],"pan":-143,"tilt":-28,"caption":"竹管石钵和小草坪。北院从室外进入。","ports":[["entry",65.72,-8.19,"切回玄关",false],["closet",88.64,-6.02,"看楼上北窗",false]],"refs":["northview","northplan","flowers","northnight","drying"],"res":"4096 × 2048"},{"name":"北井起居室","zone":"B1","key":"suite","at":[-1.57,-2.614,-1.46],"pan":-95,"tilt":-4,"caption":"浅灰茶色柜面与成对阅读灯围合沙发床。","ports":[["piano",41.0,-6.77,"琴区",true],["study",-3.56,-7.93,"北井书桌",true]],"refs":["north","reading","south"],"res":"6144 × 3072"},{"zone":"B1","name":"北井书桌","key":"study","at":[-0.139,-2.226,-1.355],"pan":-31,"tilt":-11,"caption":"书桌与沙发床共用起居室。","ports":[["suite",-141.0,-14.73,"北井起居室",true],["piano",88.58,-17.51,"琴区",false]],"refs":["reading","north"],"res":"4096 × 2048"},{"name":"琴区","zone":"B1","key":"piano","at":[-0.506,0.094,-1.42],"pan":-164,"tilt":-8,"caption":"钢琴与胡桃木琴谱柜，旁边是挑空。","ports":[["dining",-8.58,9.94,"上楼 · 1F",true],["suite",-76.24,-9.95,"北井起居室",true],["study",-76.19,-6.89,"北井书桌",false],["void",58.57,-14.91,"挑空回廊",true],["media",13.38,-13.64,"下楼 · B2",true]],"refs":["music"],"res":"6144 × 3072"},{"zone":"B1","name":"挑空回廊","key":"void","at":[0.052,2.291,-1.379],"pan":-178,"tilt":-49,"caption":"隔着栏杆看向下层壁炉和转椅。","ports":[["piano",-86.3,-13.57,"琴区",true],["laundry",17.7,-15.34,"洗护区",true],["well",77.86,-11.57,"南井休息区",true],["fire",127.97,-31,"切到楼下壁炉",false]],"refs":["cleaning"],"res":"4096 × 2048"},{"zone":"B1","name":"洗护区","key":"laundry","at":[2.774,2.099,-1.395],"pan":8,"tilt":-19,"caption":"720 毫米方池和齐平顶喷，三联动雾面门收在右侧。","ports":[["void",135.0,-21.81,"挑空回廊",true],["well",69.96,-5.83,"南井休息区",true]],"refs":["bath","bath-door","bath-plan","screen-open","screen-closed","utility","well-window"],"res":"4096 × 2048"},{"zone":"B1","name":"南井休息区","key":"well","at":[2.61,5.732,-1.494],"pan":-17,"tilt":-12,"caption":"从南井看坐榻和脚凳。","ports":[["laundry",-46.18,-2.56,"洗护区",true],["void",-154.25,-9.92,"挑空回廊",true]],"refs":["well-window","bath"],"res":"4096 × 2048"},{"zone":"B2","name":"车库玄关","key":"garage","at":[1.683,-1.912,-4.197],"pan":-167,"tilt":-13,"caption":"洞石屏风和换鞋凳，向左绕行进入影音区。","ports":[["cinema",109.29,-23.73,"绕屏风去影音区",true],["media",122.45,-4.92,"沙发后方",false]],"refs":["entry","coat"],"res":"4096 × 2048"},{"zone":"B2","name":"影音沙发前","key":"cinema","at":[-1.861,-0.972,-4.506],"pan":-94,"tilt":-2,"caption":"坐姿看向电视，右手是闭合的北库入口。","ports":[["garage",-5.99,-1.37,"车库玄关",true],["store",-57.73,-2.03,"北库 · 闭门内",true],["media",81.66,-7.19,"沙发后全景",false]],"retreat":"media","refs":["media"],"res":"4096 × 2048"},{"name":"影音区","zone":"B2","key":"media","at":[-1.309,2.793,-4.23],"pan":-93,"tilt":-6,"caption":"从沙发背后看影音墙，转向左侧能看到炉边。","ports":[["piano",-37.41,2.03,"上楼 · B1",true],["cinema",-98.34,-7.19,"沙发前视角",false],["garage",-57.55,-4.92,"回玄关",false],["fire",-161.5,-28.62,"壁炉区",true],["table",10.43,-5.36,"长桌卡座",true]],"closer":"cinema","refs":["media","table"],"res":"6144 × 3072"},{"zone":"B2","name":"壁炉区","key":"fire","at":[-0.364,2.824,-4.345],"pan":-160,"tilt":2,"caption":"挑空下的壁炉角，回身是长桌。","ports":[["void",-52.03,-31,"上看挑空",false],["media",-123.06,-7.58,"影音区",true],["table",13.4,-13.46,"看长桌",true],["display",33.6,-7.34,"南端展柜",false]],"refs":["hearthside","sport","wine"],"res":"6144 × 3072"},{"name":"长桌卡座","zone":"B2","key":"table","at":[0.83,3.21,-4.29],"pan":-3,"tilt":-5,"caption":"直边胡桃木桌，配暖灰褐卡座和活动椅。","ports":[["fire",-170.29,-6.48,"去壁炉",true],["display",48.01,-4.83,"展柜区",true],["media",-135.49,-6.84,"影音区",true]],"refs":["table","wine","kettle","photos"],"res":"6144 × 3072"},{"zone":"B2","name":"展柜区","key":"display","at":[2.738,4.885,-4.216],"pan":51,"tilt":-6,"caption":"南端展柜按尺寸占位，向北回看卡座。","ports":[["table",-81.42,-10.54,"长桌卡座",true],["fire",-146.4,-7.34,"去壁炉",false]],"refs":["wine","photos","walnut"],"res":"4096 × 2048"},{"zone":"B2","name":"北库","key":"store","at":[-0.409,-3.874,-4.232],"pan":-144,"tilt":-11,"caption":"储藏架和周转箱按空间预演。","ports":[["cinema",73.87,-22.05,"回影音区",true]],"refs":[],"res":"4096 × 2048"}],bundled=/*EMBED*/null;
+const lightBundle=!!bundled&&bundled[0].startsWith('data:image/webp');
+const ROOT='https://lyx0599.github.io/lyhpvilla/unit02-dimensions/gallery/vr/',ver='bec7a4948';
+const $=id=>document.getElementById(id), canvas=$('view');let gl=canvas.getContext('webgl',{alpha:false,antialias:false,depth:false,preserveDrawingBuffer:false});
 const url=i=>bundled?bundled[i]:scenes[i].key+'.jpg?v='+ver;
 let prog,tex,active=-1,selected=-1,sequence=0,yaw=0,pitch=0,zoom=1,ready=false,queued=false,notifyTimer;
 const pi=Math.PI,rad=pi/180,clamp=(n,a,b)=>Math.min(b,Math.max(a,n)),pad=n=>String(n).padStart(2,'0');
-// Start at 88° horizontal on tall phones, 104° in landscape.
-// At wide angles ease into a cylindrical projection to keep jambs upright.
-const base=()=>{const q=innerWidth/innerHeight;return Math.tan((44+8*clamp((q-.52)/.98,0,1))*rad)/q};
-function lens(){const ar=innerWidth/innerHeight, half=Math.min(1.31,Math.atan(ar*base()/zoom));const f=clamp((half-.83)/.41,0,1);return [half,Math.min(3.2,Math.tan(half)/(1+f*.17)/ar)]}
 function msg(v,wait=2300){clearTimeout(notifyTimer);$('notice').textContent=v;$('notice').classList.add('show');if(wait)notifyTimer=setTimeout(()=>$('notice').classList.remove('show'),wait)}
 function setup(){
  if(!gl)return;
  prog=gl.createProgram();
  function part(type,source){const o=gl.createShader(type);gl.shaderSource(o,source);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(o));gl.attachShader(prog,o)}
  part(gl.VERTEX_SHADER,'attribute vec2 pt; varying vec2 pos;void main(){pos=pt;gl_Position=vec4(pt,0.,1.);}')
- part(gl.FRAGMENT_SHADER,'precision highp float; varying vec2 pos; uniform sampler2D img; uniform vec4 cam;void main(){float t=smoothstep(.83,1.24,cam.z);float h=mix(atan(pos.x*tan(cam.z)),pos.x*cam.z,t);float c=cos(h);vec3 ray=normalize(vec3(c,sin(h),pos.y*cam.w*mix(c,1.,t)));float x=ray.x*cos(cam.y)-ray.z*sin(cam.y);float z=ray.x*sin(cam.y)+ray.z*cos(cam.y);vec2 uv=vec2(.5+(atan(ray.y,x)+cam.x)/6.28318530718,.5-asin(clamp(z,-1.,1.))/3.14159265359);gl_FragColor=texture2D(img,uv);}')
+ part(gl.FRAGMENT_SHADER,'precision highp float; varying vec2 pos; uniform sampler2D img; uniform vec4 cam;void main(){vec3 ray=normalize(vec3(1.,pos.x*tan(cam.z),pos.y*cam.w));float x=ray.x*cos(cam.y)-ray.z*sin(cam.y);float z=ray.x*sin(cam.y)+ray.z*cos(cam.y);vec2 uv=vec2(fract(.5+(atan(ray.y,x)+cam.x)/6.28318530718),.5-asin(clamp(z,-1.,1.))/3.14159265359);gl_FragColor=texture2D(img,uv);}')
  gl.linkProgram(prog);if(!gl.getProgramParameter(prog,gl.LINK_STATUS))throw new Error(gl.getProgramInfoLog(prog));
  gl.useProgram(prog);const buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
  const a=gl.getAttribLocation(prog,'pt');gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);
  tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.REPEAT);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR)
 }
-function draw(){if(!ready||queued||!gl)return;queued=true;requestAnimationFrame(()=>{queued=false;const q=Math.min(devicePixelRatio||1,2.25,2640/Math.max(innerWidth,innerHeight));let w=Math.round(innerWidth*q),h=Math.round(innerHeight*q);if(w!==canvas.width||h!==canvas.height){canvas.width=w;canvas.height=h;gl.viewport(0,0,w,h)}
- gl.uniform4f(gl.getUniformLocation(prog,'cam'),yaw,pitch,...lens());gl.drawArrays(gl.TRIANGLES,0,3)})}
+function draw(){if(!ready||queued||!gl)return;queued=true;requestAnimationFrame(()=>{queued=false;const q=Math.min(devicePixelRatio||1,2.7,2900/Math.max(innerWidth,innerHeight));let w=Math.round(innerWidth*q),h=Math.round(innerHeight*q);if(w!==canvas.width||h!==canvas.height){canvas.width=w;canvas.height=h;gl.viewport(0,0,w,h)}
+ gl.uniform4f(gl.getUniformLocation(prog,'cam'),yaw,pitch,...lens());gl.drawArrays(gl.TRIANGLES,0,3);positionAnchors()})}
 function home(){yaw=0;pitch=scenes[active<0?0:active].tilt*rad;zoom=1;draw()}
 const buttons=[];
-function load(i,initial=false){
- i=(i+scenes.length)%scenes.length;selected=i;const s=scenes[i],key=++sequence;msg('正在打开'+s.name+'…',0);
- const photo=new Image();photo.onload=()=>{
- if(sequence!==key)return;
- if(!gl)return fail();
- let src=photo;
- if(gl.getParameter(gl.MAX_TEXTURE_SIZE)<photo.width){src=document.createElement('canvas');src.width=2048;src.height=1024;src.getContext('2d').drawImage(photo,0,0,2048,1024)}
- gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,src);
- if(gl.getError()!==gl.NO_ERROR)return fail();
- ready=true;active=i;home();$('error').classList.add('hidden');$('title').textContent=s.name;$('caption').textContent=s.caption;$('pos').textContent=s.zone+'　／　360°';$('number').textContent=pad(i+1)+' / '+scenes.length;
- $('filedesc').textContent=s.name+'　·　4096 × 2048 JPG';buttons.forEach((b,k)=>b.setAttribute('aria-pressed',String(k===i)));
- if(!bundled)try{history.replaceState(null,'','#'+s.key)}catch{}
- if(initial)msg('双指缩放　·　横屏看全貌',1800);else $('notice').classList.remove('show');
- };
- function fail(){if(key!==sequence)return;$('notice').classList.remove('show');$('error').classList.remove('hidden');$('error').textContent='当前环境未能打开全景，请切换到系统浏览器，或 ';let a=document.createElement('a');a.href=url(i);a.textContent='查看长图';$('error').append(a)}
- photo.onerror=fail;photo.src=url(i)
+// Rectilinear lens. Moving to a different camera is a separate, explicit action.
+function lens(){
+ const r=innerWidth/innerHeight;
+ const def=82+13*clamp((r-.5)/1.28,0,1),max=98+12*clamp((r-.5)/1.28,0,1);
+ const h=Math.min(Math.tan(max*rad*.5),Math.tan(def*rad*.5)/zoom);
+ return [Math.atan(h),h/r]
 }
+const titles={"banquette": "B2　卡座与五把活动椅", "hearth": "B2　壁炉上方的挑空", "atrium": "B1　越过栏杆回望炉边", "musicview": "B1　琴边的乐谱柜", "wellview": "B1　北井下的沙发床", "arrival": "1F　圆桌与南窗双椅", "salon": "1F　齐平转盘上的四人餐", "court": "南院　沿花径望向木屋", "masterview": "2F　西墙床头与南飘窗", "wardrobeback": "2F　次净衣柜的圆角和隐藏挂钩", "waterbar": "2F　左侧为次净衣柜，正前方为水吧", "hallview": "2F　过厅边柜与挂画", "closetview": "2F　过厅与共用衣帽间的北窗", "gardenview": "北院　竹管、石钵与绣球", "foyer": "B2　车库入户换鞋处", "stone": "1F　石纹与薄桌沿", "colour-daily": "四层与两院 · 日常四席 · 分色", "one-colour-daily": "一楼与庭院 · 日常四席 · 分色", "supper": "日常四席　·　桌径 1.35 米", "feast": "节日十一席　·　桌径 1.80 米", "hall": "从餐桌回看雾玻移门与东入户", "sill": "北窗与连续的石纹地面", "seats": "南窗双椅与小圆几", "wall": "浅色石纹电视墙", "garden": "南院 C　·　岛台与晾晒架净距", "laundry": "南院　·　花带和可食植物试排，岛台以 C 版为准", "grill": "朝北开柜　·　洗衣机与抽屉意向", "drying": "四季种植轮换建议", "northview": "北院　·　双设备、绣球和石钵", "northplan": "北院　双机占道试排", "southnight": "南院　·　C 复古玻璃餐灯，仅看试灯效果", "northnight": "北院　窗下石钵试灯意向", "parentsday": "日间配色试样，床头软装待选", "relax": "小客厅 A　·　双座、多用台及窄柜", "parents": "爸妈房　·　床头阅读灯试样", "parentsrobe": "北墙整高衣柜试排", "chest": "阳台日杂柜　·　1.2 米五抽加移门试排", "bedside": "小客厅　·　南窗双折垫", "drawer": "小客厅　·　墙边独立台与窄柜试尺", "master": "主卧 B　·　日景材质试样，门型以现场为准", "night": "睡前光感参考，床头样式待选", "wardrobe": "主卧 B　·　柜背与床尾关系", "bar": "主卧 B　·　开放水吧与柜门方向", "pull": "主卧 B　·　已选深咖皮革与低光古铜，仅床头柜", "opened": "敞开时的通道与北窗", "closed": "拉上更衣帘", "closetplan": "两排柜体及窗边配饰柜试排", "equal": "两排衣柜与窗边通顶配饰柜", "baskets": "两排挂衣区与八只拉篮试排", "leather": "深钛细边皮拉篮", "lowcase": "北窗低柜　·　左宽抽与右整格", "hallcase": "过厅　·　咖啡褐皮面、浅石台面与挂画", "north": "北井起居室与沙发床", "reading": "阅读灯与薄石台", "music": "琴区　·　吉他位和画灯", "south": "南墙　·　细麻纹与干邑色拉手", "storage": "换季衣被柜内的金属架试排", "bath": "洗护区　·　方池、L 形坐台与嵌平顶喷", "bath-door": "浅石壁龛　·　同墙材质", "bath-plan": "顶喷　·　居中齐平，面板规格待核", "utility": "洗护干区　·　自动上下水基站试排", "cleaning": "回廊收纳　·　宠物用品与清洁工具", "entry": "洞石屏风与换鞋凳", "coat": "左长右短的挂衣区", "media": "弧形洞石与烟草褐影音墙", "table": "暖灰褐卡座与胡桃木长桌", "sport": "运动一侧　·　开放收纳", "walnut": "长桌一侧　·　胡桃木背板", "photos": "南墙　·　无框照片墙意向", "gardenlook": "南院　·　外观 B 全院配色意向", "worktop": "岛台　·　外观 B 柚木色与浅米洞石纹", "bayplan": "C 版岛台　·　朝北柜体分区", "hearthside": "壁炉区　·　浅石长几与双圆几讨论稿", "screen-open": "三联动雾面门　·　右侧叠收，仅看门型", "screen-closed": "三联动雾面门　·　闭合，仅看门型", "well-window": "南井透明窗　·　开启方式待核", "wine": "B 柱　·　胡桃木与浅烟玻封闭展酒", "kettle": "梯边水吧　·　五层酒架、冰箱和水壶", "guest": "长辈房　·　东床头试排，尺寸模型仍用原位", "flowers": "北院　·　花带与草坪试种位置"};const cameras=new Map(scenes.map((s,i)=>[s.key,i]));
+let qualityTimer,slowTimer,hiPending=false,shot='',photo=null,stack=[],anchors=[],lastTap=0;
+const jump=(name)=>load(cameras.get(name));
+const hdState=(str)=>{$('hd').textContent=str;$('hd').setAttribute('aria-label','画质 · '+str)};
+function setNav(i){
+ const s=scenes[i];
+ $('near').replaceChildren();$('markers').replaceChildren();anchors=[];
+ for(const [id,az,el,name,visible] of s.ports){
+  const chip=document.createElement('button');
+  chip.type='button';chip.className='chip matte';chip.dataset.key=id;chip.onclick=()=>jump(id);
+  chip.textContent=name;$('near').append(chip);
+  if(!visible)continue;
+  const v=document.createElement('button');v.type='button';v.className='point';v.dataset.key=id;
+  const l=document.createElement('span');l.textContent=name;v.append(l);
+  v.setAttribute('aria-label','前往'+name);v.onclick=()=>jump(id);$('markers').append(v);
+  anchors.push({el:v,a:(az-s.pan)*rad,b:el*rad});
+ }
+ $('near').scrollLeft=0;$('back').classList.toggle('hidden',stack.length===0);
+ const target=s.retreat||s.closer;
+ $('move').classList.toggle('hidden',!target);
+ if(target){$('move').textContent=(s.retreat?'后退 · ':'靠近 · ')+scenes[cameras.get(target)].name;$('move').onclick=()=>jump(target)}
+ $('intent').classList.toggle('hidden',!s.refs.length||!!lightBundle);
+ $('hint').textContent='拖动环顾　·　点标记换位置　·　轻点画面隐藏标记';
+}
+function positionAnchors(){
+ const [ang,v]=lens(),w=innerWidth,h=innerHeight,t=Math.tan(ang);
+ let painted=[];
+ for(const {el,a,b} of anchors){
+  const f=Math.cos(a-yaw)*Math.cos(b),u=Math.sin(b),d=f*Math.cos(pitch)+u*Math.sin(pitch);
+  const x=w*(1+Math.sin(a-yaw)*Math.cos(b)/(d*t))/2,y=h*(1-(u*Math.cos(pitch)-f*Math.sin(pitch))/(d*v))/2;
+  const compact=h<510, collision=painted.some(c=>Math.abs(c[0]-x)<112&&Math.abs(c[1]-y)<56);
+  const show=d>.05&&x>51&&x<w-57&&y>(compact?81:128)&&y<h-(compact?89:201)&&!collision;
+  el.hidden=!show;
+  if(show){el.style.left=x+'px';el.style.top=y+'px';painted.push([x,y])}
+ }
+}
+function bindImage(src,isPreview){
+ if(!gl||gl.isContextLost())return false;
+ const max=gl.getParameter(gl.MAX_TEXTURE_SIZE);
+ if(src.width>max){
+  let small=document.createElement('canvas');small.width=Math.min(4096,max);small.height=small.width/2;
+  small.getContext('2d').drawImage(src,0,0,small.width,small.height);src=small;
+ }
+ const previous=tex;const candidate=gl.createTexture();
+ try{
+  gl.bindTexture(gl.TEXTURE_2D,candidate);
+  const pow2=(src.width&(src.width-1))===0;
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,pow2?gl.REPEAT:gl.CLAMP_TO_EDGE);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,pow2?gl.LINEAR_MIPMAP_LINEAR:gl.LINEAR);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
+  gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,src);
+  if(pow2)gl.generateMipmap(gl.TEXTURE_2D);
+  if(gl.getError()!==gl.NO_ERROR)throw Error('texture');
+  tex=candidate;gl.deleteTexture(previous);return src.width;
+ }catch{
+  gl.deleteTexture(candidate);gl.bindTexture(gl.TEXTURE_2D,previous);return false
+ }
+}
+function detailed(requested=false){
+ if(active<0||active!==selected||hiPending||shot==='full'||lightBundle)return;
+ clearTimeout(qualityTimer);const key=sequence,im=new Image();
+ hiPending=true;hdState('高清中…');
+ im.onload=()=>{
+  if(sequence!==key)return;
+  hiPending=false;const width=bindImage(im,false);
+  if(!width){hdState('重试高清');return}
+  shot='full';canvas.dataset.quality=String(width);draw();hdState(width>=6144?'6K':width>=4096?'4K':'高清');
+ };
+ im.onerror=()=>{if(sequence===key){hiPending=false;hdState('重试高清');if(requested)msg('网络较慢，已保留预览。')}};
+ im.src=url(active);
+}
+function load(i,initial=false,returning=false){
+ if(!Number.isInteger(i))return;
+ i=(i+scenes.length)%scenes.length;
+ const key=++sequence,s=scenes[i];
+ const start=performance.now();
+ clearTimeout(qualityTimer);clearTimeout(slowTimer);selected=i;hiPending=false;
+ if(photo){photo.onload=photo.onerror=null;photo.removeAttribute('src')}
+ $('error').classList.add('hidden');msg('正在打开'+s.name+'…',0);
+ slowTimer=setTimeout(()=>{if(key===sequence)msg('网络较慢 · 正在打开'+s.name,0)},4500);
+ let shown=false;
+ function fail(){
+  if(key!==sequence||shown)return;
+  clearTimeout(slowTimer);$('notice').classList.remove('show');const e=$('error');e.replaceChildren();
+  e.classList.remove('hidden');
+  e.append(gl?'连接暂时中断。':'浏览器未开启 3D 加速。');
+  const a=document.createElement('a');a.href=url(i);a.target='_blank';a.textContent='打开全景长图 ↗';a.style.textDecoration='underline';
+  const retry=document.createElement('button');retry.textContent='重试';retry.className='pill bright';retry.onclick=()=>load(i);
+  e.append(a,retry)
+ }
+ function display(src,full,tiny){
+  if(key!==sequence)return false;
+  const width=bindImage(src,!full);if(!width)return false;
+  clearTimeout(slowTimer);shot=full?'full':'small';canvas.dataset.quality=String(width);
+  if(!shown){
+   if(!returning&&!initial&&active>=0&&active!==i){stack.push(active);if(stack.length>80)stack.shift()}
+   shown=true;ready=true;active=i;canvas.dataset.scene=s.key;setNav(i);home();
+   $('error').classList.add('hidden');$('title').textContent=s.name;$('caption').textContent=s.caption;
+   $('pos').textContent=s.zone+'　／　360°';$('number').textContent=pad(i+1)+' / '+scenes.length;
+   $('filedesc').textContent=s.name+'　·　'+s.res+' JPG';
+   buttons.forEach((b,k)=>b.setAttribute('aria-pressed',String(k===i)));
+   if(!bundled)try{history.replaceState(null,'','#'+s.key)}catch{}
+   $('notice').classList.remove('show');if(initial)canvas.dataset.first=String(Math.round(performance.now()-start));
+  }else draw();
+  hdState(lightBundle?'离线':full?(width>=6144?'6K':width>=4096?'4K':'高清'):'看高清');
+  if(!tiny&&!full&&!lightBundle&&!(navigator.connection&&navigator.connection.saveData))qualityTimer=setTimeout(()=>detailed(),1050);
+  return true;
+ }
+ if(!gl)return fail();
+ if(initial&&i===0&&!bundled){
+  const tiny=new Image();tiny.onload=()=>{if(!shown)display(tiny,false,true)};tiny.src="data:image/webp;base64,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";
+ }
+ let tried=false;
+ function get(full){
+  if(key!==sequence)return;
+  const im=photo=new Image();im.decoding='async';
+  im.onload=()=>{
+   if(key!==sequence||shot==='full'&&shown)return;
+   if(!display(im,full,false)&&!shown)fail()
+  };
+  im.onerror=()=>{
+   if(key!==sequence)return;
+   if(!full&&!tried&&!bundled){tried=true;get(true)}else fail()
+  };
+  im.src=full?url(i):lightBundle?bundled[i]:s.key+'-s.webp?v='+ver;
+ }
+ get(!!bundled&&!lightBundle)
+}
+function toggleQuiet(){document.body.classList.toggle('quiet')}
+$('back').onclick=()=>{if(stack.length)load(stack.pop(),false,true)};
+$('hd').onclick=()=>{if(lightBundle){msg('当前为便携版，联网查看高清图');return}if(shot==='full')msg('已载入高清全景');else detailed(true)};
+$('intent').onclick=()=>{
+ if(active<0)return;
+ const s=scenes[active];$('photos').replaceChildren();
+ $('designTitle').textContent=s.name+' · 设计参考';
+ for(const k of s.refs){
+  const a=document.createElement('a');a.target='_blank';a.rel='noopener';a.href=(bundled?ROOT:'')+'../'+k+'.webp?v='+ver;
+  const img=document.createElement('img');img.alt=titles[k]||s.name+'设计参考';img.loading='lazy';img.src=a.href;a.append(img);const lab=document.createElement('div');lab.className='sample';lab.textContent=img.alt;a.append(lab);$('photos').append(a)
+ }
+ $('design').showModal();$('design').scrollTop=0
+};
 const points=new Map();function span(){let a=[...points.values()];return a.length===2?Math.hypot(a[0][0]-a[1][0],a[0][1]-a[1][1]):1}
-function scale(k){zoom=clamp(zoom*k,base()*innerWidth/innerHeight/Math.tan(1.31),4.8);draw();msg(Math.round(2*lens()[0]/rad)+"° 视角",780)}
+function scale(k){
+ const r=innerWidth/innerHeight,lo=Math.tan((41+6.5*clamp((r-.5)/1.28,0,1))*rad)/Math.tan((49+6*clamp((r-.5)/1.28,0,1))*rad);
+ zoom=clamp(zoom*k,lo,3.4);draw();if(k>1)detailed();
+ if(zoom<=lo+.0001&&active>=0)msg(scenes[active].retreat?'点「后退」换到更远的机位':'已到这一机位的最宽视角',1150)
+}
 function turn(a,b){yaw=(yaw+a+2*pi)%(2*pi);pitch=clamp(pitch+b,-pi*.4999,pi*.4999);draw()}
-canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);points.set(e.pointerId,[e.clientX,e.clientY]);$('notice').classList.remove('show')};
-canvas.onpointermove=e=>{const p=points.get(e.pointerId);if(!p)return;let l=span();points.set(e.pointerId,[e.clientX,e.clientY]);if(points.size===2&&l>1)scale(span()/l);else if(points.size===1){let k=2*lens()[0]/innerWidth;turn((p[0]-e.clientX)*k,(e.clientY-p[1])*k)}};
+let tapOrigin;
+canvas.onpointerdown=e=>{tapOrigin=points.size?null:[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId);points.set(e.pointerId,[e.clientX,e.clientY]);$('notice').classList.remove('show')};
+canvas.onpointermove=e=>{const p=points.get(e.pointerId);if(!p)return;if(tapOrigin&&Math.hypot(tapOrigin[0]-e.clientX,tapOrigin[1]-e.clientY)>9)tapOrigin=null;let l=span();points.set(e.pointerId,[e.clientX,e.clientY]);if(points.size===2&&l>1)scale(span()/l);else if(points.size===1){let k=2*lens()[0]/innerWidth;turn((p[0]-e.clientX)*k,(e.clientY-p[1])*k)}};
 canvas.onlostpointercapture=canvas.onpointerup=canvas.onpointercancel=e=>points.delete(e.pointerId);
-canvas.addEventListener('wheel',e=>{e.preventDefault();scale(Math.exp(-e.deltaY*.0013))},{passive:false});canvas.ondblclick=home;
+canvas.addEventListener('wheel',e=>{e.preventDefault();scale(Math.exp(-e.deltaY*.0013))},{passive:false});canvas.addEventListener('pointerup',e=>{
+ if(!tapOrigin)return;tapOrigin=null;clearTimeout(lastTap);lastTap=setTimeout(toggleQuiet,270)
+});canvas.ondblclick=()=>{clearTimeout(lastTap);home()};
 onresize=draw;canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();ready=false});canvas.addEventListener('webglcontextrestored',()=>{setup();load(selected)});
 $('plus').onclick=()=>scale(1.25);$('minus').onclick=()=>scale(.8);$('reset').onclick=home;
 $('prev').onclick=()=>load(selected-1);$('next').onclick=()=>load(selected+1);
@@ -113,11 +289,12 @@ for(const z of ['2F','1F','庭院','B1','B2']){
 }
 $('menuOpen').onclick=()=>$('rooms').showModal();$('saveOpen').onclick=()=>$('save').showModal();
 document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d&&e.clientY<d.getBoundingClientRect().top)d.close()}))
-if(bundled){$('viewer').classList.add('hidden');$('video').href=ROOT+'../house.mp4?v=1218bay';$('tourLink').href=ROOT+'../'}
+if(lightBundle){for(const id of ['current','all','viewer'])$(id).classList.add('hidden');$('tourLink').href=ROOT;$('tourLink').textContent='联网看高清和完整下载 ↗';$('status').textContent='便携版内置全屋预览，浏览高清图请复制链接联网打开。'}
+if(bundled){$('viewer').classList.add('hidden');$('video').href=ROOT+'../house.mp4?v=1218bay';$('tourLink').href=(lightBundle?ROOT:ROOT+'../')}
 function download(f,n){const a=document.createElement('a');a.href=typeof f==='string'?f:URL.createObjectURL(f);a.download=n;document.body.append(a);a.click();a.remove();if(typeof f!=='string')setTimeout(()=>URL.revokeObjectURL(a.href),90000)}
 const fname=i=>pad(i+1)+'-'+scenes[i].zone+'-'+scenes[i].name+'.jpg';
 $('current').onclick=()=>{const i=Math.max(0,active);report('正在准备照片…');fetch(url(i)).then(r=>{if(!r.ok)throw Error('image');return r.blob()}).then(blob=>{download(blob,fname(i));report('已请求保存 '+fname(i)+'。');const a=document.createElement('a');a.href=url(i);a.target='_blank';a.textContent='也可以打开原图后长按保存';a.style.textDecoration='underline';$('status').append(a)}).catch(()=>report('下载未完成，请检查网络后重试。'))};
-$('copy').onclick=async()=>{const link=ROOT+'#'+scenes[Math.max(0,active)].key;try{await navigator.clipboard.writeText(link);$('status').textContent='已复制当前房间的链接'}catch{$('status').textContent=link}};
+$('copy').onclick=async()=>{const link=ROOT+'?v='+ver+'#'+scenes[Math.max(0,active)].key;try{await navigator.clipboard.writeText(link);$('status').textContent='已复制当前房间的链接'}catch{$('status').textContent=link}};
 const encoder=new TextEncoder(),crc=Uint32Array.from({length:256},(_,v)=>{for(let i=0;i<8;i++)v=(v&1)?0xedb88320^(v>>>1):v>>>1;return v>>>0});
 function zip(data){
  let local=[],directory=[],offset=0,len=0;
@@ -134,11 +311,26 @@ const report=v=>$('status').textContent=v;
 async function collect(offline){
  $('viewer').disabled=$('all').disabled=true;
  try{let files=[];
- for(let i=0;i<scenes.length;i++){
-  report('正在准备 '+(i+1)+' / '+scenes.length);let r=await fetch(url(i));if(!r.ok)throw Error('offline');
-  if(offline){let blob=await r.blob();files.push(await new Promise((ok,no)=>{const fr=new FileReader();fr.onload=()=>ok(fr.result);fr.onerror=no;fr.readAsDataURL(blob)}))}
-  else files.push(new Uint8Array(await r.arrayBuffer()));
+ let cursor=0,done=0,stopped=false;
+ async function read(i){
+  const path=offline?scenes[i].key+'-s.webp?v='+ver:url(i);
+  for(let n=0;n<3;n++){
+   const ct=new AbortController(),timer=setTimeout(()=>ct.abort(),75000);
+   try{
+    const r=await fetch(path,{signal:ct.signal});if(!r.ok)throw Error();
+    const data=await r.blob();
+    if(data.size<1000||data.type.includes('text/'))throw Error();
+    return offline?await new Promise((ok,no)=>{const fr=new FileReader();fr.onload=()=>ok(fr.result);fr.onerror=no;fr.readAsDataURL(data)}):new Uint8Array(await data.arrayBuffer());
+   }catch(e){if(n===2){stopped=true;throw e}await new Promise(ok=>setTimeout(ok,500*(1+n)))}finally{clearTimeout(timer)}
+  }
  }
+ async function worker(){
+  while(cursor<scenes.length&&!stopped){
+   const i=cursor++;files[i]=await read(i);
+   if(!stopped)report('正在准备 '+(++done)+' / '+scenes.length)
+  }
+ }
+ report('正在准备 0 / '+scenes.length);await Promise.all([worker(),worker(),worker()]);
  let out;
  if(offline){let r=await fetch('./index.html?v='+ver);if(!r.ok)throw Error('offline');const base=await r.text();out=new Blob([base.replace('/*EM'+'BED*/null',()=>JSON.stringify(files))],{type:'text/html;charset=utf-8'})}else out=zip(files)
  const name='林屿湖畔-四层两院'+(offline?'-离线漫游.html':'-全景照片.zip');
@@ -146,5 +338,5 @@ async function collect(offline){
  }catch{report('下载未完成，请检查网络后重试。')}finally{$('all').disabled=$('viewer').disabled=false}
 }
 $('all').onclick=()=>collect(false);$('viewer').onclick=()=>collect(true);
-setup();load(Math.max(0,scenes.findIndex(s=>s.key===location.hash.slice(1))),true)
+try{setup()}catch(e){gl=null}load(Math.max(0,scenes.findIndex(s=>s.key===location.hash.slice(1))),true)
 </script></body></html>
