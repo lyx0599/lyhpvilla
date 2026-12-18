@@ -5,8 +5,8 @@
   "parentPublicationSha256": "170a901cfcc92f446d11b562fa3b5098cdd4d502da3e324986096fd4c1a33d00",
   "modelSha256": "cf20e9764d885bca97ee12443963ea1c35431946c8dacb3ff97a4a6d9d25bd15",
   "axisPlanXmm": 6000,
-  "sourceSha256": "9548a79e3e58a3e89942c064589f6e411dac2d2e26ad6af6554e245d59e1cd1d",
-  "sourceFileCount": 786,
+  "sourceSha256": "b8b37493d069e123cdb0e8b37e241273e8e2914990f7cf4d5c3cd55a3e3b3be5",
+  "sourceFileCount": 789,
   "fingerprintExclusions": [
     "data/b1-reflow-identity.json",
     "scripts/fixtures/unit02-20261214-dimensions.lock.json",
@@ -66,7 +66,7 @@
     {
       "path": "data/b1-reflow-identity.json",
       "beforeSha256": "2c8e11427b7384cc1d07c96430c9a6caf5baf54c51bd66d6624d6fb63ffb75fd",
-      "afterSha256": "dc8b2004d2f321e05f3789cd151e6d9f6149d2c0d582d3db37d5d0296b33d505"
+      "afterSha256": "e659068279746fbbc0a8e0aeb865a1108f09b5c65a94a7d02c4e3236ba879617"
     },
     {
       "path": "data/default-workspace.json",
@@ -661,7 +661,7 @@
     {
       "path": "public/unit02-dimensions/gallery/index.html",
       "beforeSha256": null,
-      "afterSha256": "43d8993c80074c55ad68075fe63a58ea5630ebc62bcbe2ff25fb8bcc3b19f72b"
+      "afterSha256": "3b747ed536282ac3783abe8bc82bad0c45b1bb0887c16b534d76778a3ff1df52"
     },
     {
       "path": "public/unit02-dimensions/gallery/kettle.webp",
@@ -712,6 +712,11 @@
       "path": "public/unit02-dimensions/gallery/night.webp",
       "beforeSha256": null,
       "afterSha256": "0f5114e91afcdc8f22a15571811cfb4ee76bbff0abc566b0db0b858f6ec41bc1"
+    },
+    {
+      "path": "public/unit02-dimensions/gallery/north-lamp.jpg",
+      "beforeSha256": null,
+      "afterSha256": "71a343cb7f32c0362ce2a52bfde4d36c80780a6ee26021561e28857b5d73ae8e"
     },
     {
       "path": "public/unit02-dimensions/gallery/north.webp",
@@ -852,6 +857,16 @@
       "path": "public/unit02-dimensions/gallery/table.webp",
       "beforeSha256": null,
       "afterSha256": "ba1575909f82ec1b9dbf7ceb52217813082703268a63e568c88ea48f9357358b"
+    },
+    {
+      "path": "public/unit02-dimensions/gallery/turn.html",
+      "beforeSha256": null,
+      "afterSha256": "1f596cb4e1b9270a19a9a323b922c76c771d017b3f6f891a129fd37437bc26ca"
+    },
+    {
+      "path": "public/unit02-dimensions/gallery/turn.mp4",
+      "beforeSha256": null,
+      "afterSha256": "b72658f67885b7029c96d9151963b1272e78457c965710d8dec4f18776d038d3"
     },
     {
       "path": "public/unit02-dimensions/gallery/utility.webp",
