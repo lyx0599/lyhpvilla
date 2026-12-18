@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#27251f"><title>林屿湖畔 · 四层两院 360° 全景</title>
+<link rel="icon" href="data:,"><meta name="theme-color" content="#27251f"><title>林屿湖畔 · 四层两院 360° 全景</title>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}body,html{width:100%;height:100%;margin:0;overscroll-behavior:none;overflow:hidden}
 body{font:15px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:#fffdf6;background:#23231f;--ink:#273831;--cream:#f6f4ef;--pad:clamp(16px,4vw,52px)}
@@ -72,14 +72,89 @@ header .brand{font-size:19px}
 @media(max-width:610px){#sceneTools{left:var(--pad);right:var(--pad);gap:5px;max-width:100%}.small{padding:0 10px}#move{max-width:37vw;overflow:hidden}#hd{padding:0 9px}#spin{font-size:12px}#title{font-size:26px}.chip{min-height:40px;font-size:13px}#caption{max-width:95%;line-height:1.55}#hd,#back{font-size:12px}}
 @media(max-width:370px){#spin:before{content:none}.small{padding:0 8px}#sceneTools{gap:3px}#move{max-width:30vw}#back,#hd,#spin,.small{font-size:11px}}
 @media(max-height:540px) and (min-width:710px){#sceneTools{top:58px;left:var(--pad)}#hd{font-size:11px}}
+.matte,.point span{backdrop-filter:none;-webkit-backdrop-filter:none;background:#1a251fd1}
+.point{filter:none}.rolling #markers,.quiet #bedSwitch{display:none!important}
+#bedSwitch{position:absolute;left:var(--pad);top:calc(125px + env(safe-area-inset-top));display:flex;align-items:center;border-radius:30px;padding:3px;background:#14231fd1;box-shadow:0 0 0 1px #ffffff33;font-size:13px}
+#bedSwitch button{min-height:35px;white-space:nowrap;border-radius:19px;padding:0 13px}
+#bedSwitch [aria-pressed=true]{background:#fcf9f2;color:#1a382e;font-weight:600}#sizeBtn{color:#ffe2ba}#sizeBtn:after{content:' ↗';font-size:10px}
+#openMap{background:#f7f4e9;color:#203c32;font-weight:600}
+#house{color:#273c33;background:#f8f6ef;border-radius:22px;width:min(905px,96vw);max-width:100vw;max-height:94dvh;overflow:hidden;padding:0;margin:auto}
+#house[open]{display:flex;flex-direction:column}
+.mapHead{display:flex;gap:12px;align-items:center;padding:12px 20px 10px;border-bottom:1px solid #deddd5;flex:none}
+.mapHead strong{font:600 22px 'Songti SC',serif;letter-spacing:.05em}.mapHead span{font-size:12px;margin-left:auto;color:#67736a}
+#exitMap{width:38px;height:38px;border-radius:50%;background:#ece9e0;font-size:22px}
+#allFloors{border-radius:20px;padding:9px 13px;background:#e7e6dc;font-size:13px}
+#mapScroll{overflow:auto;overscroll-behavior:contain;padding:13px 20px 20px;-webkit-overflow-scrolling:touch;min-height:0;touch-action:pan-y}
+.mapGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.floorCard{position:relative;min-width:0;padding:10px;background:#eeebe2;border-radius:15px;display:grid;grid-template-rows:auto 1fr;gap:8px;box-shadow:0 0 0 1px #74695319}
+.floorCard.here{box-shadow:inset 0 0 0 2px #266250;background:#e4ece2}
+.floorCard b{font:600 16px system-ui;text-align:left;display:flex;justify-content:space-between;align-items:center;line-height:1.3}
+.floorCard small{font-size:11px;font-weight:400;color:#566156}.floorCard.here small{color:#16634f;font-weight:650;opacity:1}
+.floorThumb{display:flex;justify-content:center;align-items:center;height:clamp(88px,27dvh,255px)}
+.floorThumb>div,.mapPlan{position:relative;border-radius:3px}
+.floorThumb img,.mapPlan img{width:100%;height:100%;object-fit:fill;display:block;border-radius:3px}
+.compass{position:absolute;display:block;pointer-events:none;z-index:5;width:14px;height:14px;border:2px solid white;background:#00664b;box-shadow:0 1px 3px #1a292b80;transform:translate(-50%,-50%) rotate(var(--a));border-radius:50%}
+.compass:after{content:"";display:block;position:absolute;top:50%;left:100%;transform:translateY(-50%);border-top:6px solid transparent;border-bottom:6px solid transparent;border-left:11px solid #00664b;filter:drop-shadow(0 0 1px white)}
+.mapPlan .compass:before{content:"";display:block;position:absolute;top:50%;left:50%;width:64px;height:80px;transform:translateY(-50%);background:linear-gradient(90deg,#08785ba8,#08785b00);clip-path:polygon(0% 50%,100% 0%,100% 100%)}
+.mapPlan .compass{height:19px;width:19px}
+.mapIntro{display:flex;justify-content:space-between;align-items:center;margin:0 0 12px;color:#536159;font:13px/1.6 system-ui}
+.mapIntro button{font-size:12px;border-radius:17px;color:#fff;background:#2a5546;padding:8px 14px;flex:none}
+.planBody{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:22px}
+.mapFrame{display:grid;place-items:center;border-radius:13px;background:#eeebe2;padding:10px;overflow:hidden}
+.mapPlan{margin:auto;width:min(100%,var(--max,100%))}
+.mapPin{position:absolute;border-radius:20px;background:#faf9f3f5;border:1px solid #ffffff;box-shadow:0 1px 6px #36230847;font:600 12px/1.2 system-ui;padding:6px 8px;white-space:nowrap;transform:translate(-50%,-50%);color:#222f27}
+.mapPin:hover,.mapPin:focus-visible,.mapPin.active{background:#275745;color:white}
+.mapRooms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;align-content:start}
+.mapRooms button{padding:11px 9px;text-align:left;min-height:42px;font-size:13px;background:#e9e8df;border-radius:9px}
+.mapRooms button.on{background:#245842;color:white}
+.mapRooms .meta{grid-column:1/-1;color:#766653;font-size:13px;margin:6px 0;letter-spacing:.04em}
+.mapRooms button span{float:right;opacity:.6;font-size:11px}
+.mapRooms p{grid-column:1/-1;margin:4px 0;font-size:12px}
+.bedPlan{background:#efece3;border-radius:13px;margin:0 auto;max-width:490px}
+.bedPlan svg{width:100%;height:auto;stroke:none;color:#2d4138;display:block;fill:currentColor;font-size:14px}
+.mapCall{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin:14px 0}
+.mapCall button{border-radius:28px;min-height:42px;padding:7px 15px;font-size:14px;background:#e5e4da}
+.mapCall button[aria-pressed=true],.mapCall #gotoBed{background:#235541;color:white}
+.mapCall #gotoBed{margin-left:auto}
+.mapNote{font-size:13px;color:#64675a;margin-top:10px;line-height:1.65}
+@media(max-width:680px){
+ .mapGrid{grid-template-columns:repeat(2,1fr);gap:9px}.floorThumb{height:clamp(83px,19dvh,176px)}.floorCard{padding:9px;gap:5px}.floorCard b{font-size:14px}.floorCard small{font-size:10px}
+ #house{width:100%;max-height:96dvh;margin:auto 0 0;border-radius:22px 22px 0 0}
+ .mapHead{padding:10px 14px 9px}.mapHead strong{font-size:20px}#mapScroll{padding:12px 14px max(18px,env(safe-area-inset-bottom))}
+ .mapIntro{font-size:12px;margin-bottom:10px}.mapNote{font-size:12px}.planBody{grid-template-columns:1fr;gap:7px}
+ .mapRooms{grid-template-columns:repeat(3,1fr);gap:6px}.mapRooms button{font-size:12px;padding:8px 5px;text-align:center}.mapRooms button span{display:none}.mapRooms .meta{font-size:12px;margin:4px 0}
+ .mapPlan{width:min(100%,var(--narrow))}.mapPin{font-size:11px;padding:6px}.mapCall button{font-size:12px;padding:6px 11px}
+ header .brand{font-size:16px;letter-spacing:.08em}header .mini{font-size:9px;letter-spacing:.06em}.row{gap:5px}
+ header button.pill{padding:0 12px;font-size:13px;min-height:42px;gap:4px}#menuOpen svg{display:none}
+ #bedSwitch{top:calc(114px + env(safe-area-inset-top));font-size:12px}#bedSwitch button{padding:0 11px}
+}
+@media(max-width:395px){header .mini{display:none}header button.pill{padding:0 10px}header .brand{font-size:15px}}
+@media(max-width:359px){header>div:first-child{display:none}header .row{width:100%;justify-content:space-between}#sceneTools{flex-wrap:nowrap}#sceneTools button{padding:0 7px}#move{max-width:27vw}}
+@media(max-height:540px){#bedSwitch{top:calc(60px + env(safe-area-inset-top));left:auto;right:var(--pad);font-size:11px}#bedSwitch button{min-height:31px;padding:0 10px}
+ #sceneTools{top:calc(60px + env(safe-area-inset-top));left:var(--pad);gap:3px}#sceneTools button{font-size:11px;padding:0 9px;min-height:34px}
+ .mapGrid{grid-template-columns:repeat(3,1fr)}.floorThumb{height:23vh}.floorCard{padding:6px}.mapHead{padding:5px 16px}.mapHead strong{font-size:17px}
+ .mapIntro{margin-bottom:6px}#mapScroll{padding:8px 14px 16px}.mapPin{font-size:10px;padding:4px}
+}
+@media(max-height:540px) and (max-width:625px){#bedSwitch{top:103px;left:var(--pad);right:auto}header .brand{display:none}}
+.floorCard{grid-template-columns:minmax(0,1fr);overflow:hidden}
+.floorThumb{min-width:0;width:100%;overflow:hidden}
+.floorThumb>div{min-width:0}
+.floorThumb img{max-width:100%}
+.mapPin{line-height:1.18}
+@media(max-width:380px){.mapHead{gap:7px}.mapHead strong{font-size:18px}.mapHead button{flex:none}.mapIntro button{padding:7px 10px}}
 </style></head>
 <body>
 <canvas id="view" tabindex="0" aria-label="全景视窗，拖动或按方向键环顾"></canvas><div id="shade"></div>
 <div id="markers"></div><header><div><div class="brand">林屿湖畔</div><div class="mini">02 户　／　全景设计预演</div></div>
-<div class="row"><button id="intent" class="pill matte hidden">参考图</button><button class="pill matte" id="menuOpen"  aria-label="选择房间"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>房间</button>
+<div class="row"><button id="openMap" class="pill">户型图</button><button id="intent" class="pill matte hidden">参考图</button><button class="pill matte" id="menuOpen"  aria-label="选择房间"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>房间</button>
 <button class="pill bright" id="saveOpen" aria-label="下载"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg><span>下载</span></button></div></header><nav id="sceneTools" aria-label="视角和画质">
 <button class="small matte hidden" id="back">‹ 返回</button><button class="small matte hidden" id="move"></button>
 <button class="small matte" type="button" id="spin" aria-pressed="false">环顾一圈</button><button class="small matte" id="hd" aria-label="画质">自动</button></nav>
+<div id="bedSwitch" class="hidden" role="group" aria-label="沙发床使用方式"><button id="dayBtn">日常沙发</button><button id="stayBtn">留宿展开</button><button id="sizeBtn">看净距</button></div>
+<dialog id="house" aria-label="四层两院户型图">
+ <div class="mapHead"><button id="allFloors" class="hidden">‹ 总览</button><strong id="mapTitle">四层两院</strong><span>↑ 北</span><button id="exitMap" aria-label="收起户型图">×</button></div>
+ <div id="mapScroll"></div>
+</dialog>
 <nav id="nearby" aria-label="相邻区域"><span>附近</span><div id="near"></div></nav>
 <dialog id="design"><div class="head"><h2 id="designTitle">设计参考</h2><button class="tool" aria-label="关闭" onclick="this.closest('dialog').close()">✕</button></div><div class="inner"><div id="photos"></div><p>项目设计意向及局部试排。可点图放大，空间方向和窗位以本户平面为准。</p></div></dialog>
 <aside class="matte"><button class="tool" id="plus" aria-label="放大"><svg viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></button><button class="tool" id="minus" aria-label="缩小"><svg viewBox="0 0 24 24"><path d="M4 12h16"/></svg></button><button class="tool" id="reset" aria-label="回到初始角度"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/><circle cx="12" cy="12" r="2"/></svg></button></aside>
@@ -89,21 +164,26 @@ header .brand{font-size:19px}
 <div id="hint">拖动环顾　·　滚轮缩放　·　双击复位</div>
 <dialog id="rooms"><div class="head"><h2>四层与两院</h2><button class="tool" aria-label="关闭" onclick="this.closest('dialog').close()">✕</button></div>
 <div class="inner"><div id="choices"></div><p>全景展示近期设计，尺寸模型仍保留部分原摆位。B1 北井隔断、门旁玻璃和天井亮面均为试排。主卧单门、衣帽间敞开入口按设计平面演示。交互模型保留原门墙。一楼客厅和主卧飘窗效果预演中隐藏了独立栏杆，保留原窗框与台面。尺寸和防护做法待现场复核。庭院、材质与灯光为设计意向。轻点标记或下方地点即可换位。切到北院为跨区跳转，北窗没有门。轻点画面隐藏操作栏，再点恢复。</p>
-<p><a id="tourLink" href="../?v=1218film">看 3 分 09 秒一镜到底和分室图册 ↗</a></p></div></dialog>
+<p><a id="tourLink" href="../?v=1218home">看 3 分 09 秒一镜到底和分室图册 ↗</a></p></div></dialog>
 <dialog id="save"><div class="head"><h2>保存到设备</h2><button class="tool" aria-label="关闭" onclick="this.closest('dialog').close()">✕</button></div><div class="inner">
-<button class="option" id="current">↓ <div>当前全景照片<small id="filedesc">原始 360° JPG</small></div></button>
-<button class="option" id="all">↓ <div>整套全景照片<small>41 张原图　·　ZIP 约 67 MB</small></div></button>
-<button class="option" id="viewer">↓ <div>可旋转的离线版<small>41 处便携预览　·　约 2.9 MB　·　建议电脑浏览器打开</small></div></button>
+<button class="option hidden" id="pinMobile">↓ <div><span id="pinTitle">缓存手机轻量版</span><small id="pinInfo"></small></div></button><button class="option" id="current">↓ <div>当前全景照片<small id="filedesc">原始 360° JPG</small></div></button>
+<button class="option" id="all">↓ <div>整套全景照片<small>41 处及 7 张留宿效果　·　ZIP 约 89 MB</small></div></button>
+<button class="option" id="viewer">↓ <div>可旋转的离线版<small>四层两院及留宿切换　·　约 10.3 MB　·　建议电脑浏览器打开</small></div></button>
 <a class="option" id="video" download="林屿湖畔-四层两院一镜到底.mp4" href="../house.mp4?v=1218film">↓ <div>一镜到底视频<small>1080p MP4　·　约 92 MB</small></div></a>
 <button class="option" id="copy">↗ <div>分享当前房间<small>复制这个房间的链接</small></div></button>
 <div role="status" id="status"></div>
 <p>手机上旋转看房，请直接在浏览器中打开链接。下载的 JPG 包含整个房间，普通相册可能显示为长图。若只打开了照片或视频，可从浏览器的分享菜单存到本机。部分聊天应用会限制下载，请用系统浏览器打开。</p></div></dialog>
 <script>
-const scenes=[{"name":"主卧","zone":"2F","key":"bedroom","at":[-0.991,2.451,4.169],"pan":156,"tilt":-6,"caption":"西墙床头与南侧高飘窗。窗高及防护做法待核。","ports":[["corner",-89.27,-26.93,"退到柜端",true],["bar",-110.21,-11.78,"水吧",true],["landing",-91.39,-7.02,"过厅",false]],"retreat":"corner","refs":["master","pull","wardrobe","night"],"res":"6144 × 3072"},{"zone":"2F","name":"主卧远景","key":"corner","at":[-0.979,1.506,4.175],"pan":140,"tilt":-6,"caption":"从柜端和床尾之间，斜看西墙床头与南窗。","ports":[["bedroom",90.73,-26.93,"回到床尾",true],["bar",-120.93,-15.21,"水吧",true]],"closer":"bedroom","refs":["wardrobe","master","pull"],"res":"6144 × 3072"},{"name":"水吧","zone":"2F","key":"bar","at":[-1.892,0.205,4.175],"pan":171,"tilt":-5,"caption":"左侧 1.6 米通顶次净衣柜，前方开放水吧，右侧主卫移门。","ports":[["bedroom",64.05,-18.67,"主卧",true],["corner",56.73,-9.79,"主卧远景",true],["ensuite",-146.1,-16.56,"主卫",true],["landing",2.28,-13.17,"出主卧",true],["hall",-1.67,-7.58,"过厅",false]],"refs":["bar","wardrobe"],"res":"6144 × 3072"},{"zone":"2F","name":"主卫","key":"ensuite","at":[-2.68,-1.139,4.225],"pan":-113,"tilt":-10,"caption":"从门内看双盆与浴缸。洁具和墙面为占位。","ports":[["bar",84.29,-21.35,"水吧",true]],"refs":[],"res":"4096 × 2048"},{"name":"共用衣帽间","zone":"2F","key":"closet","at":[0.242,-0.707,4.171],"pan":-90,"tilt":-4,"caption":"两排衣柜等深，靠窗配饰柜做到顶。","ports":[["landing",49.55,-14.84,"二楼梯厅",true],["hall",-91.68,-31,"转身看过厅",false],["north",-91.36,-6.02,"切到北院",false]],"refs":["closet-look","closet-trays","equal","lowcase","closed"],"res":"6144 × 3072"},{"name":"过厅","zone":"2F","key":"hall","at":[0.222,-1.387,4.172],"pan":90,"tilt":-8,"caption":"从衣帽间回望咖啡褐边柜和挂画。","ports":[["closet",88.32,-31,"转回衣帽间",false],["landing",81.15,-7.44,"到梯厅",true],["bar",111.25,-4.86,"主卧入口",false]],"refs":["hallcase"],"res":"4096 × 2048"},{"zone":"2F","name":"二楼梯厅","key":"landing","at":[1.704,0.182,4.22],"pan":174,"tilt":-6,"caption":"主卧和共用衣帽间分别从过厅进入。","ports":[["bar",178.07,-7.87,"主卧入口",true],["bedroom",178.33,-5.87,"主卧",false],["closet",-150.0,-9.66,"共用衣帽间",true],["hall",159.61,-4.22,"过厅边柜",true],["parents",40.36,-10.68,"爸妈房",true],["den",103.26,-17.53,"小客厅",true],["guestbath",-49.83,-9.69,"二楼客卫",true],["dining",8.9,-22.13,"下楼 · 1F",true]],"refs":["hallcase"],"res":"4096 × 2048"},{"zone":"2F","name":"爸妈房","key":"parents","at":[2.658,2.107,4.183],"pan":32,"tilt":-5,"caption":"床头朝东，南侧连接封窗阳台。","ports":[["landing",-91.17,-11.83,"二楼梯厅",true],["sunroom",81.74,-5.22,"去阳台",true]],"refs":["parentsday","parents","parentsrobe","chest"],"res":"4096 × 2048"},{"zone":"2F","name":"爸妈房阳台","key":"sunroom","at":[2.994,4.91,4.115],"pan":38,"tilt":-14,"caption":"保留墙垛与护栏。西侧 1.2 米日杂柜为试排。","ports":[["parents",-84.74,-9.19,"回卧室",true]],"refs":["chest"],"res":"4096 × 2048"},{"zone":"2F","name":"小客厅","key":"den","at":[1.688,1.824,4.158],"pan":122,"tilt":-10,"caption":"两张活动低座，南侧是休息垫。","ports":[["landing",-109.57,-16.0,"二楼梯厅",true],["desk",101.9,-14.56,"窗边回看",true]],"retreat":"desk","refs":["relax","drawer","bedside"],"res":"4096 × 2048"},{"zone":"2F","name":"小客厅书桌","key":"desk","at":[1.307,3.632,4.158],"pan":-115,"tilt":-10,"caption":"从窗侧回看正常桌高的多用台和窄柜。","ports":[["den",-78.1,-14.56,"回门边",true]],"closer":"den","refs":["drawer","relax","bedside"],"res":"4096 × 2048"},{"zone":"2F","name":"二楼客卫","key":"guestbath","at":[2.727,-1.368,4.218],"pan":-104,"tilt":-9,"caption":"卫浴按现有尺寸模型展示，五金待定。","ports":[["landing",96.91,-23.27,"二楼梯厅",true]],"refs":[],"res":"4096 × 2048"},{"zone":"1F","name":"东入户","key":"entry","at":[1.505,-2.218,1.46],"pan":112,"tilt":-5,"caption":"转过厨房侧墙才看到客餐厅。","ports":[["salon",116.24,-17.49,"去客餐厅",true],["dining",101.93,-22.72,"客餐厅",false],["north",-114.28,-8.19,"室外 · 北院",false]],"refs":["sill","hall"],"res":"4096 × 2048"},{"zone":"1F","name":"客餐厅远景","key":"salon","at":[1.456,-0.718,1.502],"pan":138,"tilt":-6,"caption":"从玄关转角看南窗。当前画面为四席，日常已改为五席。","ports":[["entry",-107.53,-25.56,"回玄关",true],["kitchen",-170.85,-9.85,"厨房",true],["powder",-175.04,-7.34,"卫生间",true],["dining",87.91,-22.12,"餐桌旁",true]],"closer":"dining","refs":["hall","seats"],"res":"6144 × 3072"},{"name":"客餐厅","zone":"1F","key":"dining","at":[1.499,0.462,1.455],"pan":165,"tilt":-9,"caption":"圆桌与南窗双椅。当前画面为四席，日常已改为五席。","ports":[["landing",-37.67,7.06,"上楼 · 2F",true],["salon",-92.09,-22.12,"退到厅角",true],["dinner",163.33,-13.41,"看转盘",true],["lounge",118.11,-12.65,"去南窗",true],["elder",27.87,-14.95,"长辈房",true],["entry",-106.53,-11.31,"东入户",false],["passage",3.28,-31,"下楼 · B1",true]],"closer":"dinner","retreat":"salon","refs":["supper","feast","wall"],"res":"6144 × 3072"},{"name":"转盘细节","zone":"1F","key":"dinner","at":[0.386,0.98,1.242],"pan":172,"tilt":-18,"caption":"桌面直径 1.35 米，中间的转盘按 75 厘米试摆。","ports":[["dining",-24.14,-6.61,"退回厅里",true],["lounge",108.06,-7.28,"看南窗",true]],"retreat":"dining","refs":["stone","supper","feast"],"res":"6144 × 3072"},{"name":"南窗","zone":"1F","key":"lounge","at":[0.314,2.312,1.384],"pan":127,"tilt":-9,"caption":"回头能看到餐桌，向南从客厅门去院子。","ports":[["dining",-64.04,-11.04,"回餐区",true],["dinner",-139.28,-18.94,"转盘细节",true],["gardenway",80.95,-9.34,"到院门",true]],"retreat":"gardenway","refs":["seats","wall"],"res":"6144 × 3072"},{"zone":"1F","name":"南院门","key":"gardenway","at":[0.687,3.753,1.436],"pan":90,"tilt":-7,"caption":"从唯一南门望向院内。","ports":[["lounge",-169.77,-21.59,"南窗休息区",true],["south",91.51,-15.09,"进南院",true]],"closer":"lounge","refs":["garden","grill"],"res":"4096 × 2048"},{"zone":"1F","name":"厨房","key":"kitchen","at":[-0.809,-1.717,1.471],"pan":-93,"tilt":-10,"caption":"看向北窗与水槽，两侧工作台按模型预演。","ports":[["salon",89.66,-31,"客餐厅",true]],"refs":[],"res":"4096 × 2048"},{"zone":"1F","name":"一楼卫生间","key":"powder","at":[-2.759,-1.801,1.452],"pan":-126,"tilt":-12,"caption":"西侧台盆与窗下区域，洁具样式待定。","ports":[["salon",85.06,-29.54,"回厅",true]],"refs":[],"res":"4096 × 2048"},{"zone":"1F","name":"长辈房","key":"elder","at":[2.646,2.221,1.411],"pan":24,"tilt":-9,"caption":"东墙床头、烟蓝床品，北墙雾钛衣柜为试排。","ports":[["dining",-85.47,-20.92,"客餐厅",true]],"refs":["guest","guest-plan"],"res":"4096 × 2048"},{"name":"南院","zone":"庭院","key":"south","at":[0.559,7.285,1.49],"pan":40,"tilt":-10,"caption":"C 版横向岛台，台面 2.5 × 1 米，洗衣机朝北。","ports":[["gardenway",-88.03,-8.24,"回室内",true],["deck",83.11,-12.63,"花径回望",true]],"retreat":"deck","refs":["garden-dog","garden-table","garden-paw","garden-sun","worktop","grill","bayplan","garden","southnight","laundry","drying"],"res":"4096 × 2048"},{"zone":"庭院","name":"花径回望","key":"deck","at":[0.816,9.412,1.636],"pan":-95,"tilt":-8,"caption":"沿花径回望户外用餐区和住宅。","ports":[["south",-96.89,-12.63,"回到平台",true]],"closer":"south","refs":["garden-turn","gardenlook","garden","worktop","grill","southnight"],"res":"4096 × 2048"},{"name":"北院","zone":"庭院","key":"north","at":[0.134,-5.257,1.257],"pan":-143,"tilt":-28,"caption":"竹管石钵和小草坪。北院从室外进入。","ports":[["entry",65.72,-8.19,"切回玄关",false],["closet",88.64,-6.02,"看楼上北窗",false]],"refs":["northview","northplan","flowers","northnight","drying"],"res":"4096 × 2048"},{"key":"piano","at":[-1.9300000000000002,0.16737100000000016,-1.5150000000000001],"pan":-90,"tilt":-7,"name":"琴区","zone":"B1","ports":[["passage",-43,-13,"到门口",true],["void",16,-13,"挑空回廊",true],["threshold",-28,-10,"进北房",false]],"refs":["music"],"tiled":true,"res":"8192 × 4096","caption":"转向右侧吉他，沿回廊走进起居室。","closer":"passage"},{"key":"passage","at":[0.04999999999999982,-0.45262899999999995,-1.415],"pan":-137,"tilt":-10,"name":"琴边回廊","zone":"B1","ports":[["threshold",-90,-11,"进北房",true],["piano",-159,-11,"看钢琴",true],["study",-89,-8,"去书桌",false],["void",91,-15,"沿栏杆走",true],["dining",4,-8,"上楼 · 1F",true],["media",26,-15,"下楼 · B2",true]],"refs":["music","north"],"tiled":true,"res":"8192 × 4096","caption":"左边是钢琴，右边是拟留的北房入口，身后是挑空。","closer":"threshold"},{"key":"threshold","at":[0.009999999999999787,-2.162629,-1.3350000000000002],"pan":-127,"tilt":-8,"name":"北房门口","zone":"B1","ports":[["suite",-147,-16,"走进起居室",true],["readingseat",-105,-6,"看床头台",true],["rest",-121,-9,"沙发坐姿",false],["study",-30,-17,"转向书桌",true],["passage",90,-13,"出房间",true],["piano",84,-9,"琴区",false]],"refs":["north","music"],"tiled":true,"res":"8192 × 4096","caption":"越过柜角后看北墙，回头能看见楼梯。隔断与玻璃仍在试排。","retreat":"passage"},{"key":"suite","at":[-1.705,-2.452629,-1.5850000000000002],"pan":-90,"tilt":-6,"name":"北井起居室","zone":"B1","ports":[["rest",-90,-21,"去沙发坐下",true],["readingseat",-69,6,"阅读灯",true],["threshold",5,-15,"到门边",true],["study",-8,-13,"书桌旁",false]],"refs":["north","reading","south"],"tiled":true,"res":"8192 × 4096","caption":"北井采光下的柜墙和沙发床。点沙发坐下，或靠近阅读灯。","closer":"readingseat"},{"key":"rest","at":[-1.7700000000000002,-4.496629,-1.645],"pan":90,"tilt":-5,"name":"沙发坐姿","zone":"B1","ports":[["suite",-167,-17,"回地毯",true],["readingseat",-44,-11,"看阅读灯",true],["threshold",55,-12,"走到门边",true]],"refs":["south","north"],"tiled":true,"res":"8192 × 4096","caption":"坐在沙发上看南墙收纳，向左是书桌和门口。","retreat":"suite"},{"key":"readingseat","at":[-1.0,-3.832629,-1.495],"pan":-56,"tilt":-22,"name":"阅读灯与石台","zone":"B1","ports":[["suite",118,-14,"退回全景",true],["rest",-146,-18,"落座",true],["threshold",57,-14,"向门口走",true]],"refs":["reading","north"],"tiled":true,"res":"8192 × 4096","caption":"近看双抽床头台和暖棕皮面。灯位及台面厚度待核。","retreat":"suite"},{"key":"study","at":[0.04999999999999982,-1.9026290000000001,-1.3850000000000002],"pan":-40,"tilt":-10,"name":"北井书桌","zone":"B1","ports":[["suite",-135,-13,"回到沙发",false],["threshold",-143,-14,"回看北井",true],["passage",92,-12,"回廊",true]],"refs":["north","south","reading"],"tiled":true,"res":"8192 × 4096","caption":"从门内看书桌和层架，转身回望北井。","retreat":"threshold"},{"zone":"B1","name":"挑空回廊","key":"void","at":[0.052,2.291,-1.379],"pan":-178,"tilt":-49,"caption":"隔着栏杆看向下层壁炉和转椅。","ports":[["laundry",17.7,-15.34,"洗护区",true],["well",77.86,-11.57,"南井休息区",true],["fire",127.97,-31,"切到楼下壁炉",false],["passage",-86.3,-13.57,"回到琴区",true],["piano",-96,-12,"去钢琴",false]],"refs":["cleaning"],"res":"4096 × 2048"},{"zone":"B1","name":"洗护区","key":"laundry","at":[2.774,2.099,-1.395],"pan":8,"tilt":-19,"caption":"方池和齐平顶喷。此处可见的雾玻璃移门仍在调整。","ports":[["void",135.0,-21.81,"挑空回廊",true],["well",69.96,-5.83,"南井休息区",true]],"refs":["bath","bath-door","bath-plan","wet-slide","screen-open","screen-closed","utility","well-window"],"res":"4096 × 2048"},{"zone":"B1","name":"南井休息区","key":"well","at":[2.61,5.732,-1.494],"pan":-17,"tilt":-12,"caption":"从南井看坐榻和脚凳。","ports":[["laundry",-46.18,-2.56,"洗护区",true],["void",-154.25,-9.92,"挑空回廊",true]],"refs":["well-window","bath"],"res":"4096 × 2048"},{"zone":"B2","name":"车库玄关","key":"garage","at":[1.683,-1.912,-4.197],"pan":-167,"tilt":-13,"caption":"洞石屏风和换鞋凳，向左绕行进入影音区。","ports":[["cinema",109.29,-23.73,"绕屏风去影音区",true],["media",122.45,-4.92,"沙发后方",false]],"refs":["entry","coat"],"res":"4096 × 2048"},{"zone":"B2","name":"影音沙发前","key":"cinema","at":[-1.861,-0.972,-4.506],"pan":-94,"tilt":-2,"caption":"坐姿看向电视，右手是闭合的北库入口。","ports":[["garage",-5.99,-1.37,"车库玄关",true],["store",-57.73,-2.03,"北库 · 闭门内",true],["media",81.66,-7.19,"沙发后全景",false]],"retreat":"media","refs":["media"],"res":"4096 × 2048"},{"name":"影音区","zone":"B2","key":"media","at":[-1.309,2.793,-4.23],"pan":-93,"tilt":-6,"caption":"从沙发背后看影音墙，转向左侧能看到炉边。","ports":[["cinema",-98.34,-7.19,"沙发前视角",false],["garage",-57.55,-4.92,"回玄关",false],["fire",-161.5,-28.62,"壁炉区",true],["table",10.43,-5.36,"长桌卡座",true],["passage",-37.41,2.03,"上楼 · B1",true]],"closer":"cinema","refs":["media","table"],"res":"6144 × 3072"},{"zone":"B2","name":"壁炉区","key":"fire","at":[-0.364,2.824,-4.345],"pan":-160,"tilt":2,"caption":"挑空下的壁炉角，回身是长桌。","ports":[["void",-52.03,-31,"上看挑空",false],["media",-123.06,-7.58,"影音区",true],["table",13.4,-13.46,"看长桌",true],["display",33.6,-7.34,"南端展柜",false]],"refs":["hearthside","sport","wine"],"res":"6144 × 3072"},{"name":"长桌卡座","zone":"B2","key":"table","at":[0.83,3.21,-4.29],"pan":-3,"tilt":-5,"caption":"直边胡桃木桌，配暖灰褐卡座和活动椅。","ports":[["fire",-170.29,-6.48,"去壁炉",true],["display",48.01,-4.83,"展柜区",true],["media",-135.49,-6.84,"影音区",true]],"refs":["table","wine","kettle","photos"],"res":"6144 × 3072"},{"zone":"B2","name":"展柜区","key":"display","at":[2.738,4.885,-4.216],"pan":51,"tilt":-6,"caption":"南端展柜按尺寸占位，向北回看卡座。","ports":[["table",-81.42,-10.54,"长桌卡座",true],["fire",-146.4,-7.34,"去壁炉",false]],"refs":["wine","photos","walnut"],"res":"4096 × 2048"},{"zone":"B2","name":"北库","key":"store","at":[-0.409,-3.874,-4.232],"pan":-144,"tilt":-11,"caption":"储藏架和周转箱按空间预演。","ports":[["cinema",73.87,-22.05,"回影音区",true]],"refs":[],"res":"4096 × 2048"}],bundled=/*EMBED*/null;
+const scenes=[{"name":"主卧","zone":"2F","key":"bedroom","at":[-0.991,2.451,4.169],"pan":156,"tilt":-6,"caption":"西侧床头，南侧深窗台。窗高与竖杆护栏为试样。","ports":[["corner",-89.27,-26.93,"退到柜端",true],["bar",-110.21,-11.78,"水吧",true],["landing",-91.39,-7.02,"过厅",false]],"retreat":"corner","refs":["master","pull","wardrobe","night"],"res":"6144 × 3072"},{"zone":"2F","name":"主卧远景","key":"corner","at":[-0.979,1.506,4.175],"pan":140,"tilt":-6,"caption":"从柜端和床尾之间，斜看西墙床头与南窗。","ports":[["bedroom",90.73,-26.93,"回到床尾",true],["bar",-120.93,-15.21,"水吧",true]],"closer":"bedroom","refs":["wardrobe","master","pull"],"res":"6144 × 3072"},{"name":"水吧","zone":"2F","key":"bar","at":[-1.892,0.205,4.175],"pan":171,"tilt":-5,"caption":"左侧 1.6 米通顶次净衣柜，前方开放水吧，右侧主卫移门。","ports":[["bedroom",64.05,-18.67,"主卧",true],["corner",56.73,-9.79,"主卧远景",true],["ensuite",-146.1,-16.56,"主卫",true],["landing",2.28,-13.17,"出主卧",true],["hall",-1.67,-7.58,"过厅",false]],"refs":["bar","wardrobe"],"res":"6144 × 3072"},{"zone":"2F","name":"主卫","key":"ensuite","at":[-2.68,-1.139,4.225],"pan":-113,"tilt":-10,"caption":"从门内看双盆与浴缸。洁具和墙面为占位。","ports":[["bar",84.29,-21.35,"水吧",true]],"refs":[],"res":"4096 × 2048"},{"name":"共用衣帽间","zone":"2F","key":"closet","at":[0.242,-0.707,4.171],"pan":-90,"tilt":-4,"caption":"两排衣柜等深，靠窗配饰柜做到顶。","ports":[["landing",49.55,-14.84,"二楼梯厅",true],["hall",-91.68,-31,"转身看过厅",false],["north",-91.36,-6.02,"切到北院",false]],"refs":["closet-look","closet-trays","equal","lowcase","closed"],"res":"6144 × 3072"},{"name":"过厅","zone":"2F","key":"hall","at":[0.222,-1.387,4.172],"pan":90,"tilt":-8,"caption":"从衣帽间回望咖啡褐边柜和挂画。","ports":[["closet",88.32,-31,"转回衣帽间",false],["landing",81.15,-7.44,"到梯厅",true],["bar",111.25,-4.86,"主卧入口",false]],"refs":["hallcase"],"res":"4096 × 2048"},{"zone":"2F","name":"二楼梯厅","key":"landing","at":[1.704,0.182,4.22],"pan":174,"tilt":-6,"caption":"主卧和共用衣帽间分别从过厅进入。","ports":[["bar",178.07,-7.87,"主卧入口",true],["bedroom",178.33,-5.87,"主卧",false],["closet",-150.0,-9.66,"共用衣帽间",true],["hall",159.61,-4.22,"过厅边柜",true],["parents",40.36,-10.68,"爸妈房",true],["den",103.26,-17.53,"小客厅",true],["guestbath",-49.83,-9.69,"二楼客卫",true],["dining",8.9,-22.13,"下楼 · 1F",true]],"refs":["hallcase"],"res":"4096 × 2048"},{"zone":"2F","name":"爸妈房","key":"parents","at":[2.658,2.107,4.183],"pan":32,"tilt":-5,"caption":"床头朝东，南侧连接封窗阳台。","ports":[["landing",-91.17,-11.83,"二楼梯厅",true],["sunroom",81.74,-5.22,"去阳台",true]],"refs":["parentsday","parents","parentsrobe","chest"],"res":"4096 × 2048"},{"zone":"2F","name":"爸妈房阳台","key":"sunroom","at":[2.994,4.91,4.115],"pan":38,"tilt":-14,"caption":"保留墙垛与护栏。西侧 1.2 米日杂柜为试排。","ports":[["parents",-84.74,-9.19,"回卧室",true]],"refs":["chest"],"res":"4096 × 2048"},{"zone":"2F","name":"小客厅","key":"den","at":[1.688,1.824,4.158],"pan":122,"tilt":-10,"caption":"两张活动低座，南侧是休息垫。","ports":[["landing",-109.57,-16.0,"二楼梯厅",true],["desk",101.9,-14.56,"窗边回看",true]],"retreat":"desk","refs":["relax","drawer","bedside"],"res":"4096 × 2048"},{"zone":"2F","name":"小客厅书桌","key":"desk","at":[1.307,3.632,4.158],"pan":-115,"tilt":-10,"caption":"从窗侧回看正常桌高的多用台和窄柜。","ports":[["den",-78.1,-14.56,"回门边",true]],"closer":"den","refs":["drawer","relax","bedside"],"res":"4096 × 2048"},{"zone":"2F","name":"二楼客卫","key":"guestbath","at":[2.727,-1.368,4.218],"pan":-104,"tilt":-9,"caption":"卫浴按现有尺寸模型展示，五金待定。","ports":[["landing",96.91,-23.27,"二楼梯厅",true]],"refs":[],"res":"4096 × 2048"},{"zone":"1F","name":"东入户","key":"entry","at":[1.505,-2.218,1.46],"pan":112,"tilt":-5,"caption":"转过厨房侧墙才看到客餐厅。","ports":[["salon",116.24,-17.49,"去客餐厅",true],["dining",101.93,-22.72,"客餐厅",false],["north",-114.28,-8.19,"室外 · 北院",false]],"refs":["sill","hall"],"res":"4096 × 2048"},{"zone":"1F","name":"客餐厅远景","key":"salon","at":[1.456,-0.718,1.502],"pan":138,"tilt":-6,"caption":"从玄关转角看南窗。当前画面为四席，日常已改为五席。","ports":[["entry",-107.53,-25.56,"回玄关",true],["kitchen",-170.85,-9.85,"厨房",true],["powder",-175.04,-7.34,"卫生间",true],["dining",87.91,-22.12,"餐桌旁",true]],"closer":"dining","refs":["hall","seats"],"res":"6144 × 3072"},{"name":"客餐厅","zone":"1F","key":"dining","at":[1.499,0.462,1.455],"pan":165,"tilt":-9,"caption":"圆桌与南窗双椅。当前画面为四席，日常已改为五席。","ports":[["landing",-37.67,7.06,"上楼 · 2F",true],["salon",-92.09,-22.12,"退到厅角",true],["dinner",163.33,-13.41,"看转盘",true],["lounge",118.11,-12.65,"去南窗",true],["elder",27.87,-14.95,"长辈房",true],["entry",-106.53,-11.31,"东入户",false],["passage",3.28,-31,"下楼 · B1",true]],"closer":"dinner","retreat":"salon","refs":["supper","feast","wall"],"res":"6144 × 3072"},{"name":"转盘细节","zone":"1F","key":"dinner","at":[0.386,0.98,1.242],"pan":172,"tilt":-18,"caption":"桌面直径 1.35 米，中间的转盘按 75 厘米试摆。","ports":[["dining",-24.14,-6.61,"退回厅里",true],["lounge",108.06,-7.28,"看南窗",true]],"retreat":"dining","refs":["stone","supper","feast"],"res":"6144 × 3072"},{"name":"南窗","zone":"1F","key":"lounge","at":[0.314,2.312,1.384],"pan":127,"tilt":-9,"caption":"回头能看到餐桌，向南从客厅门去院子。","ports":[["dining",-64.04,-11.04,"回餐区",true],["dinner",-139.28,-18.94,"转盘细节",true],["gardenway",80.95,-9.34,"到院门",true]],"retreat":"gardenway","refs":["seats","wall"],"res":"6144 × 3072"},{"zone":"1F","name":"南院门","key":"gardenway","at":[0.687,3.753,1.436],"pan":90,"tilt":-7,"caption":"从唯一南门望向院内。","ports":[["lounge",-169.77,-21.59,"南窗休息区",true],["south",91.51,-15.09,"进南院",true]],"closer":"lounge","refs":["garden","grill"],"res":"4096 × 2048"},{"zone":"1F","name":"厨房","key":"kitchen","at":[-0.809,-1.717,1.471],"pan":-93,"tilt":-10,"caption":"看向北窗与水槽，两侧工作台按模型预演。","ports":[["salon",89.66,-31,"客餐厅",true]],"refs":[],"res":"4096 × 2048"},{"zone":"1F","name":"一楼卫生间","key":"powder","at":[-2.759,-1.801,1.452],"pan":-126,"tilt":-12,"caption":"西侧台盆与窗下区域，洁具样式待定。","ports":[["salon",85.06,-29.54,"回厅",true]],"refs":[],"res":"4096 × 2048"},{"zone":"1F","name":"长辈房","key":"elder","at":[2.646,2.221,1.411],"pan":24,"tilt":-9,"caption":"东墙床头、烟蓝床品，北墙雾钛衣柜为试排。","ports":[["dining",-85.47,-20.92,"客餐厅",true]],"refs":["guest","guest-plan"],"res":"4096 × 2048"},{"name":"南院","zone":"庭院","key":"south","at":[0.559,7.285,1.49],"pan":40,"tilt":-10,"caption":"C 版横向岛台，台面 2.5 × 1 米，洗衣机朝北。","ports":[["gardenway",-88.03,-8.24,"回室内",true],["deck",83.11,-12.63,"花径回望",true]],"retreat":"deck","refs":["garden-dog","garden-table","garden-paw","garden-sun","worktop","grill","bayplan","garden","southnight","laundry","drying"],"res":"4096 × 2048"},{"zone":"庭院","name":"花径回望","key":"deck","at":[0.816,9.412,1.636],"pan":-95,"tilt":-8,"caption":"沿花径回望户外用餐区和住宅。","ports":[["south",-96.89,-12.63,"回到平台",true]],"closer":"south","refs":["garden-turn","gardenlook","garden","worktop","grill","southnight"],"res":"4096 × 2048"},{"name":"北院","zone":"庭院","key":"north","at":[0.134,-5.257,1.257],"pan":-143,"tilt":-28,"caption":"竹管石钵和小草坪。北院从室外进入。","ports":[["entry",65.72,-8.19,"切回玄关",false],["closet",88.64,-6.02,"看楼上北窗",false]],"refs":["northview","northplan","flowers","northnight","drying"],"res":"4096 × 2048"},{"key":"piano","at":[-2.22,0.3273710000000003,-1.5250000000000001],"pan":-99,"tilt":-9,"name":"琴区","zone":"B1","ports":[["passage",-43,-13,"到门口",true],["void",16,-13,"挑空回廊",true],["threshold",-28,-10,"进北房",false]],"refs":["music"],"tiled":true,"res":"8192 × 4096","caption":"转向右侧吉他，沿回廊走进起居室。","closer":"passage"},{"key":"passage","at":[0.04999999999999982,-0.45262899999999995,-1.415],"pan":-137,"tilt":-10,"name":"琴边回廊","zone":"B1","ports":[["threshold",-90,-11,"进北房",true],["piano",-159,-11,"看钢琴",true],["study",-89,-8,"去书桌",false],["void",91,-15,"沿栏杆走",true],["dining",4,-8,"上楼 · 1F",true],["media",26,-15,"下楼 · B2",true]],"refs":["music","north"],"tiled":true,"res":"8192 × 4096","caption":"左边是钢琴，右边是拟留的北房入口，身后是挑空。","closer":"threshold"},{"key":"threshold","at":[0.009999999999999787,-2.162629,-1.3350000000000002],"pan":-130,"tilt":-13,"name":"北房门口","zone":"B1","ports":[["suite",-147,-16,"走进起居室",true],["readingseat",-105,-6,"看床头台",true],["rest",-121,-9,"沙发坐姿",false],["study",-30,-17,"转向书桌",true],["passage",90,-13,"出房间",true],["piano",84,-9,"琴区",false]],"refs":["north","music"],"tiled":true,"res":"8192 × 4096","caption":"越过柜角后看北墙，回头能看见楼梯。隔断与玻璃仍在试排。","retreat":"passage"},{"key":"suite","at":[-1.705,-2.452629,-1.5850000000000002],"pan":-90,"tilt":-6,"name":"北井起居室","zone":"B1","ports":[["rest",-90,-21,"去沙发坐下",true],["readingseat",-69,6,"阅读灯",true],["threshold",5,-15,"到门边",true],["study",-8,-13,"书桌旁",false]],"refs":["north","reading","south"],"tiled":true,"res":"8192 × 4096","caption":"北井采光下的柜墙和沙发床。点沙发坐下，或靠近阅读灯。","closer":"readingseat"},{"key":"rest","at":[-1.7700000000000002,-4.496629,-1.645],"pan":90,"tilt":-5,"name":"沙发坐姿","zone":"B1","ports":[["suite",-167,-17,"回地毯",true],["readingseat",-44,-11,"看阅读灯",true],["threshold",55,-12,"走到门边",true]],"refs":["south","north"],"tiled":true,"res":"8192 × 4096","caption":"坐在沙发上看南墙收纳，向左是书桌和门口。","retreat":"suite"},{"key":"readingseat","at":[-1.0,-3.832629,-1.495],"pan":-58,"tilt":-25,"name":"阅读灯与石台","zone":"B1","ports":[["suite",118,-14,"退回全景",true],["rest",-146,-18,"落座",true],["threshold",57,-14,"向门口走",true]],"refs":["reading","north"],"tiled":true,"res":"8192 × 4096","caption":"近看双抽床头台和暖棕皮面。灯位及台面厚度待核。","retreat":"suite"},{"key":"study","at":[0.04999999999999982,-1.9026290000000001,-1.3850000000000002],"pan":-40,"tilt":-10,"name":"北井书桌","zone":"B1","ports":[["suite",-135,-13,"回到沙发",false],["threshold",-143,-14,"回看北井",true],["passage",92,-12,"回廊",true]],"refs":["north","south","reading"],"tiled":true,"res":"8192 × 4096","caption":"从门内看书桌和层架，转身回望北井。","retreat":"threshold"},{"zone":"B1","name":"挑空回廊","key":"void","at":[0.052,2.291,-1.379],"pan":-178,"tilt":-49,"caption":"隔着栏杆看向下层壁炉和转椅。","ports":[["laundry",17.7,-15.34,"洗护区",true],["well",77.86,-11.57,"南井休息区",true],["fire",127.97,-31,"切到楼下壁炉",false],["passage",-86.3,-13.57,"回到琴区",true],["piano",-96,-12,"去钢琴",false]],"refs":["cleaning"],"res":"4096 × 2048"},{"zone":"B1","name":"洗护区","key":"laundry","at":[2.774,2.099,-1.395],"pan":8,"tilt":-19,"caption":"方池和齐平顶喷。此处可见的雾玻璃移门仍在调整。","ports":[["void",135.0,-21.81,"挑空回廊",true],["well",69.96,-5.83,"南井休息区",true]],"refs":["bath","bath-door","bath-plan","wet-slide","screen-open","screen-closed","utility","well-window"],"res":"4096 × 2048"},{"zone":"B1","name":"南井休息区","key":"well","at":[2.61,5.732,-1.494],"pan":-17,"tilt":-12,"caption":"从南井看坐榻和脚凳。","ports":[["laundry",-46.18,-2.56,"洗护区",true],["void",-154.25,-9.92,"挑空回廊",true]],"refs":["well-window","bath"],"res":"4096 × 2048"},{"zone":"B2","name":"车库玄关","key":"garage","at":[1.683,-1.912,-4.197],"pan":-167,"tilt":-13,"caption":"洞石屏风和换鞋凳，向左绕行进入影音区。","ports":[["cinema",109.29,-23.73,"绕屏风去影音区",true],["media",122.45,-4.92,"沙发后方",false]],"refs":["entry","coat"],"res":"4096 × 2048"},{"zone":"B2","name":"影音沙发前","key":"cinema","at":[-1.861,-0.972,-4.506],"pan":-94,"tilt":-2,"caption":"坐姿看向电视，右手是闭合的北库入口。","ports":[["garage",-5.99,-1.37,"车库玄关",true],["store",-57.73,-2.03,"北库 · 闭门内",true],["media",81.66,-7.19,"沙发后全景",false]],"retreat":"media","refs":["media"],"res":"4096 × 2048"},{"name":"影音区","zone":"B2","key":"media","at":[-1.309,2.793,-4.23],"pan":-93,"tilt":-6,"caption":"从沙发背后看影音墙，转向左侧能看到炉边。","ports":[["cinema",-98.34,-7.19,"沙发前视角",false],["garage",-57.55,-4.92,"回玄关",false],["fire",-161.5,-28.62,"壁炉区",true],["table",10.43,-5.36,"长桌卡座",true],["passage",-37.41,2.03,"上楼 · B1",true]],"closer":"cinema","refs":["media","table"],"res":"6144 × 3072"},{"zone":"B2","name":"壁炉区","key":"fire","at":[-0.364,2.824,-4.345],"pan":-160,"tilt":2,"caption":"挑空下的壁炉角，回身是长桌。","ports":[["void",-52.03,-31,"上看挑空",false],["media",-123.06,-7.58,"影音区",true],["table",13.4,-13.46,"看长桌",true],["display",33.6,-7.34,"南端展柜",false]],"refs":["hearthside","sport","wine"],"res":"6144 × 3072"},{"name":"长桌卡座","zone":"B2","key":"table","at":[0.83,3.21,-4.29],"pan":-3,"tilt":-5,"caption":"直边胡桃木桌，配暖灰褐卡座和活动椅。","ports":[["fire",-170.29,-6.48,"去壁炉",true],["display",48.01,-4.83,"展柜区",true],["media",-135.49,-6.84,"影音区",true]],"refs":["table","wine","kettle","photos"],"res":"6144 × 3072"},{"zone":"B2","name":"展柜区","key":"display","at":[2.738,4.885,-4.216],"pan":51,"tilt":-6,"caption":"南端展柜按尺寸占位，向北回看卡座。","ports":[["table",-81.42,-10.54,"长桌卡座",true],["fire",-146.4,-7.34,"去壁炉",false]],"refs":["wine","photos","walnut"],"res":"4096 × 2048"},{"zone":"B2","name":"北库","key":"store","at":[-0.409,-3.874,-4.232],"pan":-144,"tilt":-11,"caption":"储藏架和周转箱按空间预演。","ports":[["cinema",73.87,-22.05,"回影音区",true]],"refs":[],"res":"4096 × 2048"}],bundled=/*EMBED*/null;
 const lightBundle=!!bundled&&bundled[0].startsWith('data:image/webp');
-const ROOT='https://lyx0599.github.io/lyhpvilla/unit02-dimensions/gallery/vr/',ver='0b00fd0ef3';
+const ROOT='https://lyx0599.github.io/lyhpvilla/unit02-dimensions/gallery/vr/',ver='3dcaa0c9e5';
 const $=id=>document.getElementById(id), canvas=$('view');let gl=canvas.getContext('webgl',{alpha:false,antialias:false,depth:false,preserveDrawingBuffer:false});
-const url=i=>bundled?bundled[i]:scenes[i].key+'.jpg?v='+ver;
+const shots=["bedroom","corner","bar","ensuite","closet","hall","landing","parents","sunroom","den","desk","guestbath","entry","salon","dining","dinner","lounge","gardenway","kitchen","powder","elder","south","deck","north","piano","passage","threshold","suite","rest","readingseat","study","void","laundry","well","garage","cinema","media","fire","table","display","store","piano-stay","passage-stay","threshold-stay","suite-stay","rest-stay","readingseat-stay","study-stay"],common={"passage-stay":[0,1,10,11,13,14,15,16,17,18,2,22,23,24,25,26,27,3,30,31,4,5,6,7,8,9],"piano-stay":[0,1,10,11,13,14,15,16,17,18,19,2,22,23,24,25,26,27,28,29,3,30,31,4,5,6,7,8,9],"readingseat-stay":[0,1,12,13,14,15,2,3,4,5,6,7,8],"rest-stay":[0,1,10,11,12,13,2,3,4,5,6,7],"study-stay":[0,1,11,12,13,14,15,16,2,20,21,22,23,3,4,5,6,7,8],"suite-stay":[0,1,10,13,14,15,16,2,23,3,4,5,6,7,8,9],"threshold-stay":[0,1,10,11,13,14,15,16,17,2,22,23,3,4,5,6,7,8,9]},files=["2F-主卧","2F-主卧远景","2F-水吧","2F-主卫","2F-共用衣帽间","2F-过厅","2F-二楼梯厅","2F-爸妈房","2F-爸妈房阳台","2F-小客厅","2F-小客厅书桌","2F-二楼客卫","1F-东入户","1F-客餐厅远景","1F-客餐厅","1F-转盘细节","1F-南窗","1F-南院门","1F-厨房","1F-一楼卫生间","1F-长辈房","庭院-南院","庭院-花径回望","庭院-北院","B1-琴区","B1-琴边回廊","B1-北房门口","B1-北井起居室","B1-沙发坐姿","B1-阅读灯与石台","B1-北井书桌","B1-挑空回廊","B1-洗护区","B1-南井休息区","B2-车库玄关","B2-影音沙发前","B2-影音区","B2-壁炉区","B2-长桌卡座","B2-展柜区","B2-北库","B1-琴区-留宿","B1-琴边回廊-留宿","B1-北房门口-留宿","B1-北井起居室-留宿","B1-沙发坐姿-留宿","B1-阅读灯与石台-留宿","B1-北井书桌-留宿"]
+let staying=location.hash.endsWith('-stay')
+const stem=i=>scenes[i].key+(staying&&scenes[i].tiled?'-stay':'')
+const url=i=>bundled?bundled[shots.indexOf(stem(i))]:stem(i)+'.jpg?v='+ver
+let quadBuf,pointAttr,camU
+
 let prog,tex,active=-1,selected=-1,sequence=0,yaw=0,pitch=0,zoom=1,ready=false,queued=false,notifyTimer;
 const pi=Math.PI,rad=pi/180,clamp=(n,a,b)=>Math.min(b,Math.max(a,n)),pad=n=>String(n).padStart(2,'0');
 function msg(v,wait=2300){clearTimeout(notifyTimer);$('notice').textContent=v;$('notice').classList.add('show');if(wait)notifyTimer=setTimeout(()=>$('notice').classList.remove('show'),wait)}
@@ -115,12 +195,75 @@ function setup(){
  part(gl.FRAGMENT_SHADER,'precision highp float; varying vec2 pos; uniform sampler2D img,detailAtlas,tileMap; uniform vec4 cam;void main(){vec3 ray=normalize(vec3(1.,pos.x*tan(cam.z),pos.y*cam.w));float x=ray.x*cos(cam.y)-ray.z*sin(cam.y);float z=ray.x*sin(cam.y)+ray.z*cos(cam.y);vec2 uv=vec2(fract(.5+(atan(ray.y,x)+cam.x)/6.28318530718),.5-asin(clamp(z,-1.,1.))/3.14159265359);vec4 c=texture2D(img,uv);vec4 index=texture2D(tileMap,uv);vec2 a=clamp(fract(min(uv,vec2(.9999999))*vec2(8.,4.)),vec2(.000489),vec2(.999511));vec2 st=(floor(index.rg*255.+.5)+a)*.25;if(index.a>.5)c=texture2D(detailAtlas,st);gl_FragColor=c;}')
  gl.linkProgram(prog);if(!gl.getProgramParameter(prog,gl.LINK_STATUS))throw new Error(gl.getProgramInfoLog(prog));
  gl.useProgram(prog);initParts();const buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
- const a=gl.getAttribLocation(prog,'pt');gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);
+ const a=gl.getAttribLocation(prog,'pt');pointAttr=a;quadBuf=buf;camU=gl.getUniformLocation(prog,'cam');gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);
  tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.REPEAT);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR)
+ quickTex=null;try{fast=quickSetup()}catch(e){fast=null}
 }
-function draw(){if(!ready||queued||!gl)return;queued=true;requestAnimationFrame(()=>{queued=false;const q=Math.min(devicePixelRatio||1,2.7,2900/Math.max(innerWidth,innerHeight));let w=Math.round(innerWidth*q),h=Math.round(innerHeight*q);if(w!==canvas.width||h!==canvas.height){canvas.width=w;canvas.height=h;gl.viewport(0,0,w,h)}
- gl.uniform4f(gl.getUniformLocation(prog,'cam'),yaw,pitch,...lens());gl.drawArrays(gl.TRIANGLES,0,3);positionAnchors();drawParts()})}
-function home(){stopPan();yaw=0;pitch=scenes[active<0?0:active].tilt*rad;zoom=1;draw()}
+const pocket=matchMedia('(pointer:coarse)').matches||navigator.maxTouchPoints>0||innerWidth<760
+let fast=null,quickTex=null,rolling=false,restTimer=0,hiWanted=false,swapTimer=0,loImage=null,hiLock=0
+function quickSetup(){
+ const pass=gl.createProgram()
+ function sh(type,src){
+  const q=gl.createShader(type);gl.shaderSource(q,src);gl.compileShader(q)
+  if(!gl.getShaderParameter(q,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(q))
+  gl.attachShader(pass,q)
+ }
+ sh(gl.VERTEX_SHADER,'attribute vec3 ray;attribute vec2 texcoord;uniform vec4 rot;uniform vec2 f;varying highp vec2 v;void main(){float a=dot(ray.xy,rot.xy);float b=dot(ray.xy,vec2(-rot.y,rot.x));float w=a*rot.z+ray.z*rot.w;gl_Position=vec4(b*f.x,(ray.z*rot.z-a*rot.w)*f.y,0.,w);v=texcoord;}')
+ sh(gl.FRAGMENT_SHADER,'precision highp float;varying highp vec2 v;uniform sampler2D picture;void main(){gl_FragColor=texture2D(picture,v);}')
+ gl.linkProgram(pass);if(!gl.getProgramParameter(pass,gl.LINK_STATUS))throw Error('快速显示不可用')
+ const vs=[],ix=[],U=128,T=64
+ for(let j=0;j<=T;j++)for(let i=0;i<=U;i++){
+  let a=2*pi*(i/U-.5),b=pi*(.5-j/T),u=Math.cos(b)
+  vs.push(Math.cos(a)*u,Math.sin(a)*u,Math.sin(b),i/U,j/T)
+  if(j<T&&i<U){const k=j*(U+1)+i;ix.push(k,k+1,k+U+1,k+U+1,k+1,k+U+2)}
+ }
+ const vb=gl.createBuffer(),ib=gl.createBuffer()
+ gl.bindBuffer(gl.ARRAY_BUFFER,vb);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(vs),gl.STATIC_DRAW)
+ gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,ib);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,new Uint16Array(ix),gl.STATIC_DRAW)
+ return {pass,vb,ib,count:ix.length,rot:gl.getUniformLocation(pass,'rot'),f:gl.getUniformLocation(pass,'f'),pos:gl.getAttribLocation(pass,'ray'),coord:gl.getAttribLocation(pass,'texcoord')}
+}
+function paintFast(ang,vertical){
+ const p=fast
+ gl.useProgram(p.pass)
+ gl.bindBuffer(gl.ARRAY_BUFFER,p.vb);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,p.ib)
+ gl.enableVertexAttribArray(p.pos);gl.enableVertexAttribArray(p.coord)
+ gl.vertexAttribPointer(p.pos,3,gl.FLOAT,false,20,0);gl.vertexAttribPointer(p.coord,2,gl.FLOAT,false,20,12)
+ gl.uniform4f(p.rot,Math.cos(yaw),Math.sin(yaw),Math.cos(pitch),Math.sin(pitch))
+ gl.uniform2f(p.f,1/Math.tan(ang),1/vertical)
+ gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,quickTex||tex)
+ gl.drawElements(gl.TRIANGLES,p.count,gl.UNSIGNED_SHORT,0)
+ gl.disableVertexAttribArray(p.coord);gl.disableVertexAttribArray(p.pos)
+ gl.bindTexture(gl.TEXTURE_2D,tex);gl.useProgram(prog);gl.bindBuffer(gl.ARRAY_BUFFER,quadBuf)
+ gl.enableVertexAttribArray(pointAttr);gl.vertexAttribPointer(pointAttr,2,gl.FLOAT,false,0,0)
+}
+function movement(){
+ if(!rolling){rolling=true;document.body.classList.add('rolling')}
+ clearTimeout(restTimer)
+ restTimer=setTimeout(rested,210)
+}
+function rested(){
+ if(sweep||points.size){restTimer=setTimeout(rested,210);return}
+ rolling=false;document.body.classList.remove('rolling')
+ if(stream)refreshParts()
+ if(hiWanted){hiWanted=false;detailed(true)}
+ draw()
+}
+function draw(){
+ if(!ready||queued||!gl)return
+ queued=true
+ requestAnimationFrame(()=>{
+  queued=false;if(!ready||!gl||gl.isContextLost())return
+  const moving=rolling||!!sweep,quick=!!fast&&(moving||(!stream&&shot!=='full'))
+  const q=Math.min(devicePixelRatio||1,moving?(pocket?1.18:1.5):2.5,(moving?(pocket?1120:1770):pocket?2160:2950)/Math.max(innerWidth,innerHeight))
+  let w=Math.round(innerWidth*q),h=Math.round(innerHeight*q)
+  if(w!==canvas.width||h!==canvas.height){canvas.width=w;canvas.height=h;gl.viewport(0,0,w,h)}
+  const [a,b]=lens()
+  if(quick)paintFast(a,b)
+  else {gl.uniform4f(camU,yaw,pitch,a,b);gl.drawArrays(gl.TRIANGLES,0,3)}
+  if(!moving){positionAnchors();drawParts()}
+ })
+}
+function home(){stopPan();yaw=0;const r=scenes[active<0?0:active]; pitch=(staying&&r.key==='suite'?-19:staying&&r.key==='threshold'?-17:r.tilt)*rad;zoom=1;draw()}
 const buttons=[];
 // Rectilinear lens. Moving to a different camera is a separate, explicit action.
 // Each visible sector uses a 1024 square of the original 8192 x 4096 render.
@@ -159,7 +302,7 @@ function beginTiles(){
   if(gl.getError()!==gl.NO_ERROR){textureCap=0;return false}
   table=new Uint8Array(128);pool=Array.from({length:16},()=>({id:-1,last:0}))
  }
- stream={id:sequence,key:scenes[active].key,pending:new Map(),need:[],errors:new Map()}
+ stream={id:sequence,key:stem(active),pending:new Map(),need:[],errors:new Map()}
  for(const s of pool){s.id=-1;s.last=0}
  canvas.dataset.parts='0';sendMap();refreshParts();return true
 }
@@ -176,6 +319,7 @@ function visibleTiles(){
  return Array.from(rank.keys()).sort((a,b)=>rank.get(a)-rank.get(b)).slice(0,16)
 }
 function refreshParts(){
+ if(rolling||sweep)return
  if(!stream||stream.id!==sequence||selected!==active)return
  lastSample=performance.now();const state=stream
  state.need=visibleTiles()
@@ -188,6 +332,7 @@ function drawParts(){
  else{clearTimeout(pollTiles);pollTiles=setTimeout(refreshParts,128)}
 }
 function pumpParts(){
+ if(rolling||sweep)return
  const s=stream;if(!s||s.id!==sequence)return
  const missing=s.need.filter(id=>!table[4*id+3])
  if(!missing.length){
@@ -201,7 +346,7 @@ function pumpParts(){
   im.onload=()=>{
    if(s!==stream||s.id!==sequence)return
    s.pending.delete(id)
-   if(s.need.includes(id)){
+   if(!rolling&&!sweep&&s.need.includes(id)){
     const slot=pool.reduce((index,k,j)=>s.need.includes(k.id)?index:index<0||k.last<pool[index].last?j:index,-1)
     if(slot<0){refreshParts();return}
     const cell=pool[slot],col=slot%4,row=slot>>2
@@ -217,19 +362,19 @@ function pumpParts(){
    pumpParts()
   }
   im.onerror=()=>{if(s!==stream||s.id!==sequence)return;s.pending.delete(id);s.errors.set(id,(s.errors.get(id)||0)+1);pumpParts()}
-  im.src=s.key+'-t'+id+'.webp?v='+ver
+  im.src=(common[s.key]?.includes(id)?s.key.slice(0,-5):s.key)+'-t'+id+'.webp?v='+ver
  }
  if(missing.length&&!s.pending.size){hdState('重试高清')}
 }
 let sweep=0
 function stopPan(){
- if(sweep)cancelAnimationFrame(sweep)
+ if(sweep){cancelAnimationFrame(sweep);movement()}
  sweep=0;$('spin').textContent='环顾一圈';$('spin').setAttribute('aria-pressed','false')
 }
 function autoPan(){
  if(sweep){stopPan();return}
  if(!ready)return
- const base=yaw;let then=performance.now(),t=0
+ movement();const base=yaw;let then=performance.now(),t=0
  $('spin').textContent='停止环顾';$('spin').setAttribute('aria-pressed','true')
  const tick=now=>{
    t=Math.min(1,t+Math.min(80,now-then)/35700);then=now
@@ -254,11 +399,12 @@ function lens(){
 const titles={"banquette": "B2　卡座与五把活动椅", "hearth": "B2　壁炉上方的挑空", "atrium": "B1　越过栏杆回望炉边", "musicview": "B1　琴边的乐谱柜", "wellview": "B1　北井下的沙发床", "arrival": "1F　圆桌与南窗双椅", "salon": "1F　齐平转盘上的四人餐", "court": "南院　沿花径望向木屋", "masterview": "2F　西墙床头与南飘窗", "wardrobeback": "2F　次净衣柜的圆角和隐藏挂钩", "waterbar": "2F　左侧为次净衣柜，正前方为水吧", "hallview": "2F　过厅边柜与挂画", "closetview": "2F　过厅与共用衣帽间的北窗", "gardenview": "北院　竹管、石钵与绣球", "foyer": "B2　车库入户换鞋处", "stone": "1F　石纹与薄桌沿", "colour-daily": "四层与两院 · 日常四席 · 分色", "one-colour-daily": "一楼与庭院 · 日常四席 · 分色", "supper": "日常四席　·　桌径 1.35 米", "feast": "节日十一席　·　桌径 1.80 米", "hall": "从餐桌回看雾玻移门与东入户", "sill": "北窗与连续的石纹地面", "seats": "南窗双椅与小圆几", "wall": "浅色石纹电视墙", "garden": "南院 C　·　岛台与晾晒架净距", "laundry": "南院　·　花带和可食植物试排，岛台以 C 版为准", "grill": "朝北开柜　·　洗衣机与抽屉意向", "drying": "四季种植轮换建议", "northview": "北院　·　双设备、绣球和石钵", "northplan": "北院　双机占道试排", "southnight": "南院　·　C 复古玻璃餐灯，仅看试灯效果", "northnight": "北院　窗下石钵试灯意向", "parentsday": "日间配色试样，床头软装待选", "relax": "小客厅 A　·　双座、多用台及窄柜", "parents": "爸妈房　·　床头阅读灯试样", "parentsrobe": "北墙整高衣柜试排", "chest": "阳台日杂柜　·　1.2 米五抽加移门试排", "bedside": "小客厅　·　南窗双折垫", "drawer": "小客厅　·　墙边独立台与窄柜试尺", "master": "主卧 B　·　日景材质试样，门型以现场为准", "night": "睡前光感参考，床头样式待选", "wardrobe": "主卧 B　·　柜背与床尾关系", "bar": "主卧 B　·　开放水吧与柜门方向", "pull": "主卧 B　·　已选深咖皮革与低光古铜，仅床头柜", "opened": "敞开时的通道与北窗", "closed": "拉上更衣帘", "closetplan": "两排柜体及窗边配饰柜试排", "equal": "两排衣柜与窗边通顶配饰柜", "baskets": "两排挂衣区与八只拉篮试排", "leather": "深钛细边皮拉篮", "lowcase": "北窗低柜　·　左宽抽与右整格", "hallcase": "过厅　·　咖啡褐皮面、浅石台面与挂画", "north": "北井起居室与沙发床", "reading": "阅读灯与薄石台", "music": "琴区　·　吉他位和画灯", "south": "南墙　·　细麻纹与干邑色拉手", "storage": "换季衣被柜内的金属架试排", "bath": "洗护区　·　方池、L 形坐台与嵌平顶喷", "bath-door": "浅石壁龛　·　同墙材质", "bath-plan": "顶喷　·　居中齐平，面板规格待核", "utility": "洗护干区　·　自动上下水基站试排", "cleaning": "回廊收纳　·　宠物用品与清洁工具", "entry": "洞石屏风与换鞋凳", "coat": "左长右短的挂衣区", "media": "弧形洞石与烟草褐影音墙", "table": "暖灰褐卡座与胡桃木长桌", "sport": "运动一侧　·　开放收纳", "walnut": "长桌一侧　·　胡桃木背板", "photos": "南墙　·　无框照片墙意向", "wet-slide": "三联移门正视　·　打开后三扇收齐，轨道待核", "closet-look": "等深双排　·　灰褐面板与烟玻试样", "closet-trays": "深咖皮篮近景　·　烟玻后四只，实门后另四只试排", "garden-dog": "南门向花园　·　拉布拉多与午后光线意向", "garden-table": "从餐桌看花园　·　生活意向", "garden-turn": "花径回望　·　傍晚灯光意向，建筑立面按主模", "garden-paw": "木屋与脚踩饮水器　·　使用意向", "garden-sun": "晴天晾晒　·　架位试摆", "guest-plan": "长辈房　·　薄床架与储物位置试排", "gardenlook": "南院　·　外观 B 全院配色意向", "worktop": "岛台　·　外观 B 柚木色与浅米洞石纹", "bayplan": "C 版岛台　·　朝北柜体分区", "hearthside": "壁炉区　·　浅石长几与双圆几，浅抽位置待核", "screen-open": "三联动雾面门　·　右侧叠收，仅看门型", "screen-closed": "三联动雾面门　·　闭合，仅看门型", "well-window": "南井透明窗　·　开启方式待核", "wine": "B 柱　·　胡桃木与浅烟玻封闭展酒", "kettle": "梯边水吧　·　五层酒架、冰箱和水壶", "guest": "长辈房　·　床头朝东、雾钛双材质衣柜，柜深待核", "flowers": "北院　·　花带与草坪试种位置"};const cameras=new Map(scenes.map((s,i)=>[s.key,i]));
 let qualityTimer,slowTimer,hiPending=false,shot='',photo=null,stack=[],anchors=[],lastTap=0;
 const jump=(name)=>load(cameras.get(name));
-const hdState=(str)=>{$('hd').textContent=str;$('hd').setAttribute('aria-label','画质 · '+str)};
+const hdState=(str)=>{if(str===$('hd').textContent)return;$('hd').textContent=str;$('hd').setAttribute('aria-label','画质 · '+str)};
 function setNav(i){
  const s=scenes[i];
  $('near').replaceChildren();$('markers').replaceChildren();anchors=[];
- for(const [id,az,el,name,visible] of s.ports){
+ for(const [id,az,el,txt,visible] of s.ports){
+  const name=staying&&s.tiled?({rest:'到床头',readingseat:'看床头台'})[id]||txt:txt;
   const chip=document.createElement('button');
   chip.type='button';chip.className='chip matte';chip.dataset.key=id;chip.onclick=()=>jump(id);
   chip.textContent=name;$('near').append(chip);
@@ -271,7 +417,7 @@ function setNav(i){
  $('near').scrollLeft=0;$('back').classList.toggle('hidden',stack.length===0);
  const target=s.retreat||s.closer;
  $('move').classList.toggle('hidden',!target);
- if(target){$('move').textContent=({suite:'近看灯具',piano:'移到门边',rest:'起身',threshold:'退回琴边',study:'退回门口',passage:'走进北房',readingseat:'退回全景'})[s.key]||((s.retreat?'后退 · ':'靠近 · ')+scenes[cameras.get(target)].name);$('move').onclick=()=>jump(target)}
+ if(target){$('move').textContent=({suite:'近看灯具',piano:'移到门边',rest:staying?'回床尾':'起身',threshold:'退回琴边',study:'退回门口',passage:'走进北房',readingseat:'退回全景'})[s.key]||((s.retreat?'后退 · ':'靠近 · ')+scenes[cameras.get(target)].name);$('move').onclick=()=>jump(target)}
  $('intent').classList.toggle('hidden',!s.refs.length||!!lightBundle);
  $('hint').textContent='拖动环顾　·　点标记换位置　·　轻点画面隐藏标记';
 }
@@ -282,7 +428,7 @@ function positionAnchors(){
   const f=Math.cos(a-yaw)*Math.cos(b),u=Math.sin(b),d=f*Math.cos(pitch)+u*Math.sin(pitch);
   const x=w*(1+Math.sin(a-yaw)*Math.cos(b)/(d*t))/2,y=h*(1-(u*Math.cos(pitch)-f*Math.sin(pitch))/(d*v))/2;
   const compact=h<510, collision=painted.some(c=>Math.abs(c[0]-x)<112&&Math.abs(c[1]-y)<56);
-  const clearOfTools=x<w-(w<=620?102:144)||Math.abs(y-h*(h<=540 ? .53 : .49))>130; const show=clearOfTools&&d>.05&&x>51&&x<w-57&&y>(compact?81:128)&&y<h-(compact?89:201)&&!collision;
+  const clearOfTools=x<w-(w<=620?102:144)||Math.abs(y-h*(h<=540 ? .53 : .49))>130; const show=clearOfTools&&d>.05&&x>51&&x<w-57&&y>(compact?99:scenes[active].tiled?184:128)&&y<h-(compact?89:201)&&!collision;
   el.hidden=!show;
   if(show){el.style.left=x+'px';el.style.top=y+'px';painted.push([x,y])}
  }
@@ -305,12 +451,16 @@ function bindImage(src,isPreview){
   gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,src);
   if(pow2)gl.generateMipmap(gl.TEXTURE_2D);
   if(gl.getError()!==gl.NO_ERROR)throw Error('texture');
-  tex=candidate;gl.deleteTexture(previous);return src.width;
+  tex=candidate;
+ if(isPreview){if(quickTex&&quickTex!==previous)gl.deleteTexture(quickTex);quickTex=candidate;gl.deleteTexture(previous)}
+ else if(quickTex!==previous)gl.deleteTexture(previous)
+ return src.width;
  }catch{
   gl.deleteTexture(candidate);gl.bindTexture(gl.TEXTURE_2D,previous);return false
  }
 }
 function detailed(requested=false){
+ if(rolling||sweep){if(requested||!pocket)hiWanted=true;return}
  if(active<0||active!==selected||hiPending||shot==='full'||lightBundle)return;
  clearTimeout(qualityTimer);
  if(stream){stream.errors.clear();refreshParts();if(missingNow()===0&&requested)msg('当前方向已加载 8K 全景细节',1350);return}
@@ -326,10 +476,11 @@ function detailed(requested=false){
  im.onerror=()=>{if(sequence===key){hiPending=false;hdState('重试高清');if(requested)msg('网络较慢，已保留预览。')}};
  im.src=url(active);
 }
-function load(i,initial=false,returning=false){
+function load(i,initial=false,returning=false,keep=false){
+ hiWanted=false;clearTimeout(qualityTimer);clearTimeout(restTimer);rolling=false;document.body.classList.remove('rolling');
  if(!Number.isInteger(i))return;stopPan();dropTiles();
  i=(i+scenes.length)%scenes.length;
- const key=++sequence,s=scenes[i];if(!s.tiled&&table&&gl&&!gl.isContextLost()){gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,atlas);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,1,1,0,gl.RGBA,gl.UNSIGNED_BYTE,new Uint8Array(4));gl.activeTexture(gl.TEXTURE0);table=null;pool=[]}
+ const key=++sequence,s=scenes[i];if((!s.tiled||pocket)&&table&&gl&&!gl.isContextLost()){gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,atlas);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,1,1,0,gl.RGBA,gl.UNSIGNED_BYTE,new Uint8Array(4));gl.activeTexture(gl.TEXTURE0);table=null;pool=[]}
  const start=performance.now();
  clearTimeout(qualityTimer);clearTimeout(slowTimer);selected=i;hiPending=false;
  if(photo){photo.onload=photo.onerror=null;photo.removeAttribute('src')}
@@ -351,16 +502,19 @@ function load(i,initial=false,returning=false){
   clearTimeout(slowTimer);shot=full?'full':'small';canvas.dataset.quality=String(width);
   if(!shown){
    if(!returning&&!initial&&active>=0&&active!==i){stack.push(active);if(stack.length>80)stack.shift()}
-   shown=true;ready=true;active=i;canvas.dataset.scene=s.key;setNav(i);home();
-   $('error').classList.add('hidden');$('title').textContent=s.name;$('caption').textContent=s.caption;
-   $('pos').textContent=s.zone+'　／　360°';$('number').textContent=pad(i+1)+' / '+scenes.length;
-   $('filedesc').textContent=s.name+'　·　'+s.res+' JPG';
+   shown=true;ready=true;active=i;canvas.dataset.scene=s.key;canvas.dataset.mode=staying&&s.tiled?'stay':'day';setNav(i);
+   $('bedSwitch').classList.toggle('hidden',!s.tiled)
+   $('dayBtn').setAttribute('aria-pressed',String(!staying));$('stayBtn').setAttribute('aria-pressed',String(staying))
+   if(keep)draw();else home();
+   $('error').classList.add('hidden');$('title').textContent=s.name;$('caption').textContent=(staying&&s.tiled&&({suite:'床面约 1.59 × 1.99 米。点「看净距」试开南柜。',threshold:'床尾距南柜约 99 厘米，开柜约 57 厘米。',rest:'在床头回看南墙，左边通往书桌和门口。',readingseat:'两侧床头台各伸出 38 厘米，伸手距离待实物核对。',study:'从书桌看回展开的沙发床。'})[s.key])||s.caption;
+   $('pos').textContent=s.zone+'　／　'+(staying&&s.tiled?'留宿试排':'360°');$('number').textContent=pad(i+1)+' / '+scenes.length;
+   $('filedesc').textContent=s.name+(staying&&s.tiled?' · 留宿':'')+'　·　'+s.res+' JPG';
    buttons.forEach((b,k)=>b.setAttribute('aria-pressed',String(k===i)));
-   if(!bundled)try{history.replaceState(null,'','#'+s.key)}catch{}
+   if(!bundled)try{history.replaceState(null,'','#'+stem(i))}catch{}
    $('notice').classList.remove('show');if(initial)canvas.dataset.first=String(Math.round(performance.now()-start));
   }else draw();
-  hdState(lightBundle?'离线':full?(width>=8192?'8K':width>=6144?'6K':width>=4096?'4K':'高清'):'看高清');
-  if(!tiny&&!full&&!lightBundle&&!(navigator.connection&&navigator.connection.saveData))qualityTimer=setTimeout(()=>detailed(),s.tiled?110:950);
+  hdState(lightBundle?'离线':full?(width>=8192?'8K':width>=6144?'6K':width>=4096?'4K':'高清'):'看原画');
+  if(!tiny&&!full&&!lightBundle&&!(navigator.connection&&navigator.connection.saveData))qualityTimer=setTimeout(()=>{if(!pocket&&navigator.onLine)detailed()},s.tiled?370:950);
   return true;
  }
  if(!gl)return fail();
@@ -379,14 +533,14 @@ function load(i,initial=false,returning=false){
    if(key!==sequence)return;
    if(!full&&!tried&&!bundled){tried=true;get(true)}else fail()
   };
-  im.src=full?url(i):lightBundle?bundled[i]:s.key+'-s.webp?v='+ver;
+  im.src=full?url(i):lightBundle?bundled[shots.indexOf(stem(i))]:stem(i)+'-s.webp?v='+ver;
  }
  get(!!bundled&&!lightBundle)
 }
 function missingNow(){return stream?.need.filter(t=>!table[4*t+3]).length??0}
 function toggleQuiet(){document.body.classList.toggle('quiet')}
 $('back').onclick=()=>{if(stack.length)load(stack.pop(),false,true)};
-$('hd').onclick=()=>{if(lightBundle){msg('当前为便携版，联网查看高清图');return}if(shot==='full')msg('已载入高清全景');else detailed(true)};
+$('hd').onclick=()=>{if(lightBundle){msg('当前为便携版，联网查看原画图');return}if(!navigator.onLine){msg('离线时可转动和换房，联网后可看原画。');return}if(shot==='full')msg('已载入高清全景');else detailed(true)};
 $('intent').onclick=()=>{
  if(active<0)return;
  const s=scenes[active];$('photos').replaceChildren();
@@ -398,12 +552,12 @@ $('intent').onclick=()=>{
  $('design').showModal();$('design').scrollTop=0
 };
 const points=new Map();function span(){let a=[...points.values()];return a.length===2?Math.hypot(a[0][0]-a[1][0],a[0][1]-a[1][1]):1}
-function scale(k){
+function scale(k){movement();
  const r=innerWidth/innerHeight,lo=scenes[active]?.tiled ? .82 : Math.tan((41+6.5*clamp((r-.5)/1.28,0,1))*rad)/Math.tan((49+6*clamp((r-.5)/1.28,0,1))*rad);
- zoom=clamp(zoom*k,lo,3.4);draw();if(k>1)detailed();
+ zoom=clamp(zoom*k,lo,3.4);draw();if(k>1&&zoom>1.19&&navigator.onLine)hiWanted=true;
  if(zoom<=lo+.0001&&active>=0)msg(scenes[active].retreat?'点「'+$('move').textContent+'」换到更远的机位':scenes[active].key==='suite'?'点「到门边」换个角度看全貌':'已到这一机位的最宽视角',1150)
 }
-function turn(a,b){yaw=(yaw+a+2*pi)%(2*pi);pitch=clamp(pitch+b,-pi*.4999,pi*.4999);draw()}
+function turn(a,b){movement();yaw=(yaw+a+2*pi)%(2*pi);pitch=clamp(pitch+b,-pi*.4999,pi*.4999);draw()}
 let tapOrigin;
 canvas.onpointerdown=e=>{tapOrigin=points.size?null:[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId);points.set(e.pointerId,[e.clientX,e.clientY]);$('notice').classList.remove('show')};
 canvas.onpointermove=e=>{const p=points.get(e.pointerId);if(!p)return;if(tapOrigin&&Math.hypot(tapOrigin[0]-e.clientX,tapOrigin[1]-e.clientY)>9)tapOrigin=null;let l=span();points.set(e.pointerId,[e.clientX,e.clientY]);if(points.size===2&&l>1)scale(span()/l);else if(points.size===1){let k=2*lens()[0]/innerWidth;turn((p[0]-e.clientX)*k,(e.clientY-p[1])*k)}};
@@ -421,18 +575,19 @@ for(const z of ['2F','1F','庭院','B1','B2']){
 }
 $('menuOpen').onclick=()=>$('rooms').showModal();$('saveOpen').onclick=()=>$('save').showModal();
 document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d&&e.clientY<d.getBoundingClientRect().top)d.close()}))
-if(lightBundle){for(const id of ['current','all','viewer'])$(id).classList.add('hidden');$('tourLink').href=ROOT;$('tourLink').textContent='联网看高清和完整下载 ↗';$('status').textContent='便携版内置全屋预览，浏览高清图请复制链接联网打开。'}
+if(lightBundle){for(const id of ['current','all','viewer'])$(id).classList.add('hidden');$('tourLink').href=ROOT;$('tourLink').textContent='联网看原画和完整下载 ↗';$('status').textContent='便携版内置全屋预览，浏览高清图请复制链接联网打开。'}
 if(bundled){$('viewer').classList.add('hidden');$('video').href=ROOT+'../house.mp4?v=1218film';$('tourLink').href=(lightBundle?ROOT:ROOT+'../')}
 function download(f,n){const a=document.createElement('a');a.href=typeof f==='string'?f:URL.createObjectURL(f);a.download=n;document.body.append(a);a.click();a.remove();if(typeof f!=='string')setTimeout(()=>URL.revokeObjectURL(a.href),90000)}
-const fname=i=>pad(i+1)+'-'+scenes[i].zone+'-'+scenes[i].name+'.jpg';
+const bundleName=i=>pad(i+1)+'-'+files[i]+'.jpg'
+const fname=i=>bundleName(shots.indexOf(stem(i)));
 $('current').onclick=()=>{const i=Math.max(0,active);report('正在准备照片…');fetch(url(i)).then(r=>{if(!r.ok)throw Error('image');return r.blob()}).then(blob=>{download(blob,fname(i));report('已请求保存 '+fname(i)+'。');const a=document.createElement('a');a.href=url(i);a.target='_blank';a.textContent='也可以打开原图后长按保存';a.style.textDecoration='underline';$('status').append(a)}).catch(()=>report('下载未完成，请检查网络后重试。'))};
-$('copy').onclick=async()=>{const link=ROOT+'?v='+ver+'#'+scenes[Math.max(0,active)].key;try{await navigator.clipboard.writeText(link);$('status').textContent='已复制当前房间的链接'}catch{$('status').textContent=link}};
+$('copy').onclick=async()=>{const link=ROOT+'?v='+ver+'#'+stem(Math.max(0,active));try{await navigator.clipboard.writeText(link);$('status').textContent='已复制当前房间的链接'}catch{$('status').textContent=link}};
 const encoder=new TextEncoder(),crc=Uint32Array.from({length:256},(_,v)=>{for(let i=0;i<8;i++)v=(v&1)?0xedb88320^(v>>>1):v>>>1;return v>>>0});
 function zip(data){
  let local=[],directory=[],offset=0,len=0;
  function hdr(n,fields){const b=new Uint8Array(n),v=new DataView(b.buffer);for(const [o,k,size] of fields)size===4?v.setUint32(o,k,true):v.setUint16(o,k,true);return b}
  const date=new Date(),time=date.getHours()*2048+date.getMinutes()*32+(date.getSeconds()>>1),day=(date.getFullYear()-1980)*512+(date.getMonth()+1)*32+date.getDate()
- data.forEach((bytes,i)=>{const name=encoder.encode(fname(i));let check=0xffffffff;for(let k=0;k<bytes.length;k++)check=(check>>>8)^crc[(check^bytes[k])&255];check=(~check)>>>0;
+ data.forEach((bytes,i)=>{const name=encoder.encode(bundleName(i));let check=0xffffffff;for(let k=0;k<bytes.length;k++)check=(check>>>8)^crc[(check^bytes[k])&255];check=(~check)>>>0;
  const size=bytes.length,meta=[[4,20],[6,2048],[10,time],[12,day],[14,check,4],[18,size,4],[22,size,4],[26,name.length]];
  const a=hdr(30,[[0,0x04034b50,4],...meta]),b=hdr(46,[[0,0x02014b50,4],[4,20],...meta.map(([o,k,c])=>[o+2,k,c]),[42,offset,4]]);
  local.push(a,name,bytes);directory.push(b,name);offset+=30+name.length+size;len+=46+name.length
@@ -442,10 +597,10 @@ function zip(data){
 const report=v=>$('status').textContent=v;
 async function collect(offline){
  $('viewer').disabled=$('all').disabled=true;
- try{let files=[];
+ try{let files=[];const total=shots.length+(offline?Object.keys(zones).length:0);
  let cursor=0,done=0,stopped=false;
  async function read(i){
-  const path=offline?scenes[i].key+'-s.webp?v='+ver:url(i);
+  const path=(i>=shots.length?fileMap(Object.keys(zones)[i-shots.length]):shots[i]+(offline?'-s.webp':'.jpg'))+'?v='+ver;
   for(let n=0;n<3;n++){
    const ct=new AbortController(),timer=setTimeout(()=>ct.abort(),75000);
    try{
@@ -457,12 +612,12 @@ async function collect(offline){
   }
  }
  async function worker(){
-  while(cursor<scenes.length&&!stopped){
+  while(cursor<total&&!stopped){
    const i=cursor++;files[i]=await read(i);
-   if(!stopped)report('正在准备 '+(++done)+' / '+scenes.length)
+   if(!stopped)report('正在准备 '+(++done)+' / '+total)
   }
  }
- report('正在准备 0 / '+scenes.length);await Promise.all([worker(),worker(),worker()]);
+ report('正在准备 0 / '+total);await Promise.all([worker(),worker(),worker()]);
  let out;
  if(offline){let r=await fetch('./index.html?v='+ver);if(!r.ok)throw Error('offline');const base=await r.text();out=new Blob([base.replace('/*EM'+'BED*/null',()=>JSON.stringify(files))],{type:'text/html;charset=utf-8'})}else out=zip(files)
  const name='林屿湖畔-四层两院'+(offline?'-离线漫游.html':'-全景照片.zip');
@@ -470,5 +625,149 @@ async function collect(offline){
  }catch{report('下载未完成，请检查网络后重试。')}finally{$('all').disabled=$('viewer').disabled=false}
 }
 $('all').onclick=()=>collect(false);$('viewer').onclick=()=>collect(true);
-try{setup()}catch(e){gl=null}load(Math.max(0,scenes.findIndex(s=>s.key===location.hash.slice(1))),true)
+const zones={"1F":[0,-3.95,-4.48,5.19,5.17,2.34],"2F":[2.8,-3.95,-4.3,5.19,6.6,2.34],"B1":[-2.8,-3.91,-5.44,5.1,6.5,2.32],"B2":[-5.6,-3.91,-5.44,5.1,6.5,2.32],"south":[0,-3.84,4.72,5.05,11.94,2.58],"north":[0,-3.84,-7.304,2.046,-4.06,2.58],"stay":[-2.8,-3.91,-5.44,5.1,6.5,2.32]}
+const levelNames={'2F':'二楼','1F':'一楼',B1:'地下一层',B2:'地下二层',north:'北院',south:'南院'}
+const planKeys=['2F','1F','B1','B2','south','north']
+const zoneOf=s=>s.zone==='庭院'?(s.key==='north'?'north':'south'):s.zone
+const pins={
+ '2F':[['bedroom',16,64,'主卧'],['bar',19,40,'水吧'],['ensuite',14,14,'主卫'],['closet',45,21,'衣帽间'],['landing',73,41,'梯厅'],['parents',83,67,'爸妈房'],['den',52,70,'小客厅'],['guestbath',69,19,'客卫'],['sunroom',83,91,'阳台']],
+ '1F':[['entry',56,20,'玄关'],['kitchen',34,18,'厨房'],['powder',12,15,'卫浴'],['dining',30,51,'餐厅'],['lounge',30,79,'南窗'],['gardenway',55,90,'院门'],['elder',83,75,'长辈房']],
+ B1:[['suite',22,18,'北井起居室'],['study',56,23,'书桌'],['piano',16,42,'琴区'],['passage',48,41,'回廊'],['void',28,69,'挑空'],['laundry',81,66,'洗护'],['well',81,87,'南井']],
+ B2:[['garage',58,24,'玄关'],['store',25,10,'北库'],['cinema',22,34,'影音'],['fire',19,71,'炉边'],['table',78,72,'卡座'],['display',76,91,'展柜']],
+ north:[['north',42,59,'北院']],south:[['south',42,24,'户外餐桌'],['deck',54,67,'花径']]
+}
+const fileMap=k=>'floor-'+k.toLowerCase()+'.webp'
+function mapURL(z){
+ const k=z==='B1'&&staying?'stay':z
+ return lightBundle?bundled[shots.length+Object.keys(zones).indexOf(k)]:fileMap(k)+'?v='+ver
+}
+function locator(zone){
+ const s=scenes[active];if(!s||zoneOf(s)!==zone)return ''
+ const [,x,y,r,b]=zones[zone],a=s.pan+yaw/rad
+ return '<span class="compass" role="img" aria-label="当前位置和朝向" style="left:'+100*(s.at[0]-x)/(r-x)+'%;top:'+100*(s.at[1]-y)/(b-y)+'%;--a:'+a+'deg"></span>'
+}
+const mapArea=$('mapScroll')
+function mapStart(title,back){
+ $('mapTitle').textContent=title;$('allFloors').classList.toggle('hidden',!back);mapArea.replaceChildren();mapArea.scrollTop=0
+ if(!$('house').open)$('house').showModal()
+}
+function overview(){
+ stopPan();mapStart('四层两院',false)
+ const at=zoneOf(scenes[active]||scenes[0])
+ let cards='<div class="mapIntro"><span>点楼层看房间，绿色标记是你的位置和朝向</span></div><div class="mapGrid">'
+ for(const k of planKeys){
+  const [,l,t,r,b]=zones[k],ratio=(r-l)/(b-t)
+  const count=scenes.filter(x=>zoneOf(x)===k).length
+  cards+='<button class="floorCard '+(at===k?'here':'')+'" data-level="'+k+'"><b>'+(k.length===2?k+' · ':'')+levelNames[k]+'<small>'+(at===k?'● 当前':count+' 处 ›')+'</small></b><div class="floorThumb"><div style="aspect-ratio:'+ratio+';max-width:100%;max-height:100%;height:100%"><img src="'+mapURL(k)+'" alt="'+levelNames[k]+'俯视布局">'+locator(k)+'</div></div></button>'
+ }
+ mapArea.innerHTML=cards+'</div><div class="mapNote">图按全景场景俯切，统一上北下南，各层单独缩放。主卧入口、北井隔断和庭院仍含试排。北院由室外进入。</div>'
+ mapArea.querySelectorAll('[data-level]').forEach(b=>b.onclick=()=>detailMap(b.dataset.level))
+ fitMaps()
+}
+function fitMaps(){
+ if(!$('house').open)return
+ for(const el of mapArea.querySelectorAll('.floorThumb>div')){
+  const area=el.parentElement
+  const w=Math.min(area.clientWidth,area.clientHeight*parseFloat(el.style.aspectRatio))
+  el.style.width=w+'px';el.style.height=w/parseFloat(el.style.aspectRatio)+'px'
+ }
+}
+addEventListener('resize',fitMaps)
+function detailMap(k){
+ mapStart(levelNames[k],true)
+ const [,l,t,r,b]=zones[k],ratio=(r-l)/(b-t)
+ const rows=scenes.filter(x=>zoneOf(x)===k)
+ let controls='<div class="mapIntro"><span>点房间名或下方站位进入全景</span>'+(k==='B1'?'<button id="gapView">展开床与过道 ↗</button>':'')+'</div><div class="planBody"><div class="mapFrame"><div class="mapPlan" style="aspect-ratio:'+ratio+';--max:'+ratio*64+'dvh;--narrow:'+ratio*47+'dvh"><img alt="'+levelNames[k]+'平面" src="'+mapURL(k)+'">'+locator(k)
+ let locX=0,locY=0
+ if(zoneOf(scenes[active])===k){locX=100*(scenes[active].at[0]-l)/(r-l);locY=100*(scenes[active].at[1]-t)/(b-t)}
+ for(const [id,x,y,label] of pins[k]){
+  const shift=Math.abs(x-locX)<13&&Math.abs(y-locY)<8?(y>83?-8:8):0
+  controls+='<button class="mapPin '+(id===scenes[active].key?'active':'')+'" data-go="'+id+'" style="left:'+x+'%;top:'+(y+shift)+'%">'+label+'</button>'
+ }
+ controls+='</div></div><div class="mapRooms"><div class="meta">'+rows.length+' 个站位　/　'+(zoneOf(scenes[active])===k?'当前 · '+scenes[active].name:'跨区域直达')+'</div>'
+ for(const r of rows){controls+='<button data-go="'+r.key+'" class="'+(scenes[active].key===r.key?'on':'')+'">'+r.name+'<span>↗</span></button>'}
+ const notes={'1F':'图中四席为现有场景，最新日常方案五席。','2F':'主卧入口、衣帽间按设计平面预演。',B1:'左下是挑空。北井起居室支持日常、留宿两种摆法。',B2:'北库隐形移门构造待复核。',north:'北窗没有通门，实际从室外进入。',south:'两口井的外框和设备位置仍待核。'}
+ mapArea.innerHTML=controls+'<p>'+notes[k]+'</p></div></div>'
+ mapArea.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{$('house').close();if(b.dataset.go!==scenes[active].key)jump(b.dataset.go)})
+ if($('gapView'))$('gapView').onclick=()=>measure(false)
+}
+function measure(open=false){
+ stopPan();mapStart('北井 · 床尾净距',true)
+ const m=.078,x=21,y=16,Y=d=>y+d*m,X=d=>x+d*m
+ const bx=X(1230),by=Y(180),sy=Y(2170),ey=Y(open?2740:3160)
+ const rect=(a,b,w,h,fill,rx=1)=>'<rect x="'+X(a)+'" y="'+Y(b)+'" width="'+w*m+'" height="'+h*m+'" rx="'+rx+'" fill="'+fill+'"/>'
+ let content='<div class="bedPlan"><svg viewBox="0 0 360 329" aria-label="留宿床面和南柜等比例俯视图"><defs><marker id="arr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#813e24"/></marker></defs>'
+ content+=rect(0,0,4070,3800,'#fffdf8')+rect(40,30,910,550,'#b6a58e')+rect(3120,30,910,550,'#b6a58e')+rect(975,52,2120,1040,'#9c5c3b',3)+rect(522,580,400,380,'#75816c')+rect(3147,580,400,380,'#75816c')+rect(0,1100,350,640,'#c9b696')+rect(0,1740,320,290,'#8c897e')+rect(0,2030,350,640,'#c9b696')
+ content+=rect(1230,180,1592,1990,'#d9dfd5',4)+rect(1316,245,689,396,'#fff',5)+rect(2042,245,689,396,'#fff',5)+rect(1230,1560,1592,409,'#acb9a1')
+ for(const [a,w] of [[60,420],[480,420],[900,420],[1320,420],[1740,420],[2160,420],[2580,310],[2890,310]])content+=rect(a+3,3160,w-6,640,'#c6b89f')
+ if(open)content+='<path d="M'+X(1740)+' '+Y(3160)+' v-32.76 a32.76 32.76 0 0 1 32.76 32.76 Z" fill="#f5dcc6" stroke="#ad7753" stroke-dasharray="2 2" stroke-width="1"/>'+rect(1740,2740,28,420,'#8c4e29')
+ content+='<text x="179" y="100" text-anchor="middle" font-weight="600">留宿床面</text><text x="179" y="117" text-anchor="middle" font-size="12">1592 × 1990</text><text x="60" y="43" text-anchor="middle" font-size="12">左柜</text><text x="301" y="43" text-anchor="middle" font-size="12">右柜</text><text x="149" y="293" font-size="13" text-anchor="middle">南墙收纳柜</text><text x="315" y="292" font-size="12" text-anchor="middle">入口</text>'
+ content+='<path d="M'+X(1740)+' '+(sy+3)+' V'+(ey-3)+'" stroke="#813e24" stroke-width="1.5" marker-end="url(#arr)" marker-start="url(#arr)"/><text x="170" y="'+((sy+ey)/2+5)+'" font-size="15" font-weight="bold" fill="#813e24">约 '+(open?'57':'99')+' 厘米</text>'
+ content+='</svg></div><div class="mapCall"><button aria-pressed="'+(!open)+'" id="closeLeaf">关柜门</button><button id="openLeaf" aria-pressed="'+open+'">开一扇</button><button id="gotoBed">看展开 ↗</button></div>'
+ mapArea.innerHTML=content+'<p>床尾距柜面约 99 厘米。打开一扇 42 厘米柜门后，门前局部剩约 57 厘米。两块抽拉台伸出 38 厘米，靠床一侧与床垫横向相隔约 31 和 33 厘米。</p><p>按设计试排，图中床面尺寸单位为毫米。未扣被褥、五金和人体占位。沙发床型号、展开机构、坐卧高度和实际够取距离待实物核对。</p>'
+ $('openLeaf').onclick=()=>measure(true);$('closeLeaf').onclick=()=>measure(false)
+ $('gotoBed').onclick=()=>{$('house').close();modeTo(true,'threshold')}
+}
+function modeTo(on,k){
+ const i=cameras.get(k)
+ if(i===active&&staying===on&&selected===active)return
+ staying=on;load(i,false,false,i===active)
+}
+$('openMap').onclick=overview;$('exitMap').onclick=()=>$('house').close()
+$('allFloors').onclick=overview;$('sizeBtn').onclick=()=>measure(false)
+$('stayBtn').onclick=()=>modeTo(true,scenes[active].key)
+$('dayBtn').onclick=()=>modeTo(false,scenes[active].key)
+
+const pin=$('pinMobile'),available=!bundled&&'serviceWorker'in navigator&&'caches'in window&&isSecureContext
+const cacheRoot='lyhp02-vr-',cacheID=cacheRoot+ver,cachePage=new URL('index.html',location.href).href
+const cachedSet=()=>caches.match(cachePage,{cacheName:cacheID})
+const cacheList=[...shots.map(x=>x+'-s.webp'),...Object.keys(zones).map(k=>fileMap(k))]
+function cacheLabel(yes){
+ pin.dataset.ready=yes?'1':'0'
+ $('pinTitle').textContent=yes?'已存本机 · 点此清除':'缓存手机轻量版'
+ $('pinInfo').textContent=yes?'再打开同一链接可离线换房，原画需联网':'约 7.7 MB · 全屋预览、两种床位和户型图'
+}
+if(available){
+ pin.classList.remove('hidden')
+ cacheLabel(false)
+ cachedSet().then(res=>{if(res)cacheLabel(true)}).catch(()=>pin.classList.add('hidden'))
+}
+pin.onclick=async()=>{
+ if(!available||pin.disabled)return
+ pin.disabled=true;let broken=false
+ try{
+  if(pin.dataset.ready==='1'){
+   await caches.delete(cacheID)
+   const reg=await navigator.serviceWorker.getRegistration(location.href)
+   if(reg&&reg.scope===new URL('./',location.href).href&&reg.active?.scriptURL===new URL('./offline.js',location.href).href)await reg.unregister()
+   cacheLabel(false);report('已清除此版本的漫游缓存。');return
+  }
+  report('准备缓存房间…')
+  const reg=await navigator.serviceWorker.register('./offline.js',{scope:'./'})
+  await navigator.serviceWorker.ready
+  const page=await fetch('./index.html?v='+ver)
+  if(!page.ok||!(await page.clone().text()).includes("ver='"+ver+"'"))throw Error()
+  const c=await caches.open(cacheID)
+  let i=0,n=0
+  async function worker(){
+    while(i<cacheList.length&&!broken){
+      const src=cacheList[i++]+'?v='+ver
+      if(!await c.match(src)){
+        const r=await fetch(src)
+        if(!r.ok||!r.headers.get('content-type')?.includes('image/'))throw Error()
+        await c.put(src,r)
+      }
+      if(!broken)report('正在保存到本机 '+(++n)+' / '+cacheList.length)
+    }
+  }
+  await Promise.all([worker(),worker(),worker()])
+  await c.put(cachePage,page)
+  for(const k of await caches.keys())if(k.startsWith(cacheRoot)&&k!==cacheID)await caches.delete(k)
+  cacheLabel(true);report('已存好。用这个浏览器再打开同一链接就能离线漫游。系统清理网站数据后需重新缓存。')
+ }catch{
+  broken=true;report('没有存完。请联网后用系统浏览器重试，或下载下面的离线版。')
+ }finally{pin.disabled=false}
+}
+
+try{setup()}catch(e){console.error(e);gl=null}load(Math.max(0,scenes.findIndex(s=>s.key===location.hash.slice(1).replace(/-stay$/,''))),true)
 </script></body></html>
