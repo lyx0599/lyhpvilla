@@ -11,9 +11,9 @@ self.addEventListener('fetch',e=>{
   e.respondWith((async()=>{
    // Avoid the network round-trip only for a pinned edition and matching link.
    // All unversioned or unfamiliar URLs still check for the latest viewer.
-   const edition = 'a17d170d45'
+   const edition = 'ef0ff8a9fd'
    const requested = u.searchParams.get('v')
-   if (requested === edition || requested === '1221go') {
+   if (requested === edition || requested === '1222go') {
      try {
        const stored = await caches.match(new URL('index.html',folder).href,{cacheName:prefix+edition})
        if (stored) return stored
