@@ -9,7 +9,16 @@ self.addEventListener('fetch',e=>{
  const path=u.pathname.slice(folder.pathname.length)
  if(e.request.mode==='navigate'&&(path===''||path==='index.html')){
   e.respondWith((async()=>{
-   // Always ask for the latest viewer online. A completed local set is a fallback.
+   // Avoid the network round-trip only for a pinned edition and matching link.
+   // All unversioned or unfamiliar URLs still check for the latest viewer.
+   const edition = 'a17d170d45'
+   const requested = u.searchParams.get('v')
+   if (requested === edition || requested === '1221go') {
+     try {
+       const stored = await caches.match(new URL('index.html',folder).href,{cacheName:prefix+edition})
+       if (stored) return stored
+     } catch {}
+   }
    try{const r=await fetch(e.request);if(r.ok)return r;throw Error()}catch{
     const names=await caches.keys()
     for(const n of names.reverse())if(n.startsWith(prefix)){
