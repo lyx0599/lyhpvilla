@@ -5,7 +5,7 @@
   "parentPublicationSha256": "170a901cfcc92f446d11b562fa3b5098cdd4d502da3e324986096fd4c1a33d00",
   "modelSha256": "cf20e9764d885bca97ee12443963ea1c35431946c8dacb3ff97a4a6d9d25bd15",
   "axisPlanXmm": 6000,
-  "sourceSha256": "3e885dd5bb4ca15045c2cc99e8c316ae8e015efa97febc278545160220585ba0",
+  "sourceSha256": "ae2e751a41d2797f231a9caaed775cd819e1ecd4adea833d9c38a0ad24201326",
   "sourceFileCount": 2298,
   "fingerprintExclusions": [
     "data/b1-reflow-identity.json",
@@ -66,7 +66,7 @@
     {
       "path": "data/b1-reflow-identity.json",
       "beforeSha256": "2c8e11427b7384cc1d07c96430c9a6caf5baf54c51bd66d6624d6fb63ffb75fd",
-      "afterSha256": "196cae01cd8e702d03c237b18ef65b49e02f2ed1ab0310443df638acf9d888d1"
+      "afterSha256": "08edaeeddffe0110660b4ce0113915f8109cf56c18a3d97c4e12a833b98bb448"
     },
     {
       "path": "data/default-workspace.json",
@@ -636,7 +636,7 @@
     {
       "path": "public/unit02-dimensions/gallery/index.html",
       "beforeSha256": null,
-      "afterSha256": "1aa6ed7688532a813d4b753a7a113aa223993efe51709ff01f80d399ed6a212e"
+      "afterSha256": "35464ad5a17747e10ecc89e0c230c6e0205d94e49c69114e8bd84a6e6f4eb85f"
     },
     {
       "path": "public/unit02-dimensions/gallery/kettle.webp",
@@ -786,7 +786,7 @@
     {
       "path": "public/unit02-dimensions/gallery/turn.html",
       "beforeSha256": null,
-      "afterSha256": "5e0e5c91422b94806ef50dcb299fc972e42a1fda001cc0663682080130a39530"
+      "afterSha256": "ee7a30f17fb3ac1537c7009225742794593b6e6f2e4aa0713f23b52663a70172"
     },
     {
       "path": "public/unit02-dimensions/gallery/vr/bar-s.webp",
@@ -4256,7 +4256,7 @@
     {
       "path": "public/unit02-dimensions/gallery/vr/index.html",
       "beforeSha256": null,
-      "afterSha256": "b2d0fb459897ff7ce9d5801069045fe07a9aecb67e4c66341720e996ad48f495"
+      "afterSha256": "39a374feaf987563e239086a8938330e6725e814044fc994e5191236acc9b96c"
     },
     {
       "path": "public/unit02-dimensions/gallery/vr/kitchen-s.webp",
@@ -5161,7 +5161,7 @@
     {
       "path": "public/unit02-dimensions/gallery/vr/offline.js",
       "beforeSha256": null,
-      "afterSha256": "89ac3388ed71c0fcf1d297be6419a1d5fddef0361e22804e33093f78db5ff3e7"
+      "afterSha256": "92099219adc8e1998c3e92935db101fad4da84b36749536c17f779819b716625"
     },
     {
       "path": "public/unit02-dimensions/gallery/vr/parents-s.webp",

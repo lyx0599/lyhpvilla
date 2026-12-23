@@ -13,13 +13,28 @@ self.addEventListener('fetch',e=>{
    // All unversioned or unfamiliar URLs still check for the latest viewer.
    const edition = 'ef0ff8a9fd'
    const requested = u.searchParams.get('v')
-   if (requested === edition || requested === '1222go') {
+   const revision = '1222hd'
+   const key = new URL('index.html',folder).href
+   let pinned = null
+   if (requested === edition || requested === '1222go' || requested === revision) {
      try {
-       const stored = await caches.match(new URL('index.html',folder).href,{cacheName:prefix+edition})
-       if (stored) return stored
+       pinned = await caches.match(key,{cacheName:prefix+edition})
+       if (pinned && (await pinned.clone().text()).includes('name="vr-viewer" content="'+revision+'"')) return pinned
      } catch {}
    }
-   try{const r=await fetch(e.request);if(r.ok)return r;throw Error()}catch{
+   try{
+    const r=await fetch(e.request)
+    if(!r.ok)throw Error()
+    // Refresh an older viewer without downloading or invalidating unchanged pinned images.
+    if(pinned)try{
+     const html=await r.clone().text()
+     if(html.includes("ver='"+edition+"'")&&html.includes('name="vr-viewer" content="'+revision+'"')){
+      const c=await caches.open(prefix+edition)
+      await c.put(key,r.clone())
+     }
+    }catch{}
+    return r
+   }catch{
     const names=await caches.keys()
     for(const n of names.reverse())if(n.startsWith(prefix)){
       const c=await caches.open(n),file=await c.match(new URL('index.html',folder).href)
